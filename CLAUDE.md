@@ -441,3 +441,7 @@ gratis), Risultati dei miei atleti, Da 0 a 75 kg. 1.866 follower, 63,7K views in
 panca 5.215, respiro 3.173, tacco 2.939, dip 2.735, tempo 2.410. Dai nuovi reel: commenti, salvataggi, DM (dopo il
 messaggio di benvenuto), follow, 1 click al link; 0 richieste WhatsApp del programma gratis. Inserzione: nuova in
 Gestione inserzioni col reel "tira giu' la sbarra" senza musica (o brano per uso commerciale), stessi parametri.
+Link in bio (29/11): sito ridotto a "manuelferrante.it" (niente UTM: Manuel non vuole tracciare la provenienza, conta solo
+i clienti che entrano); WhatsApp sistemato (link con "+" al posto degli spazi, messaggio "programma gratuito per le
+trazioni"); per nascondere il link si puo' usare il link breve di WhatsApp Business. Testo inserzione: prima riga
+"Programma trazioni GRATIS: link in bio 👆".
