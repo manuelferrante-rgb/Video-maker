@@ -433,3 +433,11 @@ ricordare) si conferma il migliore; la domanda riflessiva "Tu come le fai? Ci av
 (solo le scelte binarie tipo "tacco o senza" li portano).
 REGOLA NUOVA (Manuel 28/11): niente piu' due versioni per reel. Una sola versione con il gancio che riteniamo migliore in
 base ai dati; se un reel non va, si analizza (punti di rottura) e si migliora il successivo.
+
+## Stato profilo 29/11
+Bio gia' aggiornata ("Coach / Da intermedio ad avanzato: prima i kg, poi l'estetica / Streetlifting, powerlifting,
+palestra / 100+ atleti, fino alla gara / Coaching + programma gratis"), fissati: 50/60/70 kg trazioni (programma
+gratis), Risultati dei miei atleti, Da 0 a 75 kg. 1.866 follower, 63,7K views in 30 giorni. Griglia: tira giu' 6.208,
+panca 5.215, respiro 3.173, tacco 2.939, dip 2.735, tempo 2.410. Dai nuovi reel: commenti, salvataggi, DM (dopo il
+messaggio di benvenuto), follow, 1 click al link; 0 richieste WhatsApp del programma gratis. Inserzione: nuova in
+Gestione inserzioni col reel "tira giu' la sbarra" senza musica (o brano per uso commerciale), stessi parametri.
