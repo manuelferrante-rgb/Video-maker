@@ -5,7 +5,7 @@
 2. Le alleno tutte e due. Decide il corpo.
 3. Elisabetta è longilinea e leggera: alla sbarra ha meno peso da portare.
 4. Martina ha il busto corto e un'ottima mobilità: scende e resta verticale.
-5. Sullo squat di Elisabetta lavoriamo su [DETTAGLIO DA CONFERMARE; se manca, la frase si toglie].
+5. Sullo squat di Elisabetta cerchiamo un appoggio migliore in buca e più verticalità.
 6. Il punto forte lo sfrutti. Quello debole lo curi, senza mollarlo.
 7. Con tutte e due ci toglieremo grandi soddisfazioni. (Manuel in camera, l'unico momento)
 8. Perché ogni corpo ha la sua alzata: (ponte: il video riparte da "Elisabetta vola alla sbarra...")
@@ -37,7 +37,7 @@ camera e la voce: [file voce].
 | 2,5-4,5 | stesso split | "Le alleno tutte e due. Decide il corpo." | una linea sottile si disegna su ognuna: lungo il corpo dritto di Elisabetta alla sbarra, sul busto verticale di Martina in buca (sfx disegno) |
 | 4,5-6,5 | trazione di Elisabetta a tutto schermo | "Elisabetta è longilinea e leggera: alla sbarra ha meno peso da portare." | parola "LEGGERA" in arancio nel sottotitolo; la scheda a lato si apre con la riga 1 "1 SFRUTTA IL PUNTO FORTE" (pop) |
 | 6,5-8,5 | squat di Martina a tutto schermo | "Martina ha il busto corto e un'ottima mobilità: scende e resta verticale." | linea verticale arancio sul busto che resta dritta in discesa; dal 7° s in alto: "IL TUO PUNTO FORTE? SBARRA O BILANCIERE 👇" |
-| 8,5-10,5 | squat di Elisabetta | "Sullo squat di Elisabetta lavoriamo su [dettaglio]." (se la frase manca, salta questo pezzo) | animazione sul dettaglio (allineata al corpo vero); scheda riga 2 "2 CURA IL PUNTO DEBOLE" |
+| 8,5-10,5 | squat di Elisabetta | "Sullo squat di Elisabetta cerchiamo un appoggio migliore in buca e più verticalità." | in buca: puntino arancio con pop sotto i piedi/in buca ("APPOGGIO"), poi la linea del busto che si raddrizza verso la verticale (stessa linea arancio usata per Martina, così il confronto si vede); scheda riga 2 "2 CURA IL PUNTO DEBOLE" |
 | 10,5-12 | di nuovo lo split | "Il punto forte lo sfrutti. Quello debole lo curi, senza mollarlo." | scheda riga 3 "3 SENZA MOLLARLO"; la scheda resta fino alla fine |
 | 12-13,5 | stacco di Martina e seconda trazione di Elisabetta (stacchi veloci), poi io in camera per 1-1,5 s | "Con tutte e due ci toglieremo grandi soddisfazioni." | domanda e scheda restano |
 | 13,5-15 | ritorno sul PRIMO fotogramma dello split | ponte: "Perché ogni corpo ha la sua alzata:" | grafiche fuori; finisce a metà frase, il gancio la completa |
