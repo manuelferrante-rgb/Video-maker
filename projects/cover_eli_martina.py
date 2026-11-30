@@ -45,7 +45,7 @@ def make():
     right = frame(f"{R}/src_30nov/M1.MOV", 27.3)
     im = Image.new("RGB", (W, H))
     # ogni meta' = ritaglio del fotogramma (centro x, y in alto, zoom) riportato a 540x1920: niente fasce vuote
-    for i, (fr, cx, ytop, z) in enumerate(((left, 430, 0, 1.0), (right, 610, 330, 1.12))):
+    for i, (fr, cx, ytop, z) in enumerate(((left, 540, 0, 1.0), (right, 610, 330, 1.12))):
         w, h = W / 2 / z, H / z
         x0 = min(max(cx - w / 2, 0), W - w)
         y0 = min(max(ytop, 0), H - h)
