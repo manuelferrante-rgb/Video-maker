@@ -56,5 +56,15 @@ Non usare mai lo stesso pezzo due volte.
 
 Scheda da salvare: riquadri neri con numero arancio, piccola, a lato, mai sopra i corpi o le facce.
 Copertina: lo split delle due alzate, riga nera "OGNI CORPO" + riga arancio "HA LA SUA ALZATA", dentro il ritaglio 3:4.
-Caption: [la scrivo con Manuel].
+Caption:
+Stesso coach, stesso metodo, due atlete che migliorano in modo diverso. Non è un caso.
+
+Elisabetta è longilinea e leggera: alla sbarra si esprime meglio. Martina ha il busto corto e un'ottima mobilità: squat e stacco salgono più veloci.
+
+Il lavoro non è inseguire solo quello che va da sé. È sfruttare il punto forte e curare quello debole, senza mollarlo: con Elisabetta, sullo squat, cerchiamo un appoggio migliore in buca e più verticalità.
+
+Il tuo punto forte: sbarra o bilanciere? Scrivimelo nei commenti 👇
+
+Ogni settimana una scelta vera che faccio con i miei atleti, e il perché. Seguimi per non perdere le prossime.
+(tag @ di Elisabetta e Martina)
 Prima di consegnare: checklist completa della guida e l'esito di ogni punto.
