@@ -29,6 +29,10 @@ Decide tutto la percentuale di salti nei primi secondi. Obiettivo: sotto il 35%.
   gancio resta su immagini che si muovono (dettaglio, animazione, altra alzata); Manuel in camera solo per risposta o
   domanda, mai fermo più di 2 s senza un cambio.
 
+## 1b. Quali ripetizioni mostrare (Manuel, 30/11)
+Solo le esecuzioni migliori: ripetizioni pulite e dinamiche, mai quelle lente, faticose, sbagliate o con pause.
+Stesso stile di montaggio dei reel andati meglio (panca 150 kg, tira giù la sbarra, tacco o senza).
+
 ## 2. I primi 3 secondi
 - Primo fotogramma: l'alzata vera col numero (o lo split delle due alzate), oppure un dettaglio forte che si muove
   (la mano col bilanciere, la linea che si disegna). Mai Manuel fermo in una stanza, mai schede scure, loghi o testi
