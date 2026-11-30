@@ -518,3 +518,8 @@ Copertine tacco e dip rifatte dalle immagini mandate da Manuel con l'etichetta d
 Copertina "Ogni corpo" (Manuel 30/11): anche nelle copertine del format "Due atleti" c'e' SEMPRE Manuel scontornato
 al centro (mezzo busto, mento sopra l'etichetta di serie, niente bordo bianco: `cutout()` in `cover_eli_martina.py`),
 con le due atlete visibili ai lati sopra di lui.
+Reel "Ogni corpo" (30/11, 3a correzione): l'UNICA linea ammessa e' quella sul busto di Elisabetta nello squat: entra
+piano (dissolvenza + si allunga), SEGUE LA SCHIENA mentre scende e risale (si inclina con lei: posizioni misurate
+fotogramma per fotogramma, `TORSO` in `eli_martina.py`); su "appoggio" due puntini: piede e fianco (tra anca e
+cintura). Squat E4 anticipato (ss 31,37) perche' la buca cada su "verticalita'... appoggio in buca". Nel finale in
+camera la scheda 1-2-3 rientra con un pop al centro, un po' a sinistra, sotto la faccia.

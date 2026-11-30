@@ -68,7 +68,7 @@ def shots():
         + cam_part(3, T_MAR, T_MCAM) + [
             dict(t0=T_MCAM, t1=T_SCE, src=M1, ss=20.0, z0=1.0, z1=1.08, c=(700, 1000)),        # focus sul busto
             dict(t0=T_SCE, t1=T_SQE, src=M1, ss=20.0 + (T_SCE - T_MCAM), z0=1.14, z1=1.18, c=(700, 1050)),
-            dict(t0=T_SQE, t1=T_PF, src=E4, ss=32.0, z0=1.0, z1=1.16, c=(720, 1350), ez=True),  # verso la buca
+            dict(t0=T_SQE, t1=T_PF, src=E4, ss=31.37, z0=1.0, z1=1.16, c=(720, 1350), ez=True),  # buca su "appoggio"
             dict(split(T_PF, T_SOD, 18.5, 33.0), z0=1.04, z1=1.0, c=(540, 900))] \
         + cam_part(7, T_SOD, T_PON) + [                                                      # tutta la frase in camera
             split(T_PON, T_END, E1_0 - d, M1_0 - d)]              # finisce sul primo fotogramma
@@ -105,20 +105,60 @@ def line_layer(t_on, t_off, keys, color=k.ORANGE, width=9, src0=None):
     return fn
 
 
+# busto di Elisabetta in E4 (secondo del file -> anca dietro, spalla dietro), preso fotogramma per fotogramma
+TORSO = [(32.4, (845, 1110), (790, 800)), (32.7, (790, 1225), (715, 880)), (33.0, (835, 1265), (755, 955)),
+         (33.3, (845, 1320), (775, 1040)), (33.6, (848, 1335), (765, 1060)), (33.9, (848, 1320), (770, 1050)),
+         (34.2, (845, 1270), (760, 990)), (34.5, (845, 1200), (770, 880))]   # (secondo, bassa schiena, alta schiena)
+
+
+def torso_at(ts):
+    if ts <= TORSO[0][0]:
+        return TORSO[0][1:]
+    for (ta, a0, a1), (tb, b0, b1) in zip(TORSO, TORSO[1:]):
+        if ta <= ts <= tb:
+            u = (ts - ta) / (tb - ta)
+            return ((a0[0] + (b0[0] - a0[0]) * u, a0[1] + (b0[1] - a0[1]) * u),
+                    (a1[0] + (b1[0] - a1[0]) * u, a1[1] + (b1[1] - a1[1]) * u))
+    return TORSO[-1][1:]
+
+
 def squat_eli(t0, sh):
-    """E4: puntino APPOGGIO sul piede in buca (segue lo zoom). Niente linee sui corpi (Manuel 30/11)."""
+    """E4 (Manuel 30/11): UNA linea arancio che entra piano e segue la schiena mentre scende (si inclina con lei);
+    su "appoggio" due puntini: piede e fianco (tra anca e cintura)."""
     foot = (705, 1712)
     lab = k.label_img("APPOGGIO", k.ORANGE, size=40, padx=18)
-    tb = t0 + 1.05
-    te = tb + 1.25
+    src = lambda t: sh["ss"] + (t - sh["t0"])
+    t_line = sh["t0"] + (32.4 - sh["ss"])              # inizio della discesa
+    t_end = sh["t0"] + (34.6 - sh["ss"])               # fine della risalita
+    t_app = vo.src_to_reel(VOICE, P, 137.84, sp=SPV)    # parola "appoggio"
 
     def fn(im, t):
-        if not (tb <= t < te):
+        if not (t_line <= t < t_end):
             return
-        s_ = k.pop((t - tb) / 0.25) * (1 - k.ease((t - te + 0.15) / 0.15))
-        x, y = k.map_pt(foot, k.shot_z(sh, t), sh["c"])
-        k.aa(im, (x - 50, y - 50, x + 50, y + 50), lambda d, P_, ss: k.dot(d, P_, ss, x, y, 16, s_))
-        k.put(im, lab, x - 230, y - 120, s_)
+        out = 1 - k.ease((t - (t_end - 0.3)) / 0.3)
+        a_ = k.ease((t - t_line) / 0.45) * out          # dissolvenza morbida, niente comparsa secca
+        z = k.shot_z(sh, t)
+        hip_s, shd_s = torso_at(src(t))
+        hip, shd = (k.map_pt(p_, z, sh["c"]) for p_ in (hip_s, shd_s))
+        pr = k.ease((t - t_line) / 0.7)                 # la linea si allunga dall'anca verso le spalle
+        e = (hip[0] + (shd[0] - hip[0]) * pr, hip[1] + (shd[1] - hip[1]) * pr)
+        fx, fy = k.map_pt(foot, z, sh["c"])
+        hx, hy = k.map_pt((hip_s[0] - 45, hip_s[1] - 10), z, sh["c"])   # fianco, tra anca e cintura
+        sd = k.pop((t - t_app) / 0.25) * out if t >= t_app else 0
+        sd2 = k.pop((t - t_app - 0.15) / 0.25) * out if t >= t_app + 0.15 else 0
+
+        def draw(d, P_, ss):
+            if a_ > 0.01:
+                d.line([P_(*hip), P_(*e)], fill=(255, 255, 255, int(255 * a_)), width=15 * ss)
+                d.line([P_(*hip), P_(*e)], fill=k.ORANGE + (int(255 * a_),), width=9 * ss)
+            if sd > 0:
+                k.dot(d, P_, ss, fx, fy, 16, sd)
+            if sd2 > 0:
+                k.dot(d, P_, ss, hx, hy, 16, sd2)
+        k.aa(im, (min(fx, hx, hip[0], shd[0]) - 60, min(shd[1], hy) - 60, max(fx, hip[0], shd[0]) + 60, fy + 60),
+             draw)
+        if sd > 0:
+            k.put(im, lab, fx - 230, fy - 120, sd)
     return fn
 
 
@@ -137,12 +177,15 @@ def scheda(times, end, pos):
         x0, y0 = pos(t, wmax)
         for i, (img, t0) in enumerate(zip(imgs, times)):
             if t0 <= t < end:
-                k.put(im, img, x0 + img.width / 2, y0 + i * 68, k.pop((t - t0) / 0.28))
+                tp = T_SOD + 0.08 * i if T_SOD <= t < T_PON else t0     # rientrano con un pop quando compare Manuel
+                k.put(im, img, x0 + img.width / 2, y0 + i * 68, k.pop((t - tp) / 0.28))
     return fn
 
 
 def scheda_pos(t, w):
-    if T_MAR <= t < T_MCAM or T_SOD <= t < T_PON:
+    if T_SOD <= t < T_PON:
+        return 540 - w / 2 - 60, 1225         # finale in camera: al centro, un po' a sinistra, sotto la faccia
+    if T_MAR <= t < T_MCAM:
         return 30, 480                        # Manuel in camera: in alto a sinistra, sotto la domanda
     if T_ELI <= t < T_MAR:
         return 1050 - w, 1190                 # E2: Elisabetta a sinistra -> scheda a destra
@@ -184,7 +227,7 @@ def build():
          domanda(7.0, T_PON),
          vo.kara_layer(pages, y=lambda t: 1300 if T_SQE <= t < T_PF else 1480, size=68, end=T_END, first_from=0.0)]
     sfx = [(0.12, "whoosh", 0.12), (T_ALL, "whoosh", 0.12), (T_ELI + 0.3, "pop", 0.3), (T_MCAM, "whoosh", 0.1),
-           (T_SQE + 1.05, "pop", 0.3), (T_SQE + 0.3, "pop", 0.3),
+           (T_SQE + 0.55, "disegno", 0.18), (vo.src_to_reel(VOICE, P, 137.84, sp=SPV), "pop", 0.3), (vo.src_to_reel(VOICE, P, 137.84, sp=SPV) + 0.15, "pop", 0.3), (T_SOD, "pop", 0.25), (T_SQE + 0.3, "pop", 0.3),
            (vo.src_to_reel(VOICE, P, 157.31, sp=SPV), "pop", 0.3), (7.0, "pop", 0.25)]
     out = f"{OUT}/ogni_corpo.mp4"
     k.build(out, round(TOTAL, 3), shots(), L, sfx, [x[:4] for x in VOICE], voice_sp=SPV)
