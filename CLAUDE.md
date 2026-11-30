@@ -445,3 +445,9 @@ Link in bio (29/11): sito ridotto a "manuelferrante.it" (niente UTM: Manuel non 
 i clienti che entrano); WhatsApp sistemato (link con "+" al posto degli spazi, messaggio "programma gratuito per le
 trazioni"); per nascondere il link si puo' usare il link breve di WhatsApp Business. Testo inserzione: prima riga
 "Programma trazioni GRATIS: link in bio 👆".
+
+## Regola consenso atleti (Manuel 30/11)
+L'ok degli atleti che Manuel propone di mostrare c'e' SEMPRE: non chiederlo piu'.
+Reel in lavorazione 30/11: confronto Elisabetta (alla sbarra, longilinea e leggera, allenata da >1 anno, ~10 kg di
+zavorra) | Martina (squat/stacco, busto corto, molto verticale, ottima mobilita', allenata da pochi mesi; niente
+trazioni in video, non citarle). Numeri non forti: gancio senza kg, sul contrasto. Dire il fisico "con cura".
