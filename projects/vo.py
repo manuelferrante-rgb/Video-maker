@@ -73,7 +73,7 @@ def split_gaps(path, a, b, below=25, min_gap=0.11, keep=0.035):
     return [(x, y) for x, y in segs if y - x > 0.06]
 
 
-def layout(pieces, t0=0.0, gap=0.0, sp=SP, cut_inner=True):
+def layout(pieces, t0=0.0, gap=0.0, sp=SP, cut_inner=True, min_gap=0.11):
     """-> voice [(t_reel, file, a, b, testo)] (un elemento per sotto-pezzo; il testo sta sul primo), fine.
     pieces: (file, a, b, testo[, "fix_a"])."""
     voice, t = [], t0
@@ -85,7 +85,7 @@ def layout(pieces, t0=0.0, gap=0.0, sp=SP, cut_inner=True):
             a2 = a
         if "fix_b" in flags:
             b2 = b
-        subs = split_gaps(path, a2, b2) if cut_inner else [(a2, b2)]
+        subs = split_gaps(path, a2, b2, min_gap=min_gap) if cut_inner else [(a2, b2)]
         for i, (x, y) in enumerate(subs):
             voice.append((t, path, x, y, txt if i == 0 else None))
             t += (y - x) / sp

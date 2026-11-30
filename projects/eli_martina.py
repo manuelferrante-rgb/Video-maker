@@ -30,8 +30,8 @@ PIECES = [
     (P, 169.43, 171.99, "Con tutte e due | ci toglieremo / grandi soddisfazioni."),
     (P, 182.95, 184.76, "Perché ogni corpo / ha la sua alzata:"),
 ]
-SPV = 1.15   # frasi di Manuel piu' lunghe del copy da 15 s: 1,15x come le trazioni ("un po' lento" a 1,1x)
-VOICE, TOTAL = vo.layout(PIECES, sp=SPV)
+SPV = 1.2    # Manuel 30/11: "un pochino lento" a 1,15x -> 1,2x (pause gia' tutte tagliate)
+VOICE, TOTAL = vo.layout(PIECES, sp=SPV, min_gap=0.07)   # via tutte le pause, anche le piu' corte
 G = vo.groups(VOICE)
 T = [g[0] for g in G] + [TOTAL]
 (T_HOOK, T_ALL, T_ELI, T_MAR, T_SCE, T_SQE, T_PF, T_SOD, T_PON, T_END) = T
@@ -41,23 +41,36 @@ def split(t0, t1, e_ss, m_ss):
     return dict(t0=t0, t1=t1, split=[(E1, e_ss, ECX), (M1, m_ss, MCX)])
 
 
+def cam_part(i, t_from, t_to, z0=1.0, z1=1.04):
+    """Manuel in camera sul pezzo [t_from, t_to] della frase i (jump cut a tempo con la voce)."""
+    out = []
+    for s_ in vo.cam_shots(G[i], T[i + 1], sp=SPV, z0=z0, z1=z1, c=(540, 900)):
+        if s_["t1"] <= t_from or s_["t0"] >= t_to:
+            continue
+        if s_["t0"] < t_from:
+            s_["ss"] += (t_from - s_["t0"]) * SPV
+            s_["t0"] = t_from
+        s_["t1"] = min(s_["t1"], t_to)
+        out.append(s_)
+    out[0]["nosw"] = False
+    return out
+
+
+T_MCAM = T_MAR + 1.0          # Manuel 30/11: dopo Elisabetta, lui in camera ~1 s, poi Martina
+
+
 def shots():
-    t_cam = T_SOD + 2 * (T_PON - T_SOD) / 3 - 0.1          # Manuel in camera solo l'ultimo pezzo (~1 s)
-    t_e1 = T_SOD + (t_cam - T_SOD) / 2
-    cam = [s for s in vo.cam_shots(G[7], T_PON, sp=SPV, z0=1.0, z1=1.04, c=(540, 900)) if s["t1"] > t_cam]
-    for s in cam:
-        if s["t0"] < t_cam:
-            s["ss"] += (t_cam - s["t0"]) * SPV
-            s["t0"] = t_cam
-    cam[0]["nosw"] = False
     d = T_END - T_PON
-    return [split(0, T_ELI, E1_0, M1_0),
-            dict(t0=T_ELI, t1=T_MAR, src=E2, ss=12.5),
-            dict(t0=T_MAR, t1=T_SQE, src=M1, ss=20.0),
-            dict(t0=T_SQE, t1=T_PF, src=E4, ss=32.0),
-            split(T_PF, T_SOD, 18.5, 33.0),
-            dict(t0=T_SOD, t1=t_e1, src=M2, ss=34.5),
-            dict(t0=t_e1, t1=t_cam, src=E1, ss=28.5)] + cam + [
+    h2 = T_ALL                                  # "Le alleno tutte e due": stacco di zoom sullo stesso split
+    return [dict(split(0, h2, E1_0, M1_0), z0=1.0, z1=1.03, c=(540, 900)),
+            dict(split(h2, T_ELI, E1_0 + h2, M1_0 + h2), z0=1.08, z1=1.11, c=(540, 820)),
+            dict(t0=T_ELI, t1=T_MAR, src=E2, ss=12.5, z0=1.0, z1=1.1, c=(340, 760))]          \
+        + cam_part(3, T_MAR, T_MCAM) + [
+            dict(t0=T_MCAM, t1=T_SCE, src=M1, ss=20.0, z0=1.0, z1=1.08, c=(700, 1000)),        # focus sul busto
+            dict(t0=T_SCE, t1=T_SQE, src=M1, ss=20.0 + (T_SCE - T_MCAM), z0=1.14, z1=1.18, c=(700, 1050)),
+            dict(t0=T_SQE, t1=T_PF, src=E4, ss=32.0, z0=1.0, z1=1.16, c=(720, 1350), ez=True),  # verso la buca
+            dict(split(T_PF, T_SOD, 18.5, 33.0), z0=1.04, z1=1.0, c=(540, 900))] \
+        + cam_part(7, T_SOD, T_PON) + [                                                      # tutta la frase in camera
             split(T_PON, T_END, E1_0 - d, M1_0 - d)]              # finisce sul primo fotogramma
 
 
@@ -92,33 +105,20 @@ def line_layer(t_on, t_off, keys, color=k.ORANGE, width=9, src0=None):
     return fn
 
 
-def squat_eli(t0):
-    """E4: puntino APPOGGIO sotto i piedi in buca, poi la linea del busto che si raddrizza verso la verticale."""
-    hip, sh, foot = (800, 1450), (645, 1115), (705, 1712)   # E4 a 33,4 s: anca, spalla, meta' piede
+def squat_eli(t0, sh):
+    """E4: puntino APPOGGIO sul piede in buca (segue lo zoom). Niente linee sui corpi (Manuel 30/11)."""
+    foot = (705, 1712)
     lab = k.label_img("APPOGGIO", k.ORANGE, size=40, padx=18)
-    tb = t0 + 1.05          # buca (E4 33,1 s)
-
-    te = tb + 1.25          # fine della buca: puntino e linea escono (lei si rialza)
+    tb = t0 + 1.05
+    te = tb + 1.25
 
     def fn(im, t):
         if not (tb <= t < te):
             return
-        s = k.pop((t - tb) / 0.25) * (1 - k.ease((t - te + 0.15) / 0.15))
-        L = math.dist(hip, sh)
-        a0 = math.atan2(sh[0] - hip[0], hip[1] - sh[1])
-        a = a0 * (1 - k.ease((t - tb - 0.5) / 0.6))
-        top = (hip[0] + L * math.sin(a), hip[1] - L * math.cos(a))
-        pr = k.ease_out((t - tb - 0.25) / 0.35)
-
-        def draw(d, P_, ss):
-            k.dot(d, P_, ss, foot[0], foot[1], 16, s)
-            if pr > 0:
-                d.line([P_(*hip), P_(*sh)], fill=(255, 255, 255, int(180 * pr)), width=5 * ss)
-                e = (hip[0] + (top[0] - hip[0]) * pr, hip[1] + (top[1] - hip[1]) * pr)
-                d.line([P_(*hip), P_(*e)], fill=(255, 255, 255, 255), width=15 * ss)
-                d.line([P_(*hip), P_(*e)], fill=k.ORANGE + (255,), width=9 * ss)
-        k.aa(im, (560, 960, 900, 1760), draw)
-        k.put(im, lab, foot[0] - 230, foot[1] - 120, s)          # etichetta a sinistra dei piedi, nella zona sicura
+        s_ = k.pop((t - tb) / 0.25) * (1 - k.ease((t - te + 0.15) / 0.15))
+        x, y = k.map_pt(foot, k.shot_z(sh, t), sh["c"])
+        k.aa(im, (x - 50, y - 50, x + 50, y + 50), lambda d, P_, ss: k.dot(d, P_, ss, x, y, 16, s_))
+        k.put(im, lab, x - 230, y - 120, s_)
     return fn
 
 
@@ -142,6 +142,8 @@ def scheda(times, end, pos):
 
 
 def scheda_pos(t, w):
+    if T_MAR <= t < T_MCAM or T_SOD <= t < T_PON:
+        return 30, 480                        # Manuel in camera: in alto a sinistra, sotto la domanda
     if T_ELI <= t < T_MAR:
         return 1050 - w, 1190                 # E2: Elisabetta a sinistra -> scheda a destra
     if T_SQE <= t < T_PF:
@@ -177,17 +179,12 @@ def build():
     t_line = T_ALL + 0.15
     L = [k.popped(lambda: tag("SBARRA", k.BLACK), 0, T_ALL, 270, 1180, still=True),
          k.popped(lambda: tag("SQUAT", k.ORANGE), 0, T_ALL, 810, 1180, still=True),
-         line_layer(t_line, T_ELI, [(t_line, (370, 470), (392, 1235))], width=7),            # E1 appesa, corpo dritto
-         line_layer(t_line, T_ELI, [(t_line, (873, 705), (960, 985))], width=7),             # Martina, busto
-         line_layer(T_MAR + 0.2, T_SQE, [(T_MAR, (680, 700), (745, 975)), (T_MAR + 1.0, (655, 860), (722, 1135)),
-                                        (T_MAR + 1.6, (642, 935), (695, 1225)), (T_MAR + 2.5, (662, 815), (730, 1095)),
-                                        (T_MAR + 3.0, (680, 700), (745, 975))]),
-         squat_eli(T_SQE),
+         squat_eli(T_SQE, next(x for x in shots() if x["t0"] == T_SQE)),
          scheda([T_ELI + 0.3, T_SQE + 0.3, vo.src_to_reel(VOICE, P, 157.31, sp=SPV)], T_PON, scheda_pos),
          domanda(7.0, T_PON),
          vo.kara_layer(pages, y=lambda t: 1300 if T_SQE <= t < T_PF else 1480, size=68, end=T_END, first_from=0.0)]
-    sfx = [(0.12, "whoosh", 0.12), (t_line, "disegno", 0.22), (T_ELI + 0.3, "pop", 0.3), (T_MAR + 0.2, "disegno", 0.2),
-           (T_SQE + 1.05, "pop", 0.3), (T_SQE + 1.3, "disegno", 0.2), (T_SQE + 0.3, "pop", 0.3),
+    sfx = [(0.12, "whoosh", 0.12), (T_ALL, "whoosh", 0.12), (T_ELI + 0.3, "pop", 0.3), (T_MCAM, "whoosh", 0.1),
+           (T_SQE + 1.05, "pop", 0.3), (T_SQE + 0.3, "pop", 0.3),
            (vo.src_to_reel(VOICE, P, 157.31, sp=SPV), "pop", 0.3), (7.0, "pop", 0.25)]
     out = f"{OUT}/ogni_corpo.mp4"
     k.build(out, round(TOTAL, 3), shots(), L, sfx, [x[:4] for x in VOICE], voice_sp=SPV)
