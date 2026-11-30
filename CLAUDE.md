@@ -475,3 +475,31 @@ gara.mov = 75 kg, mattarello.mov = la presa sulla sbarra. Correzioni di Manuel (
   solo la ripresa in camera va a 1,1x insieme alla voce.
 - Copertine: scontorno SENZA bordo/alone bianco intorno a capelli e corpo, e si vede anche il BUSTO (non solo la
   testa). Se il frame e' incerto, mandare la striscia dei candidati con i secondi e far scegliere a Manuel.
+## Insight 28/11: "Tira giù la sbarra" (trazioni 75 kg, 14 s) - RECORD ORGANICO
+Pubblicate le due versioni insieme: Instagram ha spinto solo la B (apre sulla trazione a dorso nudo, "Non faccio le
+trazioni tirandomi su, ma tiro giù la sbarra", poi gara +75 KG); la A ha 2 views. B (numeri netti): 5.350 views, 4.082
+persone, salti 30,5%, media 8 s su 14, 34 like, 0 commenti, 2 repost, 14 salvataggi, 6 visite, 3 follow; 99,9% non
+follower; 13-17 11,7%, 25-34 38,6%, 35-54 18,5%; uomini 96,6%; 84% dalla tab Reels. Curva di visione che scende
+regolare, senza crolli. Lezioni: il format tecnico (alzata vera + frase che incuriosisce + kg + segno visivo da
+ricordare) si conferma il migliore; la domanda riflessiva "Tu come le fai? Ci avevi mai pensato?" non porta commenti
+(solo le scelte binarie tipo "tacco o senza" li portano).
+REGOLA NUOVA (Manuel 28/11): niente piu' due versioni per reel. Una sola versione con il gancio che riteniamo migliore in
+base ai dati; se un reel non va, si analizza (punti di rottura) e si migliora il successivo.
+
+## Stato profilo 29/11
+Bio gia' aggiornata ("Coach / Da intermedio ad avanzato: prima i kg, poi l'estetica / Streetlifting, powerlifting,
+palestra / 100+ atleti, fino alla gara / Coaching + programma gratis"), fissati: 50/60/70 kg trazioni (programma
+gratis), Risultati dei miei atleti, Da 0 a 75 kg. 1.866 follower, 63,7K views in 30 giorni. Griglia: tira giu' 6.208,
+panca 5.215, respiro 3.173, tacco 2.939, dip 2.735, tempo 2.410. Dai nuovi reel: commenti, salvataggi, DM (dopo il
+messaggio di benvenuto), follow, 1 click al link; 0 richieste WhatsApp del programma gratis. Inserzione: nuova in
+Gestione inserzioni col reel "tira giu' la sbarra" senza musica (o brano per uso commerciale), stessi parametri.
+Link in bio (29/11): sito ridotto a "manuelferrante.it" (niente UTM: Manuel non vuole tracciare la provenienza, conta solo
+i clienti che entrano); WhatsApp sistemato (link con "+" al posto degli spazi, messaggio "programma gratuito per le
+trazioni"); per nascondere il link si puo' usare il link breve di WhatsApp Business. Testo inserzione: prima riga
+"Programma trazioni GRATIS: link in bio 👆".
+
+## Regola consenso atleti (Manuel 30/11)
+L'ok degli atleti che Manuel propone di mostrare c'e' SEMPRE: non chiederlo piu'.
+Reel in lavorazione 30/11: confronto Elisabetta (alla sbarra, longilinea e leggera, allenata da >1 anno, ~10 kg di
+zavorra) | Martina (squat/stacco, busto corto, molto verticale, ottima mobilita', allenata da pochi mesi; niente
+trazioni in video, non citarle). Numeri non forti: gancio senza kg, sul contrasto. Dire il fisico "con cura".
