@@ -515,3 +515,6 @@ Correzioni di Manuel (30/11) sul reel: NIENTE linee sui corpi (bocciate tutte); 
 camera ~1 s dopo Elisabetta e per TUTTA la frase finale ("con tutte e due ci toglieremo grandi soddisfazioni").
 Controllo audio sempre: ritrascrivere l'uscita (`trascrivi_blocchi.py`), silenzi > 0,15 s, livello per finestre, click.
 Copertine tacco e dip rifatte dalle immagini mandate da Manuel con l'etichetta di serie (`projects/serie_label_cover.py`).
+Copertina "Ogni corpo" (Manuel 30/11): anche nelle copertine del format "Due atleti" c'e' SEMPRE Manuel scontornato
+al centro (mezzo busto, mento sopra l'etichetta di serie, niente bordo bianco: `cutout()` in `cover_eli_martina.py`),
+con le due atlete visibili ai lati sopra di lui.
