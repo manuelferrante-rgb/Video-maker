@@ -503,3 +503,10 @@ L'ok degli atleti che Manuel propone di mostrare c'e' SEMPRE: non chiederlo piu'
 Reel in lavorazione 30/11: confronto Elisabetta (alla sbarra, longilinea e leggera, allenata da >1 anno, ~10 kg di
 zavorra) | Martina (squat/stacco, busto corto, molto verticale, ottima mobilita', allenata da pochi mesi; niente
 trazioni in video, non citarle). Numeri non forti: gancio senza kg, sul contrasto. Dire il fisico "con cura".
+
+## Reel "Ogni corpo ha la sua alzata" (30/11/2026, `projects/eli_martina.py`) e serie "Due atleti, una scelta"
+Una sola versione, 20,7 s a 1,15x (le frasi registrate da Manuel sono piu' lunghe del copy da 15 s). tl_kit ha lo
+split a due video (`split=[(file, ss, centro_x), ...]`). Copertina `projects/cover_eli_martina.py`: etichetta FISSA di
+serie "DUE ATLETI, UNA SCELTA" (`serie_label()`, pillola bianca con bordo arancio) sopra il titolo, SOLO in copertina
+e uguale in tutte le puntate del format, cosi' in griglia si riconoscono come serie. Anteprima griglia:
+`out/cover_eli_martina/anteprima_griglia.jpg`.

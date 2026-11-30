@@ -56,6 +56,28 @@ def is_hdr(path):
 
 
 # ------------------------------------------------------------------ clip
+class Split:
+    """Due clip affiancate (meta' sinistra / destra), ognuna ritagliata attorno al suo centro x (in 1080x1920)."""
+
+    def __init__(self, parts, n):
+        self.parts = [(Clip(src, ss, n), cx) for src, ss, cx in parts]
+        self.last = None
+
+    def read(self):
+        im = Image.new("RGB", (W, H))
+        for i, (c, cx) in enumerate(self.parts):
+            fr = c.read()
+            x0 = int(min(max(cx - W / 4, 0), W / 2))
+            im.paste(fr.crop((x0, 0, x0 + W // 2, H)), (i * W // 2, 0))
+        ImageDraw.Draw(im).rectangle([W // 2 - 3, 0, W // 2 + 2, H], fill=(0, 0, 0))
+        self.last = im
+        return im
+
+    def close(self):
+        for c, _ in self.parts:
+            c.close()
+
+
 class Clip:
     """Legge i fotogrammi di un pezzo di clip già a 1080x1920 (riempie e ritaglia)."""
 
@@ -297,8 +319,11 @@ def build(out, total, shots, layers, sfx=(), voice=(), sfx_target=-20.0, cut_swo
             if clip:
                 clip.close()
             n = round((sh["t1"] - sh["t0"]) * FPS) + 2
-            clip = Clip(sh["src"], sh["ss"], n, sh.get("sp", 1.0), sh.get("hdr"), sh.get("vf", ""),
-                        sh.get("fit", "cover"), sh.get("mi", False))
+            if "split" in sh:
+                clip = Split(sh["split"], n)
+            else:
+                clip = Clip(sh["src"], sh["ss"], n, sh.get("sp", 1.0), sh.get("hdr"), sh.get("vf", ""),
+                            sh.get("fit", "cover"), sh.get("mi", False))
             cur = sh
         live = sh.get("live")  # secondi di clip "viva", poi fermo immagine sull'ultimo fotogramma letto
         fr = clip.last if (live is not None and t - sh["t0"] >= live and clip.last is not None) else clip.read()

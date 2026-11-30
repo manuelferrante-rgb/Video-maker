@@ -89,3 +89,9 @@ Drive parlati, scaricati in `src_20nov/` (nessun parlato nei file: tutti B-roll 
 | IMG_7089 (trazione normale, maglia nera, 17,6 s) | 6,5-7,1 traiettoria, 7,1-7,9 tirata (rimpicciolita su fondo sfocato) |
 | gara.mov (75 kg in gara, 16 s) | parte 12,85-12,9, mento sopra 14,05; salita 12,5-14,05; loop A fino a 12,85; copertina 14,0 |
 | mattarello.mov (presa sulla sbarra, 3,3 s) | 0,1-1,3 "come se volessi spezzarla"; 2,3-3,1 "presa salda" (puntini sulle mani) |
+
+## Reel "Ogni corpo ha la sua alzata" (30/11/2026, `eli_martina.py`, copertina `cover_eli_martina.py`) - `src_30nov/`
+Pezzi scelti da Manuel, a tempo reale: E1 (id 1syFPW...) 24,0 split + loop / 18,5 split / 28,5; E2 (1iU1_j...) 12,5;
+E4 (1yyNu4...) 32,0 (buca 33,1-34,3: puntino APPOGGIO e linea del busto); M1 IMG_0472 26,3 split + loop / 20,0 / 33,0;
+M2 IMG_0445 34,5. Non usati: E3 (riserva), IMG_0366. Parlato IMG_9417 (parlato.MOV): 10,4 / 39,7 / 71,8 / 103,0 /
+126,0 / 135,0 / 154,4 / 169,4 / 183,0. Copertina: E1 25,6 | M1 27,3.
