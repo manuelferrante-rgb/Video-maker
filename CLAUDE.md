@@ -529,3 +529,11 @@ Netti: 1.265 views, 1.100 persone, salti 32,3%, media 10 s su 19, 3 like, 0 comm
 la domanda "punto forte: sbarra o bilanciere?" non ha portato commenti; 19 s invece di 15. Manuel lo mette nel feed:
 vuole alternare contenuti per le donne e per gli uomini. Pubblicare i trial verso le 16 (non dopo le 22).
 Prossimo: tecnico su Manuel, squat (respiro/Valsalva, segno visivo da ricordare).
+
+## Reel "L'aria in pancia" (01/12/2026, `projects/aria_pancia.py`, copertina `projects/cover_aria_pancia.py`)
+Girato `src_01dic/`: S1 squat 200 kg luci rosa (apre in buca a 23,95 e ci torna nel loop; rep 17,8), S2 palestra beige
+(rep 17,0), S3 frontale (aria in cima 20,6 con zoom sulla cintura, poi allarga e riparte), parlato IMG_9439 con la
+busta alla fine (102,4-104,6: "prendi solo l'ultima parte"). 14,2 s a 1,1x. Animazioni: anello arancio + 4 frecce sulla
+cintura; su "forza delle gambe... bilanciere" NIENTE linea sul corpo (Manuel: non gli piace) ma un indicatore FORZA a
+lato che si riempie dal basso con frecce che salgono e in cima accende un bilanciere (`force_gauge`). Copertina:
+parlato 71,2 s, fondo S1 25,0 con lo squat visibile in alto a destra.
