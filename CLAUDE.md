@@ -532,7 +532,7 @@ Prossimo: tecnico su Manuel, squat (respiro/Valsalva, segno visivo da ricordare)
 
 ## Reel "L'aria in pancia" (01/12/2026, `projects/aria_pancia.py`, copertina `projects/cover_aria_pancia.py`)
 Girato `src_01dic/`: S1 squat 200 kg luci rosa (apre in buca a 23,95 e ci torna nel loop; rep 17,8), S2 palestra beige
-(rep 17,0), S3 frontale: zoom sulla cintura (425,968) mentre prende aria con l'anello, torna larga, poi zoom fluido sulla rep (riparte 22,0), parlato IMG_9439 con la
+(rep 17,0), S3 frontale: zoom sulla cintura (425,968) mentre prende aria con l'anello, torna larga con TAGLIO NETTO (Manuel: niente zoom indietro, avanti-indietro da' fastidio), poi zoom lieve verso di lui mentre riparte (22,0), parlato IMG_9439 con la
 busta alla fine: solo busta gia' piena fino alle botte (105,3-107,5, Manuel 01/12). 14,2 s a 1,1x. Animazioni: anello arancio + 4 frecce sulla
 cintura; su "forza delle gambe... bilanciere" NIENTE linea sul corpo (Manuel: non gli piace) ma un indicatore FORZA a
 lato che si riempie dal basso con frecce che salgono e in cima accende un bilanciere (`force_gauge`). Copertina:
