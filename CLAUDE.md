@@ -458,3 +458,12 @@ Netti: 1.265 views, 1.100 persone, salti 32,3%, media 10 s su 19, 3 like, 0 comm
 la domanda "punto forte: sbarra o bilanciere?" non ha portato commenti; 19 s invece di 15. Manuel lo mette nel feed:
 vuole alternare contenuti per le donne e per gli uomini. Pubblicare i trial verso le 16 (non dopo le 22).
 Prossimo: tecnico su Manuel, squat (respiro/Valsalva, segno visivo da ricordare).
+
+## Visione: espandere la nicchia (Manuel 02/12, da un video di riferimento)
+Non parlare solo a chi e' gia' nella nicchia (streetlifter/powerlifter intermedi), ma far entrare piu' persone nel mondo
+della forza: renderla accessibile e trasversale ad altri sport (forza come preparazione, logiche di programmazione).
+Messaggio: le trazioni sembrano difficili, poi le fai e ti danno salute, prestazione, passione; l'allenamento non e'
+solo spostare pesi. Scopo: benessere delle persone a 360 gradi + coaching. Niente toni da influencer.
+Canali: Instagram ora; YouTube (pagina dedicata) piu' avanti, quando Instagram e' standardizzato e porta numeri.
+Applicazione proposta: un format "porta d'ingresso" (es. prima trazione, forza per chi fa altri sport) testato come
+trial a fianco dei format che funzionano, misurato con le stesse metriche (salti, media, follow, eta', DM).
