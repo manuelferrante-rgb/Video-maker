@@ -467,3 +467,9 @@ solo spostare pesi. Scopo: benessere delle persone a 360 gradi + coaching. Nient
 Canali: Instagram ora; YouTube (pagina dedicata) piu' avanti, quando Instagram e' standardizzato e porta numeri.
 Applicazione proposta: un format "porta d'ingresso" (es. prima trazione, forza per chi fa altri sport) testato come
 trial a fianco dei format che funzionano, misurato con le stesse metriche (salti, media, follow, eta', DM).
+
+## Obiettivo 02/12: migliorare la comunicazione e far crescere la community (Manuel)
+Piano proposto (`projects/piano_community.md`): frase-firma e serie riconoscibili; ogni reel con una scelta binaria
+che apre i commenti; risposte a tutti entro poche ore con una domanda; box domande nelle storie ogni settimana -> le
+domande diventano reel ("Mi hai chiesto..."); atleti taggati e post collab; numeri settimanali (follower, commenti
+netti, conversazioni in DM, risposte alle storie).
