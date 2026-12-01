@@ -536,4 +536,4 @@ Girato `src_01dic/`: S1 squat 200 kg luci rosa (apre in buca a 23,95 e ci torna 
 busta alla fine: solo busta gia' piena fino alle botte (105,3-107,5, Manuel 01/12). 14,2 s a 1,1x. Animazioni: anello arancio + 4 frecce sulla
 cintura; su "forza delle gambe... bilanciere" NIENTE linea sul corpo (Manuel: non gli piace) ma un indicatore FORZA a
 lato che si riempie dal basso con frecce che salgono e in cima accende un bilanciere (`force_gauge`). Copertina:
-parlato 71,2 s, fondo S1 25,0 con lo squat visibile in alto a destra.
+parlato 71,2 s, fondo S1 25,0 con lo squat visibile in alto a destra. Chiusura (Manuel 01/12): "E tu lo sapevi? Salvalo..." con Manuel IN CAMERA (scheda al centro sotto la faccia), poi "Ed e' cosi'" sullo squat che riparte dall'inizio.

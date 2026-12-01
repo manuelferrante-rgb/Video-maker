@@ -55,7 +55,7 @@ def shots():
             dict(t0=t_back, t1=T_COSI, src=S3, ss=ss3 + (t_back - T_SPINGI), z0=1.0, z1=1.2, c=(430, 1000), ez=True,
                  nosw=True),
             dict(t0=T_COSI, t1=T_SAPEVI, src=S2, ss=17.0),
-            dict(t0=T_SAPEVI, t1=T_PON, src=S1, ss=17.8),
+        ] + vo.cam_shots(G[6], T_PON, sp=SPV, z0=1.0, z1=1.05, c=(540, 900)) + [   # Manuel in camera: tu lo sapevi?
             dict(t0=T_PON, t1=T_END, src=S1, ss=S1_0 - d)]       # finisce sul primo fotogramma
 
 
@@ -140,10 +140,17 @@ def scheda(times, end):
         im.alpha_composite(num, (0, 0)); im.alpha_composite(lab, (num.width, 0))
         imgs.append(im)
 
+    wmax = max(i.width for i in imgs)
+
     def fn(im, t):
+        cam = T_SAPEVI <= t < T_PON          # Manuel in camera: scheda al centro, un po' a sinistra, sotto la faccia
         for i, (img, t0) in enumerate(zip(imgs, times)):
             if t0 <= t < end:
-                k.put(im, img, 30 + img.width / 2, 470 + i * 68, k.pop((t - t0) / 0.28))
+                if cam:
+                    x0, y0, tp = 540 - wmax / 2 - 60, 1225, T_SAPEVI + 0.08 * i
+                else:
+                    x0, y0, tp = 30, 470, t0
+                k.put(im, img, x0 + img.width / 2, y0 + i * 68, k.pop((t - tp) / 0.28))
     return fn
 
 
@@ -169,7 +176,7 @@ def salva_icon(t0, t1):
         s = k.pop((t - t0) / 0.3) * (1 - k.ease((t - (t1 - 0.12)) / 0.12))
         if s <= 0:
             return
-        cx, cy, w, h = 930, 1200, 64 * s, 88 * s
+        cx, cy, w, h = 930, 1260, 64 * s, 88 * s
 
         def draw(d, P_, ss):
             pts = [(cx - w / 2, cy - h / 2), (cx + w / 2, cy - h / 2), (cx + w / 2, cy + h / 2), (cx, cy + h / 4),
