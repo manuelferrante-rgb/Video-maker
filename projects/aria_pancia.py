@@ -36,34 +36,42 @@ T_GAMBE = rt(53.95)           # "forza delle gambe"
 T_SALVA = rt(71.59)           # "Salvalo"
 
 S1_0 = 23.95                  # buca piu' profonda: il reel si apre in risalita (e ci torna nel loop)
-WAIST, Z3 = (430, 1110), 1.6  # S3: vita/cintura nel fotogramma 1080x1920
+WAIST, Z3 = (425, 968), 1.7   # S3: cintura nel fotogramma 1080x1920
 
 
 def shots():
-    t_s3 = T_SPINGI + (T_COSI - T_SPINGI) * 0.55          # da qui allarga e riparte
+    # Manuel 01/12: busta gia' gonfia (105,3) fino alle botte che fanno vedere che e' compatta (fine ~107,5);
+    # S3: zoom sulla cintura mentre prende aria (anello), torna all'inquadratura normale, poi zoom fluido sulla rep.
+    t_in = T_SPINGI + 0.45            # zoom dentro sulla cintura
+    t_back = T_CINT + 0.5             # torna larga
+    t_wide = t_back + 0.4
+    ss3 = 22.0 - (t_wide + 0.15 - T_SPINGI)      # riparte (22,0 nel file) subito dopo essere tornata larga
     d = T_END - T_PON
     return [dict(t0=0, t1=T_PANCIA, src=S1, ss=S1_0),
-            dict(t0=T_PANCIA, t1=T_SPINGI, src=P, ss=102.5 - max(0, (T_SPINGI - T_PANCIA) - 2.1),
-                 z0=1.0, z1=1.04, c=(500, 900)),               # la busta che si gonfia
-            dict(t0=T_SPINGI, t1=t_s3, src=S3, ss=20.6, z0=1.25, z1=Z3, c=WAIST, ez=True),
-            dict(t0=t_s3, t1=T_COSI, src=S3, ss=20.6 + (t_s3 - T_SPINGI), z0=Z3, z1=1.05, c=WAIST, ez=True),
+            dict(t0=T_PANCIA, t1=T_SPINGI, src=P, ss=107.5 - (T_SPINGI - T_PANCIA), z0=1.0, z1=1.04, c=(500, 900)),
+            dict(t0=T_SPINGI, t1=t_in, src=S3, ss=ss3, z0=1.0, z1=Z3, c=WAIST, ez=True),
+            dict(t0=t_in, t1=t_back, src=S3, ss=ss3 + (t_in - T_SPINGI), z0=Z3, z1=Z3 + 0.05, c=WAIST),
+            dict(t0=t_back, t1=t_wide, src=S3, ss=ss3 + (t_back - T_SPINGI), z0=Z3 + 0.05, z1=1.0, c=WAIST, ez=True,
+                 nosw=True),
+            dict(t0=t_wide, t1=T_COSI, src=S3, ss=ss3 + (t_wide - T_SPINGI), z0=1.0, z1=1.3, c=(430, 1000), ez=True,
+                 nosw=True),
             dict(t0=T_COSI, t1=T_SAPEVI, src=S2, ss=17.0),
             dict(t0=T_SAPEVI, t1=T_PON, src=S1, ss=17.8),
             dict(t0=T_PON, t1=T_END, src=S1, ss=S1_0 - d)]       # finisce sul primo fotogramma
 
 
 # ------------------------------------------------------------------ grafiche
-def ring(sh_a, sh_b, t_on, t_off):
-    """Anello arancio intorno alla vita che si allarga + 4 frecce sottili verso l'esterno (segue lo zoom)."""
+def ring(shs, t_on, t_off):
+    """Anello arancio intorno alla cintura che si allarga (si gonfia) + 4 frecce, solo nello zoom sulla cintura."""
     def fn(im, t):
         if not (t_on <= t < t_off):
             return
-        sh = sh_a if t < sh_b["t0"] else sh_b
+        sh = next(x for x in shs if x["t0"] <= t < x["t1"])
         z = k.shot_z(sh, t)
         cx, cy = k.map_pt(WAIST, z, sh["c"])
         g = k.ease_out((t - t_on) / 0.6)
-        a = 1 - k.ease((t - (t_off - 0.2)) / 0.2)
-        rx, ry = (70 + 40 * g) * z, (22 + 12 * g) * z
+        a = k.ease((t - t_on) / 0.2) * (1 - k.ease((t - (t_off - 0.2)) / 0.2))
+        rx, ry = (75 + 35 * g) * z, (24 + 12 * g) * z
         arr = k.ease_out((t - t_on - 0.3) / 0.5)
 
         def draw(d, P_, ss):
@@ -177,13 +185,13 @@ def build():
     pages = vo.kara_pages(VOICE, TRJ, sp=SPV)
     big200 = lambda: k.label_img("200 KG", k.ORANGE, size=100, padx=38)
     L = [k.popped(big200, 0, T_PANCIA, 270, 520, still=True),
-         ring(sh[2], sh[3], T_CINT - 0.1, T_COSI),
+         ring(sh[2:6], sh[2]['t1'] - 0.1, sh[3]['t1']),
          force_gauge(T_GAMBE, T_SAPEVI - 0.35, T_SAPEVI),
          scheda([T_SPINGI + 0.15, T_CINT, T_COSI + 0.15], T_PON),
          domanda(7.0, T_PON),
          salva_icon(T_SALVA, T_PON),
          vo.kara_layer(pages, y=1480, size=68, end=T_END, first_from=0.0)]
-    sfx = [(0.0, "hit", 0.15), (T_PANCIA, "whoosh", 0.15), (T_CINT - 0.1, "disegno", 0.22),
+    sfx = [(0.0, "hit", 0.15), (T_PANCIA, "whoosh", 0.15), (sh[2]["t1"] - 0.1, "disegno", 0.22), (sh[4]["t0"], "whoosh", 0.12), (sh[5]["t0"], "whoosh", 0.1),
            (T_SPINGI + 0.15, "pop", 0.3), (T_CINT, "pop", 0.3), (T_COSI + 0.15, "pop", 0.3),
            (T_GAMBE, "trascina", 0.18), (T_SAPEVI - 0.35, "hit", 0.2), (7.0, "pop", 0.25), (T_SALVA, "pop", 0.25)]
     out = f"{OUT}/aria_pancia.mp4"
