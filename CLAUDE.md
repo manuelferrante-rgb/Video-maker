@@ -523,3 +523,9 @@ piano (dissolvenza + si allunga), SEGUE LA SCHIENA mentre scende e risale (si in
 fotogramma per fotogramma, `TORSO` in `eli_martina.py`); su "appoggio" due puntini: piede e fianco (tra anca e
 cintura). Squat E4 anticipato (ss 31,37) perche' la buca cada su "verticalita'... appoggio in buca". Nel finale in
 camera la scheda 1-2-3 rientra con un pop al centro, un po' a sinistra, sotto la faccia.
+## Insight 01/12: "Ogni corpo ha la sua alzata" (Elisabetta | Martina, 19 s, pubblicato tardi ~22)
+Netti: 1.265 views, 1.100 persone, salti 32,3%, media 10 s su 19, 3 like, 0 commenti, 0 repost, 0 salvataggi, 3 visite,
+0 follow; 25-34 47%, 13-17 1,1%; donne 34,6% (gli altri reel ~4%). Tiene (salti e media buoni) ma non fa interagire:
+la domanda "punto forte: sbarra o bilanciere?" non ha portato commenti; 19 s invece di 15. Manuel lo mette nel feed:
+vuole alternare contenuti per le donne e per gli uomini. Pubblicare i trial verso le 16 (non dopo le 22).
+Prossimo: tecnico su Manuel, squat (respiro/Valsalva, segno visivo da ricordare).
