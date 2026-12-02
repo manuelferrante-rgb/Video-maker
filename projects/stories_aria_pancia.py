@@ -89,7 +89,7 @@ def storia_2(s2):
     im.alpha_composite(ring, (cx - r - 8, cy - r - 8))
     im.paste(ph, (cx - r, cy - r), m)
     t = font("Inter-BlackItalic.otf", 80)
-    y = box(d, (W / 2, 900), "PRIMA L'ARIA", t, (0, 0, 0))
+    y = box(d, (W / 2, 900), "L'ARIA VA", t, (0, 0, 0))
     y = box(d, (W / 2, y + 62), "IN PANCIA", t, ORANGE)
     s = font("Inter-SemiBold.otf", 44)
     y = centered(d, y + 70, "Prima di scendere manda l'aria in pancia,", s, IVORY)
