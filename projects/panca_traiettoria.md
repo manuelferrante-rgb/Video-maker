@@ -44,7 +44,7 @@ braccia e alla sua mobilita', e capirla e' il primo passo per spingere di piu'.
 
 Salvalo e riprenditi di lato alla prossima serie.
 
-Il tuo: DRITTO o CURVO? Scrivimelo nei commenti 👇
+Quanto spingi di panca adesso? Scrivimi i kg nei commenti 👇
 
 Ogni settimana un dettaglio che correggo ai miei atleti, e il perche'. Seguimi per non perdere i prossimi.
 
