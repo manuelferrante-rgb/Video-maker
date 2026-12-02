@@ -78,3 +78,28 @@ schermo nei primi 3 s. Scheda numerata piccola a lato, mai sopra corpo o faccia.
 Copertina: fondo con la panca, io scontornato di lato, riga nera "IL BILANCIERE" + riga arancio "NON SCENDE DRITTO",
 dentro il ritaglio 3:4 con anteprima della griglia.
 Prima di consegnare: checklist completa della guida e l'esito di ogni punto.
+
+---
+
+## AGGIORNAMENTO 02/12 sera: girato caricato (Drive parlati) e gancio
+Nel video NON ci sono 150 kg: niente "Questi sono 150 kg" e niente etichetta "150 KG" sopra le alzate.
+Gancio: se Manuel registra il nuovo attacco ("Spingo 150 kg di panca. E il bilanciere non scende mai dritto." = vero,
+e' il suo carico, detto senza dire che e' quello del video) usa quello, il 150 in arancio solo nel sottotitolo.
+Se non arriva: il reel parte da "Ci avevi mai pensato che il bilanciere non scende dritto?" (parlato 3,0-5,3).
+
+File (Drive parlati, 02/12):
+- IMG_9488 = parlato in camera, 4K, muro bianco, maglia verde. Primi secondi: inquadratura vuota (solo voce).
+  Trascrizione a blocchi (parakeet salta i pezzi con pause lunghe): take a ~0,7, ~31, ~52 e ~56 ("ripeto": prendi la
+  seconda), ~79, ~98, ~121. Lui dice "polso SOTTO la spalla": sottotitolo come lo dice, l'animazione mostra polso e
+  spalla sulla stessa verticale.
+- IMG_9340 = panca maglia fucsia, dischi blu, ripresa dai piedi quasi di lato. Ripetizioni circa 0-4, 9-13, 22-26,
+  30-33. Da 33,5 si alza: non usare.
+- IMG_9430 = panca maglia beige, dischi blu e verdi, di lato (la piu' laterale: usala per linea polso-spalla e curva
+  tracciata). Ripetizioni circa 3-7, 9-13, 22-27. Da 37,5 si alza: non usare.
+- IMG_8487 = panca canotta nera, palestra con vetrate, 3/4 dalla testa. Ripetizioni circa 2-6, 12-16, 22-26.
+- IMG_9327 = panca maglia bianca, dischi Triform gialli, luce bassa, dalla testa. Ripetizioni circa 2-6, 12-16.
+(Tempi letti a 1 fps: verifica buca e chiusura esatte.)
+
+Assegnazione: apertura IMG_9340 (ripetizione gia' in spinta, 22-26 la piu' pulita); linea polso-spalla e curva reale
+IMG_9430; split con esecuzione reale IMG_8487; finale/ponte IMG_9327. Ogni pezzo una volta sola, mai lo stesso atleta
+di un altro reel in apertura.
