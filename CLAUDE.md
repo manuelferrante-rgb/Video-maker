@@ -481,3 +481,11 @@ Curva di visione regolare, like concentrati nei primi 2 s. Conferma il format te
 da ricordare + "Salvalo"): salvataggi e follow. Problema fisso: 0 commenti con "Tu lo sapevi? SI'/NO" (domanda di
 verifica, non di scelta). Prossimo: CTA a parola chiave ("commenta X e te lo mando") per aprire commenti e DM.
 Storie per il feed: `projects/stories_aria_pancia.py` (sondaggio PETTO/PANCIA + spiegazione + reel).
+
+## Prossimi reel (Manuel 02/12)
+- In lavorazione: panca "Il bilanciere non scende dritto" (traiettoria e leve, modello a linee), `projects/panca_traiettoria.md`.
+  Video panca da rimandare (cancellati da Drive), serve una ripresa di lato.
+- DA RICORDARE, molto importante per Manuel: reel GoodLift (squat 200 kg, profondita' anca sotto il ginocchio, "commenta
+  GOODLIFT e ti mando l'app"). Prima Manuel perfeziona l'app, poi si fa.
+- Restano buone anche: panca piedi sulla bilancia, recupero tra le serie (serve il dato reale dei minuti).
+  Scartata "strizza la sbarra" (troppo simile a "tira giu' la sbarra").
