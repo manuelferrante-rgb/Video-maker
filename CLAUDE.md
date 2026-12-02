@@ -537,3 +537,18 @@ busta alla fine: solo busta gia' piena fino alle botte (105,3-107,5, Manuel 01/1
 cintura; su "forza delle gambe... bilanciere" NIENTE linea sul corpo (Manuel: non gli piace) ma un indicatore FORZA a
 lato che si riempie dal basso con frecce che salgono e in cima accende un bilanciere (`force_gauge`). Copertina:
 parlato 71,2 s, fondo S1 25,0 con lo squat visibile in alto a destra. Chiusura (Manuel 01/12): "E tu lo sapevi? Salvalo..." con Manuel IN CAMERA (scheda al centro sotto la faccia), poi "Ed e' cosi'" sullo squat che riparte dall'inizio.
+
+## Visione: espandere la nicchia (Manuel 02/12, da un video di riferimento)
+Non parlare solo a chi e' gia' nella nicchia (streetlifter/powerlifter intermedi), ma far entrare piu' persone nel mondo
+della forza: renderla accessibile e trasversale ad altri sport (forza come preparazione, logiche di programmazione).
+Messaggio: le trazioni sembrano difficili, poi le fai e ti danno salute, prestazione, passione; l'allenamento non e'
+solo spostare pesi. Scopo: benessere delle persone a 360 gradi + coaching. Niente toni da influencer.
+Canali: Instagram ora; YouTube (pagina dedicata) piu' avanti, quando Instagram e' standardizzato e porta numeri.
+Applicazione proposta: un format "porta d'ingresso" (es. prima trazione, forza per chi fa altri sport) testato come
+trial a fianco dei format che funzionano, misurato con le stesse metriche (salti, media, follow, eta', DM).
+
+## Obiettivo 02/12: migliorare la comunicazione e far crescere la community (Manuel)
+Piano proposto (`projects/piano_community.md`): frase-firma e serie riconoscibili; ogni reel con una scelta binaria
+che apre i commenti; risposte a tutti entro poche ore con una domanda; box domande nelle storie ogni settimana -> le
+domande diventano reel ("Mi hai chiesto..."); atleti taggati e post collab; numeri settimanali (follower, commenti
+netti, conversazioni in DM, risposte alle storie).
