@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Storie per il reel "L'aria in pancia" (squat 200 kg), 02/12/2026. Stesso formato delle storie Elisabetta|Martina:
-1) domanda secca con zona per lo sticker sondaggio (PETTO / PANCIA), 2) spiegazione breve + "il reel nella prossima
+1) domanda secca con zona per lo sticker sondaggio ("Per compattarti nello squat, su cosa ti concentri?"), 2) spiegazione breve + "il reel nella prossima
 storia". Fotogrammi: S1 20 s (in buca, luci rosa), S2 19 s (in buca, palestra beige). Uscita: out/stories_aria/"""
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
@@ -68,9 +68,9 @@ def storia_1(s1):
     d = ImageDraw.Draw(im)
     box(d, (W / 2, 1000), "200 KG", font("Inter-BlackItalic.otf", 64), ORANGE)
     q1 = font("Inter-BlackItalic.otf", 84)
-    y = centered(d, 1130, "PRIMA DI UNO SQUAT", q1)
-    y = centered(d, y + 26, "PESANTE, L'ARIA", q1)
-    y = centered(d, y + 26, "DOVE LA METTI?", q1, ORANGE)
+    y = centered(d, 1130, "PER COMPATTARTI", q1)
+    y = centered(d, y + 26, "NELLO SQUAT, SU", q1)
+    y = centered(d, y + 26, "COSA TI CONCENTRI?", q1, ORANGE)
     # zona sticker sondaggio libera: ~1480-1720
     footer(d)
     logo(im)
