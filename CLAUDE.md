@@ -572,4 +572,4 @@ Storie per il feed: `projects/stories_aria_pancia.py` (sondaggio PETTO/PANCIA + 
 ## Reel "Il bilanciere non scende dritto" (02/12/2026, `projects/panca_traiettoria.py`, copertina `cover_panca_traiettoria.py`)
 15,4 s a 1,15x, split sopra modello a linee / sotto Manuel, traccia vera del disco (`track_plate.py`), loop sulla spinta.
 Copertina (Manuel 02/12): NIENTE etichetta di serie "UN DETTAGLIO" (non gli piace); titolo "PER MIGLIORARE LA PANCA" (nero)
-/ "GUARDA LA TRAIETTORIA" (arancio), grandezza adattata perche' i riquadri stiano nello schermo.
+/ "ANALIZZA QUESTO" (arancio: resta il dubbio), grandezza adattata perche' i riquadri stiano nello schermo.

@@ -97,7 +97,7 @@ def fit(txt, size, maxw=1000):      # riduce la scritta finche' il riquadro sta 
         size -= 2
     return size
 y = label(im, "PER MIGLIORARE LA PANCA", W / 2, 1100, fit("PER MIGLIORARE LA PANCA", 80))
-label(im, "GUARDA LA TRAIETTORIA", W / 2, y + 10, fit("GUARDA LA TRAIETTORIA", 84), box=ORANGE)
+label(im, "ANALIZZA QUESTO", W / 2, y + 10, fit("ANALIZZA QUESTO", 96), box=ORANGE)
 im.convert("RGB").save(f"{D}/copertina_panca_traiettoria.jpg", quality=95)
 im.convert("RGB").crop((0, 240, 1080, 1680)).resize((540, 720)).save(f"{D}/_check_griglia.jpg", quality=85)
 print("ok")
