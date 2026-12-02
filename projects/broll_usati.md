@@ -95,3 +95,12 @@ Pezzi scelti da Manuel, a tempo reale: E1 (id 1syFPW...) 24,0 split + loop / 18,
 E4 (1yyNu4...) 32,0 (buca 33,1-34,3: puntino APPOGGIO e linea del busto); M1 IMG_0472 26,3 split + loop / 20,0 / 33,0;
 M2 IMG_0445 34,5. Non usati: E3 (riserva), IMG_0366. Parlato IMG_9417 (parlato.MOV): 10,4 / 39,7 / 71,8 / 103,0 /
 126,0 / 135,0 / 154,4 / 169,4 / 183,0. Copertina: E1 25,6 | M1 27,3.
+
+## Panca "Il bilanciere non scende dritto" (02/12/2026, `panca_traiettoria.py`)
+- src_02dic/IMG_8487.MOV 14,0-17,8 (apertura, bumper neri, 150 KG); 15,3 fondo copertina
+- src_02dic/IMG_9430.MOV 7,9-9,3 (braccia tese, linea polso-spalla)
+- src_02dic/IMG_9340.MOV 23,25-25,6 (split, traccia del disco blu)
+- src_02dic/IMG_9327.mov 13,4-14,2 (ponte, discesa)
+- src_02dic/IMG_9488.MOV parlato: 2,8-7,7 / 30,9-34,5 / 55,0-58,4 / 93,3-96,7 / 114,4-117,3 / 123,5-124,7; copertina 3,4
+- Liberi per i prossimi: IMG_8487 rep 4,5-9 e 19-27; IMG_9430 rep 5-7,5, 14-21, 26-37; IMG_9340 rep 1,5-12,9, 16-22;
+  IMG_9327 0-13; parlato 76-80 ("In base alla tua mobilita' e alla tua conformazione...", non usata)
