@@ -552,3 +552,19 @@ Piano proposto (`projects/piano_community.md`): frase-firma e serie riconoscibil
 che apre i commenti; risposte a tutti entro poche ore con una domanda; box domande nelle storie ogni settimana -> le
 domande diventano reel ("Mi hai chiesto..."); atleti taggati e post collab; numeri settimanali (follower, commenti
 netti, conversazioni in DM, risposte alle storie).
+
+## Insight 02/12: "L'aria in pancia" (squat 200 kg, busta, 14 s, trial dal 01/12)
+Netti: 3.639 views, 3.126 persone, salti 29,5%, media 8 s su 14, 28 like, 0 commenti, 2 repost, 15 salvataggi (0,5%,
+"higher"), 5 visite, 3 follow; 72% tab Reels; 25-34 38,6%, 18-24 24,8%, 35-44 16,4%, 13-17 7,4%; uomini 94,8%, Italia 97%.
+Curva di visione regolare, like concentrati nei primi 2 s. Conferma il format tecnico (alzata pesante + numero + oggetto
+da ricordare + "Salvalo"): salvataggi e follow. Problema fisso: 0 commenti con "Tu lo sapevi? SI'/NO" (domanda di
+verifica, non di scelta). Prossimo: CTA a parola chiave ("commenta X e te lo mando") per aprire commenti e DM.
+Storie per il feed: `projects/stories_aria_pancia.py` (sondaggio PETTO/PANCIA + spiegazione + reel).
+
+## Prossimi reel (Manuel 02/12)
+- In lavorazione: panca "Il bilanciere non scende dritto" (traiettoria e leve, modello a linee), `projects/panca_traiettoria.md`.
+  Video panca da rimandare (cancellati da Drive), serve una ripresa di lato.
+- DA RICORDARE, molto importante per Manuel: reel GoodLift (squat 200 kg, profondita' anca sotto il ginocchio, "commenta
+  GOODLIFT e ti mando l'app"). Prima Manuel perfeziona l'app, poi si fa.
+- Restano buone anche: panca piedi sulla bilancia, recupero tra le serie (serve il dato reale dei minuti).
+  Scartata "strizza la sbarra" (troppo simile a "tira giu' la sbarra").
