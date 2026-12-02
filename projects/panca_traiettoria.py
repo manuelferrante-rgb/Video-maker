@@ -44,7 +44,7 @@ T_Q = 7.0               # domanda a schermo
 
 HOOK_SS = 13.9          # IMG_8487: bilanciere al petto -> il reel parte sulla spinta (Manuel 02/12)
 CI_SS = 5.5             # IMG_9340: ripetizione intera (discesa 5,6-6,6, spinta fino a 7,5) su "Ci avevi mai pensato..."
-SIDE_SS = 7.9           # IMG_9430: braccia tese ferme
+SIDE_SS = 7.55          # IMG_9430: braccia tese ferme
 FEET_SS = 23.25         # IMG_9340: rep 23,3-25,6
 # ponte (Manuel 02/12): niente IMG_9327; la discesa di IMG_8487 che arriva al petto a 13,9, cosi' il loop riparte
 # esatto sulla spinta del primo fotogramma
@@ -118,16 +118,16 @@ def shots():
         return fr.crop((0, FEET_Y0, k.W, FEET_Y0 + 960))
 
     # Manuel 02/12: subito dopo la spinta da 150 kg parte lo split animato (niente altre clip in mezzo)
-    cam_model = trim(vo.cam_shots(G[0], T_POLSO, sp=SPV, z0=1, z1=1, c=(540, 960)), T_CI) + \
-        vo.cam_shots(G[1], T_OMERO, sp=SPV, z0=1, z1=1, c=(540, 960)) + \
+    cam_model = vo.cam_shots(G[1], T_OMERO, sp=SPV, z0=1, z1=1, c=(540, 960)) + \
         vo.cam_shots(G[2], T_FATICA, sp=SPV, z0=1, z1=1, c=(540, 960))
     for s in cam_model:
         s["pre"] = split_pre(lambda t: DARK)
     cam_feet = vo.cam_shots(G[4], T_PON, sp=SPV, z0=1, z1=1, c=(540, 960))
     for s in cam_feet:
         s["pre"] = split_pre(feet_top)
+    # Manuel 02/12: spinta da 150 kg -> la sua panca di lato con la linea polso-spalla -> subito lo split animato
     return ([dict(t0=0, t1=T_CI, src=B_HOOK, ss=HOOK_SS),
-            ] + cam_model +
+             dict(t0=T_CI, t1=T_POLSO, src=B_SIDE, ss=SIDE_SS)] + cam_model +
             [dict(t0=T_FATICA, t1=T_SALVA, src=B_SIDE, ss=30.0, pre=full_dark)] + cam_feet +
             [dict(t0=T_PON, t1=T_END, src=B_HOOK, ss=HOOK_SS - (T_END - T_PON))])
 
@@ -249,8 +249,8 @@ M_SHORT = Model(600, 1250, s=1.0, lu=112, lf=110, dx=65)
 
 def model_layer():
     def fn(im, t):
-        if T_CI <= t < T_FATICA:
-            a = k.ease((t - T_CI) / 0.25)
+        if T_POLSO <= t < T_FATICA:
+            a = k.ease((t - T_POLSO) / 0.25)
             if t < T_OMERO:
                 u, tr = 0.0, 0.0
             elif t < T_AVANTI:
@@ -264,10 +264,10 @@ def model_layer():
             vert = k.ease((t - T_OMERO) / 0.3) * (1 - k.ease((t - (T_FATICA - 0.5)) / 0.4))
             vp = 1.0
             gh, ga = -1.0, 0.0
-            if t < T_POLSO + 0.3:   # gancio: disco fantasma che scende dritto accanto al modello, X su "dritto"
+            if False:   # (disco fantasma tolto: nel gancio c'e' la panca vera di lato) disco fantasma che scende dritto accanto al modello, X su "dritto"
                 gh = k.ease((t - T_CI - 0.2) / (T_DRITTO - T_CI - 0.2))
                 ga = k.ease((t - T_CI - 0.1) / 0.25) * (1 - k.ease((t - T_POLSO) / 0.3))
-            xm = k.ease_out((t - T_DRITTO) / 0.3) * (1 - k.ease((t - T_POLSO) / 0.3)) if t >= T_DRITTO else 0
+            xm = 0
             bk = k.ease_out((t - T_SCH) / 0.45) * (1 - k.ease((t - T_OMERO) / 0.25)) if t >= T_SCH else 0
             M1.draw(im, u, a=a, trace=tr, vert=vert, chest=ch, shoulder_line=sl, vprog=vp, xm=xm, back=bk, ghost=gh, ga=ga)
         elif T_FATICA <= t < T_SALVA:
@@ -334,9 +334,9 @@ def feet_trace():
 def side_line():
     """IMG_9430: linea tratteggiata polso-spalla sulla stessa verticale, puntini su polso e spalla."""
     def fn(im, t):
-        if not (T_POLSO <= t < T_SCH):
+        if not (T_CI <= t < T_POLSO):
             return
-        pr = k.ease((t - T_POLSO - 0.15) / 0.45)
+        pr = k.ease((t - T_CI - 0.15) / 0.5)
         (x0, y0), (x1, y1) = SHOULDER, WRIST
         ux, uy = (x1 - x0) / math.dist(SHOULDER, WRIST), (y1 - y0) / math.dist(SHOULDER, WRIST)
         a_, b_ = (x0 - ux * 40, y0 - uy * 40), (x1 + ux * 90, y1 + uy * 90)   # la linea passa per spalla e polso
@@ -344,7 +344,7 @@ def side_line():
         def draw(d, P_, ss):
             dashed(d, P_, ss, a_, b_, (255, 255, 255, 255), width=5, prog=pr)
             for i, p in enumerate((SHOULDER, WRIST)):
-                sc = k.pop((t - T_POLSO - 0.1 - 0.15 * i) / 0.25)
+                sc = k.pop((t - T_CI - 0.1 - 0.15 * i) / 0.25)
                 if sc > 0:
                     k.dot(d, P_, ss, p[0], p[1], 13, sc)
         k.aa(im, (min(a_[0], b_[0]) - 60, b_[1] - 60, max(a_[0], b_[0]) + 60, a_[1] + 60), draw)
@@ -362,7 +362,7 @@ def scheda():
         imgs.append(im)
 
     def fn(im, t):
-        if not (T_CI <= t < T_SALVA):
+        if not (T_POLSO <= t < T_SALVA):
             return
         for i, (img, (_, t0)) in enumerate(zip(imgs, items)):
             if t >= t0:
@@ -403,7 +403,7 @@ def salva_icon(t0, t1):
 
 
 def sub_y(t):
-    split = (T_CI <= t < T_FATICA) or (T_SALVA <= t < T_PON)
+    split = (T_POLSO <= t < T_FATICA) or (T_SALVA <= t < T_PON)
     return 1040 if split else 1480
 
 
@@ -414,10 +414,10 @@ def build(test=None):
     pages = vo.kara_pages(VOICE, TRJ, sp=SPV)
     big = lambda: k.label_img("150 KG", k.ORANGE, size=100, padx=38)
     L = [k.popped(big, 0, T_CI, 540, 420, still=True),
-         model_layer(), feet_trace(), scheda(), domanda(),
+         side_line(), model_layer(), feet_trace(), scheda(), domanda(),
          salva_icon(rt(114.55), T_PON),
          vo.kara_layer(pages, y=sub_y, size=66, end=T_END, first_from=0.0)]
-    sfx = [(0.0, "pop", 0.18), (T_CI + 0.15, "disegno", 0.2), (T_DRITTO, "pop", 0.22),
+    sfx = [(0.0, "pop", 0.18), (T_CI + 0.15, "disegno", 0.2), (T_POLSO, "comparsa", 0.18),
            (T_PW, "pop", 0.25), (T_PW + 0.05, "disegno", 0.15), (T_SCH, "trascina", 0.14), (T_PETTO, "pop", 0.25), (T_OMERO, "disegno", 0.22), (T_CURVA, "pop", 0.25),
            (T_Q, "pop", 0.25), (T_FATICA, "whoosh", 0.15), (T_FATICA + 0.25, "disegno", 0.2),
            (T_SALVA, "disegno", 0.18), (rt(114.55), "pop", 0.25)]
