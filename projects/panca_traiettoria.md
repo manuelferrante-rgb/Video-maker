@@ -101,5 +101,4 @@ File (Drive parlati, 02/12):
 (Tempi letti a 1 fps: verifica buca e chiusura esatte.)
 
 Assegnazione: apertura IMG_9340 (ripetizione gia' in spinta, 22-26 la piu' pulita); linea polso-spalla e curva reale
-IMG_9430; split con esecuzione reale IMG_8487; finale/ponte IMG_9327. Ogni pezzo una volta sola, mai lo stesso atleta
-di un altro reel in apertura.
+IMG_9430; split con esecuzione reale IMG_8487; finale/ponte IMG_9327. Ogni pezzo una volta sola.
