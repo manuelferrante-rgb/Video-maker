@@ -98,8 +98,8 @@ M2 IMG_0445 34,5. Non usati: E3 (riserva), IMG_0366. Parlato IMG_9417 (parlato.M
 
 ## Panca "Il bilanciere non scende dritto" (02/12/2026, `panca_traiettoria.py`)
 - src_02dic/IMG_8487.MOV 13,9-15,6 (apertura sulla spinta, 150 KG) + 13,1-13,9 (ponte: discesa al petto, loop esatto); 15,3 fondo copertina
-- src_02dic/IMG_9340.MOV 5,5-7,4 (rep intera su "Ci avevi mai pensato...")
-- src_02dic/IMG_9430.MOV 7,9-9,3 (braccia tese, linea polso-spalla)
+- (IMG_9340 5,5-7,4 provato su "Ci avevi mai pensato" e tolto: Manuel vuole subito lo split animato)
+- src_02dic/IMG_9430.MOV non usato nella versione finale (Manuel: subito l'animazione dopo la spinta)
 - src_02dic/IMG_9340.MOV 23,25-25,6 (split, traccia del disco blu)
 - src_02dic/IMG_9327.mov non usato (Manuel: niente fotogramma a caso nel finale)
 - src_02dic/IMG_9488.MOV parlato: 2,8-7,7 / 30,9-34,5 / 55,0-58,4 / 93,3-96,7 / 114,4-117,3 / 123,5-124,7; copertina 3,4

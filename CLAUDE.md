@@ -570,6 +570,10 @@ Storie per il feed: `projects/stories_aria_pancia.py` (sondaggio PETTO/PANCIA + 
   Scartata "strizza la sbarra" (troppo simile a "tira giu' la sbarra").
 
 ## Reel "Il bilanciere non scende dritto" (02/12/2026, `projects/panca_traiettoria.py`, copertina `cover_panca_traiettoria.py`)
-15,4 s a 1,15x, split sopra modello a linee / sotto Manuel, traccia vera del disco (`track_plate.py`), loop sulla spinta.
+15,4 s a 1,15x. Correzioni di Manuel (02/12): apre col bilanciere AL PETTO e la spinta (150 KG) e SUBITO dopo lo split
+animato (sopra modello a linee, sotto Manuel; niente altre clip in mezzo: "la gente resta intrappolata li'"), con
+animazioni sulle parole (disco fantasma che scende dritto + X su "dritto", linea polso-spalla, frecce sulla panca su
+"schiena appoggiata", freccia del petto, curva); niente fotogrammi a caso nel finale: il ponte e' la discesa dello
+stesso video d'apertura, cosi' il loop riparte esatto; traccia vera del disco levigata (linea continua, coda che sfuma).
 Copertina (Manuel 02/12): NIENTE etichetta di serie "UN DETTAGLIO" (non gli piace); titolo "PER MIGLIORARE LA PANCA" (nero)
 / "ANALIZZA QUESTO" (arancio: resta il dubbio), grandezza adattata perche' i riquadri stiano nello schermo.

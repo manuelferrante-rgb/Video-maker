@@ -32,7 +32,9 @@ G = vo.groups(VOICE)
 T = [g[0] for g in G] + [TOTAL]
 T_HOOK, T_POLSO, T_OMERO, T_FATICA, T_SALVA, T_PON, T_END = T
 rt = lambda s: vo.src_to_reel(VOICE, P, s, sp=SPV)
-T_SCH = rt(32.62)       # "schiena": parte lo split
+T_SCH = rt(32.62)       # "schiena appoggiata": frecce sul fondo della panca
+T_PW = rt(31.7)         # "polso": linea polso-spalla nel modello
+T_DRITTO = rt(7.1)      # "dritto": X sulla verticale
 T_PETTO = rt(33.7)      # "petto alto"
 T_AVANTI = rt(56.45)    # fine "va avanti"
 T_LEVE = rt(56.5)       # "per le leve"
@@ -115,7 +117,9 @@ def shots():
         fr = feet["f"].frame()
         return fr.crop((0, FEET_Y0, k.W, FEET_Y0 + 960))
 
-    cam_model = trim(vo.cam_shots(G[1], T_OMERO, sp=SPV, z0=1, z1=1, c=(540, 960)), T_SCH) + \
+    # Manuel 02/12: subito dopo la spinta da 150 kg parte lo split animato (niente altre clip in mezzo)
+    cam_model = trim(vo.cam_shots(G[0], T_POLSO, sp=SPV, z0=1, z1=1, c=(540, 960)), T_CI) + \
+        vo.cam_shots(G[1], T_OMERO, sp=SPV, z0=1, z1=1, c=(540, 960)) + \
         vo.cam_shots(G[2], T_FATICA, sp=SPV, z0=1, z1=1, c=(540, 960))
     for s in cam_model:
         s["pre"] = split_pre(lambda t: DARK)
@@ -123,8 +127,7 @@ def shots():
     for s in cam_feet:
         s["pre"] = split_pre(feet_top)
     return ([dict(t0=0, t1=T_CI, src=B_HOOK, ss=HOOK_SS),
-             dict(t0=T_CI, t1=T_POLSO, src=B_FEET, ss=CI_SS),
-             dict(t0=T_POLSO, t1=T_SCH, src=B_SIDE, ss=SIDE_SS)] + cam_model +
+            ] + cam_model +
             [dict(t0=T_FATICA, t1=T_SALVA, src=B_SIDE, ss=30.0, pre=full_dark)] + cam_feet +
             [dict(t0=T_PON, t1=T_END, src=B_HOOK, ss=HOOK_SS - (T_END - T_PON))])
 
@@ -171,7 +174,7 @@ class Model:
         x = self.B0[0] - self.dx * (u ** 1.7)
         return (x, y)
 
-    def draw(self, im, u, a=1.0, trace=1.0, vert=0.0, chest=0.0, shoulder_line=0.0):
+    def draw(self, im, u, a=1.0, trace=1.0, vert=0.0, chest=0.0, shoulder_line=0.0, vprog=1.0, xm=0.0, back=0.0, ghost=-1.0, ga=0.0):
         """u: posizione del bilanciere (0 alto, 1 al petto); trace: quanta curva arancio e' disegnata."""
         ox, oy = self.o
         s = self.s
@@ -189,7 +192,25 @@ class Model:
             # verticale di riferimento (grigia) e linea polso-spalla
             if vert > 0:
                 dashed(d, P_, ss, self.B0, (self.B0[0], self.B1[1] + 10 * s), (150, 156, 168, int(220 * a * vert)),
-                       width=max(int(3 * s), 2))
+                       width=max(int(3 * s), 2), prog=vprog)
+            if ghost >= 0 and ga > 0:   # "dritto": un disco fantasma grigio scende in verticale, lasciando la scia
+                gy1 = oy - 95 * s                     # si ferma sopra la testa del modello
+                gx, gy = self.B0[0] + 95 * s, self.B0[1] + (gy1 - self.B0[1]) * ghost
+                dashed(d, P_, ss, (gx, self.B0[1]), (gx, gy1), (170, 176, 188, int(230 * ga)),
+                       width=max(int(4 * s), 2), prog=max(ghost, 0.001))
+                pr = 46 * s
+                d.ellipse([P_(gx - pr, gy - pr), P_(gx + pr, gy + pr)], outline=(170, 176, 188, int(200 * ga)),
+                          width=int(4 * s) * ss)
+                if xm > 0:
+                    k.xmark(d, P_, ss, gx, (self.B0[1] + gy1) / 2, 38 * s, xm, width=int(10 * s))
+            if xm > 0 and ghost < 0:       # "non scende dritto": X sulla verticale
+                k.xmark(d, P_, ss, self.B0[0], (self.B0[1] + self.B1[1]) / 2 + 20 * s, 34 * s, xm, width=int(10 * s))
+            if back > 0:     # "schiena appoggiata": il peso scarica sulla panca
+                for j, bx in enumerate((ox - 190 * s, ox - 70 * s, ox + 50 * s)):
+                    pr = min(max(back * 1.6 - j * 0.3, 0), 1)
+                    if pr > 0:
+                        k.arrow(d, P_, ss, [(bx, oy + 20 * s), (bx, oy + 82 * s)], pr, width=max(int(4 * s), 3),
+                                head=int(16 * s))
             if shoulder_line > 0:
                 dashed(d, P_, ss, (S_[0], S_[1] + 30 * s), (S_[0], self.B0[1] - 50 * s), W_, width=max(int(4 * s), 2),
                        prog=shoulder_line)
@@ -228,8 +249,8 @@ M_SHORT = Model(600, 1250, s=1.0, lu=112, lf=110, dx=65)
 
 def model_layer():
     def fn(im, t):
-        if T_SCH <= t < T_FATICA:
-            a = k.ease((t - T_SCH) / 0.25)
+        if T_CI <= t < T_FATICA:
+            a = k.ease((t - T_CI) / 0.25)
             if t < T_OMERO:
                 u, tr = 0.0, 0.0
             elif t < T_AVANTI:
@@ -238,10 +259,17 @@ def model_layer():
                 u, tr = 1.0, 1.0
             else:
                 u = 1 - k.ease((t - T_LEVE) / (T_FATICA - 0.25 - T_LEVE)); tr = 1.0
-            sl = k.ease((t - T_SCH - 0.1) / 0.4) * (1 - k.ease((t - T_OMERO) / 0.3))
+            sl = k.ease((t - T_PW) / 0.4) * (1 - k.ease((t - T_OMERO) / 0.3)) if t >= T_PW else 0
             ch = k.ease_out((t - T_PETTO) / 0.4) if T_PETTO <= t < T_OMERO + 0.3 else 0
             vert = k.ease((t - T_OMERO) / 0.3) * (1 - k.ease((t - (T_FATICA - 0.5)) / 0.4))
-            M1.draw(im, u, a=a, trace=tr, vert=vert, chest=ch, shoulder_line=sl)
+            vp = 1.0
+            gh, ga = -1.0, 0.0
+            if t < T_POLSO + 0.3:   # gancio: disco fantasma che scende dritto accanto al modello, X su "dritto"
+                gh = k.ease((t - T_CI - 0.2) / (T_DRITTO - T_CI - 0.2))
+                ga = k.ease((t - T_CI - 0.1) / 0.25) * (1 - k.ease((t - T_POLSO) / 0.3))
+            xm = k.ease_out((t - T_DRITTO) / 0.3) * (1 - k.ease((t - T_POLSO) / 0.3)) if t >= T_DRITTO else 0
+            bk = k.ease_out((t - T_SCH) / 0.45) * (1 - k.ease((t - T_OMERO) / 0.25)) if t >= T_SCH else 0
+            M1.draw(im, u, a=a, trace=tr, vert=vert, chest=ch, shoulder_line=sl, vprog=vp, xm=xm, back=bk, ghost=gh, ga=ga)
         elif T_FATICA <= t < T_SALVA:
             a = k.ease((t - T_FATICA) / 0.2) * (1 - k.ease((t - (T_SALVA - 0.12)) / 0.12))
             d0, d1 = T_FATICA + 0.25, T_FATICA + 1.25
@@ -261,23 +289,43 @@ LAB = {}
 
 
 def feet_trace():
-    """Traccia vera del disco blu (IMG_9340) nella meta' alta dello split."""
-    trk = json.load(open(f"{S}/trk_9340.json"))
+    """Traccia vera del disco blu (IMG_9340) nella meta' alta dello split. Manuel 02/12: piu' elegante -> percorso
+    levigato (media gaussiana sui fotogrammi del tracking), linea continua sottile con ombra morbida, coda che sfuma e
+    testa a pallino; avanza in modo fluido anche tra un fotogramma e l'altro."""
+    import numpy as np
+    trk = np.array(json.load(open(f"{S}/trk_9340.json")), float)
+    tt, xy = trk[:, 0], trk[:, 1:]
+    g = np.exp(-0.5 * (np.arange(-9, 10) / 3.5) ** 2); g /= g.sum()
+    pad = np.pad(xy, ((9, 9), (0, 0)), mode="edge")
+    sm = np.stack([np.convolve(pad[:, c], g, mode="valid") for c in range(2)], 1)
+    sm[:, 1] -= FEET_Y0
+
+    def path(st):
+        n = int(np.searchsorted(tt, st))
+        pts = [tuple(p) for p in sm[:max(n, 1)]]
+        if 0 < n < len(tt):          # punto intermedio: niente scatti a 30 fps
+            u = (st - tt[n - 1]) / (tt[n] - tt[n - 1])
+            pts.append(tuple(sm[n - 1] + (sm[n] - sm[n - 1]) * min(max(u, 0), 1)))
+        return pts
 
     def fn(im, t):
         if not (T_SALVA <= t < T_PON):
             return
-        st = FEET_SS + (t - T_SALVA)
-        pts = [(x, y - FEET_Y0) for tt, x, y in trk if tt <= st + 1e-3]
+        pts = path(FEET_SS + (t - T_SALVA))
         if len(pts) < 2:
             return
+        a_out = 1 - k.ease((t - (T_PON - 0.15)) / 0.15)
 
         def draw(d, P_, ss):
-            d.line([P_(*p) for p in pts], fill=(255, 255, 255, 255), width=12 * ss, joint="curve")
-            d.line([P_(*p) for p in pts], fill=k.ORANGE + (255,), width=7 * ss, joint="curve")
+            d.line([P_(*p) for p in pts], fill=(0, 0, 0, int(90 * a_out)), width=11 * ss, joint="curve")
+            n = len(pts)
+            for i in range(1, n):        # coda che sfuma: i tratti piu' vecchi sono piu' trasparenti
+                al = int(255 * a_out * (0.45 + 0.55 * (i / (n - 1)) ** 1.5))
+                d.line([P_(*pts[i - 1]), P_(*pts[i])], fill=k.ORANGE + (al,), width=6 * ss)
             x, y = pts[-1]
-            d.ellipse([P_(x - 11, y - 11), P_(x + 11, y + 11)], fill=k.ORANGE + (255,), outline=(255, 255, 255, 255),
-                      width=3 * ss)
+            al = int(255 * a_out)
+            d.ellipse([P_(x - 13, y - 13), P_(x + 13, y + 13)], outline=k.ORANGE + (al,), width=3 * ss)
+            d.ellipse([P_(x - 6, y - 6), P_(x + 6, y + 6)], fill=(255, 255, 255, al))
         xs, ys = [p[0] for p in pts], [p[1] for p in pts]
         k.aa(im, (min(xs) - 30, min(ys) - 30, max(xs) + 30, max(ys) + 30), draw)
     return fn
@@ -304,7 +352,7 @@ def side_line():
 
 
 def scheda():
-    items = [("POLSO SOPRA LA SPALLA", T_SCH + 0.1), ("PETTO ALTO", T_PETTO), ("LA CURVA = LE TUE LEVE", T_CURVA)]
+    items = [("POLSO SOPRA LA SPALLA", T_PW), ("PETTO ALTO", T_PETTO), ("LA CURVA = LE TUE LEVE", T_CURVA)]
     imgs = []
     for i, (txt, _) in enumerate(items):
         num = k.label_img(str(i + 1), k.ORANGE, size=38, padx=15, h=62)
@@ -314,7 +362,7 @@ def scheda():
         imgs.append(im)
 
     def fn(im, t):
-        if not (T_SCH <= t < T_SALVA):
+        if not (T_CI <= t < T_SALVA):
             return
         for i, (img, (_, t0)) in enumerate(zip(imgs, items)):
             if t >= t0:
@@ -355,7 +403,7 @@ def salva_icon(t0, t1):
 
 
 def sub_y(t):
-    split = (T_SCH <= t < T_FATICA) or (T_SALVA <= t < T_PON)
+    split = (T_CI <= t < T_FATICA) or (T_SALVA <= t < T_PON)
     return 1040 if split else 1480
 
 
@@ -366,11 +414,11 @@ def build(test=None):
     pages = vo.kara_pages(VOICE, TRJ, sp=SPV)
     big = lambda: k.label_img("150 KG", k.ORANGE, size=100, padx=38)
     L = [k.popped(big, 0, T_CI, 540, 420, still=True),
-         side_line(), model_layer(), feet_trace(), scheda(), domanda(),
+         model_layer(), feet_trace(), scheda(), domanda(),
          salva_icon(rt(114.55), T_PON),
          vo.kara_layer(pages, y=sub_y, size=66, end=T_END, first_from=0.0)]
-    sfx = [(0.0, "pop", 0.18), (T_POLSO + 0.15, "disegno", 0.2), (T_SCH, "comparsa", 0.2),
-           (T_SCH + 0.1, "pop", 0.25), (T_PETTO, "pop", 0.25), (T_OMERO, "disegno", 0.22), (T_CURVA, "pop", 0.25),
+    sfx = [(0.0, "pop", 0.18), (T_CI + 0.15, "disegno", 0.2), (T_DRITTO, "pop", 0.22),
+           (T_PW, "pop", 0.25), (T_PW + 0.05, "disegno", 0.15), (T_SCH, "trascina", 0.14), (T_PETTO, "pop", 0.25), (T_OMERO, "disegno", 0.22), (T_CURVA, "pop", 0.25),
            (T_Q, "pop", 0.25), (T_FATICA, "whoosh", 0.15), (T_FATICA + 0.25, "disegno", 0.2),
            (T_SALVA, "disegno", 0.18), (rt(114.55), "pop", 0.25)]
     out = f"{OUT}/panca_traiettoria.mp4"
