@@ -102,3 +102,8 @@ File (Drive parlati, 02/12):
 
 Assegnazione: apertura IMG_9340 (ripetizione gia' in spinta, 22-26 la piu' pulita); linea polso-spalla e curva reale
 IMG_9430; split con esecuzione reale IMG_8487; finale/ponte IMG_9327. Ogni pezzo una volta sola.
+
+## DECISIONE FINALE (Manuel 02/12): gancio "Questi sono 150 kg di panca" come registrato (parlato 0,7-5,3)
+Apertura su una clip con dischi bumper neri (IMG_8487, ripetizione 12-16 gia' in spinta) con "150 KG"; i dischi
+colorati da gara (IMG_9340, IMG_9430) solo dopo, senza etichetta kg. Finale/ponte IMG_9327 (bumper neri e gialli).
+Curva e linea polso-spalla su IMG_9430, split con esecuzione reale su IMG_9340.
