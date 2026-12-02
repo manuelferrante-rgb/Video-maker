@@ -23,6 +23,10 @@ Copertina: "IL BILANCIERE" (nero) / "NON SCENDE DRITTO" (arancio)
 - CURVO -> "Bene! Quanto spingi adesso?"
 - Chi manda il video -> DM: un punto buono + una sola correzione col perche'.
 
+## Da registrare
+- PARLATO IN CAMERA (non solo voce): telefono in verticale all'altezza degli occhi, inquadratura mezzo busto con un po'
+  di spazio sopra la testa (va nella meta' bassa dello split), luce davanti, 2-3 take del copy.
+
 ## Video (da rimandare: su Drive non ci sono piu')
 - Panca 150 kg (IMG_5153, dischi rossi) e IMG_9189 (maglia bianca, dischi blu) + altre ripetizioni di panca pesanti.
 - Serve almeno una ripresa DI LATO (all'altezza della panca): e' l'unica in cui si vede la curva del bilanciere.
@@ -51,15 +55,22 @@ UNA versione, 14-15 s, voce 1,1x senza pause, -14 LUFS, sottotitoli standard, ni
 Apertura con una ripetizione diversa da quella del reel del palmo; la 150 kg dischi rossi va alla fine. Mai lo stesso
 pezzo due volte. Solo ripetizioni pulite e dinamiche.
 
+Richiesta di Manuel (02/12): vuole vedersi di piu'. Dal 4° s SPLIT SCREEN orizzontale: sopra il modello animato, sotto
+Manuel in camera che parla (lo stesso parlato da cui prendi la voce). Alterna split, modelli ed esecuzioni: molta
+animazione, fatta bene, ma testi fermi e leggibili. I primi 3-4 s restano sull'esecuzione (regola dei primi 3 s).
+
 | s | Immagine | Voce | Animazione / testo |
 |---|---|---|---|
 | 0-2,5 | panca pesante gia' in spinta (ripetizione nuova) | "Spingo 150 kg di panca. E il bilanciere non scende dritto." | "150 KG" con pop + hit leggero; "DRITTO" arancio nel sottotitolo |
-| 2,5-4,5 | ripresa di lato, fermo in alto | "Parto col polso sopra la spalla, schiena appoggiata e petto alto." | linea verticale tratteggiata polso-spalla; freccia sul petto verso l'alto; scheda: "1 POLSO SOPRA LA SPALLA", "2 PETTO ALTO" |
-| 4,5-7 | MODELLO a linee bianche, vista laterale (panca, busto, omero, avambraccio, bilanciere) su fondo scuro sfumato sopra la clip (non scheda nera piena) | "Scendendo l'omero va avanti: per le leve, il bilanciere fa una curva." | l'omero ruota in avanti mentre il bilanciere scende verso il basso del petto; la traccia del bilanciere si disegna in arancio; accanto una linea verticale grigia tratteggiata (la "dritta") che sparisce. Scheda: "3 LA CURVA = LE TUE LEVE" |
-| 7-9,5 | due modelli piccoli affiancati, braccia di lunghezza diversa | "Ognuno la disegna in base alle sue leve e alla sua mobilita'." | due curve arancio leggermente diverse che si disegnano insieme. Dal 7° s in alto: "DRITTO O CURVO? 👇" |
-| 9,5-13 | ripresa di lato reale con la curva arancio tracciata sul bilanciere | "Il tuo: dritto o curvo? Scrivimelo e salvalo." | icona salva con pop; scritta e scheda restano |
+| 2,5-4 | ripresa di lato (o la migliore disponibile), fermo in alto | "Parto col polso sopra la spalla, schiena appoggiata e petto alto." (inizio) | linea verticale tratteggiata polso-spalla; freccia sul petto verso l'alto |
+| 4-7 | SPLIT: sopra il MODELLO a linee bianche (vista laterale: panca, busto, omero, avambraccio, bilanciere) su fondo scuro; sotto Manuel in camera che parla | fine frase 2 + "Scendendo l'omero va avanti: per le leve, il bilanciere fa una curva." | nel modello: polso sopra la spalla e petto alto, poi l'omero ruota in avanti e la traccia del bilanciere si disegna in arancio accanto a una verticale grigia tratteggiata che sparisce. Scheda piccola: "1 POLSO SOPRA LA SPALLA", "2 PETTO ALTO", "3 LA CURVA = LE TUE LEVE" |
+| 7-9,5 | a tutto schermo: due modelli affiancati con braccia di lunghezza diversa | "Ognuno la disegna in base alle sue leve e alla sua mobilita'." | due curve arancio diverse che si disegnano insieme. Dal 7° s in alto: "DRITTO O CURVO? 👇" |
+| 9,5-11,5 | di nuovo SPLIT: sopra l'esecuzione reale con la curva arancio tracciata sul bilanciere, sotto Manuel in camera | "Il tuo: dritto o curvo?" | scritta resta |
+| 11,5-13 | Manuel in camera a tutto schermo (o esecuzione) | "Scrivimelo e salvalo." | icona salva con pop |
 | 13-14,5 | la 150 kg dischi rossi, spinta | ponte: "Ed e' per questo che" | grafiche fuori; finisce a meta' frase |
 
+Split: taglio a meta' (y 960) con una linea sottile arancio; nella meta' bassa la faccia centrata e intera, sottotitoli
+sopra la linea di taglio o sul bordo basso della meta' alta, mai sulla bocca. Sfx leggeri a ogni entrata di modello.
 Modello: linee sottili bianche, articolazioni a punti, solo l'arancio per la traiettoria; niente scheda scura a tutto
 schermo nei primi 3 s. Scheda numerata piccola a lato, mai sopra corpo o faccia.
 Copertina: fondo con la panca, io scontornato di lato, riga nera "IL BILANCIERE" + riga arancio "NON SCENDE DRITTO",
