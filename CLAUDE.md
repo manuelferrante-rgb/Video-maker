@@ -489,3 +489,5 @@ Storie per il feed: `projects/stories_aria_pancia.py` (sondaggio PETTO/PANCIA + 
   GOODLIFT e ti mando l'app"). Prima Manuel perfeziona l'app, poi si fa.
 - Restano buone anche: panca piedi sulla bilancia, recupero tra le serie (serve il dato reale dei minuti).
   Scartata "strizza la sbarra" (troppo simile a "tira giu' la sbarra").
+- Reel 03/12 "Dalla palestra allo streetlifting" (`projects/palestra_streetlifting.md`): RICORDARE a Manuel di girare
+  trazioni e dip A PETTO NUDO (l'estetica si vede dalle esecuzioni, niente foto del fisico) + muscle up scenico.

@@ -7,6 +7,48 @@ parla a chi va in palestra e non conosce lo streetlifting, senza perdere il form
 Canoni: primo fotogramma = alzata pesante in movimento + numero; gancio = chi + kg + azione, MAI domanda; risposta entro
 5 s; un segno da ricordare; domanda secca a schermo entro l'8° s; 13-15 s; finale a loop; Manuel in camera poco.
 
+## VERSIONE DI MANUEL (02/12 sera) - da registrare il 03/12
+Idea di Manuel: perche' passare dalla palestra allo streetlifting. Lui fa veloce un esercizio da palestra, poi trazione
+e muscle up (scenico, non quello di gara). Messaggio: ti diverti di piu', hai un obiettivo da superare ogni volta (piu'
+stimolante e meno noioso), segui una programmazione precisa, l'estetica e' una conseguenza e non piu' il fine.
+Niente foto del fisico: l'estetica si capisce dalle esecuzioni a petto nudo (trazioni e dip).
+
+### Copy (voce, 1,1x, circa 15 s)
+1. Perche' dovresti passare dalla palestra allo streetlifting?
+2. In palestra ripeti gli stessi esercizi. Qui hai un numero da superare ogni volta.
+3. Segui una programmazione precisa e ogni seduta e' una sfida: ti diverti molto di piu'.
+4. E l'estetica? Arriva di conseguenza, non e' piu' il fine.
+5. Tu sei piu' PALESTRA o STREET? Scrivimelo.
+6. Allora te lo chiedo: (ponte, riparte da "Perche' dovresti passare...")
+
+A schermo dal 7° s: "PALESTRA O STREET? 👇". Commento fissato uguale.
+Copertina: "DALLA PALESTRA" (nero) / "ALLO STREETLIFTING" (arancio).
+
+### Scaletta
+| s | Immagine | Voce | Grafica |
+|---|---|---|---|
+| 0-2 | muscle up scenico gia' in movimento (primo fotogramma = movimento, mai Manuel fermo) | frase 1 | "STREETLIFTING" in arancio nel sottotitolo |
+| 2-4 | esercizio da palestra (macchina/cavi), un po' piatto | "In palestra ripeti gli stessi esercizi." | etichetta "SEMPRE UGUALE" |
+| 4-6,5 | trazione zavorrata | "Qui hai un numero da superare ogni volta." | contatore kg arancio che sale (+2,5 / +5 KG): il segno da ricordare |
+| 6,5-9,5 | stacchi: dip, squat, Manuel in camera | frase 3 | dal 7° s "PALESTRA O STREET? 👇" |
+| 9,5-12 | trazione e dip A PETTO NUDO | frase 4 | "ESTETICA = CONSEGUENZA" |
+| 12-14 | Manuel in camera | frase 5 | scritta resta |
+| 14-15 | ritorno sul muscle up | ponte | finisce a meta' frase |
+
+### Da registrare il 03/12
+- Parlato in camera (copy intero, 2-3 take; inquadratura mezzo busto).
+- Esercizio da palestra veloce (macchina o cavi), 4-5 s.
+- Muscle up scenico (non da gara), 2-3 tentativi, di lato.
+- Trazione zavorrata e dip A PETTO NUDO (si vede il fisico senza foto).
+- Uno squat o un dip pesante per gli stacchi (o quelli gia' caricati).
+
+### Flow commenti
+- PALESTRA -> "Cosa ti piace di piu' della palestra? E hai mai provato una trazione zavorrata?"
+- STREET -> "Bene! Su quale alzata sei piu' indietro?"
+- Chi risponde -> DM; se il punto debole sono le trazioni, programma gratuito.
+
+---
+(bozza precedente, superata)
 ## Copy (voce, 1,1x, circa 14 s) - i [ ] li riempie Manuel con dati veri
 1. [Io / Nome atleta] venivo dalla palestra: [X anni] di macchine e nessun numero. Oggi faccio [trazioni con 75 kg].
 2. La differenza? In palestra ti alleni per la sensazione. Nello streetlifting hai quattro numeri da far salire:
