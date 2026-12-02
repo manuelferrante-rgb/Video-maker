@@ -6,21 +6,23 @@ Ragionamento di Manuel: in partenza polso sotto/sopra la spalla "incastrato", pe
 spinta e torace sempre verso l'alto; scendendo l'omero va avanti, quindi per le leve la traiettoria non e' verticale.
 Ognuno la fa in modo diverso in base alle proprie leve e alla mobilita' (chi ci mette piu' tempo a perfezionarla).
 
-## Copy (voce, 1,1x, circa 14-15 s)
-1. Spingo 150 kg di panca. E il bilanciere non scende dritto.
+## Copy (voce, 1,1x, circa 15 s) - versione 2 con le frasi di Manuel
+1. Questi sono 150 kg di panca. Ci avevi mai pensato che il bilanciere non scende dritto?
 2. Parto col polso sopra la spalla, schiena appoggiata e petto alto.
 3. Scendendo l'omero va avanti: per le leve, il bilanciere fa una curva.
-4. Ognuno la disegna in base alle sue leve e alla sua mobilita'.
-5. Il tuo: dritto o curvo? Scrivimelo e salvalo.
-6. Ed e' per questo che (ponte: riparte da "spingo 150 kg di panca")
+4. Ognuno la disegna con le sue leve e la sua mobilita': se fai fatica in panca, magari e' questione di leve.
+5. Salva il contenuto e scrivimi quanto spingi adesso. (alternativa di Manuel: "...e fammi sapere com'e' la tua panca")
+6. Guarda di nuovo: (ponte: riparte da "Questi sono 150 kg di panca")
 
-A schermo dal 7° s: "DRITTO O CURVO? 👇"
-Commento fissato: "Il tuo bilanciere in panca: DRITTO o CURVO? 👇"
+Gancio: il numero resta nella prima frase e a schermo ("150 KG"); la domanda arriva DOPO il fatto, quindi non e' una
+domanda che seleziona (quelle hanno dato 68-72% di salti), e' curiosita' sopra un'alzata vera.
+A schermo dal 7-8° s: "QUANTO SPINGI DI PANCA? 👇"
+Commento fissato: "Quanto spingi di panca adesso? Scrivimi i kg 👇"
 Copertina: "IL BILANCIERE" (nero) / "NON SCENDE DRITTO" (arancio)
 
 ## Flow commenti
-- DRITTO -> "Fatti riprendere di lato alla prossima serie e mandamelo: scommetto che curva anche il tuo."
-- CURVO -> "Bene! Quanto spingi adesso?"
+- A chi scrive i kg -> "Bene! Dove fai piu' fatica, in basso o a meta' spinta? Mandami un video di lato e ti dico se e'
+  questione di leve."
 - Chi manda il video -> DM: un punto buono + una sola correzione col perche'.
 
 ## Da registrare
@@ -61,13 +63,13 @@ animazione, fatta bene, ma testi fermi e leggibili. I primi 3-4 s restano sull'e
 
 | s | Immagine | Voce | Animazione / testo |
 |---|---|---|---|
-| 0-2,5 | panca pesante gia' in spinta (ripetizione nuova) | "Spingo 150 kg di panca. E il bilanciere non scende dritto." | "150 KG" con pop + hit leggero; "DRITTO" arancio nel sottotitolo |
+| 0-2,5 | panca pesante gia' in spinta (ripetizione nuova) | "Questi sono 150 kg di panca. Ci avevi mai pensato che il bilanciere non scende dritto?" | "150 KG" con pop + hit leggero; "DRITTO" arancio nel sottotitolo |
 | 2,5-4 | ripresa di lato (o la migliore disponibile), fermo in alto | "Parto col polso sopra la spalla, schiena appoggiata e petto alto." (inizio) | linea verticale tratteggiata polso-spalla; freccia sul petto verso l'alto |
 | 4-7 | SPLIT: sopra il MODELLO a linee bianche (vista laterale: panca, busto, omero, avambraccio, bilanciere) su fondo scuro; sotto Manuel in camera che parla | fine frase 2 + "Scendendo l'omero va avanti: per le leve, il bilanciere fa una curva." | nel modello: polso sopra la spalla e petto alto, poi l'omero ruota in avanti e la traccia del bilanciere si disegna in arancio accanto a una verticale grigia tratteggiata che sparisce. Scheda piccola: "1 POLSO SOPRA LA SPALLA", "2 PETTO ALTO", "3 LA CURVA = LE TUE LEVE" |
-| 7-9,5 | a tutto schermo: due modelli affiancati con braccia di lunghezza diversa | "Ognuno la disegna in base alle sue leve e alla sua mobilita'." | due curve arancio diverse che si disegnano insieme. Dal 7° s in alto: "DRITTO O CURVO? 👇" |
-| 9,5-11,5 | di nuovo SPLIT: sopra l'esecuzione reale con la curva arancio tracciata sul bilanciere, sotto Manuel in camera | "Il tuo: dritto o curvo?" | scritta resta |
-| 11,5-13 | Manuel in camera a tutto schermo (o esecuzione) | "Scrivimelo e salvalo." | icona salva con pop |
-| 13-14,5 | la 150 kg dischi rossi, spinta | ponte: "Ed e' per questo che" | grafiche fuori; finisce a meta' frase |
+| 7-9,5 | a tutto schermo: due modelli affiancati con braccia di lunghezza diversa | "Ognuno la disegna con le sue leve e la sua mobilita': se fai fatica in panca, magari e' questione di leve." | due curve arancio diverse che si disegnano insieme. Dal 7° s in alto: "QUANTO SPINGI DI PANCA? 👇" |
+| 9,5-11,5 | di nuovo SPLIT: sopra l'esecuzione reale con la curva arancio tracciata sul bilanciere, sotto Manuel in camera | "Salva il contenuto" | scritta resta |
+| 11,5-13 | Manuel in camera a tutto schermo (o esecuzione) | "e scrivimi quanto spingi adesso." | icona salva con pop |
+| 13-14,5 | la 150 kg dischi rossi, spinta | ponte: "Guarda di nuovo:" | grafiche fuori; finisce a meta' frase |
 
 Split: taglio a meta' (y 960) con una linea sottile arancio; nella meta' bassa la faccia centrata e intera, sottotitoli
 sopra la linea di taglio o sul bordo basso della meta' alta, mai sulla bocca. Sfx leggeri a ogni entrata di modello.
