@@ -1,6 +1,6 @@
-"""Copertina "IL BILANCIERE / NON SCENDE DRITTO" (02/12, serie UN DETTAGLIO): fondo panca IMG_8487 (bumper neri,
+"""Copertina panca traiettoria (02/12): fondo panca IMG_8487 (bumper neri,
 15,3 s, braccia tese) in alto a destra, Manuel scontornato dal parlato IMG_9488 (3,4 s, sopracciglia alzate),
-mezzo busto, niente bordo bianco, etichetta di serie + titolo sotto il mento, anteprima del ritaglio 3:4.
+mezzo busto, niente bordo bianco, titolo sotto il mento ("PER MIGLIORARE LA PANCA / GUARDA LA TRAIETTORIA"), anteprima del ritaglio 3:4.
 Metodo di scontorno identico a cover_aria_pancia.py."""
 import subprocess, sys
 import cv2
@@ -91,16 +91,13 @@ img = img * (1 - al[..., None]) + fg * al[..., None]
 g = np.clip((np.arange(H) - 1560) / 260.0, 0, 1)[:, None, None]   # il busto si chiude nel buio in basso
 img = img * (1 - 0.92 * g)
 im = Image.fromarray(cv2.cvtColor(np.clip(img, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB)).convert("RGBA")
-# etichetta fissa della serie (piccola, pillola bianca con bordo arancio, come "Due atleti, una scelta")
-ft = ImageFont.truetype(FB, 40)
-l, t, r, b = ft.getbbox("UN DETTAGLIO")
-pw, ph = r - l + 52, b - t + 26
-dd = ImageDraw.Draw(im)
-dd.rounded_rectangle([W / 2 - pw / 2, 1085, W / 2 + pw / 2, 1085 + ph], radius=ph // 2, fill=(255, 255, 255, 255),
-                     outline=ORANGE + (255,), width=5)
-dd.text((W / 2 - pw / 2 + 26 - l, 1085 + 13 - t), "UN DETTAGLIO", font=ft, fill=(0, 0, 0))
-y = label(im, "IL BILANCIERE", W / 2, 1085 + ph + 18, 96)
-label(im, "NON SCENDE DRITTO", W / 2, y + 10, 92, box=ORANGE)
+# Manuel 02/12: niente etichetta "UN DETTAGLIO"; titolo sul come migliorare la panca
+def fit(txt, size, maxw=1000):      # riduce la scritta finche' il riquadro sta nello schermo
+    while ImageFont.truetype(FB, size).getlength(txt) + 68 > maxw:
+        size -= 2
+    return size
+y = label(im, "PER MIGLIORARE LA PANCA", W / 2, 1100, fit("PER MIGLIORARE LA PANCA", 80))
+label(im, "GUARDA LA TRAIETTORIA", W / 2, y + 10, fit("GUARDA LA TRAIETTORIA", 84), box=ORANGE)
 im.convert("RGB").save(f"{D}/copertina_panca_traiettoria.jpg", quality=95)
 im.convert("RGB").crop((0, 240, 1080, 1680)).resize((540, 720)).save(f"{D}/_check_griglia.jpg", quality=85)
 print("ok")
