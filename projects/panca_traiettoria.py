@@ -37,12 +37,15 @@ T_PETTO = rt(33.7)      # "petto alto"
 T_AVANTI = rt(56.45)    # fine "va avanti"
 T_LEVE = rt(56.5)       # "per le leve"
 T_CURVA = rt(57.45)     # "curva"
+T_CI = vo.src_to_reel(VOICE, P, 5.1, sp=SPV)   # "Ci avevi mai pensato": stacco dopo la concentrica
 T_Q = 7.0               # domanda a schermo
 
-HOOK_SS = 14.0          # IMG_8487: appena lascia la buca (bottom 13,9)
+HOOK_SS = 13.9          # IMG_8487: bilanciere al petto -> il reel parte sulla spinta (Manuel 02/12)
+CI_SS = 5.5             # IMG_9340: ripetizione intera (discesa 5,6-6,6, spinta fino a 7,5) su "Ci avevi mai pensato..."
 SIDE_SS = 7.9           # IMG_9430: braccia tese ferme
 FEET_SS = 23.25         # IMG_9340: rep 23,3-25,6
-LOOP_SS = 13.4          # IMG_9327: scende verso la buca -> il loop riparte in spinta
+# ponte (Manuel 02/12): niente IMG_9327; la discesa di IMG_8487 che arriva al petto a 13,9, cosi' il loop riparte
+# esatto sulla spinta del primo fotogramma
 CAM_Y0 = 330            # ritaglio della camera nella meta' bassa (faccia intera, spazio sopra i ricci)
 FEET_Y0 = 120           # ritaglio di IMG_9340 nella meta' alta (disco tra y 390 e 585)
 WRIST, SHOULDER = (845, 712), (763, 955)     # IMG_9430 a 7,9: polso e spalla (da verificare sul fotogramma)
@@ -119,10 +122,11 @@ def shots():
     cam_feet = vo.cam_shots(G[4], T_PON, sp=SPV, z0=1, z1=1, c=(540, 960))
     for s in cam_feet:
         s["pre"] = split_pre(feet_top)
-    return ([dict(t0=0, t1=T_POLSO, src=B_HOOK, ss=HOOK_SS),
+    return ([dict(t0=0, t1=T_CI, src=B_HOOK, ss=HOOK_SS),
+             dict(t0=T_CI, t1=T_POLSO, src=B_FEET, ss=CI_SS),
              dict(t0=T_POLSO, t1=T_SCH, src=B_SIDE, ss=SIDE_SS)] + cam_model +
             [dict(t0=T_FATICA, t1=T_SALVA, src=B_SIDE, ss=30.0, pre=full_dark)] + cam_feet +
-            [dict(t0=T_PON, t1=T_END, src=B_LOOP, ss=LOOP_SS)])
+            [dict(t0=T_PON, t1=T_END, src=B_HOOK, ss=HOOK_SS - (T_END - T_PON))])
 
 
 # ------------------------------------------------------------------ disegno
@@ -361,7 +365,7 @@ def build(test=None):
     sh = shots()
     pages = vo.kara_pages(VOICE, TRJ, sp=SPV)
     big = lambda: k.label_img("150 KG", k.ORANGE, size=100, padx=38)
-    L = [k.popped(big, 0, T_POLSO, 540, 420, still=True),
+    L = [k.popped(big, 0, T_CI, 540, 420, still=True),
          side_line(), model_layer(), feet_trace(), scheda(), domanda(),
          salva_icon(rt(114.55), T_PON),
          vo.kara_layer(pages, y=sub_y, size=66, end=T_END, first_from=0.0)]
