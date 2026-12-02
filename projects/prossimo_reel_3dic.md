@@ -29,3 +29,13 @@ Segno da ricordare: l'elastico.
 2. Il perche' in una frase, detto come a un atleta.
 3. Hai gia' video del riscaldamento? Se no: girali (1 clip per esercizio, 5-8 s, ripresa di lato o 3/4).
 4. La routine completa da mandare in DM esiste (PDF/nota) o la prepariamo?
+
+## Idee alternative (02/12 sera; "strizza la sbarra" scartato: troppo simile a "tira giù la sbarra")
+1. Panca 150 kg, traiettoria: "il bilanciere non scende dritto" (linea animata sulla clip, scende verso lo sterno e
+   risale verso le spalle). CTA binaria "Il tuo: DRITTO o CURVO?". Solo voce da registrare.
+2. Squat 200 kg, profondita': anca sotto il ginocchio (linea anca-ginocchio animata). CTA "commenta GOODLIFT e ti mando
+   l'app per giudicare il tuo squat". Solo voce.
+3. Panca, i piedi: piede su una bilancia pesapersone che sale quando spingi (oggetto da ricordare). CTA binaria
+   "Tu in panca i piedi: FERMI o SPINGONO?". Voce + 5 s di bilancia.
+4. Recupero tra le serie pesanti: timer a schermo, "tra due serie da 200 kg recupero [X] minuti". CTA numero
+   "Tu quanto recuperi? Scrivimi i minuti". Serve il dato reale. Voce + 3 s di timer.
