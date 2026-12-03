@@ -12,8 +12,8 @@ animazioni mie, estetica a petto nudo), stessi file del 03/12 ma ordine e pezzi 
 3. Trazioni: tira giu' la sbarra piu' forte che puoi.
 4. Dip: [spingi via le parallele].
 5. Squat: [aria in pancia, e su].
-6. Qui non ti alleni per lo specchio e non ti annoi: ti alleni per un obiettivo, un numero da battere. Il fisico? Arriva di conseguenza.
-7. Tu quale proveresti per prima? Scrivimelo.
+6. Qui non ti alleni per l'estetica e non ti annoi: ti alleni per un obiettivo, un numero da battere. Il fisico arriva di conseguenza.
+7. Quale proveresti per prima? Scrivila nei commenti e ti mando in DM l'esercizio da cui partire.
 8. Te lo ripeto: (ponte, riparte da "Questo e' streetlifting.")
 Ritmo: per ogni alzata il nome in grande + 2-3 stacchi veloci della stessa alzata sul comando (bam bam bam).
 I comandi di trazioni e squat richiamano i reel che hanno funzionato (tira giu' la sbarra, aria in pancia).
@@ -76,3 +76,14 @@ leggeri. Prima di consegnare: checklist completa della guida e l'esito di ogni p
 1. Regole: quanti tentativi per alzata in gara (3?), vince il totale assoluto o a punti/categorie di peso?
 2. Numeri per il tabellone: i tuoi kg di gara o i tuoi record per muscle up, trazioni, dip, squat (e il totale).
 3. Si dice "streetlifting" con 4 alzate (Street 4) e esiste anche Street 3: lo nominiamo o teniamo solo le 4?
+
+## CTA V3 (Manuel 03/12: serve una CTA piu' forte, non autoreferenziale)
+Commento specifico (il nome dell'alzata) + promessa concreta: Manuel scrive in DM a ognuno l'esercizio da cui partire.
+A schermo dal 7-8° s: "SCRIVI LA TUA ALZATA 👇 TI MANDO DA DOVE PARTIRE".
+Commento fissato: "Quale proveresti per prima? MUSCLE UP, TRAZIONI, DIP o SQUAT 👇 Ti scrivo in DM l'esercizio da cui partire"
+DM da mandare a chi commenta (esercizi da confermare/cambiare da Manuel):
+- MUSCLE UP: "Ciao! Hai scritto muscle up 💪 Io partirei da [trazioni esplosive al petto]. Quante trazioni fai adesso?"
+- TRAZIONI: "Ciao! Per le trazioni partirei da [negative lente, 3-5 secondi]. Ne fai gia' qualcuna a corpo libero?"
+- DIP: "Ciao! Per i dip partirei da [dip con fermo in basso]. Quanti ne fai adesso?"
+- SQUAT: "Ciao! Per lo squat partirei da [squat con fermo in buca]. Quanto fai adesso?"
+Poi stesso giro di STREET: obiettivo -> consiglio -> se in target, percorso/coaching.
