@@ -577,3 +577,21 @@ altre clip: "la gente resta intrappolata li'"), con animazioni sulle parole (lin
 stesso video d'apertura, cosi' il loop riparte esatto; traccia vera del disco levigata (linea continua, coda che sfuma).
 Copertina (Manuel 02/12): NIENTE etichetta di serie "UN DETTAGLIO" (non gli piace); titolo "PER MIGLIORARE LA PANCA" (nero)
 / "ANALIZZA QUESTO" (arancio: resta il dubbio), grandezza adattata perche' i riquadri stiano nello schermo.
+- Reel 03/12 "Dalla palestra allo streetlifting" (`projects/palestra_streetlifting.md`): RICORDARE a Manuel di girare
+  trazioni e dip A PETTO NUDO (l'estetica si vede dalle esecuzioni, niente foto del fisico) + muscle up scenico.
+
+## Insight 03/12: "Il bilanciere non scende dritto" (panca, leve, split + modelli, 15 s) - dopo ~13 ore
+Pubblicato come trial il 02/12 ~20:30, copertina dell'editor "PER MIGLIORARE LA PANCA / ANALIZZA QUESTO".
+Netti: 6.203 views (in 13 ore, ritmo record), 4.574 persone, salti 30,3%, media 10 s su 15 (la piu' alta dei tecnici),
+11 like, 0 commenti, 0 repost, 12 salvataggi, 14 visite profilo (record in rapporto alle views), 2 follow; 77% tab Reels;
+13-17 0,9%, 18-24 17%, 25-34 39%, 35-44 22%, 45-54 13% (pubblico piu' adulto di sempre); uomini 98,6%; Italia 96%.
+Like rate e save rate 0,3% ("lower"): piace a chi ragiona, meno "da like". Curva regolare.
+Lezioni: lo split con Manuel in camera + modelli a linee tiene meglio di tutti (10 s); spiegare il PERCHE' (leve) porta
+visite al profilo. "Quanto spingi di panca?" = 0 commenti: anche la domanda-numero non funziona. L'unica CTA che ha
+portato commenti resta la scelta tra due opzioni "di identita'" (tacco o senza). Da provare: parola chiave con regalo.
+Commento fissato panca (03/12): due domande in una ("quanto spingi" + "cosa vuoi migliorare") = 0 risposte. Proposta: una
+sola scelta di identita' legata al reel + promessa di risposta personale ("Braccia LUNGHE o CORTE? Ti dico come dovrebbe
+scendere il tuo bilanciere"). Nello split la faccia di Manuel era tagliata al naso (bocca fuori): nei prossimi split
+viso intero con la bocca visibile nella meta' bassa.
+DM (Manuel 03/12): arrivano soprattutto dalle STORIE (risposte ai sondaggi, poi Manuel scrive) e non si sa da quale reel;
+i commenti contano meno. Per i reel che puntano ai clienti: CTA "Scrivimi PAROLA in DM" (es. STREET) + storia di supporto.
