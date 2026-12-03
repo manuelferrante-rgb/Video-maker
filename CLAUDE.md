@@ -602,4 +602,8 @@ in tirata, raffica chin up/dip con contatore +2,5 KG, push down "SEMPRE UGUALE",
 (viso intero con bocca nella meta' bassa: camera ritagliata da y 280, sottotitoli sul bordo basso della meta' alta),
 maglia + pose a lampi + muscle up e chin up a petto nudo, curl su "Fai palestra", "STREET" grande, scritta fissa dal 7 s
 "VUOI PROVARE? SCRIVIMI STREET IN DM 📩", ponte sul muscle up di gara 4,84-5,7 (loop esatto).
+Correzioni di Manuel (03/12): contatore sul dip che corre da 50 a 100 KG (piu' divertente di +2,5); "TRAZIONI" al posto di
+"CHIN UP" nei titoli; non mangiare le parole nei tagli (controllare la fine della parola con l'ASR a piu' punti di taglio);
+nello split con lo squat mostrare la RISALITA col bilanciere (si vede il corpo, non solo la testa); titoli e scritte mai
+sulla faccia di chi solleva (titolo a lato sui dischi, scritta fissa partita a fine squat).
 

@@ -22,7 +22,7 @@ SPV = 1.2
 PIECES = [
     (P, 9.9, 12.6, "Perché dovresti passare | dalla palestra / allo streetlifting?"),
     (P, 19.1, 21.7, "Perché qui ogni settimana | hai un numero da battere."),
-    (P, 31.7, 35.02, "In palestra ripeti / sempre gli stessi esercizi, | qui hai un obiettivo.", "fix_b"),
+    (P, 31.7, 35.28, "In palestra ripeti / sempre gli stessi esercizi, | qui hai un obiettivo.", "fix_b"),
     (P, 62.8, 64.7, "Segui una programmazione / precisa"),
     (P, 75.9, 77.46, "e ogni allenamento / è una sfida.", "fix_b"),
     (P, 96.7, 99.8, "E l'estetica | arriva di conseguenza, | non è più il fine."),
@@ -46,11 +46,11 @@ T_NONE = rt(99.06)                       # "non e' piu' il fine"
 T_EVUOI = rt(113.77)                     # "e vuoi provare lo streetlifting?"
 T_SCRIV = rt(115.53)                     # "Scrivimi STREET in DM": in camera
 T_STREET = rt(116.17)
-T_BANNER = 7.0
+T_BANNER = rt(63.65)   # Manuel: "dal 7 s"; parte a fine squat (7,7) per non coprirgli la faccia in risalita
 
 MU_SS = 5.7                              # IMG_5622: gia' in tirata (mai il tratto fermo appeso)
 CAM_Y0 = 280                             # camera nella meta' bassa: dai ricci alla barba, bocca visibile
-SQ_Y0 = 450                              # squat nella meta' alta
+SQ_Y0 = 470                              # squat nella meta' alta: risalita col bilanciere (Manuel 03/12)
 
 
 # ------------------------------------------------------------------ split
@@ -94,7 +94,7 @@ def shots():
 
     def squat_top(t):
         if "c" not in sq:
-            sq["c"] = k.Clip(SQUAT, 3.5, round((T_PROG - T_QUI) * k.FPS) + 4)
+            sq["c"] = k.Clip(SQUAT, 4.0, round((T_PROG - T_QUI) * k.FPS) + 4)
         return sq["c"].read().crop((0, SQ_Y0, k.W, SQ_Y0 + 960))
 
     cam3 = vo.cam_shots(G[2], T_PROG0, sp=SPV, z0=1, z1=1, c=(540, 960))
@@ -122,13 +122,13 @@ def shots():
 
 
 # ------------------------------------------------------------------ grafiche
-def title(txt, t0, t1, y, bg=None):
+def title(txt, t0, t1, y, bg=None, x=540):
     img = k.label_img(txt, bg or k.BLACK, size=64, padx=26)
 
     def fn(im, t):
         if t0 <= t < t1:
             yy = y(t) if callable(y) else y
-            k.put(im, img, 540, yy, k.pop((t - t0) / 0.28))
+            k.put(im, img, x, yy, k.pop((t - t0) / 0.28))
     return fn
 
 
@@ -137,17 +137,19 @@ def lift_y(t):            # sotto la scritta fissa quando c'e'
 
 
 def counter(t0, t1):
-    """Contatore arancio che sale: +0 -> +2,5 KG sul "numero da battere"."""
+    """Contatore arancio sul dip (Manuel 03/12): sale veloce da 50 a 100 KG, piccolo pop quando arriva a 100."""
     cache = {}
 
     def fn(im, t):
         if not (t0 <= t < t1):
             return
-        v = 2.5 * k.ease_out((t - t0 - 0.1) / 0.5)
-        key = round(v, 1)
-        if key not in cache:
-            cache[key] = k.label_img(f"+{key:.1f} KG".replace(".", ","), k.ORANGE, size=74, padx=28)
-        k.put(im, cache[key], 540, 430, k.pop((t - t0) / 0.28))
+        u = k.ease_out((t - t0) / 0.75)
+        v = int(round(50 + 50 * u))
+        if v not in cache:
+            cache[v] = k.label_img(f"{v} KG", k.ORANGE, size=80, padx=30)
+        t100 = t0 + 0.75
+        sc = k.pop((t - t0) / 0.25) if t < t100 else 1 + 0.12 * math.sin(math.pi * min((t - t100) / 0.22, 1))
+        k.put(im, cache[v], 540, 430, sc)
     return fn
 
 
@@ -157,7 +159,7 @@ def target(t0, t1):
         if not (t0 <= t < t1):
             return
         s = k.pop((t - t0) / 0.3) * 0.62
-        cx, cy = 735, lift_y(t)          # piccolo, a destra del titolo SQUAT (fuori dal corpo)
+        cx, cy = 395, lift_y(t)          # piccolo, a destra del titolo SQUAT (sui dischi, fuori dal corpo)
 
         def draw(d, P_, ss):
             for r, col in ((70, k.ORANGE), (48, (255, 255, 255)), (26, k.ORANGE)):
@@ -262,19 +264,19 @@ def build():
     pages = vo.kara_pages(VOICE, TRJ, sp=SPV)
     street = lambda: k.label_img("STREET", k.ORANGE, size=150, padx=44)
     L = [title("MUSCLE UP", 0, T_NUM, 300),
-         title("CHIN UP", T_NUM, T_CUT_DIP, 300),
+         title("TRAZIONI", T_NUM, T_CUT_DIP, 300),
          title("DIP", T_CUT_DIP, T_PAL, 300),
-         counter(T_NUMERO, T_PAL),
+         counter(T_CUT_DIP + 0.05, T_PAL),
          title("SEMPRE UGUALE", T_PAL + 0.15, T_QUI, 430),
-         title("SQUAT", T_QUI, T_PROG, lift_y),
+         title("SQUAT", T_QUI, T_PROG, lift_y, x=215),
          target(T_OBIET, T_PROG),
          programma(T_PROG, T_EST),
          flashes([T_ARRIVA, T_FLASH2]),
-         title("CHIN UP", T_EVUOI, T_SCRIV, lift_y),
+         title("TRAZIONI", T_EVUOI, T_SCRIV, lift_y),
          k.popped(street, T_STREET, T_PON, 540, 1310),
          banner(T_BANNER, T_PON),
          vo.kara_layer(pages, y=sub_y, size=66, end=T_END, first_from=0.0)]
-    sfx = [(0.0, "pop", 0.15), (T_NUM, "pop", 0.2), (T_CUT_DIP, "pop", 0.2), (T_NUMERO, "trascina", 0.15),
+    sfx = [(0.0, "pop", 0.15), (T_NUM, "pop", 0.2), (T_CUT_DIP, "pop", 0.2), (T_CUT_DIP + 0.05, "trascina", 0.15),
            (T_PAL + 0.15, "pop", 0.2), (T_QUI, "pop", 0.2), (T_OBIET, "punto_1", 0.2), (T_PROG, "comparsa", 0.18)] + \
           [(T_PROG + 0.15 + 0.32 * i, "pop", 0.16) for i in range(4)] + \
           [(T_ARRIVA, "whoosh", 0.12), (T_FLASH2, "whoosh", 0.12), (T_EVUOI, "pop", 0.2),
