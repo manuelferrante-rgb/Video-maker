@@ -29,6 +29,12 @@ Split come la panca leve: Manuel in camera sotto (VISO INTERO, bocca visibile), 
 a 4 caselle. Regole complete: `projects/report_reel_3dic.md`.
 Copertina: "DALLA PALESTRA" (nero) / "ALLO STREETLIFTING" (arancio).
 
+### Video (deciso 03/12): contrasto palestra vs street
+- PALESTRA: Manuel ai macchinari/cavi (2-3 clip brevi, ritmo piatto, sempre lo stesso gesto) = "sempre uguale".
+- STREET: Manuel in gara e alle alzate di street (muscle up scenico, trazioni/dip zavorrati a petto nudo, squat) = numero
+  da battere. Le clip di gara (pedana, giudici, kg) rendono concreto "l'obiettivo".
+- Il reel APRE sullo street (movimento forte), mai sul macchinario: il macchinario arriva al 2-3° s come contrasto.
+
 ### Scaletta
 | s | Immagine | Voce | Grafica |
 |---|---|---|---|
