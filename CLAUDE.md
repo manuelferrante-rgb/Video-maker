@@ -595,3 +595,11 @@ scendere il tuo bilanciere"). Nello split la faccia di Manuel era tagliata al na
 viso intero con la bocca visibile nella meta' bassa.
 DM (Manuel 03/12): arrivano soprattutto dalle STORIE (risposte ai sondaggi, poi Manuel scrive) e non si sa da quale reel;
 i commenti contano meno. Per i reel che puntano ai clienti: CTA "Scrivimi PAROLA in DM" (es. STREET) + storia di supporto.
+
+## Reel "Dalla palestra allo streetlifting" (03/12/2026, `projects/palestra_street.py`, copertina `cover_palestra_street.py`)
+17,1 s a 1,2x (a 1,1x il parlato era 21 s; tolti "ben specifico" e "ti diverti molto di piu'"). Apre sul muscle up di gara
+in tirata, raffica chin up/dip con contatore +2,5 KG, push down "SEMPRE UGUALE", split squat e split animazione 4 settimane
+(viso intero con bocca nella meta' bassa: camera ritagliata da y 280, sottotitoli sul bordo basso della meta' alta),
+maglia + pose a lampi + muscle up e chin up a petto nudo, curl su "Fai palestra", "STREET" grande, scritta fissa dal 7 s
+"VUOI PROVARE? SCRIVIMI STREET IN DM 📩", ponte sul muscle up di gara 4,84-5,7 (loop esatto).
+

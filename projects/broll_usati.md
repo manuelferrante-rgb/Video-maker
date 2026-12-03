@@ -105,3 +105,12 @@ M2 IMG_0445 34,5. Non usati: E3 (riserva), IMG_0366. Parlato IMG_9417 (parlato.M
 - src_02dic/IMG_9488.MOV parlato: 2,8-7,7 / 30,9-34,5 / 55,0-58,4 / 93,3-96,7 / 114,4-117,3 / 123,5-124,7; copertina 3,4
 - Liberi per i prossimi: IMG_8487 rep 4,5-9 e 19-27; IMG_9430 rep 5-7,5, 14-21, 26-37; IMG_9340 rep 1,5-12,9, 16-22;
   IMG_9327 0-13; parlato 76-80 ("In base alla tua mobilita' e alla tua conformazione...", non usata)
+
+## "Dalla palestra allo streetlifting" (03/12/2026, `palestra_street.py`) - `src_03dic/`
+- IMG_5622 (muscle up gara) 5,7-7,85 apertura + 4,84-5,7 ponte; 7,4 fondo copertina
+- IMG_5912 chin up 0,4-1,4; IMG_5894 dip 8,3-9,3; IMG_9197 push down 0-2,1; copyA042 squat 3,5-4,7 (split)
+- IMG_5235_1pzl maglia 0,6-1,5; _1te2 frontale 4,8-5,3; _1Z4F schiena 3,6-4,1; IMG_6930 muscle up nudo 5,35-5,95
+- IMG_8643 curl 2,2-2,9; IMG_6935_1J3Q chin up nudo 3,85-5,15
+- Parlato IMG_9512: 9,9-12,6 / 19,1-21,7 / 31,7-35,0 / 62,8-64,7 / 75,9-77,46 / 96,7-99,8 / 112,8-118,4 / 124,3-125,5;
+  copertina 97,2
+- Liberi: IMG_5654 dip di lato, IMG_9193 manubri, IMG_5235_1r2L, IMG_6935_1a6e, IMG_8643 altre rep, copyA042 0-3,5
