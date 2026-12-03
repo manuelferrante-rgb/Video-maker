@@ -140,3 +140,13 @@ musica. Durata: il piu' corta possibile, obiettivo 15-17 s (taglia tutte le paus
 Copertina: fondo muscle up in gara, io scontornato di lato, riga nera "DALLA PALESTRA" + riga arancio "ALLO STREETLIFTING",
 ritaglio 3:4 con anteprima della griglia.
 Caption e commento fissato: vedi sopra. Prima di consegnare: checklist completa della guida e l'esito di ogni punto.
+
+### Caption
+Se in palestra ti sembra di fare sempre le stesse cose, non e' colpa tua: senza un obiettivo preciso ogni seduta
+assomiglia alla precedente.
+
+Nello streetlifting hai quattro alzate (muscle up, trazioni, dip e squat) e un numero da migliorare su ognuna. Segui una
+programmazione, ogni settimana sai cosa devi battere, e allenarti torna a essere una sfida. Il fisico arriva di
+conseguenza, perche' per spostare piu' kg il corpo si adatta.
+
+Fai palestra e vuoi provarci? Scrivimi STREET in DM e ti dico da dove partirei con te 📩
