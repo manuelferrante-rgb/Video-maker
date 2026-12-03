@@ -605,5 +605,6 @@ maglia + pose a lampi + muscle up e chin up a petto nudo, curl su "Fai palestra"
 Correzioni di Manuel (03/12): contatore sul dip che corre da 50 a 100 KG (piu' divertente di +2,5); "TRAZIONI" al posto di
 "CHIN UP" nei titoli; non mangiare le parole nei tagli (controllare la fine della parola con l'ASR a piu' punti di taglio);
 nello split con lo squat mostrare la RISALITA col bilanciere (si vede il corpo, non solo la testa); titoli e scritte mai
-sulla faccia di chi solleva (titolo a lato sui dischi, scritta fissa partita a fine squat).
+sulla faccia di chi solleva (titolo a lato sui dischi, scritta fissa partita a fine squat). Niente titolo dell'alzata
+sul pezzo finale a petto nudo (IMG_6935_1J3Q: si sistema, non fa trazioni): il video resta, la scritta no.
 

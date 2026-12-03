@@ -15,7 +15,7 @@ TRJ = {P: f"{S}/tr_parlato.json"}
 MU_GARA, CHIN, DIP, PUSH, CURL, SQUAT = (f"{S}/{n}" for n in ("IMG_5622.MOV", "IMG_5912.MOV", "IMG_5894.MOV",
                                                                "IMG_9197.MOV", "IMG_8643.MOV", "copyA042.MOV"))
 SHIRT, FRONT, BACK = f"{S}/IMG_5235_1pzl.MOV", f"{S}/IMG_5235_1te2.MOV", f"{S}/IMG_5235_1Z4F.MOV"
-DIP_NUDO, MU_NUDO = f"{S}/IMG_5654.MOV", f"{S}/IMG_6930.MOV"   # Manuel 03/12: via la trazione finale (si sistemava)
+CHIN_NUDO, MU_NUDO = f"{S}/IMG_6935_1J3Q.MOV", f"{S}/IMG_6930.MOV"
 OUT = "/home/user/Video-maker/out/palestra_street"
 SPV = 1.2
 
@@ -117,7 +117,7 @@ def shots():
              dict(t0=T_FLASH2, t1=T_NONE, src=BACK, ss=3.6),
              dict(t0=T_NONE, t1=T_FAI, src=MU_NUDO, ss=5.35),
              dict(t0=T_FAI, t1=T_EVUOI, src=CURL, ss=2.2),
-             dict(t0=T_EVUOI, t1=T_SCRIV, src=DIP_NUDO, ss=3.5)] + cam_end +
+             dict(t0=T_EVUOI, t1=T_SCRIV, src=CHIN_NUDO, ss=3.85)] + cam_end +
             [dict(t0=T_PON, t1=T_END, src=MU_GARA, ss=MU_SS - (T_END - T_PON))])
 
 
@@ -272,7 +272,7 @@ def build():
          target(T_OBIET, T_PROG),
          programma(T_PROG, T_EST),
          flashes([T_ARRIVA, T_FLASH2]),
-         title("DIP", T_EVUOI, T_SCRIV, lift_y),
+         # Manuel 03/12: niente titolo sul pezzo finale a petto nudo (li' si sistema, non fa trazioni)
          k.popped(street, T_STREET, T_PON, 540, 1310),
          banner(T_BANNER, T_PON),
          vo.kara_layer(pages, y=sub_y, size=66, end=T_END, first_from=0.0)]

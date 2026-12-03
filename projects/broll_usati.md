@@ -110,7 +110,7 @@ M2 IMG_0445 34,5. Non usati: E3 (riserva), IMG_0366. Parlato IMG_9417 (parlato.M
 - IMG_5622 (muscle up gara) 5,7-7,85 apertura + 4,84-5,7 ponte; 7,4 fondo copertina
 - IMG_5912 chin up 0,4-1,4; IMG_5894 dip 8,3-9,3; IMG_9197 push down 0-2,1; copyA042 squat 4,0-5,4 (split, risalita)
 - IMG_5235_1pzl maglia 0,6-1,5; _1te2 frontale 4,8-5,3; _1Z4F schiena 3,6-4,1; IMG_6930 muscle up nudo 5,35-5,95
-- IMG_8643 curl 2,2-2,9; IMG_5654 dip a petto nudo 3,5-4,8 (al posto di IMG_6935_1J3Q: Manuel, li' si sistemava)
+- IMG_8643 curl 2,2-2,9; IMG_6935_1J3Q chin up nudo 3,85-5,15
 - Parlato IMG_9512: 9,9-12,6 / 19,1-21,7 / 31,7-35,0 / 62,8-64,7 / 75,9-77,46 / 96,7-99,8 / 112,8-118,4 / 124,3-125,5;
   copertina 97,2
-- Liberi: IMG_6935_1J3Q (non usare: si sistema), IMG_9193 manubri, IMG_5235_1r2L, IMG_6935_1a6e, IMG_8643 altre rep, copyA042 0-4,0
+- Liberi: IMG_5654 dip di lato, IMG_9193 manubri, IMG_5235_1r2L, IMG_6935_1a6e, IMG_8643 altre rep, copyA042 0-4,0
