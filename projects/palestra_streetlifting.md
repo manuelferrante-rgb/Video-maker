@@ -14,14 +14,17 @@ stimolante e meno noioso), segui una programmazione precisa, l'estetica e' una c
 Niente foto del fisico: l'estetica si capisce dalle esecuzioni a petto nudo (trazioni e dip).
 
 ### Copy (voce, 1,1x, circa 15 s)
-1. Perche' dovresti passare dalla palestra allo streetlifting?
-2. In palestra ripeti gli stessi esercizi. Qui hai un numero da superare ogni volta.
+1. Perche' dovresti passare dalla palestra allo streetlifting? Perche' qui ogni settimana hai un numero da battere.
+2. In palestra ripeti gli stessi esercizi, qui ogni seduta ha un obiettivo.
 3. Segui una programmazione precisa e ogni seduta e' una sfida: ti diverti molto di piu'.
 4. E l'estetica? Arriva di conseguenza, non e' piu' il fine.
 5. Tu sei piu' PALESTRA o STREET? Scrivimelo.
 6. Allora te lo chiedo: (ponte, riparte da "Perche' dovresti passare...")
 
-A schermo dal 7° s: "PALESTRA O STREET? 👇". Commento fissato uguale.
+A schermo dal 7° s: "PALESTRA O STREET? 👇".
+Commento fissato (una sola domanda + promessa): "PALESTRA o STREET? Scrivimelo e ti dico da quale alzata partirei per te 👇"
+Split come la panca leve: Manuel in camera sotto (VISO INTERO, bocca visibile), sopra alzate a petto nudo e tabellone
+a 4 caselle. Regole complete: `projects/report_reel_3dic.md`.
 Copertina: "DALLA PALESTRA" (nero) / "ALLO STREETLIFTING" (arancio).
 
 ### Scaletta
