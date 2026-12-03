@@ -5,18 +5,23 @@ aprire conversazioni (commenti con una parola + DM STREET) e far arrivare person
 "Dalla palestra allo streetlifting" (alzate dal momento saliente, titoli delle alzate, split con Manuel in camera,
 animazioni mie, estetica a petto nudo), stessi file del 03/12 ma ordine e pezzi diversi.
 
-## Copy (voce, 1,1x, circa 15 s) - [ ] = dato da confermare
+## Copy V2 (Manuel 03/12: niente elenco, un comando per alzata a ritmo "bam bam"; niente regole di gara)
+(voce, 1,1x, circa 16 s)
 1. Questo e' streetlifting.
-2. Quattro alzate: muscle up, trazioni, dip e squat. Con i kg attaccati alla cintura.
-3. In gara hai [tre] tentativi per alzata, e vince chi solleva di piu' in totale.
-4. Non ti alleni per lo specchio, ti alleni per battere un numero. Il fisico arriva da solo.
-5. Tu quale proveresti per prima? Scrivimelo.
-6. Te lo ripeto: (ponte, riparte da "Questo e' streetlifting.")
+2. Muscle up: oscilli, torni indietro e tiri sopra la sbarra.
+3. Trazioni: tira giu' la sbarra piu' forte che puoi.
+4. Dip: [spingi via le parallele].
+5. Squat: [aria in pancia, e su].
+6. Qui non ti alleni per lo specchio e non ti annoi: ti alleni per un obiettivo, un numero da battere. Il fisico? Arriva di conseguenza.
+7. Tu quale proveresti per prima? Scrivimelo.
+8. Te lo ripeto: (ponte, riparte da "Questo e' streetlifting.")
+Ritmo: per ogni alzata il nome in grande + 2-3 stacchi veloci della stessa alzata sul comando (bam bam bam).
+I comandi di trazioni e squat richiamano i reel che hanno funzionato (tira giu' la sbarra, aria in pancia).
 
 A schermo dal 7-8° s: "QUALE PROVERESTI? 👇" con sotto le 4 parole (MUSCLE UP · TRAZIONI · DIP · SQUAT).
 Commento fissato: "Quale proveresti per prima? MUSCLE UP, TRAZIONI, DIP o SQUAT 👇 Ti rispondo con da dove partirei"
 Copertina: "QUESTO E'" (nero) / "STREETLIFTING" (arancio); fondo muscle up a petto nudo.
-Segno da ricordare: tabellone a 4 caselle che si riempie a ogni alzata e somma il TOTALE in arancio.
+Segno da ricordare: tabellone a 4 caselle che si accende a ogni alzata; sulla frase 6 diventa "IL TUO NUMERO" in arancio.
 
 ## Montaggio
 | Voce | Immagine | Grafica |
