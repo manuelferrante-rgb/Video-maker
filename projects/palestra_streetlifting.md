@@ -35,7 +35,7 @@ Copertina: "DALLA PALESTRA" (nero) / "ALLO STREETLIFTING" (arancio).
 | 0-2 | muscle up scenico gia' in movimento (primo fotogramma = movimento, mai Manuel fermo) | frase 1 | "STREETLIFTING" in arancio nel sottotitolo |
 | 2-4 | esercizio da palestra (macchina/cavi), un po' piatto | "In palestra ripeti gli stessi esercizi." | etichetta "SEMPRE UGUALE" |
 | 4-6,5 | trazione zavorrata | "Qui hai un numero da superare ogni volta." | contatore kg arancio che sale (+2,5 / +5 KG): il segno da ricordare |
-| 6,5-9,5 | stacchi: dip, squat, Manuel in camera | frase 3 | dal 7° s "PALESTRA O STREET? 👇" |
+| 6,5-9,5 | stacchi: dip, squat, Manuel in camera | frase 3 | dal 7° s "VUOI PROVARE? SCRIVIMI STREET IN DM 📩" |
 | 9,5-12 | trazione e dip A PETTO NUDO | frase 4 | "ESTETICA = CONSEGUENZA" |
 | 12-14 | Manuel in camera | frase 5 | scritta resta |
 | 14-15 | ritorno sul muscle up | ponte | finisce a meta' frase |
