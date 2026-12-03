@@ -96,3 +96,47 @@ Copertina: "DALLA PALESTRA" (nero) / "ALLO STREETLIFTING" (arancio)
 2. Il perche' in una frase, detto come lo diresti tu (la mia proposta: "in palestra ti alleni per la sensazione,
    nello street per un numero").
 3. Clip "palestra" (macchine, cavi): ne hai? Altrimenti B-roll Pixabay.
+
+---
+
+## MONTAGGIO DEFINITIVO (Manuel 03/12) + MESSAGGIO PER LA CHAT EDITOR
+Girato: cartella Drive parlati, 03/12 (tutti i file caricati oggi). Secondi letti da me sui fotogrammi: verifica i punti esatti.
+
+File:
+- IMG_9512 = parlato in camera (4K). Prendi la take migliore di ogni frase.
+- IMG_5622 = MUSCLE UP IN GARA (zavorrato, pedana ESL, frontale): appeso fino a 5,6; tirata 5,7-6,3; sopra la sbarra
+  6,3-6,8; chiusura 7,0-8,2; scende da 8,5.
+- IMG_9197 = PUSH DOWN alla corda (palestra, maglia bianca): 0-4 (sembra noioso: e' il punto).
+- IMG_8643 = curl/bicipiti al cavo basso (maglia nera): ripetizioni 1-3,5 e 7-9.
+- IMG_5912 = CHIN UP zavorrato (maglia nera): 0,5-3,0.
+- IMG_5894 = DIP zavorrato (maglia rosa, luce blu): ripetizione 7,0-10,0. IMG_5654 = dip di lato (alternativa, non serve).
+- copyA042 = SQUAT pesante (dischi gialli/rossi): preparazione sotto il bilanciere 0-3, discesa e risalita 3-6.
+- IMG_5235a = si toglie la maglietta 0-2,6; doppio bicipite frontale 4,5-8,5.
+- IMG_5235b = frontale (luce piu' calda), doppio bicipite 4,0-8,5. IMG_5235c = DI SCHIENA, doppio bicipite 3,0-6,5.
+- IMG_5235d = doppio bicipite frontale 0-3 (piu' sfocato: usalo solo come micro-frame con sfocatura voluta, o saltalo).
+- IMG_6935a / IMG_6935b = TRAZIONE zavorrata a PETTO NUDO all'aperto (a 2,5-5,4 / b 0-3,9).
+- IMG_6930 = MUSCLE UP a PETTO NUDO all'aperto: oscillazione e tirata 3,8-5,5, sopra la sbarra 5,5-7,5.
+- IMG_9193 = manubri su panca inclinata (2,9 s): non serve.
+
+| Voce | Immagine | Grafica |
+|---|---|---|
+| "Perche' dovresti passare dalla palestra allo streetlifting?" | IMG_5622 muscle up in gara dal 5,7 (gia' in tirata, MAI il tratto fermo appeso), fino alla chiusura | titolo "MUSCLE UP"; "STREETLIFTING" arancio nel sottotitolo |
+| "Perche' qui ogni settimana hai un numero da battere." | bam bam: IMG_5912 chin up + IMG_5894 dip (circa 1 s l'uno, tagli sul movimento) | titoli "CHIN UP", "DIP"; contatore kg arancio che sale (+2,5 KG) |
+| "In palestra ripeti sempre gli stessi esercizi," | IMG_9197 push down alla corda | etichetta "SEMPRE UGUALE" |
+| "qui ogni seduta ha un obiettivo." | SPLIT: sopra copyA042 io che mi preparo allo squat e scendo; sotto io in camera (VISO INTERO, bocca visibile) | titolo "SQUAT"; spunta/obiettivo arancio |
+| "Segui una programmazione precisa e ogni seduta e' una sfida: ti diverti molto di piu'." | SPLIT: sopra animazione mia della programmazione (settimane 1-4 con barre/kg che salgono e spunte), sotto io | linee sottili bianche + arancio, come i modelli della panca |
+| "E l'estetica?" | IMG_5235a mi tolgo la maglietta 0-2,6 | - |
+| "Arriva di conseguenza," | micro-frame: frontale (5235a o b doppio bicipite, il piu' nitido) + di schiena (5235c 3,0-4,5), 0,5-0,7 s l'uno; 5235d sfocato solo se serve | flash leggero tra i frame |
+| "non e' piu' il fine." | IMG_6935 trazione a petto nudo, poi IMG_6930 muscle up a petto nudo (dall'oscillazione 3,8) | titoli "CHIN UP", "MUSCLE UP" |
+| "Fai palestra" | IMG_8643 bicipiti al cavo basso | - |
+| "e vuoi provare lo streetlifting?" | un'alzata street non ancora usata: copyA042 squat in risalita (o chin up 6935b) | - |
+| "Scrivimi STREET in DM: ti dico da dove partirei con te." | io in camera a tutto schermo | "STREET" GRANDE arancio con pop; dal 7° s in alto fissa "VUOI PROVARE? SCRIVIMI STREET IN DM 📩" |
+| ponte "Allora te lo chiedo:" | IMG_5622 da 5,2 a 5,7 (il pezzo subito PRIMA dell'apertura), cosi' il loop riparte sul 5,7 | grafiche fuori, finisce a meta' frase |
+
+Regole: titoli delle alzate (MUSCLE UP, CHIN UP, DIP, SQUAT) solo quando l'alzata resta almeno ~1 s, Inter Black Italic,
+riquadro nero o arancio, in alto nella safe zone, mai sulla testa. Ogni alzata dal suo momento saliente (tirata, non la
+preparazione). Nessun pezzo due volte. Voce 1,1x senza pause, -14 LUFS, sottotitoli standard, sfx leggeri, niente
+musica. Durata: il piu' corta possibile, obiettivo 15-17 s (taglia tutte le pause). Una sola versione.
+Copertina: fondo muscle up in gara, io scontornato di lato, riga nera "DALLA PALESTRA" + riga arancio "ALLO STREETLIFTING",
+ritaglio 3:4 con anteprima della griglia.
+Caption e commento fissato: vedi sopra. Prima di consegnare: checklist completa della guida e l'esito di ogni punto.
