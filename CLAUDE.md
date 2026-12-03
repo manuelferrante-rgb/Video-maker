@@ -501,3 +501,7 @@ Like rate e save rate 0,3% ("lower"): piace a chi ragiona, meno "da like". Curva
 Lezioni: lo split con Manuel in camera + modelli a linee tiene meglio di tutti (10 s); spiegare il PERCHE' (leve) porta
 visite al profilo. "Quanto spingi di panca?" = 0 commenti: anche la domanda-numero non funziona. L'unica CTA che ha
 portato commenti resta la scelta tra due opzioni "di identita'" (tacco o senza). Da provare: parola chiave con regalo.
+Commento fissato panca (03/12): due domande in una ("quanto spingi" + "cosa vuoi migliorare") = 0 risposte. Proposta: una
+sola scelta di identita' legata al reel + promessa di risposta personale ("Braccia LUNGHE o CORTE? Ti dico come dovrebbe
+scendere il tuo bilanciere"). Nello split la faccia di Manuel era tagliata al naso (bocca fuori): nei prossimi split
+viso intero con la bocca visibile nella meta' bassa.
