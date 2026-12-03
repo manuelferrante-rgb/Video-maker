@@ -505,3 +505,5 @@ Commento fissato panca (03/12): due domande in una ("quanto spingi" + "cosa vuoi
 sola scelta di identita' legata al reel + promessa di risposta personale ("Braccia LUNGHE o CORTE? Ti dico come dovrebbe
 scendere il tuo bilanciere"). Nello split la faccia di Manuel era tagliata al naso (bocca fuori): nei prossimi split
 viso intero con la bocca visibile nella meta' bassa.
+DM (Manuel 03/12): arrivano soprattutto dalle STORIE (risposte ai sondaggi, poi Manuel scrive) e non si sa da quale reel;
+i commenti contano meno. Per i reel che puntano ai clienti: CTA "Scrivimi PAROLA in DM" (es. STREET) + storia di supporto.

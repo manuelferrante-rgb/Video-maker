@@ -18,11 +18,13 @@ Niente foto del fisico: l'estetica si capisce dalle esecuzioni a petto nudo (tra
 2. In palestra ripeti gli stessi esercizi, qui ogni seduta ha un obiettivo.
 3. Segui una programmazione precisa e ogni seduta e' una sfida: ti diverti molto di piu'.
 4. E l'estetica? Arriva di conseguenza, non e' piu' il fine.
-5. Tu sei piu' PALESTRA o STREET? Scrivimelo.
+5. Fai palestra e vuoi provare lo streetlifting? Scrivimi STREET in DM: ti dico da dove partirei con te.
 6. Allora te lo chiedo: (ponte, riparte da "Perche' dovresti passare...")
 
-A schermo dal 7° s: "PALESTRA O STREET? 👇".
-Commento fissato (una sola domanda + promessa): "PALESTRA o STREET? Scrivimelo e ti dico da quale alzata partirei per te 👇"
+A schermo dal 7° s: "VUOI PROVARE? SCRIVIMI STREET IN DM 📩".
+Commento fissato: "Fai palestra e vuoi provare lo streetlifting? Scrivimi STREET in DM e ti dico da dove partirei con te 📩"
+OBIETTIVO (Manuel 03/12): che chi fa palestra e vuole affacciarsi allo street gli scriva per farsi allenare.
+I DM arrivano soprattutto dalle storie: il commento conta meno, conta il DM.
 Split come la panca leve: Manuel in camera sotto (VISO INTERO, bocca visibile), sopra alzate a petto nudo e tabellone
 a 4 caselle. Regole complete: `projects/report_reel_3dic.md`.
 Copertina: "DALLA PALESTRA" (nero) / "ALLO STREETLIFTING" (arancio).
@@ -45,10 +47,13 @@ Copertina: "DALLA PALESTRA" (nero) / "ALLO STREETLIFTING" (arancio).
 - Trazione zavorrata e dip A PETTO NUDO (si vede il fisico senza foto).
 - Uno squat o un dip pesante per gli stacchi (o quelli gia' caricati).
 
-### Flow commenti
-- PALESTRA -> "Cosa ti piace di piu' della palestra? E hai mai provato una trazione zavorrata?"
-- STREET -> "Bene! Su quale alzata sei piu' indietro?"
-- Chi risponde -> DM; se il punto debole sono le trazioni, programma gratuito.
+### Flow DM (chi scrive STREET)
+1. "Ciao! Bello che vuoi provarci 💪 Da quanto fai palestra e quante trazioni fai adesso a corpo libero?"
+2. "E l'obiettivo? Un numero (es. la prima trazione zavorrata, il muscle up) o la gara?"
+3. In base alla risposta: un consiglio concreto su da dove partire (1 alzata, 1 esercizio).
+4. Se e' in target: "Se vuoi ti preparo io il percorso: e' quello che faccio con i miei atleti. Ti va se ne parliamo?"
+   -> modulo su manuelferrante.it o chiamata. Se e' all'inizio: programma gratuito per le trazioni.
+Storia di supporto (giorno dopo): il reel + "Fai palestra e vuoi provare lo street? Scrivimi STREET" con box domanda.
 
 ---
 (bozza precedente, superata)
