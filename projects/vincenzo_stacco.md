@@ -102,3 +102,23 @@ Copy: frase 4 diventa "In undici settimane abbiamo costruito un picco: alla Stre
 7. Il risultato: (stacco; il loop riparte dal gancio "a 16 anni stacca quasi tre volte il suo peso")
 In sovraimpressione sulla frase 6: "PROGRAMMAZIONE" grande con freccia e icona DM (es. "PROGRAMMAZIONE ➜ 📩").
 Commento fissato: "Scrivimi PROGRAMMAZIONE in DM e ti spiego come la costruirei per il tuo caso 📩"
+
+## Caption
+Due gare in due settimane, una di streetlifting e una di stacco, sembrano troppe per arrivare al massimo in entrambe.
+
+Vincenzo ha 16 anni e pesa 57 kg. Lo alleno da un anno e mezzo nello streetlifting e lo stacco era nato come un
+complementare. Quando abbiamo visto che cresceva piu' di tutto il resto, abbiamo deciso di portarlo in pedana, a soli
+14 giorni dalla Street 4.
+
+Per questo la programmazione e' stata costruita in 11 settimane, a blocchi:
+1. Volume: serie da 5 a 3 ripetizioni, per costruire la base su ogni alzata.
+2. Intensita': singole pesanti e serie di scarico, alzando i carichi e abbassando il volume.
+3. Picco per la Street 4: record personale di squat (110 kg) e di totale (206,25).
+4. Mantenimento: due settimane con poco volume e intensita' alta sullo stacco, per non affaticare il sistema nervoso
+   e arrivare fresco alla gara.
+
+Il risultato: 160 kg da terra, quasi tre volte il suo peso.
+
+Se vuoi capire come costruire una programmazione cosi' e applicarla al tuo caso, scrivimi PROGRAMMAZIONE in DM 📩
+
+[tag di Vincenzo]
