@@ -528,3 +528,6 @@ programma gratis"; un solo link (manuelferrante.it, il modulo e' subito sotto l'
 programma trazioni si manda in DM a chi lo chiede); fissati: reel "Inizia qui" (da fare: chi sono, come lavoro, prove,
 "Scrivimi ANALISI") | Risultati dei miei atleti | panca leve (9,5K); escono 50/60/70 kg (sponsorizzato) e Da 0 a 75 kg.
 Il profilo e' unico per tutti i reel: l'offerta ANALISI vale per ogni alzata.
+GoodLift (Manuel 04/12): la sta finendo in un'altra chat; appena pronta -> reel di lancio (squat 200 kg, profondita') +
+sponsorizzata dedicata. Analisi automatica Instagram (API Meta + eventuale ManyChat): piano in
+`projects/automazione_instagram.md`, in attesa dell'ok di Manuel per la fase 1.
