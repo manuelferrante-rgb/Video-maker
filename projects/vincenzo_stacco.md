@@ -13,40 +13,40 @@ peso e per venire dallo streetlifting.
 - Inizio: 12/05/2025, squat 5x2 con 37,5 kg (discesa e salita in 3"); massimale di partenza squat 70 (giugno 2025).
 - 01/03/2026 STREET 3 MONZA: trazione 30, dip 45, squat 97,5 -> totale 172,5.
 - 27/06/2026 STREET 4 MONZA: muscle up 3,75, trazione 32,5, dip 60, squat 110 -> totale 206,25 (+33,75).
-- 11/07/2026 DEADLIFT SUMMER CUP: 157,5 kg (14 giorni dopo la Street 4).
+- 11/07/2026 DEADLIFT SUMMER CUP: 160 kg (14 giorni dopo la Street 4).
 - Peso corporeo registrato: 56,9-57,4 kg (nov-dic 2025). Prossima gara: 18/12/2026 STREET 4 MONZA.
-ATTENZIONE: la scheda dice 157,5 kg (non 160) e muscle up 3,75 / trazione 32,5 (non 5 / 32): nel reel solo i numeri veri.
-157,5 / 57 = 2,76 -> "quasi tre volte il suo peso".
+NOTA: la scheda dice 157,5 kg ma Manuel conferma 160 (scheda non aggiornata); e muscle up 3,75 / trazione 32,5 (non 5 / 32): nel reel solo i numeri veri.
+160 / 57 = 2,8 -> "quasi tre volte il suo peso".
 
 ## Copy V3 (feedback di Manuel 04/12)
 1. Vincenzo ha 16 anni e stacca quasi tre volte il suo peso.
 2. Lo alleno da piu' di un anno per lo streetlifting: lo stacco all'inizio era solo un complementare, per divertirsi.
 3. Cresceva piu' veloce di tutto il resto, cosi' abbiamo scelto una gara di stacco a due settimane dalla sua gara di
    streetlifting.
-4. Prima volume, poi intensita', senza cuocere il sistema nervoso: in pedana, 157,5.
+4. Prima volume, poi intensita', senza cuocere il sistema nervoso: in pedana, 160.
 5. Vuoi una programmazione costruita sui tuoi obiettivi? Scrivimi PERCORSO.
 6. E il risultato e' questo: (ponte -> riparte dal gancio)
-A schermo nel gancio: "16 ANNI" + "57 KG" -> "157,5 KG" (contatore), poi "x2,8".
+A schermo nel gancio: "16 ANNI" + "57 KG" -> "160 KG" (contatore), poi "x2,8".
 Animazione (split, Manuel sotto): linea del tempo dalla scheda: MAG 2025 squat 37,5 kg -> MAR 2026 Street 3, totale
-172,5 -> GIU 2026 Street 4, totale 206,25 -> +14 GIORNI -> LUG 2026 STACCO 157,5. Poi barre "VOLUME" -> "INTENSITA'"
+172,5 -> GIU 2026 Street 4, totale 206,25 -> +14 GIORNI -> LUG 2026 STACCO 160. Poi barre "VOLUME" -> "INTENSITA'"
 con il sistema nervoso come indicatore che non va in rosso.
 Commento fissato / caption: "Vuoi una programmazione costruita sui tuoi obiettivi? Scrivimi PERCORSO in DM 📩"
 
 ## Montaggio
 | s | Immagine | Grafica |
 |---|---|---|
-| 0-2,5 | Vincenzo che chiude lo stacco da 160 (gia' in movimento, primo fotogramma) | "157,5 KG" grande arancio |
-| 2,5-4 | stesso stacco o altro pezzo | animazione bilancia "57 KG" contro bilanciere "157,5 KG" -> "x2,8" |
+| 0-2,5 | Vincenzo che chiude lo stacco da 160 (gia' in movimento, primo fotogramma) | "160 KG" grande arancio |
+| 2,5-4 | stesso stacco o altro pezzo | animazione bilancia "57 KG" contro bilanciere "160 KG" -> "x2,8" |
 | 4-7 | gara di giugno a raffica: squat 110, dip, chin up, muscle up (1 s l'uno) | "110 KG SQUAT", "+60 DIP", "+32,5 TRAZIONI", "+3,75 MUSCLE UP" |
 | 7-9,5 | SPLIT: Manuel in camera sotto (viso intero), sopra un video di quando era neofita (se c'e') poi lo stacco | linea del tempo dalla scheda (vedi Copy V3) |
 | 9-13 | Manuel in camera | "SCRIVIMI PERCORSO 📩" fisso |
 | 13-15 | ritorno sullo stacco | ponte |
-Copertina: Vincenzo in chiusura + titolo "16 ANNI, 57 KG" / "157,5 KG DI STACCO".
+Copertina: Vincenzo in chiusura + titolo "16 ANNI, 57 KG" / "160 KG DI STACCO".
 Commento fissato: "Vuoi una programmazione costruita sui tuoi obiettivi? Scrivimi PERCORSO in DM 📩"
 Storia il giorno dopo: il reel + slider "Quante volte il tuo peso fai di stacco?" e DM a chi risponde.
 
 ## Da caricare (cartella Drive dei parlati)
-1. Il video dello stacco da 157,5 (meglio di lato o 3/4, intero).
+1. Il video dello stacco da 160 (meglio di lato o 3/4, intero).
 2. Clip della gara di giugno: squat 110, dip +60, trazione +32,5, muscle up +3,75 (anche solo le alzate valide).
 3. Se c'e': un video dell'inizio (squat leggero o primi allenamenti) per il "un anno fa".
 4. Il parlato in camera con il copy V2 (2-3 take, mezzo busto, viso intero).
