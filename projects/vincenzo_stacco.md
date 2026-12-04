@@ -96,7 +96,7 @@ Copy: frase 4 diventa "In undici settimane abbiamo costruito un picco: alla Stre
 1. A 16 anni stacca quasi tre volte il suo peso.
 2. Un anno e mezzo di streetlifting: lo stacco era solo un complementare, per divertirsi.
 3. Cresceva piu' di tutto il resto, cosi' abbiamo scelto una gara di stacco. Ma era a due settimane dalla gara di street.
-4. In undici settimane abbiamo costruito un picco: alla Street 4, record personale di squat e di totale.
+4. Nove settimane per la Street 4, con lo stacco dosato per non cuocerlo: record personale di squat e di totale.
 5. E dopo due sole settimane, mantenendo l'intensita', 160 kg da terra.
 6. Se vuoi capire come costruire una programmazione cosi' e applicarla al tuo caso, scrivimi in DM.
 7. Il risultato: (stacco; il loop riparte dal gancio "a 16 anni stacca quasi tre volte il suo peso")
@@ -110,15 +110,21 @@ Vincenzo ha 16 anni e pesa 57 kg. Lo alleno da un anno e mezzo nello streetlifti
 complementare. Quando abbiamo visto che cresceva piu' di tutto il resto, abbiamo deciso di portarlo in pedana, a soli
 14 giorni dalla Street 4.
 
-Per questo la programmazione e' stata costruita in 11 settimane, a blocchi:
-1. Volume: serie da 5 a 3 ripetizioni, per costruire la base su ogni alzata.
-2. Intensita': singole pesanti e serie di scarico, alzando i carichi e abbassando il volume.
-3. Picco per la Street 4: record personale di squat (110 kg) e di totale (206,25).
-4. Mantenimento: due settimane con poco volume e intensita' alta sullo stacco, per non affaticare il sistema nervoso
-   e arrivare fresco alla gara.
+Per questo la programmazione e' stata divisa in due parti:
+1. Nove settimane per la Street 4: prima volume, poi singole pesanti e serie di scarico su muscle up, trazioni, dip e
+   squat. Lo stacco c'era sempre, ma dosato per non cuocerlo prima della gara di street. Risultato: record personale
+   di squat (110 kg) e di totale (206,25).
+2. Due settimane per lo stacco: poco volume e intensita' alta, per arrivare fresco e performante in pedana.
 
 Il risultato: 160 kg da terra, quasi tre volte il suo peso.
 
 Se vuoi capire come costruire una programmazione cosi' e applicarla al tuo caso, scrivimi PROGRAMMAZIONE in DM 📩
 
 [tag di Vincenzo]
+
+## Correzione Manuel (04/12): 9 + 2, non "11 settimane di picco"
+9 settimane di preparazione alla Street 4 allenando anche lo stacco, calibrato per non cuocerlo; poi 2 settimane per
+performare nello stacco. Animazione: barra divisa in DUE blocchi: "9 SETTIMANE -> STREET 4" (dentro: volume poi
+intensita', con la riga dello stacco sempre presente ma bassa/dosata) e "2 SETTIMANE -> STACCO" (volume giu',
+intensita' su) -> 160 KG. Frase 4 del copy: "Nove settimane per la Street 4, con lo stacco dosato per non cuocerlo:
+record personale di squat e di totale."
