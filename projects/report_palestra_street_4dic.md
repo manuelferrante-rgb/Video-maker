@@ -75,3 +75,20 @@ checklist completa della guida e l'esito di ogni punto.
   togliendo lo stesso tempo dal muscle up a petto nudo: durata totale invariata.
 - Contatore (Manuel 04/12): "+85 KG" sul dip, poi conteggio veloce (~0,6 s) fino a "+100 KG" che resta, con l'etichetta
   "OBIETTIVO" (il 100 e' il numero da battere, non il carico del video). Durata invariata.
+
+## Copertina, caption e commento fissato del rimontaggio (04/12)
+Copertina: quella split di Manuel del 03/12 (trazione a petto nudo | muscle up in gara, "DALLA PALESTRA / ALLO
+STREETLIFTING"), approvata da lui. Alternativa preparata e non usata: `projects/cover_palestra_street_split.py`.
+
+Caption:
+Se in palestra ti alleni da anni e ormai ogni scheda ti sembra uguale, spesso il problema non e' la voglia: e' che non
+stai inseguendo niente di preciso.
+
+Nello streetlifting ogni alzata ha un numero. Muscle up, trazioni, dip e squat, con i kg attaccati alla cintura: ogni
+settimana sai cosa devi battere e ogni seduta ha un senso. E' questo che ti fa tornare la voglia di allenarti. Il
+fisico cambia di conseguenza, perche' per spostare piu' kg il corpo si deve adattare.
+
+Fai palestra e vuoi provarci? Scrivimi STREET in DM e ti dico da quale alzata partirei con te 📩
+
+Commento fissato:
+Scrivimi STREET in DM e ti dico da quale alzata partirei con te 📩 Rispondo a tutti.

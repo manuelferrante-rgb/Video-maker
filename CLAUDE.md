@@ -629,3 +629,22 @@ Correzioni Manuel (04/12): "+85 KG" col piu' e sotto "ATTACCATI ALLA CINTURA" (c
 in piu' del peso corporeo); su "un numero da battere" conteggio veloce (0,6 s) a "+100 KG" con "OBIETTIVO" (numero da
 battere, non carico del video); estetica davanti (5235b) e dietro (5235c) 0,45 s l'uno, tempo tolto al muscle up.
 
+## Conversione (04/12): panca leve a 9.480 views, ~20 like, 0 DM e 0 click al modulo
+Analisi e piano: `projects/analisi_conversione_4dic.md`. Cause: il reel da' la risposta completa e chiude; la CTA chiede
+invece di offrire; chi arriva da panca trova un profilo tutto trazioni/streetlifting; il passo per contattare e' troppo
+lungo; 99% non follower (i DM nascono dalle storie). Regola nuova: ogni reel chiude con un'OFFERTA concreta legata al
+tema + parola chiave in DM diversa per reel (es. "Scrivimi PANCA e mandami un video di lato: te la guardo io"), uguale a
+schermo, commento fissato e caption; storia di raccolta il giorno dopo; bio con azione ("Scrivimi ANALISI").
+Profilo (Manuel 04/12, proposta): bio ultima riga "Scrivimi ANALISI: guardo la tua alzata gratis" al posto di "Coaching +
+programma gratis"; un solo link (manuelferrante.it, il modulo e' subito sotto l'hero), via WhatsApp (0 richieste; il
+programma trazioni si manda in DM a chi lo chiede); fissati: reel "Inizia qui" (da fare: chi sono, come lavoro, prove,
+"Scrivimi ANALISI") | Risultati dei miei atleti | panca leve (9,5K); escono 50/60/70 kg (sponsorizzato) e Da 0 a 75 kg.
+Il profilo e' unico per tutti i reel: l'offerta ANALISI vale per ogni alzata.
+GoodLift (Manuel 04/12): la sta finendo in un'altra chat; appena pronta -> reel di lancio (squat 200 kg, profondita') +
+sponsorizzata dedicata. Analisi automatica Instagram (API Meta + eventuale ManyChat): piano in
+`projects/automazione_instagram.md`, in attesa dell'ok di Manuel per la fase 1.
+Rimontaggio "Dalla palestra allo streetlifting" (12 s, apre su dip +85 KG, insight 04/12 ~17): ~143 views, salti 57,1%,
+media 4 s su 12, 0 interazioni nette, 0 follow; 18-24 43%, 25-34 43%. Peggio della prima versione (47%). Il montaggio
+non era il limite: il TEMA "palestra -> street" (persuadere chi non fa lo sport) non ferma il pubblico freddo. Tema chiuso
+come trial (come Elisabetta). Priorita': tecnici con numero + offerta ANALISI, "Inizia qui", reel virale (infortunio o
+Vincenzo), GoodLift. "Questo e' streetlifting" in fondo alla lista.
