@@ -1,0 +1,42 @@
+# Analisi automatica di Instagram: cosa si puo' fare e come (04/12/2026)
+
+Obiettivo di Manuel: non mandare piu' a mano video di insight e DM; sapere da quale reel arriva ogni DM; analisi
+continua di reel, storie, competitor, trend e domande del pubblico. Registrazione e pubblicazione restano a lui.
+
+## Cosa permette Meta (API ufficiale, gratis)
+Con l'account professionale + un'app Meta for Developers (prodotto "Instagram API") e un token:
+- Reel propri: views, persone raggiunte, tempo medio di visione, like, commenti, salvataggi, condivisioni, follow
+  e visite al profilo dal reel (alcuni dati dello schermo insight, come la curva di visione o i salti, potrebbero non
+  esserci: si verifica al primo collegamento).
+- Account: follower giorno per giorno, visite al profilo, click al link, pubblico (eta', paese, genere).
+- Storie: risposte, uscite, avanti/indietro, ma SOLO mentre la storia e' attiva (24 ore): serve un controllo automatico
+  ogni giorno.
+- Commenti: lettura (e risposta, se si vuole).
+- DM: lettura delle conversazioni (Messaging API). Si contano i messaggi con le parole chiave (ANALISI, STREET, PANCA)
+  e si collegano al reel di quel giorno.
+- Competitor: per gli account professionali pubblici (Business Discovery) si leggono post, caption, data, like e
+  commenti. NON le views e i salti: per quelli servono gli screenshot o uno strumento a pagamento.
+- Pubblicazione dei reel: possibile, ma Manuel preferisce farla lui.
+Cosa NON si puo': entrare nell'app al posto suo, leggere i commenti sui profili dei competitor, le risposte agli sticker
+domanda delle storie in modo affidabile.
+
+## Strumenti a pagamento utili (facoltativi)
+- ManyChat (partner ufficiale Meta): risposta automatica immediata a chi scrive o commenta una parola chiave
+  ("ANALISI" -> "Mandami il video di lato della tua alzata") e un'etichetta con la fonte. Piano gratuito per iniziare,
+  Pro intorno ai 15 $/mese. Risolve "da quale reel arriva il DM" e risponde anche quando Manuel si allena.
+- Metricool / Iconosquare: statistiche e confronto con competitor gia' pronti (10-30 EUR/mese). Utili solo se non
+  bastano i dati dell'API.
+
+## Piano
+1. Fase 1 (gratis, 20-30 minuti di Manuel): creare l'app Meta, collegare l'account, generare il token. Il token si
+   salva nel modulo sicuro dell'ambiente (MAI in chat). Si abilitano gli host graph.instagram.com / graph.facebook.com.
+2. Fase 2: script in `projects/` che scarica i dati e un controllo automatico ogni giorno (storie e DM delle 24 ore),
+   con un report settimanale: reel migliori e peggiori, punti di rottura, DM per parola chiave e per reel, follow,
+   domande ricorrenti nei DM e nei commenti, cosa pubblicano i competitor che funziona.
+3. Fase 3 (facoltativa): ManyChat per le risposte automatiche alle parole chiave.
+Privacy: dai DM si salvano solo conteggi e sintesi (parola chiave, data, reel collegato, livello e obiettivo), non le
+conversazioni intere, e niente dati personali nel repository.
+
+## Da chiedere a Manuel
+- Ok alla fase 1 (serve il suo computer per creare l'app Meta e un account Facebook collegato).
+- Lista dei competitor da seguire (3-6 profili).
