@@ -37,8 +37,8 @@ Commento fissato / caption: "Vuoi una programmazione costruita sui tuoi obiettiv
 |---|---|---|
 | 0-2,5 | Vincenzo che chiude lo stacco da 160 (gia' in movimento, primo fotogramma) | "157,5 KG" grande arancio |
 | 2,5-4 | stesso stacco o altro pezzo | animazione bilancia "57 KG" contro bilanciere "157,5 KG" -> "x2,8" |
-| 4-7 | gara di giugno a raffica: squat 110, dip, chin up, muscle up (1 s l'uno) | "110 KG SQUAT", "+60 DIP", "+32 CHIN UP", "+5 MUSCLE UP" |
-| 7-9,5 | SPLIT: Manuel in camera sotto (viso intero), sopra un video di quando era neofita (se c'e') poi lo stacco | "UN ANNO FA" -> "OGGI" |
+| 4-7 | gara di giugno a raffica: squat 110, dip, chin up, muscle up (1 s l'uno) | "110 KG SQUAT", "+60 DIP", "+32,5 TRAZIONI", "+3,75 MUSCLE UP" |
+| 7-9,5 | SPLIT: Manuel in camera sotto (viso intero), sopra un video di quando era neofita (se c'e') poi lo stacco | linea del tempo dalla scheda (vedi Copy V3) |
 | 9-13 | Manuel in camera | "SCRIVIMI PERCORSO 📩" fisso |
 | 13-15 | ritorno sullo stacco | ponte |
 Copertina: Vincenzo in chiusura + titolo "16 ANNI, 57 KG" / "157,5 KG DI STACCO".
