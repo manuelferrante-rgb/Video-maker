@@ -516,3 +516,10 @@ Netti: 220 views, 189 persone, salti 47,2%, media 6 s su 17, 0 like, 0 commenti,
 numero da battere", push down solo in split di contrasto): `projects/report_palestra_street_4dic.md`.
 Lezione: anche i reel "porta d'ingresso" vanno costruiti come i tecnici (fatto + numero + un concetto). Il reel
 "Questo e' streetlifting" (`projects/questo_e_streetlifting.md`) va rivisto con questa regola prima di registrarlo.
+
+## Conversione (04/12): panca leve a 9.480 views, ~20 like, 0 DM e 0 click al modulo
+Analisi e piano: `projects/analisi_conversione_4dic.md`. Cause: il reel da' la risposta completa e chiude; la CTA chiede
+invece di offrire; chi arriva da panca trova un profilo tutto trazioni/streetlifting; il passo per contattare e' troppo
+lungo; 99% non follower (i DM nascono dalle storie). Regola nuova: ogni reel chiude con un'OFFERTA concreta legata al
+tema + parola chiave in DM diversa per reel (es. "Scrivimi PANCA e mandami un video di lato: te la guardo io"), uguale a
+schermo, commento fissato e caption; storia di raccolta il giorno dopo; bio con azione ("Scrivimi ANALISI").
