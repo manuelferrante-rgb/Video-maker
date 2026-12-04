@@ -531,3 +531,8 @@ Il profilo e' unico per tutti i reel: l'offerta ANALISI vale per ogni alzata.
 GoodLift (Manuel 04/12): la sta finendo in un'altra chat; appena pronta -> reel di lancio (squat 200 kg, profondita') +
 sponsorizzata dedicata. Analisi automatica Instagram (API Meta + eventuale ManyChat): piano in
 `projects/automazione_instagram.md`, in attesa dell'ok di Manuel per la fase 1.
+Rimontaggio "Dalla palestra allo streetlifting" (12 s, apre su dip +85 KG, insight 04/12 ~17): ~143 views, salti 57,1%,
+media 4 s su 12, 0 interazioni nette, 0 follow; 18-24 43%, 25-34 43%. Peggio della prima versione (47%). Il montaggio
+non era il limite: il TEMA "palestra -> street" (persuadere chi non fa lo sport) non ferma il pubblico freddo. Tema chiuso
+come trial (come Elisabetta). Priorita': tecnici con numero + offerta ANALISI, "Inizia qui", reel virale (infortunio o
+Vincenzo), GoodLift. "Questo e' streetlifting" in fondo alla lista.
