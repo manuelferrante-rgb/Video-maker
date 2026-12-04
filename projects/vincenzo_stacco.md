@@ -91,3 +91,14 @@ scende; un piccolo indicatore "SISTEMA NERVOSO" che resta sotto il rosso. Durant
 mini-progressione: SQUAT 100 -> 110 (PR), DIP 45 -> 60, TRAZIONE 30 -> 32,5, MUSCLE UP elastico -> +3,75, poi STACCO
 155 (allenamento) -> 160 (gara).
 Copy: frase 4 diventa "In undici settimane abbiamo costruito un picco: alla Street 4 record personale di squat e di totale."
+
+## COPY FINALE (Manuel 04/12) - da registrare
+1. A 16 anni stacca quasi tre volte il suo peso.
+2. Un anno e mezzo di streetlifting: lo stacco era solo un complementare, per divertirsi.
+3. Cresceva piu' di tutto il resto, cosi' abbiamo scelto una gara di stacco. Ma era a due settimane dalla gara di street.
+4. In undici settimane abbiamo costruito un picco: alla Street 4, record personale di squat e di totale.
+5. E dopo due sole settimane, mantenendo l'intensita', 160 kg da terra.
+6. Se vuoi capire come costruire una programmazione cosi' e applicarla al tuo caso, scrivimi in DM.
+7. Il risultato: (stacco; il loop riparte dal gancio "a 16 anni stacca quasi tre volte il suo peso")
+In sovraimpressione sulla frase 6: "PROGRAMMAZIONE" grande con freccia e icona DM (es. "PROGRAMMAZIONE ➜ 📩").
+Commento fissato: "Scrivimi PROGRAMMAZIONE in DM e ti spiego come la costruirei per il tuo caso 📩"
