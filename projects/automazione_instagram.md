@@ -40,3 +40,11 @@ conversazioni intere, e niente dati personali nel repository.
 ## Da chiedere a Manuel
 - Ok alla fase 1 (serve il suo computer per creare l'app Meta e un account Facebook collegato).
 - Lista dei competitor da seguire (3-6 profili).
+
+## Decisioni di Manuel (04/12)
+- Account professionale: si' (ha dashboard e insight). ManyChat / automazione DM: NON serve per ora (pochi messaggi).
+- Competitor: li manda lui, uso leggero (spunti), non un focus.
+- Via libera alla fase 1: app Meta con "Instagram API con login Instagram" (niente pagina Facebook), permessi
+  instagram_business_basic + instagram_business_manage_insights (+ manage_comments, manage_messages facoltativi),
+  modalita' sviluppo (account suo, niente revisione), token di lunga durata salvato col modulo sicuro dell'ambiente
+  per graph.instagram.com; rinnovo automatico prima dei 60 giorni.
