@@ -625,4 +625,7 @@ video non si legge) + "Qui ogni settimana hai un numero da battere" (tagliato "P
 squat STREET); "qui hai un obiettivo" split con Manuel + tabellone 2x2 delle 4 alzate che si accendono; estetica = lampo
 posa di schiena + muscle up a petto nudo con "FORZA -> FISICO"; dip a petto nudo su "vuoi provare lo streetlifting";
 Manuel in camera con STREET; CTA in alto solo negli ultimi 3,5 s; loop con taglio secco sul dip.
+Correzioni Manuel (04/12): "+85 KG" col piu' e sotto "ATTACCATI ALLA CINTURA" (chi fa palestra deve capire che sono kg
+in piu' del peso corporeo); su "un numero da battere" conteggio veloce (0,6 s) a "+100 KG" con "OBIETTIVO" (numero da
+battere, non carico del video); estetica davanti (5235b) e dietro (5235c) 0,45 s l'uno, tempo tolto al muscle up.
 

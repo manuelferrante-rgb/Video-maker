@@ -15,7 +15,8 @@ P = f"{S}/IMG_9512.MOV"
 TRJ = {P: f"{S}/tr_parlato.json"}
 MU_GARA, CHIN, DIP, PUSH, SQUAT = (f"{S}/{n}" for n in ("IMG_5622.MOV", "IMG_5912.MOV", "IMG_5894.MOV",
                                                         "IMG_9197.MOV", "copyA042.MOV"))
-BACK, MU_NUDO, DIP_NUDO = f"{S}/IMG_5235_1Z4F.MOV", f"{S}/IMG_6930.MOV", f"{S}/IMG_5654.MOV"
+FRONT, BACK = f"{S}/IMG_5235_1te2.MOV", f"{S}/IMG_5235_1Z4F.MOV"     # 5235b frontale (il piu' nitido), 5235c schiena
+MU_NUDO, DIP_NUDO = f"{S}/IMG_6930.MOV", f"{S}/IMG_5654.MOV"
 OUT = "/home/user/Video-maker/out/palestra_street_v2"
 SPV = 1.1
 KG_DIP = 85               # DA CONFERMARE con Manuel: carico del dip IMG_5894 (dal video non si legge)
@@ -35,7 +36,8 @@ T_MU = rt(20.55)            # "un numero": raffica muscle up in gara
 T_CHIN = rt(21.05)          # "da battere": chin up
 T_QUI = rt(34.15)           # "qui hai un obiettivo": split con Manuel + tabellone
 T_CONS = rt(98.0)           # "di conseguenza": FORZA -> FISICO
-T_MUN = rt(97.55)           # "arriva": muscle up a petto nudo (dopo il lampo della posa)
+T_MUN = rt(97.55)           # (riferimento del muscle up a petto nudo: il clip resta agganciato a questo punto)
+POSE = 0.45                 # Manuel 04/12: doppio bicipite davanti, poi di schiena, 0,45 s l'uno
 T_EVUOI = rt(113.77)        # "e vuoi provare lo streetlifting?": dip a petto nudo
 T_SCRIV = rt(115.53)        # "Scrivimi STREET in DM": in camera
 T_STREET = rt(116.17)
@@ -108,8 +110,10 @@ def shots():
              dict(t0=T_MU, t1=T_CHIN, src=MU_GARA, ss=5.9),
              dict(t0=T_CHIN, t1=T_PAL, src=CHIN, ss=0.5),
              contrast] + cam_qui +
-            [dict(t0=T_EST, t1=T_MUN, src=BACK, ss=3.7),
-             dict(t0=T_MUN, t1=T_FAI, src=MU_NUDO, ss=4.7),
+            [dict(t0=T_EST, t1=T_EST + POSE, src=FRONT, ss=5.0),
+             dict(t0=T_EST + POSE, t1=T_EST + 2 * POSE, src=BACK, ss=3.7),
+             # il muscle up perde all'inizio il tempo dato alle pose: finisce dove finiva prima (durata invariata)
+             dict(t0=T_EST + 2 * POSE, t1=T_FAI, src=MU_NUDO, ss=4.7 + (T_EST + 2 * POSE - T_MUN)),
              dict(t0=T_FAI, t1=T_EVUOI, src=MU_NUDO, ss=4.7 + (T_FAI - T_MUN)),
              dict(t0=T_EVUOI, t1=T_SCRIV, src=DIP_NUDO, ss=3.5)] + cam_end)
 
@@ -119,15 +123,31 @@ def label(txt, bg, size=64, padx=26):
     return k.label_img(txt, bg, size=size, padx=padx)
 
 
-def kg_counter(t1):
-    """"85 KG" arancio, gia' pieno dal primo fotogramma (mai un numero diverso a schermo), piccolo battito a 0,3 s."""
-    img = label(f"{KG_DIP} KG", k.ORANGE, size=120, padx=40)
+def kg_counter(t_up, t1):
+    """Manuel 04/12: "+85 KG" fisso dal primo fotogramma con sotto "ATTACCATI ALLA CINTURA" (kg in piu' del peso
+    corporeo); su "un numero da battere" il numero corre veloce (0,6 s) fino a "+100 KG" e resta con "OBIETTIVO"
+    (il 100 e' il numero da battere, non il carico del video)."""
+    cache = {}
+    sub_kg = label("ATTACCATI ALLA CINTURA", k.BLACK, size=46, padx=20)
+    sub_ob = label("OBIETTIVO", k.BLACK, size=48, padx=20)
 
     def fn(im, t):
         if t >= t1:
             return
-        sc = 1 + 0.08 * math.sin(math.pi * min(max((t - 0.3) / 0.22, 0), 1))
-        k.put(im, img, 540, 400, sc)
+        u = min(max((t - t_up) / 0.6, 0), 1)
+        v = int(round(KG_DIP + (100 - KG_DIP) * k.ease_out(u))) if t >= t_up else KG_DIP
+        if v not in cache:
+            cache[v] = label(f"+{v} KG", k.ORANGE, size=120, padx=40)
+        if t < t_up:
+            sc = 1 + 0.08 * math.sin(math.pi * min(max((t - 0.3) / 0.22, 0), 1))
+        else:
+            t100 = t_up + 0.6
+            sc = 1 + 0.1 * math.sin(math.pi * min(max((t - t100) / 0.22, 0), 1)) if t >= t100 else 1.0
+        k.put(im, cache[v], 540, 400, sc)
+        if t < t_up:
+            k.put(im, sub_kg, 540, 520)
+        elif t >= t_up + 0.6:
+            k.put(im, sub_ob, 540, 520, k.pop((t - t_up - 0.6) / 0.25))
     return fn
 
 
@@ -232,12 +252,12 @@ def build():
     sh = shots()
     pages = vo.kara_pages(VOICE, TRJ, sp=SPV)
     street = lambda: k.label_img("STREET", k.ORANGE, size=150, padx=44)
-    L = [kg_counter(T_MU),
+    L = [kg_counter(T_MU, T_PAL),
          # (niente titoli su muscle up e trazioni della raffica: restano meno di 1 s)
          tag("PALESTRA", k.BLACK, T_PAL + 0.05, T_QUI, 250, 300),
          tag("STREET", k.ORANGE, T_PAL + 0.2, T_QUI, 250, 1040),
          tabellone(T_QUI, T_EST),
-         flash(T_MUN),
+         flash(T_EST + POSE), flash(T_EST + 2 * POSE),
          forza_fisico(T_CONS, T_FAI),
          k.popped(street, T_STREET, T_END, 540, 1310),
          banner(T_CTA, T_END),
@@ -245,7 +265,7 @@ def build():
     sfx = [(0.0, "pop", 0.15), 
            (T_PAL + 0.05, "pop", 0.18), (T_PAL + 0.2, "pop", 0.18), (T_QUI, "comparsa", 0.16)] + \
           [(T_QUI + 0.12 + 0.17 * i, "punto_1", 0.14) for i in range(4)] + \
-          [(T_MUN, "whoosh", 0.12), (T_CONS, "pop", 0.18), (T_EVUOI, "pop", 0.12), (T_CTA, "pop", 0.2),
+          [(T_EST + POSE, "whoosh", 0.1), (T_EST + 2 * POSE, "whoosh", 0.1), (T_MU, "trascina", 0.16), (T_CONS, "pop", 0.18), (T_EVUOI, "pop", 0.12), (T_CTA, "pop", 0.2),
            (T_STREET, "hit", 0.14)]
     out = f"{OUT}/palestra_street_v2.mp4"
     print({n: round(x, 2) for n, x in zip(["hook", "pal", "est", "fai", "end"], [T_HOOK, T_PAL, T_EST, T_FAI, T_END])},
