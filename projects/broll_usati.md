@@ -119,3 +119,9 @@ M2 IMG_0445 34,5. Non usati: E3 (riserva), IMG_0366. Parlato IMG_9417 (parlato.M
 IMG_5894 dip 8,3-9,2 (apertura, 85 KG); IMG_5622 5,9-6,4; IMG_5912 0,5-1,0; IMG_9197 0-2,1 + copyA042 3,1-5,2 (split
 contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato IMG_9512 19,57-21,7 / 31,7-35,28 /
 96,7-99,8 / 112,8-118,4
+
+## Vincenzo 160 kg stacco (04/12/2026, `vincenzo.py`)
+- src_04dic/IMG_5763 (stacco 160): 26,3-28,8 (gancio) + ponte finale fino a 26,25 (loop)
+- src_04dic/IMG_3113 (elastico, maggio 2025): 9,4-12,3 in riquadro
+- src_04dic/IMG_5702 muscle up 17,0 (+1 s), IMG_5711 trazione 12,0 (+1 s), IMG_5720 squat 36,2 (+1 s, zoom 1,5)
+- src_04dic/IMG_9584 parlato: 14,0-181,2 (pezzi in PIECES)

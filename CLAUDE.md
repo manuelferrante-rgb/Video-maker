@@ -648,3 +648,11 @@ media 4 s su 12, 0 interazioni nette, 0 follow; 18-24 43%, 25-34 43%. Peggio del
 non era il limite: il TEMA "palestra -> street" (persuadere chi non fa lo sport) non ferma il pubblico freddo. Tema chiuso
 come trial (come Elisabetta). Priorita': tecnici con numero + offerta ANALISI, "Inizia qui", reel virale (infortunio o
 Vincenzo), GoodLift. "Questo e' streetlifting" in fondo alla lista.
+
+## Reel "Vincenzo 160 kg di stacco" (04/12/2026, `projects/vincenzo.py`, brief `projects/vincenzo_editor.md`)
+20,5 s a 1,12x (a 1,1x usciva 21,2 s). Apre sullo stacco in salita con 160 KG (+ "57 KG DI PESO"), split con Manuel sotto
+e schede animate sopra (elastico maggio 2025 in riquadro, grafico alzate con lo stacco che diventa arancio, calendario
+27/06 -> 11/07 "14 GIORNI"), Street 4 con +3,75 / +32,5 / 110 / TOTALE 206,25 PR, scheda "2 SETTIMANE -> STACCO" con
+volume/intensita'/sistema nervoso e 160 KG, CTA "scrivi PROGRAMMAZIONE in DM", loop sullo stesso stacco.
+Nota tecnica: ImageDraw su immagini RGBA scrive l'alfa senza fondere: per far sfumare cornici/testi disegnali su un
+livello a parte e usa alpha_composite (altrimenti resta la cornice piena con il video gia' sparito).
