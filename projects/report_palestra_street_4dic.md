@@ -73,3 +73,5 @@ checklist completa della guida e l'esito di ogni punto.
   "ATTACCATI ALLA CINTURA" (o "ZAVORRA"), cosi' si capisce che e' in piu' del peso corporeo.
 - Estetica: davanti E dietro. Doppio bicipite frontale (5235a/b, il piu' nitido) + di schiena (5235c), 0,4-0,5 s l'uno,
   togliendo lo stesso tempo dal muscle up a petto nudo: durata totale invariata.
+- Contatore (Manuel 04/12): "+85 KG" sul dip, poi conteggio veloce (~0,6 s) fino a "+100 KG" che resta, con l'etichetta
+  "OBIETTIVO" (il 100 e' il numero da battere, non il carico del video). Durata invariata.
