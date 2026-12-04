@@ -50,4 +50,9 @@ Per ogni reel: views, visite profilo, follow e numero di DM con la parola chiave
 
 ## Da chiedere a Manuel
 - Numeri finali del reel (visite profilo, follow) e la caption che e' stata pubblicata.
-- Quante analisi video gratis puo' fare a settimana (per non promettere troppo: es. "rispondo ai primi 10").
+- (Risolto: nessun limite dichiarato sulle analisi.)
+
+## Numeri finali (04/12, netti)
+9.480 views, 22 like, 0 commenti, 0 repost, 21 salvataggi, 22 visite profilo (0,23% delle views), 4 follow (18% delle
+visite), 0 DM, 0 modulo. Manuel: niente numeri limitati tipo "rispondo ai primi 10" (sembra marketing finto):
+l'offerta ANALISI resta aperta, senza limiti dichiarati.
