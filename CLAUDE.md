@@ -670,3 +670,8 @@ subito; frase intera "E dopo solo due settimane, gestendo l'intensita', 160 kg d
 non era pulito). 19,2 s a 1,1x. AUDIO: `vo.layout(min_gap=0.07)` spezzava le parole sulle consonanti occlusive
 ("lifting", "stacco", "scrivi"): qui min_gap 0,14 e flag "nosplit" (in vo.py) per i pezzi da non spezzare; controllare
 ogni pezzo con l'ASR isolato (script tipo /tmp chk.py: energia a inizio/fine + testo del pezzo).
+3a correzione (04/12 notte): CTA intera "Se vuoi una programmazione cosi', per il tuo caso, scrivi PROGRAMMAZIONE in DM"
+(un pezzo solo, nosplit); inizi gia' in movimento (squat IMG_2994 30,7, elastico IMG_3113 21,9: Manuel vuole SEMPRE
+movimento, mai fotogrammi fermi); trazione fino alla chiusura (0,9 s) e squat fino in piedi (1,25 s), che sforano su
+"E dopo solo..."; scheda 2 settimane fino a "160" + 0,45 s, poi stacco (28,2) che chiude, butta giu' il bilanciere e resta
+anche su "Se vuoi... per il tuo caso"; Manuel in camera solo su "scrivi PROGRAMMAZIONE in DM". 19,9 s.
