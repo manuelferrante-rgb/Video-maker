@@ -125,3 +125,5 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 - src_04dic/IMG_3113 (elastico, maggio 2025): 9,4-12,3 in riquadro
 - src_04dic/IMG_5702 muscle up 17,0 (+1 s), IMG_5711 trazione 12,0 (+1 s), IMG_5720 squat 36,2 (+1 s, zoom 1,5)
 - src_04dic/IMG_9584 parlato: 14,0-181,2 (pezzi in PIECES)
+- (rimontaggio 04/12 sera) IMG_2994 squat inizi 29,6 (+1,5 s); IMG_3113 9,4 (+1,5 s); IMG_5711 12,5 (+2,2 s);
+  IMG_5720 38,5 (+2,2 s); IMG_5763 29,3-31,0 (bilanciere buttato giu')

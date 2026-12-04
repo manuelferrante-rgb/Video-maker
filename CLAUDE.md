@@ -656,3 +656,10 @@ e schede animate sopra (elastico maggio 2025 in riquadro, grafico alzate con lo 
 volume/intensita'/sistema nervoso e 160 KG, CTA "scrivi PROGRAMMAZIONE in DM", loop sullo stesso stacco.
 Nota tecnica: ImageDraw su immagini RGBA scrive l'alfa senza fondere: per far sfumare cornici/testi disegnali su un
 livello a parte e usa alpha_composite (altrimenti resta la cornice piena con il video gia' sparito).
+Correzioni di Manuel (04/12 sera): stacco zoomato 1,45x e in alto (prato verde fuori, gambe in basso), "160 KG" + "3 VOLTE IL
+PESO CORPOREO" centrati sopra la testa; su "un anno e mezzo di streetlifting" gli INIZI a tutto schermo (squat IMG_2994 +
+trazione con l'elastico IMG_3113, "GLI INIZI"); il grafico solo da "Cresceva piu' del resto", con Manuel nello split; alzate
+di gara solo nella parte finale (trazione che chiude, squat in grindata, niente muscle up) con il solo banner dei kg
+centrato (niente volume/intensita'); scheda "2 settimane" alzata sopra i sottotitoli; "settimane" intera (taglio 148,28);
+su "160 kg di stacco" via tutto: Vincenzo che chiude e butta giu' il bilanciere, poi CTA in camera e loop.
+Il video del DIP (+60) non c'e' in Drive: quando arriva va messo tra trazione e squat.
