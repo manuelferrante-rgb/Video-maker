@@ -616,3 +616,13 @@ Netti: 220 views, 189 persone, salti 47,2%, media 6 s su 17, 0 like, 0 commenti,
 numero da battere", push down solo in split di contrasto): `projects/report_palestra_street_4dic.md`.
 Lezione: anche i reel "porta d'ingresso" vanno costruiti come i tecnici (fatto + numero + un concetto). Il reel
 "Questo e' streetlifting" (`projects/questo_e_streetlifting.md`) va rivisto con questa regola prima di registrarlo.
+
+## Rimontaggio "Dalla palestra allo streetlifting" (04/12/2026, `projects/palestra_street_v2.py`)
+Dopo il trial andato male (220 views, 47% salti, report `projects/report_palestra_street_4dic.md`): 12,35 s a 1,1x, un
+concetto. Apre sul dip in spinta con "85 KG" fisso dal primo fotogramma (KG_DIP: carico da confermare con Manuel, dal
+video non si legge) + "Qui ogni settimana hai un numero da battere" (tagliato "Perche'" a 19,57), raffica muscle up in gara
++ trazioni senza titoli (<1 s); "In palestra ripeti..." in split di contrasto (sopra push down quasi grigio PALESTRA, sotto
+squat STREET); "qui hai un obiettivo" split con Manuel + tabellone 2x2 delle 4 alzate che si accendono; estetica = lampo
+posa di schiena + muscle up a petto nudo con "FORZA -> FISICO"; dip a petto nudo su "vuoi provare lo streetlifting";
+Manuel in camera con STREET; CTA in alto solo negli ultimi 3,5 s; loop con taglio secco sul dip.
+

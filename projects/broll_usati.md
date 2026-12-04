@@ -114,3 +114,8 @@ M2 IMG_0445 34,5. Non usati: E3 (riserva), IMG_0366. Parlato IMG_9417 (parlato.M
 - Parlato IMG_9512: 9,9-12,6 / 19,1-21,7 / 31,7-35,0 / 62,8-64,7 / 75,9-77,46 / 96,7-99,8 / 112,8-118,4 / 124,3-125,5;
   copertina 97,2
 - Liberi: IMG_5654 dip di lato, IMG_9193 manubri, IMG_5235_1r2L, IMG_6935_1a6e, IMG_8643 altre rep, copyA042 0-4,0
+
+## Rimontaggio palestra-street (04/12/2026, `palestra_street_v2.py`)
+IMG_5894 dip 8,3-9,2 (apertura, 85 KG); IMG_5622 5,9-6,4; IMG_5912 0,5-1,0; IMG_9197 0-2,1 + copyA042 3,1-5,2 (split
+contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato IMG_9512 19,57-21,7 / 31,7-35,28 /
+96,7-99,8 / 112,8-118,4
