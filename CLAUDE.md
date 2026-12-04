@@ -608,3 +608,11 @@ nello split con lo squat mostrare la RISALITA col bilanciere (si vede il corpo, 
 sulla faccia di chi solleva (titolo a lato sui dischi, scritta fissa partita a fine squat). Niente titolo dell'alzata
 sul pezzo finale a petto nudo (IMG_6935_1J3Q: si sistema, non fa trazioni): il video resta, la scritta no.
 
+## Insight 04/12: "Dalla palestra allo streetlifting" (17 s, trial) - BOCCIATO
+Netti: 220 views, 189 persone, salti 47,2%, media 6 s su 17, 0 like, 0 commenti, 0 salvataggi, 1 visita, 0 follow;
+25-34 51%, 18-24 33%, uomini 100%, Italia 94% (pubblico giusto, video sbagliato). Cause: gancio a domanda generica
+("Perche' dovresti passare...?") senza fatto ne' numero nei primi 2 s; push down noioso a tutto schermo; 6 concetti in
+17 s, niente da salvare; troppo testo dal 9° s. Rimontaggio (12-13 s, apre su dip "85 KG" + "Qui ogni settimana hai un
+numero da battere", push down solo in split di contrasto): `projects/report_palestra_street_4dic.md`.
+Lezione: anche i reel "porta d'ingresso" vanno costruiti come i tecnici (fatto + numero + un concetto). Il reel
+"Questo e' streetlifting" (`projects/questo_e_streetlifting.md`) va rivisto con questa regola prima di registrarlo.
