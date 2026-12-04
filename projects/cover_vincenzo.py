@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 R, W, H = "/home/user/video-maker", 1080, 1920
-SRC, T = f"{R}/src_vincenzo/IMG_5763.MOV", 27.9
+SRC, T = f"{R}/src_vincenzo/IMG_5763.MOV", 28.9   # chiusura piena: spalle dietro il bilanciere, io che urlo
 D = f"{R}/out/cover_vincenzo"
 ORANGE = (232, 102, 44)
 FB = "/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf"
@@ -38,6 +38,20 @@ a = np.asarray(im).astype(np.float32)
 yy = np.linspace(0, 1, H)[:, None, None]
 a *= 1 - 0.55 * np.clip((yy - 0.55) / 0.3, 0, 1)
 im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+
+# riquadro "zoom" su di me dietro che lo incito: ritaglio del fotogramma originale, ingrandito, in alto a sinistra,
+# con il bordo arancio e un riquadro uguale (sottile) intorno a me nella scena, cosi' si capisce lo zoom
+MX, MY, MS = 715, 350, 185                       # ritaglio stretto su faccia e braccia (zoom ~2x)
+z = src.crop((MX, MY, MX + MS, MY + int(MS * 1.15))).resize((350, 402), Image.LANCZOS)
+z = z.filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2))
+mask = Image.new("L", z.size, 0)
+ImageDraw.Draw(mask).rounded_rectangle([0, 0, z.width - 1, z.height - 1], 26, fill=255)
+ZX, ZY = 32, 300
+d = ImageDraw.Draw(im)
+d.rounded_rectangle([ZX - 6, ZY - 6, ZX + z.width + 5, ZY + z.height + 5], 30, fill=ORANGE + (255,))
+im.paste(z, (ZX, ZY), mask)
+bx0, by0 = int(MX * S) - x0, int(MY * S)
+d.rounded_rectangle([bx0, by0, bx0 + int(MS * S), by0 + int(MS * 1.15 * S)], 18, outline=ORANGE + (255,), width=5)
 
 y = 1120
 y = label(im, "16 ANNI, 57 KG", W / 2, y, 92)
