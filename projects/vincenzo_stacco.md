@@ -98,7 +98,7 @@ Copy: frase 4 diventa "In undici settimane abbiamo costruito un picco: alla Stre
 3. Cresceva piu' di tutto il resto, cosi' abbiamo scelto una gara di stacco. Ma era a due settimane dalla gara di street.
 4. Nove settimane per la Street 4, con lo stacco dosato per non cuocerlo: record personale di squat e di totale.
 5. E dopo due sole settimane, mantenendo l'intensita', 160 kg da terra.
-6. Se vuoi capire come costruire una programmazione cosi' e applicarla al tuo caso, scrivimi in DM.
+6. Se vuoi una programmazione cosi' per il tuo caso, scrivimi PROGRAMMAZIONE in DM.
 7. Il risultato: (stacco; il loop riparte dal gancio "a 16 anni stacca quasi tre volte il suo peso")
 In sovraimpressione sulla frase 6: "PROGRAMMAZIONE" grande con freccia e icona DM (es. "PROGRAMMAZIONE ➜ 📩").
 Commento fissato: "Scrivimi PROGRAMMAZIONE in DM e ti spiego come la costruirei per il tuo caso 📩"
@@ -118,7 +118,7 @@ Per questo la programmazione e' stata divisa in due parti:
 
 Il risultato: 160 kg da terra, quasi tre volte il suo peso.
 
-Se vuoi capire come costruire una programmazione cosi' e applicarla al tuo caso, scrivimi PROGRAMMAZIONE in DM 📩
+Se vuoi una programmazione cosi' costruita sul tuo caso, scrivimi PROGRAMMAZIONE in DM 📩
 
 [tag di Vincenzo]
 
@@ -128,3 +128,42 @@ performare nello stacco. Animazione: barra divisa in DUE blocchi: "9 SETTIMANE -
 intensita', con la riga dello stacco sempre presente ma bassa/dosata) e "2 SETTIMANE -> STACCO" (volume giu',
 intensita' su) -> 160 KG. Frase 4 del copy: "Nove settimane per la Street 4, con lo stacco dosato per non cuocerlo:
 record personale di squat e di totale."
+
+## Analisi del girato (04/12, file nella cartella parlati, scaricati in src_vincenzo/)
+| File | Cosa c'e' | Pezzo da usare |
+|---|---|---|
+| IMG_5763 (11/07/2026, 1072x1920, SDR) | stacco da 160 in gara, di 3/4, viso visibile | setup 19-26 (NON usare, lento); stacco: il bilanciere si stacca a 26,3, chiusura 27,3-29,5, appoggio 30,0. GANCIO = 26,3 -> 28,3. LOOP (finale "Il risultato:") = 25,2 -> 26,25, cioe' il fotogramma prima dello strappo: il video riparte da 26,3 senza stacco |
+| IMG_5702 (Street 4, ravvicinato) | muscle up +3,75 con disco in cintura | sbarra 15,8 -> transizione 16,8-18,9 -> chiusura 19,0-20,0. Usare 16,6 -> 19,8 (mai l'attesa appeso 7-15) |
+| IMG_5697 (Street 4, largo) | stesso muscle up da lontano | solo come riserva (soggetto piccolo): transizione 17,8-19,3, chiusura 19,3-20,7 |
+| IMG_5711 (Street 4) | trazione +32,5 (disco rosso) | appeso 8-11,5; tirata 11,8 -> mento sopra 13,0-14,2; usare 11,7 -> 14,3 |
+| IMG_5720 (Street 4, da lontano) | squat 110 (record) | stacco dal rack 27-31 (no); discesa 35,3, buca 37,0, in piedi 39,5. Usare 35,0 -> 39,8, crop stretto su di lui (e' piccolo nel quadro) |
+| IMG_3113 (mag-giu 2025, 256x480) | trazioni con elastico, primi mesi | 9,4 -> 12,5: solo piccolo in riquadro ("MAGGIO 2025"), bassa risoluzione |
+| IMG_2996 (2025, 256x480) | pressa | facoltativo, riquadro piccolo |
+| IMG_2994 (2025, 256x480) | macchina/trazioni assistite da lontano | non serve |
+MANCANO: il DIP +60 della Street 4 (nessun file lo mostra) e il PARLATO di Manuel. Senza il dip: muscle up, trazione,
+squat (3 alzate, va bene lo stesso, il dip si mette solo se Manuel lo carica).
+
+## Montaggio (stile reel panca leve: split con Manuel sotto a viso intero, animazioni a linee sopra)
+Durata ~18 s, voce 1,1x, tagli stretti, -14 LUFS, niente musica (la mette Manuel), sfx leggeri.
+| Voce | Immagine | Grafica |
+|---|---|---|
+| 1. "A 16 anni stacca quasi tre volte il suo peso." (0-2,3) | TUTTO SCHERMO: IMG_5763 da 26,3 (bilanciere gia' in salita) alla chiusura ~28,3 | "160 KG" grande arancio dal primo fotogramma; poi "57 KG" piccolo bianco -> "x2,8" |
+| 2. "Un anno e mezzo di streetlifting: lo stacco era solo un complementare, per divertirsi." | SPLIT: Manuel sotto. Sopra: riquadro arrotondato con IMG_3113 9,4-12,5 (didascalia corsivo "maggio 2025") che si rimpicciolisce in alto a sinistra | 4 righe sottili MUSCLE UP / TRAZIONE / DIP / SQUAT + una riga STACCO tratteggiata, etichetta "complementare" |
+| 3. "Cresceva piu' di tutto il resto, cosi' abbiamo scelto una gara di stacco. Ma era a due settimane dalla gara di street." | SPLIT | la riga STACCO sale piu' ripida delle altre (accento arancio); poi calendario: "27/06 STREET 4" -> arco -> "11/07 STACCO", al centro "14 GIORNI" (sulle parole "due settimane") |
+| 4. "Nove settimane per la Street 4, con lo stacco dosato per non cuocerlo: record personale di squat e di totale." | TUTTO SCHERMO le alzate della Street 4, una dopo l'altra, ~1,2-1,6 s l'una, solo la parte bella: muscle up IMG_5702 17,0-18,9 (+ chiusura) -> trazione IMG_5711 12,2-13,8 -> (dip se arriva) -> squat IMG_5720 36,0-39,4 sulle parole "record personale di squat" | in alto, fissa, una barra sottile "SCHEDA 7 · 9 SETTIMANE -> STREET 4" (VOLUME | INTENSITA'); su ogni alzata il numero in basso a sinistra: "+3,75 KG MUSCLE UP", "+32,5 KG TRAZIONE", "+60 KG DIP", "110 KG SQUAT · PR"; sul finale "TOTALE 206,25 · PR" |
+| 5. "E dopo due sole settimane, mantenendo l'intensita', 160 kg da terra." | SPLIT: Manuel sotto | dalla scheda: blocco "2 SETTIMANE -> STACCO": "1 SINGOLA @8 + 5x2 all'87%", barra VOLUME che scende, INTENSITA' che resta alta, indicatore "SISTEMA NERVOSO" che non va in rosso; su "160 kg" il numero "160 KG" in riquadro arancio con pop |
+| 6. "Se vuoi una programmazione cosi' per il tuo caso, scrivimi PROGRAMMAZIONE in DM." | Manuel in camera a tutto schermo (viso intero) | "PROGRAMMAZIONE ➜ 📩" grande in alto, fermo fino alla fine della frase |
+| 7. "Il risultato:" | taglio secco su IMG_5763 25,2 -> 26,25 (impugnatura, ultimo istante prima dello strappo) | nessun testo; il video riparte dal gancio a 26,3 |
+Riferimenti alla scheda leggibili mentre parla (non serve che Vincenzo sia in scena): test di partenza "SQUAT 100 · DIP 45 ·
+TRAZIONE 30", settimana 8 "STACCO 155 @9", settimane 10-11 "5x2 @87% (135)", gara "160". Font e stile delle animazioni
+come la panca leve (linee bianche sottili, accento arancio, numeri in riquadro).
+Nello split: viso intero di Manuel con la bocca visibile nella meta' bassa (nella panca era tagliato al naso).
+Sottotitoli standard (bianchi, parola chiave arancio: TRE VOLTE, DUE SETTIMANE, RECORD, 160, PROGRAMMAZIONE).
+
+## Copertina
+`projects/cover_vincenzo.py` -> `out/cover_vincenzo/copertina_vincenzo.jpg`: chiusura dello stacco da 160 (IMG_5763
+27,9 s, viso visibile, dischi in vista), titolo "16 ANNI, 57 KG" (nero) / "160 KG DI STACCO" (arancio). Anteprima 3:4 ok.
+
+## Commento fissato
+Vincenzo l'ha costruita in 9 + 2 settimane. Se vuoi una programmazione cosi' sul tuo caso, scrivimi PROGRAMMAZIONE
+in DM e ti dico come la imposterei 📩
