@@ -523,3 +523,8 @@ invece di offrire; chi arriva da panca trova un profilo tutto trazioni/streetlif
 lungo; 99% non follower (i DM nascono dalle storie). Regola nuova: ogni reel chiude con un'OFFERTA concreta legata al
 tema + parola chiave in DM diversa per reel (es. "Scrivimi PANCA e mandami un video di lato: te la guardo io"), uguale a
 schermo, commento fissato e caption; storia di raccolta il giorno dopo; bio con azione ("Scrivimi ANALISI").
+Profilo (Manuel 04/12, proposta): bio ultima riga "Scrivimi ANALISI: guardo la tua alzata gratis" al posto di "Coaching +
+programma gratis"; un solo link (manuelferrante.it, il modulo e' subito sotto l'hero), via WhatsApp (0 richieste; il
+programma trazioni si manda in DM a chi lo chiede); fissati: reel "Inizia qui" (da fare: chi sono, come lavoro, prove,
+"Scrivimi ANALISI") | Risultati dei miei atleti | panca leve (9,5K); escono 50/60/70 kg (sponsorizzato) e Da 0 a 75 kg.
+Il profilo e' unico per tutti i reel: l'offerta ANALISI vale per ogni alzata.
