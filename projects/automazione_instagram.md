@@ -48,3 +48,14 @@ conversazioni intere, e niente dati personali nel repository.
   instagram_business_basic + instagram_business_manage_insights (+ manage_comments, manage_messages facoltativi),
   modalita' sviluppo (account suo, niente revisione), token di lunga durata salvato col modulo sicuro dell'ambiente
   per graph.instagram.com; rinnovo automatico prima dei 60 giorni.
+
+## Cambio di strada (04/12, dopo la richiesta sui competitor)
+Per competitor (Business Discovery) e reel virali per hashtag (Hashtag Search: post piu' popolari, max 30 hashtag a
+settimana) serve l'API con LOGIN FACEBOOK (pagina Facebook collegata all'account Instagram, probabilmente gia' esiste
+per le inserzioni), non quella con login Instagram. Vantaggio: il token della pagina ottenuto da un token utente di
+lunga durata non scade (niente rinnovi). Permessi: instagram_basic, instagram_manage_insights,
+instagram_manage_comments, instagram_manage_messages, pages_show_list, pages_read_engagement, business_management.
+Commenti e messaggi ACCESI (Manuel vuole analizzarli), solo lettura.
+Competitor e hashtag: si leggono like e commenti, quasi certamente NON le views (da verificare); i "virali" si trovano
+come post che fanno molte volte la media del loro account, e come post top degli hashtag di nicchia
+(#streetlifting #powerlifting #forza #calisthenics ...). Le views dei singoli reel: screenshot di Manuel quando servono.
