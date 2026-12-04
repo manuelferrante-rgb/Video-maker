@@ -16,38 +16,36 @@ TRJ = {P: f"{S}/tr_parlato.json"}
 STACCO, MU, CHIN, SQUAT, ELASTICO, SQ_INIZI = (f"{S}/{n}.MOV" for n in ("IMG_5763", "IMG_5702", "IMG_5711", "IMG_5720",
                                                                         "IMG_3113", "IMG_2994"))
 OUT = "/home/user/Video-maker/out/vincenzo"
-SPV = 1.12
+SPV = 1.1
 
 PIECES = [
     (P, 14.0, 16.8, "A 16 anni | stacca tre volte / il suo peso corporeo.", "fix_a"),
-    (P, 23.5, 25.44, "Un anno e mezzo / di streetlifting:", "fix_b"),
-    (P, 25.70, 27.25, "lo stacco era solo / un complementare.", "fix_a", "fix_b"),
+    (P, 23.5, 25.21, "Un anno e mezzo / di streetlifting:", "fix_b"),
+    (P, 25.74, 27.25, "lo stacco era solo / un complementare.", "fix_a", "fix_b"),
     (P, 71.24, 74.05, "Cresceva più del resto, | quindi abbiamo deciso / di testarlo in gara.", "fix_a"),
     (P, 85.75, 87.8, "Ma era due settimane dopo / quella di street."),
-    (P, 121.25, 122.25, "Per la Street 4,", "fix_a"),
-    (P, 124.95, 127.4, "con lo stacco dosato / per non cuocerlo:"),
     (P, 136.6, 138.9, "record personale / di totale.", "fix_a"),
-    (P, 146.85, 148.28, "E dopo solo / due settimane,", "fix_b"),
-    (P, 149.55, 151.5, "160 kg di stacco.", "fix_a"),
+    (P, 146.85, 149.42, "E dopo solo / due settimane, | gestendo / l'intensità,", "fix_b"),
+    (P, 149.53, 151.5, "160 kg di stacco.", "fix_a"),
     (P, 175.41, 176.76, "Se vuoi una programmazione così,", "fix_a", "fix_b"),
-    (P, 177.63, 179.6, "scrivi PROGRAMMAZIONE / in DM.", "fix_a"),
+    (P, 177.49, 179.6, "scrivi PROGRAMMAZIONE / in DM.", "fix_a", "nosplit"),
     (P, 180.25, 181.2, "Il risultato:"),
 ]
-VOICE, TOTAL = vo.layout(PIECES, sp=SPV, min_gap=0.07)
+VOICE, TOTAL = vo.layout(PIECES, sp=SPV, min_gap=0.14)
 G = vo.groups(VOICE)
-(T_HOOK, T_ANNO, T_COMPL, T_CRESC, T_DUE, T_STREET4, T_DOSATO, T_RECORD, T_DOPO, T_160, T_SEVUOI, T_SCRIVI,
- T_RIS) = [g[0] for g in G]
+(T_HOOK, T_ANNO, T_COMPL, T_CRESC, T_DUE, T_RECORD, T_DOPO, T_160, T_SEVUOI, T_SCRIVI, T_RIS) = [g[0] for g in G]
 T_END = TOTAL
 rt = lambda s: vo.src_to_reel(VOICE, P, s, sp=SPV)
 T_57 = rt(15.4)              # "tre volte": compare "57 KG DI PESO"
 T_DUESETT = rt(86.4)         # "due settimane": 14 GIORNI
+T_STREET4 = rt(87.45)        # "di street": partono subito le alzate della gara (Manuel 04/12)
 T_TOT = rt(137.6)            # "di totale": TOTALE 206,25 KG PR
 
 STACCO_SS = 26.3             # bilanciere gia' in salita
 ELASTICO_SS = 9.4
 SQ_INIZI_SS = 29.6           # squat degli inizi (rack, 256x480)
-CHIN_SS = 12.5               # trazione: fine della tirata e mento sopra (Manuel 04/12: solo la parte finale)
-SQUAT_SS = 38.5              # squat: la grindata in salita
+CHIN_SS = 12.85              # trazione: fine della tirata e mento sopra (Manuel 04/12: solo la parte finale)
+SQUAT_SS = 39.6              # squat: la grindata in salita
 DROP_SS = 29.3               # stacco: chiusura e bilanciere buttato giu' su "160 kg di stacco"
 ST_Z, ST_C = 1.45, (500, 0)  # stacco zoomato e in alto: niente prato verde, gambe in basso
 CAM_Y0 = 300                 # viso intero con la bocca nella meta' bassa
@@ -97,9 +95,9 @@ def shots():
             cams(3, 4, T_STREET4, pre=split_pre) +
             [dict(t0=T_STREET4, t1=T_STREET4 + d5, src=CHIN, ss=CHIN_SS),
              dict(t0=T_STREET4 + d5, t1=T_DOPO, src=SQUAT, ss=SQUAT_SS, z0=SQ_Z, z1=SQ_Z, c=SQ_C)] +
-            cams(8, 8, T_160, pre=split_pre) +
+            cams(6, 6, T_160, pre=split_pre) +
             [dict(t0=T_160, t1=T_SEVUOI, src=STACCO, ss=DROP_SS, **st)] +
-            cams(10, 11, T_RIS, z1=1.05) +
+            cams(8, 9, T_RIS, z1=1.05) +
             [dict(t0=T_RIS, t1=T_END, src=STACCO, ss=STACCO_SS - (T_END - T_RIS), **st)])  # loop: riparte dal gancio
 
 
@@ -196,7 +194,7 @@ def lifts_chart(t0, t1, t_up):
     def fn(im, t):
         if not (t0 <= t < t1):
             return
-        a = k.ease((t - t0) / 0.25) * (1 - k.ease((t - (t1 - 0.15)) / 0.15))
+        a = k.ease((t - t0) / 0.25)            # niente dissolvenza in uscita: il calendario entra subito (no buco)
         al = int(255 * a)
         xl = 70 if full(t) else 385
         xr = 1020
@@ -246,9 +244,9 @@ def calendario(t0, t1, t14):
     def fn(im, t):
         if not (t0 <= t < t1):
             return
-        a = 1 - k.ease((t - (t1 - 0.15)) / 0.15)
-        k.put(im, l1, xa, y, k.pop((t - t0) / 0.28), a)
-        k.put(im, s1, xa, y + 100, k.pop((t - t0 - 0.05) / 0.28), a)
+        a = 1.0
+        k.put(im, l1, xa, y, k.pop((t - t0) / 0.2), a)
+        k.put(im, s1, xa, y + 100, k.pop((t - t0 - 0.05) / 0.2), a)
         pr = k.ease((t - t0 - 0.2) / 0.5)
         if pr > 0:
             def draw(d, P_, ss):
@@ -306,16 +304,16 @@ def street4_overlay(t0, t1):
 
 def kg_tags(d5):
     """Solo il banner dei chili, centrato (Manuel 04/12: niente volume/intensita' sulle alzate di gara)."""
-    items = [("+32,5 KG TRAZIONE", T_STREET4, T_STREET4 + d5), ("110 KG SQUAT", T_STREET4 + d5, T_TOT)]
+    items = [("+32,5 KG TRAZIONE", T_STREET4, T_STREET4 + d5), ("110 KG SQUAT", T_STREET4 + d5, T_DOPO)]
     imgs = [(lab(txt, k.ORANGE, size=64, padx=26), a, b) for txt, a, b in items]
     tot = lab("TOTALE 206,25 KG · PR", k.ORANGE, size=64, padx=26)
 
     def fn(im, t):
         for img, a, b in imgs:
             if a <= t < b:
-                k.put(im, img, 540, 1325, k.pop((t - a) / 0.28))
+                k.put(im, img, 540, 1290, k.pop((t - a) / 0.28))
         if T_TOT <= t < T_DOPO:
-            k.put(im, tot, 540, 1325, k.pop((t - T_TOT) / 0.3))
+            k.put(im, tot, 540, 330, k.pop((t - T_TOT) / 0.3))
     return fn
 
 
@@ -390,19 +388,19 @@ def build():
     pages = vo.kara_pages(VOICE, TRJ, sp=SPV)
     L = [hook_numbers(),
          inizi_label(T_ANNO, T_CRESC),
-         lifts_chart(T_CRESC, T_DUE, T_CRESC + 0.6),
+         lifts_chart(T_CRESC, T_DUE, T_CRESC),
          calendario(T_DUE, T_STREET4, T_DUESETT),
          kg_tags(d5),
          due_settimane(T_DOPO, T_160, T_160),
          cta(T_SEVUOI, T_RIS),
          vo.kara_layer(pages, y=sub_y, size=64, end=T_END, first_from=0.0)]
     sfx = [(0.0, "pop", 0.12), (T_57, "pop", 0.16), (T_ANNO, "swoosh", 0.1), (T_CRESC, "comparsa", 0.15),
-           (T_CRESC + 0.6, "trascina", 0.16), (T_DUE, "disegno", 0.18), (T_DUESETT, "pop", 0.2), (T_STREET4, "pop", 0.15),
+           (T_CRESC + 0.3, "trascina", 0.16), (T_DUE, "disegno", 0.18), (T_DUESETT, "pop", 0.2), (T_STREET4, "pop", 0.15),
            (T_STREET4 + d5, "pop", 0.15), (T_TOT, "hit", 0.12),
            (T_DOPO, "comparsa", 0.15), (T_160, "whoosh", 0.12), (T_SEVUOI, "pop", 0.2)]
     out = f"{OUT}/vincenzo.mp4"
     print("durata", round(TOTAL, 2), {n: round(x, 2) for n, x in zip(
-        ["anno", "cresc", "due", "street4", "record", "dopo", "160", "sevuoi", "ris"],
+        ["anno", "cresc", "due", "lift", "record", "dopo", "160", "sevuoi", "ris"],
         [T_ANNO, T_CRESC, T_DUE, T_STREET4, T_RECORD, T_DOPO, T_160, T_SEVUOI, T_RIS])})
     k.build(out, round(TOTAL, 3), sh, L, sfx, [x[:4] for x in VOICE], voice_sp=SPV)
     k.sheet(out, f"{OUT}/sheet.jpg", n=40, cols=10)

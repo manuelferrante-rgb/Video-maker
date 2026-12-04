@@ -663,3 +663,10 @@ di gara solo nella parte finale (trazione che chiude, squat in grindata, niente 
 centrato (niente volume/intensita'); scheda "2 settimane" alzata sopra i sottotitoli; "settimane" intera (taglio 148,28);
 su "160 kg di stacco" via tutto: Vincenzo che chiude e butta giu' il bilanciere, poi CTA in camera e loop.
 Il video del DIP (+60) non c'e' in Drive: quando arriva va messo tra trazione e squat.
+2a correzione (04/12 sera): tolte "Per la Street 4" e "con lo stacco dosato per non cuocerlo"; le alzate di gara partono
+su "di street" (trazione 12,85 + squat 39,6, ~1 s l'una, banner kg centrato; TOTALE 206,25 PR in alto sullo squat);
+grafico solo nella versione finale (niente fase "complementare", niente cambio di impaginazione), calendario che entra
+subito; frase intera "E dopo solo due settimane, gestendo l'intensita', 160 kg di stacco" (il taglio dopo "settimane"
+non era pulito). 19,2 s a 1,1x. AUDIO: `vo.layout(min_gap=0.07)` spezzava le parole sulle consonanti occlusive
+("lifting", "stacco", "scrivi"): qui min_gap 0,14 e flag "nosplit" (in vo.py) per i pezzi da non spezzare; controllare
+ogni pezzo con l'ASR isolato (script tipo /tmp chk.py: energia a inizio/fine + testo del pezzo).

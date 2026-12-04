@@ -85,7 +85,7 @@ def layout(pieces, t0=0.0, gap=0.0, sp=SP, cut_inner=True, min_gap=0.11):
             a2 = a
         if "fix_b" in flags:
             b2 = b
-        subs = split_gaps(path, a2, b2, min_gap=min_gap) if cut_inner else [(a2, b2)]
+        subs = split_gaps(path, a2, b2, min_gap=min_gap) if (cut_inner and "nosplit" not in flags) else [(a2, b2)]
         for i, (x, y) in enumerate(subs):
             voice.append((t, path, x, y, txt if i == 0 else None))
             t += (y - x) / sp
