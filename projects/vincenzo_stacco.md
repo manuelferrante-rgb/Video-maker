@@ -54,3 +54,21 @@ Da confermare: lo stacco non era l'alzata allenata durante l'anno (il copy dice 
 
 ## Dopo: reel "Il mio infortunio e il recupero"
 Serve: che infortunio, quando, cosa non riuscivi a fare, cosa hai cambiato, i kg di oggi, video di allora e di oggi.
+
+## Copy V4 (Manuel 04/12 sera) - QUESTO e' il copy da registrare
+1. A 16 anni stacca quasi tre volte il suo peso.
+2. Un anno e mezzo di streetlifting: lo stacco era solo un complementare, per divertirsi.
+3. Cresceva piu' di tutto il resto, cosi' abbiamo scelto una gara di stacco. Ma era a due settimane dalla gara di street.
+4. Abbiamo costruito un picco nei minimi dettagli: in gara, record personale di squat e di totale.
+5. E dopo due sole settimane, mantenendo l'intensita', 160 kg da terra.
+6. Se vuoi capire come costruisco un picco cosi', scrivimi PICCO.
+7. Il risultato: a 16 anni stacca quasi tre volte il suo peso. (fine; il loop riparte dal gancio)
+Circa 17-18 s a 1,1x: tagli stretti. Niente nome nel gancio (Manuel: piu' d'impatto); il nome nel tag/caption.
+Montaggio richiesto da Manuel: sulla frase 4 le alzate della Street 4 NON a raffica, mostrate bene, con i numeri scritti
+mentre parla, solo la parte piu' bella di ogni alzata (mai caricamento/preparazione), muscle up compreso.
+Animazione sopra Manuel (split): NON i totali delle gare, ma la programmazione dell'ultima scheda (Scheda 7, dal
+27/04/2026): come si e' arrivati alla Street 4 e alla gara di stacco, alzata per alzata (obiettivi, settimane,
+volume -> intensita' -> picco; poi 2 settimane di mantenimento dell'intensita' sullo stacco).
+I dati della Scheda 7 non sono leggibili per intero dal connettore (solo un'anteprima): servono da Manuel (CSV o
+screenshot del foglio "Scheda 7" e degli obiettivi).
+Commento fissato: "Se vuoi capire come costruisco un picco cosi', scrivimi PICCO in DM 📩"
