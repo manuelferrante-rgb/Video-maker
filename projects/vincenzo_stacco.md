@@ -101,7 +101,7 @@ Copy: frase 4 diventa "In undici settimane abbiamo costruito un picco: alla Stre
 6. Se vuoi una programmazione cosi' per il tuo caso, scrivimi PROGRAMMAZIONE in DM.
 7. Il risultato: (stacco; il loop riparte dal gancio "a 16 anni stacca quasi tre volte il suo peso")
 In sovraimpressione sulla frase 6: "PROGRAMMAZIONE" grande con freccia e icona DM (es. "PROGRAMMAZIONE ➜ 📩").
-Commento fissato: "Scrivimi PROGRAMMAZIONE in DM e ti spiego come la costruirei per il tuo caso 📩"
+Commento fissato: vedi sezione "Commento fissato" in fondo.
 
 ## Caption
 Due gare in due settimane, una di streetlifting e una di stacco, sembrano troppe per arrivare al massimo in entrambe.
