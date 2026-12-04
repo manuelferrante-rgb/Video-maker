@@ -67,3 +67,11 @@ segno da ricordare; estetica con posing di schiena a lampo + muscle up a petto n
 ultimi 3-4 s; loop sul dip iniziale. Stesso parlato (IMG_9512) e stessi file del 03/12. Una sola versione, 12-13 s,
 voce 1,1x, -14 LUFS, niente musica, sfx leggeri. Verifica che 85 kg sia il carico vero di quel dip. Prima di consegnare:
 checklist completa della guida e l'esito di ogni punto.
+
+## Correzioni di Manuel al rimontaggio (04/12)
+- "85 KG" da solo sembra poco a chi fa palestra (lo confronta con la panca): scrivere "+85 KG" con sotto, piccolo,
+  "ATTACCATI ALLA CINTURA" (o "ZAVORRA"), cosi' si capisce che e' in piu' del peso corporeo.
+- Estetica: davanti E dietro. Doppio bicipite frontale (5235a/b, il piu' nitido) + di schiena (5235c), 0,4-0,5 s l'uno,
+  togliendo lo stesso tempo dal muscle up a petto nudo: durata totale invariata.
+- Contatore (Manuel 04/12): "+85 KG" sul dip, poi conteggio veloce (~0,6 s) fino a "+100 KG" che resta, con l'etichetta
+  "OBIETTIVO" (il 100 e' il numero da battere, non il carico del video). Durata invariata.
