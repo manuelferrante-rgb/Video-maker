@@ -59,7 +59,7 @@ Serve: che infortunio, quando, cosa non riuscivi a fare, cosa hai cambiato, i kg
 1. A 16 anni stacca quasi tre volte il suo peso.
 2. Un anno e mezzo di streetlifting: lo stacco era solo un complementare, per divertirsi.
 3. Cresceva piu' di tutto il resto, cosi' abbiamo scelto una gara di stacco. Ma era a due settimane dalla gara di street.
-4. Abbiamo costruito un picco nei minimi dettagli: in gara, record personale di squat e di totale.
+4. In undici settimane abbiamo costruito un picco: alla Street 4, record personale di squat e di totale.
 5. E dopo due sole settimane, mantenendo l'intensita', 160 kg da terra.
 6. Se vuoi capire come costruisco un picco cosi', scrivimi PICCO.
 7. Il risultato: a 16 anni stacca quasi tre volte il suo peso. (fine; il loop riparte dal gancio)
@@ -72,3 +72,22 @@ volume -> intensita' -> picco; poi 2 settimane di mantenimento dell'intensita' s
 I dati della Scheda 7 non sono leggibili per intero dal connettore (solo un'anteprima): servono da Manuel (CSV o
 screenshot del foglio "Scheda 7" e degli obiettivi).
 Commento fissato: "Se vuoi capire come costruisco un picco cosi', scrivimi PICCO in DM 📩"
+
+## Analisi Scheda 7 (screenshot di Manuel, 04/12) - base dell'animazione
+Protocollo: STREET 4 (27-28/06) + DEADLIFT CUP (11/07); 27/04 -> 12/07/2026, 11 settimane. Split: lun G1, mer G2, ven
+street + G3, sab G4. Test di partenza: squat 100, dip 45, trazione 30, panca 70.
+Fasi:
+1. VOLUME (sett. 1-3): 5x5 / 4x4 / 3x3 al 70-85%. Squat 5x5 70%, dip 5x5 78% (22,5) -> 3x3 85% (30), chin up 5x3 80%
+   (12,5) -> 4x3 83% (15), stacco 5@7 (125) e 4@8 (135), muscle up con elastico (giallo/celeste) e a corpo libero.
+2. INTENSITA' (sett. 4-8): singole pesanti a RPE 7-9 + serie di back-off (-5/-15%). Settimana 8 = le singole piu'
+   pesanti: squat 115 (@9/10), dip 60 ("volati"), chin up 30, stacco 155 (@9, "non ho voluto provare i 160"),
+   muscle up +3,75 (@9).
+3. GARA STREET 4 (sett. 9): record personale di squat (110) e di totale (206,25).
+4. MANTENIMENTO PER LO STACCO (sett. 10-11): volume basso, intensita' alta: stacco 1@8 + 5x2 all'87% (135), squat 4x4 al
+   65% (scarico), poi giovedi' 3x1 al 71% (110) e sabato 11/07 gara: 160.
+Animazione (split, Manuel sotto a viso intero): barra delle 11 settimane divisa in 4 blocchi colorati (VOLUME ->
+INTENSITA' -> GARA STREET 4 -> MANTENIMENTO -> 160 KG); sopra una linea dell'intensita' che sale e una del volume che
+scende; un piccolo indicatore "SISTEMA NERVOSO" che resta sotto il rosso. Durante la frase 4, per ogni alzata la sua
+mini-progressione: SQUAT 100 -> 110 (PR), DIP 45 -> 60, TRAZIONE 30 -> 32,5, MUSCLE UP elastico -> +3,75, poi STACCO
+155 (allenamento) -> 160 (gara).
+Copy: frase 4 diventa "In undici settimane abbiamo costruito un picco: alla Street 4 record personale di squat e di totale."
