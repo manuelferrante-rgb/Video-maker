@@ -88,6 +88,12 @@ def cams(i0, i1, t_end, pre=None, z1=1.0):
     return out
 
 
+def trim(x, a, b):
+    """Accorcia una ripresa in camera tenendo il labiale a tempo: se l'inizio slitta, slitta anche il punto nel file."""
+    t0 = max(x["t0"], a)
+    return dict(x, t0=t0, t1=min(x["t1"], b), ss=x["ss"] + (t0 - x["t0"]) * x.get("sp", SPV))
+
+
 def shots():
     d5 = CHIN_D
     tm = (T_ANNO + T_CRESC) / 2
@@ -98,9 +104,9 @@ def shots():
             cams(3, 4, T_STREET4, pre=split_pre) +
             [dict(t0=T_STREET4, t1=T_STREET4 + d5, src=CHIN, ss=CHIN_SS),
              dict(t0=T_STREET4 + d5, t1=T_LEND, src=SQUAT, ss=SQUAT_SS, z0=SQ_Z, z1=SQ_Z, c=SQ_C)] +
-            [dict(x, t0=max(x["t0"], T_LEND), t1=min(x["t1"], T_DROP)) for x in cams(6, 7, T_DROP, pre=split_pre) if x["t1"] > T_LEND] +
+            [trim(x, T_LEND, T_DROP) for x in cams(6, 7, T_DROP, pre=split_pre) if x["t1"] > T_LEND and x["t0"] < T_DROP] +
             [dict(t0=T_DROP, t1=T_CAM2, src=STACCO, ss=DROP_SS, **st)] +
-            [dict(x, t0=max(x["t0"], T_CAM2)) for x in cams(8, 8, T_RIS, z1=1.05) if x["t1"] > T_CAM2] +
+            [trim(x, T_CAM2, T_RIS) for x in cams(8, 8, T_RIS, z1=1.05) if x["t1"] > T_CAM2] +
             [dict(t0=T_RIS, t1=T_END, src=STACCO, ss=STACCO_SS - (T_END - T_RIS), **st)])  # loop: riparte dal gancio
 
 

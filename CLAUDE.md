@@ -675,3 +675,6 @@ ogni pezzo con l'ASR isolato (script tipo /tmp chk.py: energia a inizio/fine + t
 movimento, mai fotogrammi fermi); trazione fino alla chiusura (0,9 s) e squat fino in piedi (1,25 s), che sforano su
 "E dopo solo..."; scheda 2 settimane fino a "160" + 0,45 s, poi stacco (28,2) che chiude, butta giu' il bilanciere e resta
 anche su "Se vuoi... per il tuo caso"; Manuel in camera solo su "scrivi PROGRAMMAZIONE in DM". 19,9 s.
+4a correzione (04/12 notte): labiale fuori tempo nelle riprese in camera accorciate (spostando t0 non si spostava ss).
+`trim()` in vincenzo.py: quando una ripresa in camera parte piu' tardi, ss += (spostamento x velocita'). Verifica
+numerica del labiale: confronto fotogramma reel vs file sorgente al tempo atteso (scarto <= 0,1 s).
