@@ -507,3 +507,12 @@ scendere il tuo bilanciere"). Nello split la faccia di Manuel era tagliata al na
 viso intero con la bocca visibile nella meta' bassa.
 DM (Manuel 03/12): arrivano soprattutto dalle STORIE (risposte ai sondaggi, poi Manuel scrive) e non si sa da quale reel;
 i commenti contano meno. Per i reel che puntano ai clienti: CTA "Scrivimi PAROLA in DM" (es. STREET) + storia di supporto.
+
+## Insight 04/12: "Dalla palestra allo streetlifting" (17 s, trial) - BOCCIATO
+Netti: 220 views, 189 persone, salti 47,2%, media 6 s su 17, 0 like, 0 commenti, 0 salvataggi, 1 visita, 0 follow;
+25-34 51%, 18-24 33%, uomini 100%, Italia 94% (pubblico giusto, video sbagliato). Cause: gancio a domanda generica
+("Perche' dovresti passare...?") senza fatto ne' numero nei primi 2 s; push down noioso a tutto schermo; 6 concetti in
+17 s, niente da salvare; troppo testo dal 9° s. Rimontaggio (12-13 s, apre su dip "85 KG" + "Qui ogni settimana hai un
+numero da battere", push down solo in split di contrasto): `projects/report_palestra_street_4dic.md`.
+Lezione: anche i reel "porta d'ingresso" vanno costruiti come i tecnici (fatto + numero + un concetto). Il reel
+"Questo e' streetlifting" (`projects/questo_e_streetlifting.md`) va rivisto con questa regola prima di registrarlo.
