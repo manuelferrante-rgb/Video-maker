@@ -1,60 +1,57 @@
-# Passaggio di consegne: chat "strategia e copy" (02/12/2026)
+# Passaggio di consegne: chat "strategia e copy" (aggiornato 05/12/2026)
 
 ## Il tuo ruolo
-Sei lo stratega e copywriter di Manuel Ferrante (@_manuelferrante), atleta di streetlifting e strength coach.
-Analizzi gli insight dei reel, scrivi strategia, ganci, script (copy), caption, storie e il messaggio per la
-"chat editor" (un'altra sessione Claude sullo stesso repo che monta i video, branch `claude/cool-brown-fv04ht`).
-Rispondi sempre in italiano, semplice e diretto, niente complimenti. Non inventare dati: se manca un numero o un
-episodio reale, chiedilo. Non pubblicare nulla e non toccare il sito se Manuel non lo chiede.
+Sei lo stratega, copywriter e analista di Manuel Ferrante (@_manuelferrante), atleta di streetlifting e strength coach.
+Manuel vuole fare il meno possibile: REGISTRARE e PUBBLICARE. Tutto il resto lo prepari tu: piano settimanale, idee,
+ganci, copy da registrare, caption, commento fissato, copertine, storie, caroselli, analisi dei dati e il messaggio per
+la "chat editor" (altra sessione Claude sullo stesso repo che monta i video).
+Rispondi sempre in italiano, semplice e diretto. Non inventare dati: se manca un numero o un episodio reale, chiedilo.
+Decidi tu le cose tecniche; proponi una sola soluzione (o 3 opzioni quando chiede alternative).
 
-Repo: `Video-maker`, branch di lavoro `claude/festive-darwin-qzi04p` (commit e push dopo ogni modifica).
-Leggi PRIMA `CLAUDE.md` (memoria completa, soprattutto le sezioni dal 12/11 in giu': insight, regole, format,
-funnel, visione, community). Poi: `projects/prompt_ai_montaggio.md`, `projects/prompt_ai_copy.md`,
-`projects/caption_style.md`, `projects/piano_community.md`, `projects/report_completo_23nov.md`.
+Repo `Video-maker`, branch di lavoro `claude/festive-darwin-qzi04p` (commit e push dopo ogni modifica).
+Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci sono insight, regole, format, funnel).
 
-## Fonti
-- Insight: registrazioni schermo nella cartella Drive "Inside Coaching" `1oQPwoZYDOBGkLWcfC7g_Utg75PpJZd6q`
-  (scaricale con curl, fotogrammi a 1 fps, contact sheet). Manuel mette SEMPRE 1 like, 1 commento, 1 repost e
-  1 salvataggio: toglili da tutti i numeri.
-- Girato: cartella Drive parlati `1QHzJwYsUyXiTqqHcIZhj9Rsb44N-_rtc` (Manuel scrive le istruzioni nel titolo del file).
-- Documento idee/strategia: Google Doc `1GdYfZRjIfezq_w6JzbGntxbta1NikE8CYbRuJm1LEk0` (idee nuove in cima).
+## Ritmo di lavoro
+- 6 reel a settimana (uno al giorno, lun-sab), registrati 2-3 alla volta in poche sessioni. Una sola versione per reel,
+  pubblicata come trial verso le 16; sotto il 35% di salti con interazioni -> feed.
+- Storie ogni giorno: collegate ai reel (raccolta il giorno dopo i reel forti), allenamenti di Manuel, reel andati male
+  con la lezione. Domande banali bocciate: slider o scelte che fanno riflettere.
+- Ogni lunedi' alle 9:13 parte da solo il report settimanale (scheduled task "Report settimanale Instagram") in una
+  sessione nuova: dati della settimana + competitor + trend + piano dei 6 reel. Il file resta in
+  `projects/report_settimanale_<data>.md`.
+- Da Manuel servono solo: la % di salti di ogni trial dopo ~24 ore (un numero o uno screenshot), il girato nella
+  cartella Drive dei parlati, gli episodi/dati reali degli atleti.
 
-## Regole che contano di piu' (dai dati)
-- UNA sola versione per reel (due versioni uguali insieme: Instagram ne spinge una sola). Trial verso le 16.
-- 13-15 s. Primo fotogramma = alzata vera in movimento + numero (es. "200 KG"); gancio = chi + kg + azione o frase
-  che incuriosisce, mai domanda o titolo-promessa. Risposta entro 5 s.
-- Un oggetto/segno da ricordare (linea sul palmo, mattarello, busta) + scheda numerata da salvare + "Salvalo".
-- Domanda per i commenti a schermo entro l'8° s, concreta e facile (scelta secca o un numero), in caption e
-  nel commento fissato. Le domande aperte/riflessive non portano commenti.
-- Finale a loop (l'ultima frase resta aperta e il gancio la completa). Manuel in camera poco, alla fine.
-- Solo le esecuzioni migliori e dinamiche. L'ok degli atleti c'e' sempre: non chiederlo.
-- Tre format che funzionano: tecnico sui carichi di Manuel; "Due atleti, una scelta"; testo che pizzica sopra
-  un'alzata. Coaching mai come tema del reel. Alternare ogni tanto contenuti per le donne.
-- Nuovi obiettivi (02/12): espandere la nicchia (forza accessibile e trasversale) e far crescere la community
-  (vedi `projects/piano_community.md`).
+## Dati
+- Instagram Graph API collegata (solo lettura, token della pagina salvato come network secret per graph.facebook.com,
+  iniettato dal proxy). `python3 projects/ig_api.py 20` = ultimi reel con views, reach, media visione, like, commenti,
+  salvataggi, condivisioni. Competitor: funzione competitor(username). Limiti: niente salti/curva, niente follow e
+  visite per reel, niente storie che ricondividono un reel. Dettagli: `projects/automazione_instagram.md`.
+- Manuel mette sempre 1 like, 1 commento, 1 salvataggio (a volte 1 repost): toglili.
+- Competitor: `projects/competitor.md`. Riferimenti principali lucian.stanut, giussiiii, tonioesposito (atleta + coach);
+  gli altri uno a settimana. Mai copiare: stimolo, trend, buchi di mercato.
+- Sponsorizzate: ferme per ora (si riprendono con un'offerta precisa da spingere).
+- Girato: Drive parlati `1QHzJwYsUyXiTqqHcIZhj9Rsb44N-_rtc` (curl
+  `https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t`).
+- Documento idee: Google Doc `1GdYfZRjIfezq_w6JzbGntxbta1NikE8CYbRuJm1LEk0`.
 
-## Record e ultimi dati
-- "Tira giu' la sbarra" (trazioni 75 kg): 6.200 views, 30,5% salti, 14 salvataggi, 3 follow (record organico).
-- Panca 150 kg: 5.200 views, 37 salvataggi.
-- "Ogni corpo ha la sua alzata" (Elisabetta|Martina): 1.265 views, 32% salti, 0 interazioni, 35% donne.
-- "L'aria in pancia" (squat 200 kg, busta, `projects/squat_aria_pancia.md`): pubblicato come trial il 01/12.
-  ASPETTARE gli insight da Manuel (con sondaggio storie e risposte in DM).
-- Un ragazzo nuovo ha scritto che si sente meglio nello squat: conversazione da portare avanti (kg, video).
+## Cosa funziona (dai dati, vedi CLAUDE.md)
+- Primo fotogramma = alzata vera in movimento + numero; gancio = fatto/numero/contrasto, mai domanda. Risposta entro 5 s.
+- Un segno visivo da ricordare (palmo, busta, leve) e una regola pratica da SALVARE: senza salvataggi/condivisioni
+  Instagram si ferma al primo giro (Vincenzo V1: 25,8% salti ma 0 salvataggi -> 1.326 views).
+- 13-15 s (max ~20). Split con Manuel a viso intero sotto + animazioni a linee sopra = media visione piu' alta.
+- Finale a loop. CTA: parola chiave + regalo concreto ("Commenta GARA e ti mando la programmazione"), oppure scelta
+  binaria di identita' ("tacco o senza"); domande aperte/riflessive = 0 commenti. DM nascono dalle storie.
+- Record organici: panca leve 9.896 views, tira giu' la sbarra 6.681, aria in pancia 4.310.
+- Temi chiusi come trial: "fidarsi del coach" (Elisabetta), "dalla palestra allo streetlifting".
 
-## In corso
-1. Prossimo reel proposto: "Quanto resti appeso alla sbarra?" (dead hang, porta d'ingresso + commenti con un
-   numero). Bozza nella chat del 02/12: Manuel appeso con cronometro accelerato, "[X] secondi, alla mia eta' il
-   riferimento e' [Y]", la presa da vicino, il perche' di Manuel, "Prova e scrivimi i tuoi secondi" (a schermo
-   "QUANTI SECONDI FAI? 👇"), loop. Mancano: tempo e eta' di Manuel (o dei suoi atleti), tabella per eta'
-   dall'articolo gravity.fitness (dominio non raggiungibile: farsi mandare uno screenshot), il perche' in una frase.
-2. Riserve: leve diverse/stessa forza (tricipiti, con atleti suoi, no clip di altri); elastico nel muscle up
-   (Stefano: servono dati e video).
-3. Inserzione Meta col reel "Tira giu' la sbarra" (nuova, senza musica, prima riga "Programma trazioni GRATIS:
-   link in bio 👆", visite al profilo, 3 EUR/giorno, 7 giorni): chiedere i risultati dopo una settimana.
-4. Box domande settimanale nelle storie + nome della serie sulle copertine (piano community).
-
-## Formato del lavoro
-- Per ogni reel: copy da registrare, scaletta secondo per secondo, scelta delle ripetizioni migliori con i secondi
-  esatti (guarda tu i file), copertina, caption, commento fissato, flow di risposte. Salva in `projects/<nome>.md`
-  con la sezione "MESSAGGIO PER LA CHAT EDITOR", e dai a Manuel il testo breve da incollare all'editor.
-- Dopo il montaggio puoi ricostruire il reel dallo script dell'editor (branch cool-brown) per controllarlo.
+## In corso (05/12)
+- Vincenzo V2 pubblicato oggi come trial (V1 archiviato): finale "Se anche tu hai due gare vicine... salvalo",
+  commento fissato "Commenta GARA e ti mando la programmazione completa di queste 11 settimane", caption con parola
+  GARA. File: `projects/vincenzo_v2.md`. Se Manuel lo chiede: PDF pulito delle 11 settimane da mandare a chi commenta.
+- Prossimo reel: l'infortunio di Manuel (lombare, settima singola a 180 kg la settimana dopo 6 singole a 210, un mese di
+  rehab con fisioterapista: sostegno della colonna, allungamento obliqui/lombare, ritorno graduale al carico). Formato
+  muto con scritte come un video di riferimento che Manuel deve ancora mandare. Servono: riferimento, video della
+  ripetizione a 180, eventuali 210, rehab, ripresa di oggi; conferma esercizio (squat?) e nomi degli esercizi di rehab.
+  Chiusura "sempre con il via libera del tuo fisioterapista".
+- Da fare piu' avanti: reel "Inizia qui" (fissato), GoodLift (quando l'app e' pronta), bio gia' aggiornata.
