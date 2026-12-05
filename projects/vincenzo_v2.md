@@ -41,3 +41,24 @@ Se vuoi una programmazione costruita sul tuo caso, scrivimi PROGRAMMAZIONE in DM
 
 ## Commento fissato V2
 Hai due gare vicine o un picco da preparare? Scrivimi in DM la data e la tua alzata 📩
+
+## Analisi del montato V1 (vincenzo.mp4, 19,9 s) sugli insight
+Curva: cala fino a ~5 s, poi piatta; 25,8% salti, media 9 s; 0 salvataggi.
+1. 0-2,5 gancio: funziona (alzata in movimento + 160 KG). Ma la seconda etichetta "3 VOLTE IL PESO CORPOREO" e' minuscola
+   (riquadro nero piccolo accanto al 160): illeggibile al telefono.
+2. 2,5-5,3 "GLI INIZI": clip del 2025 a 256x480 a tutto schermo (macchina, elastico), sgranate e poco chiare. E' il
+   punto in cui la curva scende: dopo un gancio forte arriva l'immagine piu' brutta del video.
+3. 9,5-11,3: trazione e squat ~0,8 s l'uno, il muscle up NON c'e', e la trazione parte mentre la voce dice ancora "ma era
+   due settimane dopo": numeri e voce non coincidono. Manuel le voleva "fatte vedere bene".
+4. Manca la barra "9 SETTIMANE": e' stata tagliata la frase "per la Street 4, con lo stacco dosato" (va bene per la
+   durata, ma allora il "9" non serve).
+5. 14-17: lo stacco ripetuto per 3 s, con 1 s di Vincenzo che si riabbassa sul bilanciere (fotogrammi morti) sotto la CTA.
+6. Lo stacco compare 3 volte (gancio, 14-17, loop): la terza va bene per il loop, la seconda e' di troppo.
+7. Fine: CTA "PROGRAMMAZIONE ➜ 📩" = chiede molto, 0 risposte. Nessun motivo per salvare.
+
+## Nuovo parlato IMG_9616 (05/12, 67 s, verticale ruotato)
+- Frase 5: "Poi due settimane solo per lo stacco: volume giu', intensita' uguale." 3,2-7,5
+  + "160 chili." 27,5-28,9 (Manuel: "usa solo questa", quindi SENZA "cosi' arriva fresco" di 17,2).
+- Frase 6: "Se anche tu hai due gare vicine e non sai come arrivarci," 46,0-54,2 (o 56,1-59,0) + "salvalo:" 60,3 +
+  "in caption c'ho scritto tutta la programmazione." 61,7-63,7. Se la durata sfora i 21 s togli "e non sai come arrivarci".
+(tempi parakeet in anticipo ~0,3 s: verifica a orecchio)
