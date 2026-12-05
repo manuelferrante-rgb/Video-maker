@@ -556,3 +556,9 @@ regola pratica che chi guarda puo' applicare a se' (motivo per salvare) e una CT
   Visite profilo e follow per reel: non servono, si guarda la crescita settimanale.
 - Sponsorizzate: FERME per ora (decisione di Manuel 05/12). Crescita solo organica con i trial reel; si investira' quando
   ci sara' un prodotto/offerta specifica da spingere.
+- Ritmo (Manuel 05/12): 6 reel a settimana (uno al giorno), registrati 2-3 alla volta in poche sessioni; storie ogni
+  giorno: collegate ai reel, allenamenti di Manuel, e anche storie sui reel andati male. Il report del lunedi'
+  (scheduled task, 9:13) contiene il piano: 6 reel con copy, girato, CTA, giorno; sessioni di registrazione; storie.
+- Storie via API: quelle che ricondividono un reel/post NON compaiono nell'endpoint stories (solo foto/video caricati).
+  Il controllo giornaliero automatico delle storie e' disattivato (consumava token): si lancia `projects/ig_stories.py`
+  solo quando Manuel scrive "storie fatte".
