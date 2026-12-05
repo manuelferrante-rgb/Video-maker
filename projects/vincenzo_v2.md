@@ -23,7 +23,7 @@ Programmazione completa qui sotto 👇 Salvala se hai due gare vicine.
 Vincenzo ha 16 anni, pesa 57 kg e fa streetlifting da un anno e mezzo. Lo stacco era un complementare, ma cresceva piu'
 di tutto il resto, cosi' l'abbiamo portato in gara. Il problema: la gara di stacco era 14 giorni dopo la Street 4.
 
-1. Settimane 1-3, volume: 5x5, 4x4, 3x3 al 70-85% su muscle up, trazioni, dip e squat. Stacco presente, ma con pochi
+1. Settimane 1-3, volume: 5x5, 4x4, 3x3 al 70-85% su trazioni, dip e squat, muscle up anche con elastico. Stacco presente, ma con pochi
    colpi lontani dal cedimento.
 2. Settimane 4-8, intensita': singole pesanti a RPE 7-9 e serie di back-off. Nella settimana 8 le singole piu'
    pesanti (squat 115, dip 60, stacco 155 a RPE 9: i 160 li abbiamo tenuti per la gara).
