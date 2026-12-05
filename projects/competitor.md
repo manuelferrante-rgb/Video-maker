@@ -1,0 +1,14 @@
+# Competitor (lista di Manuel, 05/12/2026) - letti con business_discovery (like e commenti, NON views)
+"Virale" = like oltre ~3 volte la mediana del suo account negli ultimi 25 post.
+| Account | Follower | Mediana like | Post migliori recenti |
+|---|---|---|---|
+| filippo_dalbero | 95.490 | 376 | 18x: citazione forte di un altro coach dal suo podcast (6.750 like, 109 comm); 6x: "Stacco rumeno: ecco come devi farlo!" |
+| accademiaitalianaforza | 38.692 | 349 | 2,7x: errore in uscita dalla buca nello squat; 2,5x: "arrivare in buca chiusi"; "cosa definisce un vero squat?" |
+| lucian.stanut | 25.023 | 111 | 5,3x: aggiustamenti tecnici; 3,9x: propria alzata "ancora da sistemare la stabilita' a carichi alti" |
+| tonioesposito | 15.997 | 136 | 4,1x: "MEZZO CHILO. E' questa la differenza tra vincere e perdere lo Sheffield"; 3,2x: "Due Sheffield, un solo anno, due vittorie" (27 comm) |
+| vikings_veneto | 14.438 | 241 | 3x: "POLVERIZZA il record italiano di stacco con 233 kg" (atleta + record) |
+| giussiiii | 3.121 | 169 | 3,9x: Euros 2026 (128 comm); 3,1x: "150 kg." (122 comm) |
+Lettura: tra i competitor esplodono (a) caso reale con numero e posta in gioco (mezzo chilo, record, 233 kg, 150 kg),
+(b) tecnica pratica su un errore preciso dello squat/stacco, (c) frasi forti di persone autorevoli. Le gare e i record
+degli atleti portano commenti (community che tifa). Coerente con i dati di Manuel: numero + caso + un dettaglio tecnico.
+Script: `projects/ig_api.py` -> competitor(username).
