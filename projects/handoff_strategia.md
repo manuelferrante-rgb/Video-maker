@@ -58,3 +58,7 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   come alternativa in DM per chi e' indeciso sul coaching, non in bio.
 - Da fare (dopo il ponte): foto profilo senza occhiali, copertine con piu' alzate/numeri e Manuel piu' piccolo di lato,
   reel "Inizia qui" (fissato), GoodLift (quando l'app e' pronta), click al link ogni 100 visite (oggi 0,9%, obiettivo 3-5).
+- Pubblicazione via API (reel trial + caption + primo commento): possibile con il permesso instagram_content_publish,
+  ma Manuel (05/12) ha detto NO per ora: pubblica lui. Like, salvataggi, repost e commento fissato restano comunque manuali.
+- Storie: nessun controllo automatico. Quando Manuel scrive "storie" lancia `python3 projects/ig_stories.py` (like delle
+  storie senza sticker = interazioni totali - risposte - condivisioni).
