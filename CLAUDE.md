@@ -566,5 +566,5 @@ regola pratica che chi guarda puo' applicare a se' (motivo per salvare) e una CT
   (0,9% delle visite). Manuel: il click al link e' la conversione piu' importante, il funnel deve portare li'. Metrica
   fissa del report: click al link ogni 100 visite al profilo (obiettivo 3-5).
 - Bio nuova (05/12, proposta finale): "Ti porto da intermedio ad avanzato / Streetlifting, calisthenics, powerlifting /
-  100+ atleti fino in gara / Il tuo prossimo record parte da qui 👇" (via "Scrivi ANALISI": le parole chiave restano nei
+  100+ atleti fino in gara / Coaching e analisi delle tue alzate 👇" (via "Scrivi ANALISI": le parole chiave restano nei
   singoli reel). Titolo del link: "Inizia qui" -> manuelferrante.it. Foto profilo: consigliata senza occhiali (viso visibile).
