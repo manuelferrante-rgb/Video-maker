@@ -678,3 +678,12 @@ anche su "Se vuoi... per il tuo caso"; Manuel in camera solo su "scrivi PROGRAMM
 4a correzione (04/12 notte): labiale fuori tempo nelle riprese in camera accorciate (spostando t0 non si spostava ss).
 `trim()` in vincenzo.py: quando una ripresa in camera parte piu' tardi, ss += (spostamento x velocita'). Verifica
 numerica del labiale: confronto fotogramma reel vs file sorgente al tempo atteso (scarto <= 0,1 s).
+
+## Reel "Vincenzo" V2 (05/12/2026, `projects/vincenzo_v2.py`, brief `projects/vincenzo_v2.md` sul branch di Manuel)
+V1 nel trial: salti 25,8% (record) ma 0 salvataggi -> V2 con finale da salvare. 20,9 s a 1,12x (a 1,1x 21,25).
+Gancio uguale con "57 KG DI PESO" grande sotto "160 KG"; su "un anno e mezzo di streetlifting" muscle up IMG_5702 17,3 +
+trazione IMG_5711 12,4 (~1,4 s l'una, +3,75 / +32,5, "STREETLIFTING" in alto); split + calendario fino a fine frase;
+squat (finisce in piedi a 40,65) su "record personale di totale"; nuova frase da IMG_9616 (inquadratura piu' larga:
+zoom 1,3, c 540,1077 nello split, 540,1000 a tutto schermo) con "VOLUME ↓ | INTENSITA' =" grande e barre; "160 chili" sulla
+chiusura dello stacco con 160 KG; CTA "SALVALO 📌" + "PROGRAMMAZIONE COMPLETA IN CAPTION 👇" (tolto "e non sai come
+arrivarci"); "Il risultato:" e loop come V1. Il V1 resta `vincenzo.py` / `out/vincenzo/vincenzo.mp4`.
