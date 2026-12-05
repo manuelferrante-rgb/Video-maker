@@ -568,3 +568,7 @@ regola pratica che chi guarda puo' applicare a se' (motivo per salvare) e una CT
 - Bio nuova (05/12, proposta finale): "Ti porto da intermedio ad avanzato / Streetlifting, calisthenics, powerlifting /
   100+ atleti fino in gara / Coaching e analisi delle tue alzate 👇" (via "Scrivi ANALISI": le parole chiave restano nei
   singoli reel). Titolo del link: "Inizia qui" -> manuelferrante.it. Foto profilo: consigliata senza occhiali (viso visibile).
+- Bio aggiornata da Manuel il 05/12 (versione sopra). Il titolo del link "Inizia qui" non compare: si vede solo
+  manuelferrante.it, va bene cosi'. Programmi PDF (9/19 EUR): NON in bio; restano l'alternativa da proporre in DM a chi e'
+  indeciso sul coaching ("intanto usa questo programma"). Prossimi passi rimandati (ponte di dicembre): foto profilo,
+  copertine, reel infortunio, "Inizia qui", registrazioni.

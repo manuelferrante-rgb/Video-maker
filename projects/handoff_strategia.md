@@ -54,4 +54,7 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   muto con scritte come un video di riferimento che Manuel deve ancora mandare. Servono: riferimento, video della
   ripetizione a 180, eventuali 210, rehab, ripresa di oggi; conferma esercizio (squat?) e nomi degli esercizi di rehab.
   Chiusura "sempre con il via libera del tuo fisioterapista".
-- Da fare piu' avanti: reel "Inizia qui" (fissato), GoodLift (quando l'app e' pronta), bio gia' aggiornata.
+- Bio aggiornata il 05/12 ("... / Coaching e analisi delle tue alzate 👇", link manuelferrante.it). Programmi PDF: solo
+  come alternativa in DM per chi e' indeciso sul coaching, non in bio.
+- Da fare (dopo il ponte): foto profilo senza occhiali, copertine con piu' alzate/numeri e Manuel piu' piccolo di lato,
+  reel "Inizia qui" (fissato), GoodLift (quando l'app e' pronta), click al link ogni 100 visite (oggi 0,9%, obiettivo 3-5).
