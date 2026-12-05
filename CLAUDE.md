@@ -562,3 +562,6 @@ regola pratica che chi guarda puo' applicare a se' (motivo per salvare) e una CT
 - Storie via API: quelle che ricondividono un reel/post NON compaiono nell'endpoint stories (solo foto/video caricati).
   Il controllo giornaliero automatico delle storie e' disattivato (consumava token): si lancia `projects/ig_stories.py`
   solo quando Manuel scrive "storie fatte".
+- Link in bio (dati API 05/12, ultimi 30 giorni): 31.510 persone raggiunte, 1.123 visite al profilo, 10 click sul link
+  (0,9% delle visite). Manuel: il click al link e' la conversione piu' importante, il funnel deve portare li'. Metrica
+  fissa del report: click al link ogni 100 visite al profilo (obiettivo 3-5).
