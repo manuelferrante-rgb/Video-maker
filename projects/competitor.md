@@ -1,5 +1,5 @@
 # Competitor (lista di Manuel, 05/12/2026) - letti con business_discovery (like e commenti, NON views)
-Riferimenti principali (Manuel 05/12): lucian.stanut (il piu' vicino: atleta + coach) e giussiiii. Gli altri sono generali.
+Riferimenti principali (Manuel 05/12): lucian.stanut (il piu' vicino: atleta + coach), giussiiii e tonioesposito (molto in target). Gli altri (filippo_dalbero, accademiaitalianaforza, vikings_veneto) sono generali: solo in breve, uno alla volta.
 Interesse: non copiare, ma capire cosa fanno, trend virali, buchi di mercato, curiosita' del cliente target. Gli hashtag
 non distribuiscono piu': si usano solo come sonda per trovare i post top di nicchia; le parole chiave non sono cercabili
 via API (si usano ricerca web, commenti e DM).
