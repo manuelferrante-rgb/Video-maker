@@ -536,3 +536,12 @@ media 4 s su 12, 0 interazioni nette, 0 follow; 18-24 43%, 25-34 43%. Peggio del
 non era il limite: il TEMA "palestra -> street" (persuadere chi non fa lo sport) non ferma il pubblico freddo. Tema chiuso
 come trial (come Elisabetta). Priorita': tecnici con numero + offerta ANALISI, "Inizia qui", reel virale (infortunio o
 Vincenzo), GoodLift. "Questo e' streetlifting" in fondo alla lista.
+
+## Insight 05/12: "16 anni, 160 kg di stacco" (Vincenzo, 19 s, trial pubblicato il 04/12 alle 20:30)
+Netti: 1.326 views (fatte in ~1,5 ore, poi ferme per 13 ore), 1.175 persone, salti 25,8% (RECORD, "lower"), media 9 s
+su 19, 8 like, 0 commenti, 0 repost, 0 salvataggi, 0 condivisioni, 1 visita, 0 follow; 99,4% non follower; 18-24 34,7%,
+25-34 45,9%, 35-44 12%, 13-17 0,3%; uomini 97,3%; 81,5% tab Reels, 13,6% Esplora. Curva: cala fino a ~5 s, poi piatta.
+Lettura: il gancio e il caso reale trattengono (salti migliori di sempre), ma senza salvataggi/condivisioni Instagram non
+passa al secondo giro di distribuzione. Il caso studio racconta Vincenzo ma non lascia a chi guarda niente da salvare o
+mandare a un amico. I tecnici che sono andati lontano avevano 14-38 salvataggi. Regola: anche nei casi studio serve una
+regola pratica che chi guarda puo' applicare a se' (motivo per salvare) e una CTA che chiede poco.
