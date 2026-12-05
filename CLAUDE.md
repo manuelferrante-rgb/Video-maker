@@ -547,3 +547,12 @@ Lettura: il gancio e il caso reale trattengono (salti migliori di sempre), ma se
 passa al secondo giro di distribuzione. Il caso studio racconta Vincenzo ma non lascia a chi guarda niente da salvare o
 mandare a un amico. I tecnici che sono andati lontano avevano 14-38 salvataggi. Regola: anche nei casi studio serve una
 regola pratica che chi guarda puo' applicare a se' (motivo per salvare) e una CTA che chiede poco.
+
+## Come lavora Manuel da qui in avanti (05/12/2026)
+- Manuel vuole fare il meno possibile: registrare e pubblicare. Tutto il resto (idee, script, montaggio, caption, storie,
+  caroselli, analisi) lo prepara Claude con i dati dell'API.
+- Dati: API ogni giorno (storie) e report del lunedi'. Da Manuel SOLO, per ogni trial reel dopo ~24 ore, la percentuale di
+  salti (un numero o uno screenshot della prima schermata degli insight); la curva solo quando un reel va male.
+  Visite profilo e follow per reel: non servono, si guarda la crescita settimanale.
+- Sponsorizzate: FERME per ora (decisione di Manuel 05/12). Crescita solo organica con i trial reel; si investira' quando
+  ci sara' un prodotto/offerta specifica da spingere.
