@@ -212,10 +212,12 @@ CTA: "Se ti interessano questi contenuti, seguimi." oppure "Se vuoi farti analiz
 - I file grandi su Drive non si caricano dal connettore: si mandano in chat, Manuel li sposta in "montati"
   (`1CQ_3Nnt_mpPjLTmcc--1Dagis5yhmkOC`).
 
-## In sospeso
+## Instagram Graph API (collegata il 05/12/2026)
 
-- Analisi Instagram via Graph API (solo lettura): partire SOLO quando Manuel dà il via. Servono account
-  professionale, app Meta, token come secret d'ambiente (mai in chat), host graph.instagram.com/graph.facebook.com.
+- Solo lettura, token della pagina (non scade) salvato come network secret per graph.facebook.com: il proxy lo inietta.
+  `python3 projects/ig_api.py 12` = tabella degli ultimi reel (views, reach, media visione, like, commenti, salvataggi,
+  condivisioni). Dettagli e limiti in `projects/automazione_instagram.md` (salti, curva e follow per reel: screenshot).
+  I numeri dell'API includono le interazioni di Manuel (1 like, 1 commento, 1 salvataggio): toglierle sempre.
 
 ## Vecchia pipeline (legacy)
 
