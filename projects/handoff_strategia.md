@@ -63,3 +63,12 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   ma Manuel (05/12) ha detto NO per ora: pubblica lui. Like, salvataggi, repost e commento fissato restano comunque manuali.
 - Storie: nessun controllo automatico. Quando Manuel scrive "storie" lancia `python3 projects/ig_stories.py` (like delle
   storie senza sticker = interazioni totali - risposte - condivisioni).
+
+## Aggiornamenti 06/12
+- Copertine nuove dei 4 tecnici nel feed (tira giu', aria in pancia, panca palmo, panca leve): `projects/cover_feed_tecnici.py`,
+  stile alzata + kg in arancio + "UN DETTAGLIO" + titolo nero/arancio. Tempo e Vincenzo restano come sono.
+- Foto profilo: Manuel ha messo una sua foto alla sbarra in trazione (simile all'opzione "trazione in gara" di
+  `projects/profilo_ig.py`), ma non e' ancora convinto del tipo: per ora resta. Piu' avanti: foto vera scattata (non
+  fermo immagine) in allenamento guardando in camera.
+- Reel infortunio: materiale analizzato e prompt per la chat editor in `projects/infortunio_reel.md`; da confermare
+  data/kg di IMG_7840 e degli squat di novembre e nomi degli esercizi di rehab.
