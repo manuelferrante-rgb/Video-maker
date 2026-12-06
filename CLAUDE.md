@@ -687,3 +687,13 @@ squat (finisce in piedi a 40,65) su "record personale di totale"; nuova frase da
 zoom 1,3, c 540,1077 nello split, 540,1000 a tutto schermo) con "VOLUME ↓ | INTENSITA' =" grande e barre; "160 chili" sulla
 chiusura dello stacco con 160 KG; CTA "SALVALO 📌" + "PROGRAMMAZIONE COMPLETA IN CAPTION 👇" (tolto "e non sai come
 arrivarci"); "Il risultato:" e loop come V1. Il V1 resta `vincenzo.py` / `out/vincenzo/vincenzo.mp4`.
+
+## Reel "Infortunio" (06/12/2026, trial muto, `projects/infortunio_reel.py`, copertina `projects/cover_infortunio.py`)
+Girato in `src_infortunio/` (Drive "nuova", 13 file del 06/12; tabella in `projects/infortunio_reel.md`). 15 s, niente
+parlato ne' sottotitoli, scritte bianche bordo nero a y 760 una alla volta (k.text_img + emoji Noto in fondo alla riga).
+0-3 IMG_7840 5,9 (discesa della singola a 180 -> a terra) con "180 KG" in alto a sinistra; 3-8 sei clip di rehab da
+0,83 s scelte sulla finestra con piu' movimento (9410 1,0 / 9414 21,0 / 9461 0,5 / 9464 39,07 / 9469 1,77 / 9473 18,07),
+titolo "UN MESE DI RIABILITAZIONE" in alto (y 275) e i 3 punti numerati IN BASSO (y 1300-1530): a y 760 coprivano le
+teste; 8-11 good morning 9605, split squat bosu 9609, squat 9126; 11-13 squat 9299 con CTA "Commenta SCHIENA" + riga
+fisioterapista; 13-15 ponte = IMG_7840 3,9-5,9 (lo stesso squat prima della discesa: loop esatto). Sfx: solo un "hit"
+leggerissimo sulla caduta. Copertina: IMG_7840 8,0 (a 8,5 il viso e' dietro il montante), titolo sotto il viso.
