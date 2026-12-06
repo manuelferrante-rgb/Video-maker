@@ -19,6 +19,11 @@ COVERS = {
     # in buca a 200 kg con le guance gonfie: il respiro si vede
     "aria_pancia": dict(src="aria_pancia.mp4", t=0.4, zoom=1.0, dy=0, big="200 KG", big_xy=(22, 440), big_pady=32,
                         l1="L'ARIA VA", l2="IN PANCIA", gap=0, padx=150, padx2=158, erase=[]),
+    "panca_palmo": dict(src="panca_palmo.mp4", t=1.0, zoom=1.0, dy=0, big="150 KG", big_xy=(250, 500),
+                        cover=(250, 455, 830, 645), l1="LA LINEA", l2="SUL PALMO", gap=0, padx=205, padx2=150,
+                        erase=[]),
+    "panca_leve": dict(src="panca_leve.mp4", t=0.9, zoom=1.0, dy=0, big="150 KG", big_xy=(300, 340),
+                       l1="NON SCENDE", l2="DRITTO", gap=0, padx=110, padx2=250, erase=[]),
     # titolo sopra il sottotitolo bruciato (y ~860-1040) e niente etichetta kg: il numero e' nel titolo
     "tempo": dict(src="tempo.mp4", t=0.3, zoom=1.0, dy=0, big=None, tag="TEMPO IN PALESTRA", ty=792,
                   l1="NON TI RUBA TEMPO.", l2="LO PERDI TU.", size=84, gap=0, padx=62, erase=[]),
@@ -68,7 +73,31 @@ def make(name):
 
     # kg grandi in riquadro arancio (copre l'etichetta piccola bruciata nel reel)
     if c.get("big"):
-        box(im, c["big"], c["big_xy"][0], c["big_xy"][1], 122, ORANGE, pad=(26, c.get("big_pady", 22)), align="l")
+        # trova l'etichetta arancio bruciata nel reel e la copre tutta con un riquadro unico, testo centrato
+        bx, by = c["big_xy"]
+        src = np.asarray(Image.fromarray(cv2.cvtColor(a, cv2.COLOR_BGR2RGB))).astype(int)
+        y0s, y1s = max(0, by - 200), min(H, by + 350)
+        sub = src[y0s:y1s, :W * 2 // 3]
+        m = (sub[..., 0] > 170) & (sub[..., 1] > 60) & (sub[..., 1] < 150) & (sub[..., 2] < 100)
+        ft = ImageFont.truetype(FB, 122)
+        l, t, r, b = ft.getbbox(c["big"])
+        tw, th = r - l, b - t
+        X0, Y0, X1, Y1 = bx, by, bx + tw + 52, by + th + 44
+        n = 0
+        if c.get("cover"):                                    # riquadro dato a mano (etichetta senza fondo)
+            X0, Y0, X1, Y1 = c["cover"]
+        else:
+            n, lab, st, _ = cv2.connectedComponentsWithStats(cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8)))
+        if n > 1:
+            k = 1 + int(np.argmax(st[1:, cv2.CC_STAT_AREA]))        # il blocco arancio piu' grande = l'etichetta
+            x, y, w, h = st[k, :4]
+            if st[k, cv2.CC_STAT_AREA] > 3000:
+                X0, Y0 = min(X0, x - 10), min(Y0, y + y0s - 10)
+                X1, Y1 = max(X1, x + w + 10), max(Y1, y + y0s + h + 10)
+                print("etichetta vecchia", x, y + y0s, x + w, y + y0s + h)
+        d = ImageDraw.Draw(im)
+        d.rectangle([X0, Y0, X1, Y1], fill=ORANGE + (255,))
+        d.text(((X0 + X1 - tw) / 2 - l, (Y0 + Y1 - th) / 2 - t), c["big"], font=ft, fill=(255, 255, 255))
 
     # serie + titolo
     y = box(im, c.get("tag", "UN DETTAGLIO"), W / 2, c.get("ty", 1300), 40, (255, 255, 255), fg=(0, 0, 0), pad=(20, 10))
