@@ -14,8 +14,8 @@ FB = "/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf"
 
 COVERS = {
     # t = fotogramma; erase = riquadri (x0,y0,x1,y1 in 1080x1920) con scritte bruciate da togliere (inpaint)
-    "tira_giu": dict(src="tira_giu.mp4", t=3.6, zoom=1.0, dy=0,
-                     big="+75 KG", big_xy=(22, 738), l1="TIRO GIÙ", l2="LA SBARRA", erase=[]),
+    "tira_giu": dict(src="tira_giu_hq.mp4", t=3.6, zoom=1.0, dy=0,
+                     big="+75 KG", big_xy=(22, 738), l1="TIRO GIÙ", l2="LA SBARRA", gap=0, erase=[]),
     # titolo sopra il sottotitolo bruciato (y ~860-1040) e niente etichetta kg: il numero e' nel titolo
     "tempo": dict(src="tempo.mp4", t=0.3, zoom=1.0, dy=0, big=None, tag="TEMPO IN PALESTRA", ty=792,
                   l1="NON TI RUBA TEMPO.", l2="LO PERDI TU.", size=84, gap=0, padx=62, erase=[]),
@@ -48,7 +48,8 @@ def make(name):
         m = np.zeros(a.shape[:2], np.uint8)
         m[y0:y1, x0:x1] = 255
         a = cv2.inpaint(a, m, 15, cv2.INPAINT_TELEA)
-    a = cv2.detailEnhance(a, sigma_s=6, sigma_r=0.08)          # recupera nitidezza dopo l'upscale 720 -> 1080
+    if c.get("enhance"):
+        a = cv2.detailEnhance(a, sigma_s=6, sigma_r=0.08)          # solo per sorgenti 720p
     if c["zoom"] != 1.0:
         z = c["zoom"]
         a = cv2.resize(a, None, fx=z, fy=z, interpolation=cv2.INTER_LANCZOS4)
