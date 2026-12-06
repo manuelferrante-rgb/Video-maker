@@ -129,5 +129,5 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
   IMG_5720 38,5 (+2,2 s); IMG_5763 29,3-31,0 (bilanciere buttato giu')
 
 ## Infortunio (06/12/2026, `infortunio_reel.py`)
-- src_infortunio/IMG_7840 0,0-1,35 + 5,9-7,55 (risalita e caduta a 180); IMG_9126 7,1-9,1 (ponte) e 14,0-15,0; IMG_9410 1,0; IMG_9414 21,0; IMG_9461 0,5; IMG_9464 39,07;
+- src_infortunio/IMG_7840 1,35-3,5 + 5,9-6,75 (la schiena che cede e il bilanciere sulle sicure); IMG_9126 8,3-10,3 (ponte) e 14,0-15,0; IMG_9410 1,0; IMG_9414 21,0; IMG_9461 0,5; IMG_9464 39,07;
   IMG_9469 1,77; IMG_9473 18,07 (0,83 s l'una); IMG_9605 5,8-6,8; IMG_9609 1,8-2,8; IMG_9299 2,9-4,9

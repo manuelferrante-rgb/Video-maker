@@ -700,3 +700,5 @@ leggerissimo sulla caduta. Copertina: IMG_7840 8,0 (a 8,5 il viso e' dietro il m
 Correzione Manuel (06/12): intro = la risalita dalla buca in cui la schiena cede (IMG_7840 0,0-1,35), taglio secco sul
 momento in cui si piega e il bilanciere si appoggia sulle sicure (5,9 ->); ponte finale = discesa in buca di IMG_9126
 (7,1-9,1) che si ricollega alla buca del primo fotogramma; ritorno al carico 10-11 s = IMG_9126 14,0.
+2a correzione (06/12): via la risalita; si parte ESATTAMENTE da dove si spezza la schiena (IMG_7840 1,35-3,5), poi
+taglio sul bilanciere che si appoggia (5,9); ponte = IMG_9126 8,3-10,3 (scende e risale) che rientra sul primo fotogramma.
