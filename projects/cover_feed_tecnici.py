@@ -23,7 +23,8 @@ COVERS = {
                         cover=(250, 455, 830, 645), l1="LA LINEA", l2="SUL PALMO", gap=0, padx=205, padx2=150,
                         erase=[]),
     "panca_leve": dict(src="panca_leve.mp4", t=0.9, zoom=1.0, dy=0, big="150 KG", big_xy=(300, 340),
-                       l1="NON SCENDE", l2="DRITTO", gap=0, padx=110, padx2=250, erase=[]),
+                       cover=(310, 600, 770, 746), l1="NON SCENDE", l2="DRITTO", gap=0, padx=110, padx2=250,
+                       erase=[], patch=(14.8, (296, 318, 800, 524))),
     # titolo sopra il sottotitolo bruciato (y ~860-1040) e niente etichetta kg: il numero e' nel titolo
     "tempo": dict(src="tempo.mp4", t=0.3, zoom=1.0, dy=0, big=None, tag="TEMPO IN PALESTRA", ty=792,
                   l1="NON TI RUBA TEMPO.", l2="LO PERDI TU.", size=84, gap=0, padx=62, erase=[]),
@@ -52,10 +53,19 @@ def make(name):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["t"]), "-i", f"{R}/src_cover_feed/{c['src']}",
                     "-frames:v", "1", "-vf", f"scale={W}:{H}:flags=lanczos", fr], check=True)
     a = cv2.imread(fr)
+    if c.get("patch"):   # stessa inquadratura senza scritta presa da un altro istante del video, bordi sfumati
+        tp, (px0, py0, px1, py1) = c["patch"]
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(tp), "-i", f"{R}/src_cover_feed/{c['src']}",
+                        "-frames:v", "1", "-vf", f"scale={W}:{H}:flags=lanczos", f"{D}/{name}_patch.png"], check=True)
+        pb = cv2.imread(f"{D}/{name}_patch.png").astype(np.float32)
+        mk2 = np.zeros(a.shape[:2], np.float32)
+        mk2[py0 - 20:py1 + 20, px0 - 20:px1 + 20] = 1
+        mk2 = cv2.GaussianBlur(mk2, (0, 0), 8)[..., None]
+        a = (a.astype(np.float32) * (1 - mk2) + pb * mk2).astype(np.uint8)
     for x0, y0, x1, y1 in c["erase"]:
         m = np.zeros(a.shape[:2], np.uint8)
         m[y0:y1, x0:x1] = 255
-        a = cv2.inpaint(a, m, 15, cv2.INPAINT_TELEA)
+        a = cv2.inpaint(a, m, 25, cv2.INPAINT_NS)
     if c.get("enhance"):
         a = cv2.detailEnhance(a, sigma_s=6, sigma_r=0.08)          # solo per sorgenti 720p
     if c["zoom"] != 1.0:
