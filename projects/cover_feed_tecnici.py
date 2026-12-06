@@ -16,6 +16,12 @@ COVERS = {
     # t = fotogramma; erase = riquadri (x0,y0,x1,y1 in 1080x1920) con scritte bruciate da togliere (inpaint)
     "tira_giu": dict(src="tira_giu.mp4", t=3.6, zoom=1.0, dy=0,
                      big="+75 KG", big_xy=(22, 738), l1="TIRO GIÙ", l2="LA SBARRA", erase=[]),
+    # titolo sopra il sottotitolo bruciato (y ~860-1040) e niente etichetta kg: il numero e' nel titolo
+    "tempo": dict(src="tempo.mp4", t=0.3, zoom=1.0, dy=0, big=None, tag="TEMPO IN PALESTRA", ty=792,
+                  l1="NON TI RUBA TEMPO.", l2="LO PERDI TU.", size=84, gap=0, padx=62, erase=[]),
+    # sorgente originale (Drive, 1072x1920): chiusura dello stacco, io dietro che lo incito
+    "vincenzo": dict(src="../src_vincenzo/IMG_5763.MOV", t=28.9, zoom=1.0, dy=0, big="160 KG", big_xy=(22, 590),
+                     tag="I MIEI ATLETI", l1="16 ANNI", l2="57 KG DI PESO", erase=[]),
 }
 
 
@@ -53,16 +59,17 @@ def make(name):
     # sfumature: scuro in alto (kg) e in basso (titolo), il centro (l'alzata) resta pieno
     f = np.asarray(im).astype(np.float32)
     yy = np.linspace(0, 1, H)[:, None, None]
-    shade = 1 - 0.65 * np.clip((yy - 0.66) / 0.14, 0, 1)
+    shade = 1 - 0.65 * np.clip((yy - 0.66) / 0.14, 0, 1) if c.get("ty", 1300) > 1000 else np.ones_like(yy)
     im = Image.fromarray(np.clip(f * shade, 0, 255).astype(np.uint8)).convert("RGBA")
 
     # kg grandi in riquadro arancio (copre l'etichetta piccola bruciata nel reel)
-    box(im, c["big"], c["big_xy"][0], c["big_xy"][1], 122, ORANGE, pad=(26, 22), align="l")
+    if c.get("big"):
+        box(im, c["big"], c["big_xy"][0], c["big_xy"][1], 122, ORANGE, pad=(26, 22), align="l")
 
     # serie + titolo
-    y = box(im, "UN DETTAGLIO", W / 2, 1300, 40, (255, 255, 255), fg=(0, 0, 0), pad=(20, 10))
-    y = box(im, c["l1"], W / 2, y + 14, 104, (0, 0, 0))
-    box(im, c["l2"], W / 2, y + 4, 104, ORANGE)
+    y = box(im, c.get("tag", "UN DETTAGLIO"), W / 2, c.get("ty", 1300), 40, (255, 255, 255), fg=(0, 0, 0), pad=(20, 10))
+    y = box(im, c["l1"], W / 2, y + 14, c.get("size", 104), (0, 0, 0), pad=(c.get("padx", 34), 18))
+    box(im, c["l2"], W / 2, y + c.get("gap", 4), c.get("size", 104), ORANGE)
     im = im.convert("RGB")
     im.save(f"{D}/copertina_{name}.jpg", quality=95)
     im.crop((0, 240, W, 1680)).resize((540, 720), Image.LANCZOS).save(f"{D}/griglia_{name}.jpg", quality=92)
