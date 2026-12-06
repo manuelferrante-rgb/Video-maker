@@ -1,0 +1,29 @@
+# Reel "Infortunio" (06/12/2026): analisi del materiale + brief per la chat editor
+
+Riferimento: reel di marco_la_greca_ (Dgck1bRIPUL). Visti solo il primo fotogramma e la caption: atleta a terra dopo
+lo squat, 💔 grande, racconto emotivo infortunio -> ripartenza, 98 commenti. Si prende lo stile (muto, scritte corte,
+emoji, musica), mai le sue clip o le sue frasi.
+
+## Materiale (Drive cartella "nuova" 1Ko5w_pQKPRjSpGm9DkB8uOMUMCLhHmxh, scaricato in `src_infortunio/`)
+Tutti 1920x1080 ruotati = verticali, SDR bt709. Date dai metadati del telefono.
+| File | Data | Durata | Contenuto |
+|---|---|---|---|
+| IMG_7840 | 05/10 | 14 s | squat pesante (dischi neri), discesa ~5,9-6,7, cede in buca, a terra 8,0-8,7, si rialza tenendosi al rack 9,3-11 |
+| IMG_9126 | 18/11 | 28 s | squat pesante (dischi rossi/blu), piu' ripetizioni/singole pulite |
+| IMG_9299 | 25/11 | 37 s | squat (dischi rossi), piu' ripetizioni |
+| IMG_9305 | 25/11 | 37 s | squat (rossi + gialli); dopo la rack (~31-35) si piega in avanti appeso al bilanciere e scende a terra |
+| IMG_9410 | 30/11 | 65 s | luce rossa, panca romana/45°, mani dietro la testa (obliqui/lombare) |
+| IMG_9414 | 30/11 | 48 s | in ginocchio con elastico, anti-rotazione / rotazione del busto |
+| IMG_9460 | 02/12 | 27 s | manubrio, piegamento in avanti/laterale (lombare) |
+| IMG_9461 | 02/12 | 34 s | side bend con manubrio (obliqui) |
+| IMG_9464 | 02/12 | 70 s | seduto, flessione del busto con manubrio (tipo jefferson curl) |
+| IMG_9469 | 02/12 | 41 s | su panca/reverse hyper, busto in flessione con manubri |
+| IMG_9473 | 02/12 | 106 s | rotazioni con bilanciere al landmine |
+| IMG_9605 | 05/12 | 45 s | good morning con bilanciere (maglia fucsia) |
+| IMG_9609 | 05/12 | 34 s | split squat con piede avanti sulla bosu, manubri (maglia fucsia STREETLIFTING) |
+Manca: video delle 6 singole a 210 (se 9126 non lo e').
+
+## Da confermare con Manuel (non inventare)
+1. IMG_7840 (05/10) e' la singola a 180 in cui si e' fatto male?
+2. IMG_9126 / 9299 / 9305 (18-25/11) = ritorno al carico? Quanti kg?
+3. Nomi esatti degli esercizi di rehab (per l'eventuale regalo "commenta SCHIENA").
