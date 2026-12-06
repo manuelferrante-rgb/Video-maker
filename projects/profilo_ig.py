@@ -50,6 +50,31 @@ def save(im, name):
     c.save(f"{D}/cerchio_{name}.png")
 
 
+def train(src, t, box, name, erase=None):
+    """foto profilo da allenamento: fotogramma -> quadrato box (x0,y0,lato) -> 1080, contrasto e vignetta leggeri"""
+    out = f"{D}/tr_{name}.png"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", src, "-frames:v", "1", out], check=True)
+    im = Image.open(out).convert("RGB")
+    if erase:                                         # etichetta bruciata del reel (resta quasi tutta fuori dal cerchio)
+        import cv2
+        a = cv2.cvtColor(np.asarray(im), cv2.COLOR_RGB2BGR)
+        m = np.zeros(a.shape[:2], np.uint8)
+        m[erase[1]:erase[3], erase[0]:erase[2]] = 255
+        a = cv2.inpaint(a, m, 9, cv2.INPAINT_TELEA)
+        im = Image.fromarray(cv2.cvtColor(a, cv2.COLOR_BGR2RGB))
+    x0, y0, side = box
+    im = im.crop((x0, y0, x0 + side, y0 + side)).resize((1080, 1080), Image.LANCZOS)
+    im = im.filter(ImageFilter.UnsharpMask(radius=3, percent=60, threshold=2))
+    im = ImageEnhance.Color(im).enhance(1.05)
+    save(grade(im), name)
+
+
+if "train" in __import__("sys").argv:
+    train(f"{R}/src_cover_feed/tira_giu_hq.mp4", 3.3, (360, 330, 540), "T1_trazione_gara", erase=(30, 740, 470, 900))
+    train(f"{R}/src_cover_feed/aria_pancia.mp4", 1.0, (300, 700, 620), "T2_squat_200")
+    train(f"{R}/src_infortunio/IMG_9126.MOV", 6.0, (180, 120, 650), "T3_squat_rack")
+    raise SystemExit
+
 # occhi in coordinate 4K (2160x3840) = misure sul 1440x2560 x 1,5
 fa, fb = frame(155.0), frame(5.17)
 save(grade(crop_face(fa, (972, 1575), 2000)), "A_deciso")
