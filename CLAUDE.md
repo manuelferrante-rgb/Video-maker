@@ -697,3 +697,6 @@ titolo "UN MESE DI RIABILITAZIONE" in alto (y 275) e i 3 punti numerati IN BASSO
 teste; 8-11 good morning 9605, split squat bosu 9609, squat 9126; 11-13 squat 9299 con CTA "Commenta SCHIENA" + riga
 fisioterapista; 13-15 ponte = IMG_7840 3,9-5,9 (lo stesso squat prima della discesa: loop esatto). Sfx: solo un "hit"
 leggerissimo sulla caduta. Copertina: IMG_7840 8,0 (a 8,5 il viso e' dietro il montante), titolo sotto il viso.
+Correzione Manuel (06/12): intro = la risalita dalla buca in cui la schiena cede (IMG_7840 0,0-1,35), taglio secco sul
+momento in cui si piega e il bilanciere si appoggia sulle sicure (5,9 ->); ponte finale = discesa in buca di IMG_9126
+(7,1-9,1) che si ricollega alla buca del primo fotogramma; ritorno al carico 10-11 s = IMG_9126 14,0.

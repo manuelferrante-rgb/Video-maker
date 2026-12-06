@@ -13,21 +13,23 @@ S = "/home/user/Video-maker/src_infortunio"
 V = lambda n: f"{S}/IMG_{n}.MOV"
 OUT = "/home/user/Video-maker/out/infortunio"
 TOTAL = 15.0
-FALL_SS = 5.9                      # discesa della singola a 180: primo fotogramma gia' in movimento
+RISE_SS, RISE_D = 0.0, 1.35        # intro (Manuel 06/12): la risalita dalla buca in cui la schiena cede
+FOLD_SS = 5.9                      # taglio secco: si piega in avanti e il bilanciere si appoggia sulle sicure
 
 REHAB = [("9410", 1.0), ("9414", 21.0), ("9461", 0.5), ("9464", 39.07), ("9469", 1.77), ("9473", 18.07)]
 RD = 5.0 / len(REHAB)              # ~0,83 s l'una
 
 
 def shots():
-    sh = [dict(t0=0.0, t1=3.0, src=V("7840"), ss=FALL_SS)]                       # discesa -> a terra
+    sh = [dict(t0=0.0, t1=RISE_D, src=V("7840"), ss=RISE_SS),
+          dict(t0=RISE_D, t1=3.0, src=V("7840"), ss=FOLD_SS)]
     for i, (n, ss) in enumerate(REHAB):
         sh.append(dict(t0=3.0 + i * RD, t1=3.0 + (i + 1) * RD, src=V(n), ss=ss))
     sh += [dict(t0=8.0, t1=9.0, src=V("9605"), ss=5.8),          # good morning
            dict(t0=9.0, t1=10.0, src=V("9609"), ss=1.8),         # split squat sulla bosu
-           dict(t0=10.0, t1=11.0, src=V("9126"), ss=9.0),        # ritorno al carico: risale dalla buca
+           dict(t0=10.0, t1=11.0, src=V("9126"), ss=14.0),       # ritorno al carico: risale dalla buca
            dict(t0=11.0, t1=13.0, src=V("9299"), ss=2.9),        # squat che sale forte
-           dict(t0=13.0, t1=TOTAL, src=V("7840"), ss=FALL_SS - 2.0)]   # ponte: la stessa alzata prima della discesa
+           dict(t0=13.0, t1=TOTAL, src=V("9126"), ss=9.1 - 2.0)]   # ponte: discesa fino in buca -> riparte la risalita
     return sh
 
 
@@ -98,8 +100,8 @@ KG180 = k.label_img("180 KG", k.ORANGE, size=64, padx=26)
 def layers():
     return [
         still(KG180, 0.0, 3.0, 60 + KG180.width / 2, 300),
-        still(text_em("6 singole a *210* *kg.*", 78), 0.0, 1.3),
-        still(text_em("Una settimana dopo, a 180,\nla schiena *si* *blocca*", 70, "💔"), 1.3, 3.0),
+        still(text_em("6 singole a *210* *kg.*", 78), 0.0, RISE_D),
+        still(text_em("Una settimana dopo, a 180,\nla schiena *si* *blocca*", 70, "💔"), RISE_D, 3.0),
         still(text_em("UN MESE DI RIABILITAZIONE", 60), 3.0, 8.0, 540, 275),
         points(),
         still(text_em("Oggi si *riparte.*", 84), 8.0, 11.0),
@@ -108,7 +110,7 @@ def layers():
     ]
 
 
-SFX = [(1.95, "hit", 0.05)]       # solo sulla caduta, leggerissimo
+SFX = [(RISE_D + 0.5, "hit", 0.05)]       # solo sulla caduta, leggerissimo
 
 if __name__ == "__main__":
     out = f"{OUT}/infortunio.mp4"
