@@ -46,7 +46,8 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 - Temi chiusi come trial: "fidarsi del coach" (Elisabetta), "dalla palestra allo streetlifting".
 
 ## In corso (05/12)
-- Vincenzo V2 pubblicato oggi come trial (V1 archiviato): finale "Se anche tu hai due gare vicine... salvalo",
+- Vincenzo V2 (06/12): 26,9% salti, 1.425 views, 1 salvataggio netto: stesso tetto della V1 -> feed, tema chiuso come
+  trial. Lezione: motivo per salvare a schermo entro l'8° s. Era: V2 pubblicato come trial (V1 archiviato): finale "Se anche tu hai due gare vicine... salvalo",
   commento fissato "Commenta GARA e ti mando la programmazione completa di queste 11 settimane", caption con parola
   GARA. File: `projects/vincenzo_v2.md`. Se Manuel lo chiede: PDF pulito delle 11 settimane da mandare a chi commenta.
 - Prossimo reel: l'infortunio di Manuel (lombare, settima singola a 180 kg la settimana dopo 6 singole a 210, un mese di

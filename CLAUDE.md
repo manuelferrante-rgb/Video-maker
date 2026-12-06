@@ -572,3 +572,12 @@ regola pratica che chi guarda puo' applicare a se' (motivo per salvare) e una CT
   manuelferrante.it, va bene cosi'. Programmi PDF (9/19 EUR): NON in bio; restano l'alternativa da proporre in DM a chi e'
   indeciso sul coaching ("intanto usa questo programma"). Prossimi passi rimandati (ponte di dicembre): foto profilo,
   copertine, reel infortunio, "Inizia qui", registrazioni.
+
+## Insight 06/12: Vincenzo V2 (stesso reel, finale "salvalo" + programmazione in caption, ~20 s, trial 05/12)
+Netti dopo ~1 giorno: 1.425 views, 1.271 persone, salti 26,9% (lower), media 8 s su 20, 8 like (like rate 0,7% higher),
+0 commenti, 1 salvataggio, 0 condivisioni; 81,5% tab Reels, 15,8% Esplora. Curva: scende fino al 50% a ~5 s, ~38% a 7 s,
+poi piatta (~30%) fino a ~17 s, crollo finale sulla CTA. Stesso tetto della V1 (1.326): il finale "salvalo" non ha
+sbloccato i salvataggi. Cause: la regola da salvare arriva a ~14-17 s, quando guarda ~1 persona su 4; il valore (la
+programmazione) sta in caption, non a schermo; la regola "due gare vicine" riguarda pochi. Lezione: il motivo per
+salvare va MOSTRATO a schermo entro l'8° s e deve valere per molti. Decisione: Vincenzo nel feed (prova dei risultati
+per chi visita il profilo), tema chiuso come trial.
