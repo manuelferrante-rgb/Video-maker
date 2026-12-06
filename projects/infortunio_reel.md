@@ -27,3 +27,7 @@ Manca: video delle 6 singole a 210 (se 9126 non lo e').
 1. IMG_7840 (05/10) e' la singola a 180 in cui si e' fatto male?
 2. IMG_9126 / 9299 / 9305 (18-25/11) = ritorno al carico? Quanti kg?
 3. Nomi esatti degli esercizi di rehab (per l'eventuale regalo "commenta SCHIENA").
+
+## Prompt per la chat editor (da incollare dopo le conferme)
+Vedi la risposta in chat del 06/12: struttura 15 s, 4 blocchi (caduta 180 -> riabilitazione con i 3 punti da salvare ->
+ripartenza -> chiusura a loop), CTA "Commenta SCHIENA", riga fisioterapista, copertina a terra con 💔.
