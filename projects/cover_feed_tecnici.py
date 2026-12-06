@@ -16,6 +16,9 @@ COVERS = {
     # t = fotogramma; erase = riquadri (x0,y0,x1,y1 in 1080x1920) con scritte bruciate da togliere (inpaint)
     "tira_giu": dict(src="tira_giu_hq.mp4", t=3.6, zoom=1.0, dy=0,
                      big="+75 KG", big_xy=(22, 738), l1="TIRO GIÙ", l2="LA SBARRA", gap=0, erase=[]),
+    # in buca a 200 kg con le guance gonfie: il respiro si vede
+    "aria_pancia": dict(src="aria_pancia.mp4", t=0.4, zoom=1.0, dy=0, big="200 KG", big_xy=(22, 440), big_pady=32,
+                        l1="L'ARIA VA", l2="IN PANCIA", gap=0, padx=150, padx2=158, erase=[]),
     # titolo sopra il sottotitolo bruciato (y ~860-1040) e niente etichetta kg: il numero e' nel titolo
     "tempo": dict(src="tempo.mp4", t=0.3, zoom=1.0, dy=0, big=None, tag="TEMPO IN PALESTRA", ty=792,
                   l1="NON TI RUBA TEMPO.", l2="LO PERDI TU.", size=84, gap=0, padx=62, erase=[]),
@@ -65,12 +68,13 @@ def make(name):
 
     # kg grandi in riquadro arancio (copre l'etichetta piccola bruciata nel reel)
     if c.get("big"):
-        box(im, c["big"], c["big_xy"][0], c["big_xy"][1], 122, ORANGE, pad=(26, 22), align="l")
+        box(im, c["big"], c["big_xy"][0], c["big_xy"][1], 122, ORANGE, pad=(26, c.get("big_pady", 22)), align="l")
 
     # serie + titolo
     y = box(im, c.get("tag", "UN DETTAGLIO"), W / 2, c.get("ty", 1300), 40, (255, 255, 255), fg=(0, 0, 0), pad=(20, 10))
     y = box(im, c["l1"], W / 2, y + 14, c.get("size", 104), (0, 0, 0), pad=(c.get("padx", 34), 18))
-    box(im, c["l2"], W / 2, y + c.get("gap", 4), c.get("size", 104), ORANGE)
+    p2 = c.get("padx2", 34)
+    box(im, c["l2"], W / 2, y + c.get("gap", 4), c.get("size", 104), ORANGE, pad=(p2, 18))
     im = im.convert("RGB")
     im.save(f"{D}/copertina_{name}.jpg", quality=95)
     im.crop((0, 240, W, 1680)).resize((540, 720), Image.LANCZOS).save(f"{D}/griglia_{name}.jpg", quality=92)
