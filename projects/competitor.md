@@ -16,3 +16,10 @@ Lettura: tra i competitor esplodono (a) caso reale con numero e posta in gioco (
 (b) tecnica pratica su un errore preciso dello squat/stacco, (c) frasi forti di persone autorevoli. Le gare e i record
 degli atleti portano commenti (community che tifa). Coerente con i dati di Manuel: numero + caso + un dettaglio tecnico.
 Script: `projects/ig_api.py` -> competitor(username).
+
+## Aggiornamento 07/12 (report settimanale)
+- lucian.stanut 25.030 follower, mediana 124: virali "aggiustamenti tecnici" (587) e propria alzata pesante (444);
+  parola chiave in commento con reel incompleto ("Commenta Dip per il video completo": 23 commenti).
+- tonioesposito 16.019, mediana 135: storytelling su atleti famosi (Larratt 1.785 like, 13x), record con numero in apertura.
+- giussiiii 3.128: carosello guida ai punti deboli, preparazione gara (9-14 commenti).
+- Prossimo a rotazione: filippo_dalbero.
