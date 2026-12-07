@@ -31,3 +31,16 @@ Manca: video delle 6 singole a 210 (se 9126 non lo e').
 ## Prompt per la chat editor (da incollare dopo le conferme)
 Vedi la risposta in chat del 06/12: struttura 15 s, 4 blocchi (caduta 180 -> riabilitazione con i 3 punti da salvare ->
 ripartenza -> chiusura a loop), CTA "Commenta SCHIENA", riga fisioterapista, copertina a terra con 💔.
+
+## Insight V1 (06/12, ~1 giorno) e piano V2 (07/12)
+V1 (muto, 15 s, montaggio in `projects/infortunio_reel.py` sul branch claude/cool-brown-fv04ht): 2.223 views, 1.803
+persone, salti 36,5%, media 7 s su 15, like 0,6%, salv 0,3% (4 netti), 0 commenti netti, 11 visite profilo, 2 follow;
+68,9% tab Reels; 25-34 48%, 35-44 16%, 18-24 22%; uomini 95%; Italia 97,5%.
+Curva: scende senza pause da 0 a 7 s (100 -> 68% a 2,8 s, 35% a 7 s), poi piatta, crollo a ~12,5 s sulla CTA.
+Cause: 0-3 s la caduta non si capisce (buio, montanti davanti, veloce) e prima si legge "6 singole a 210"; 3-8 s sei
+clip da 0,8 s + 3 punti generici: non si capisce cosa fai ne' perche'; "Oggi si riparte" non e' vero (Manuel non si e'
+mai fermato del tutto, ha fatto anche 180x4, non e' ancora tornato pesante); CTA dopo la media di visione.
+Manuel: lo vuole rifare piu' professionale, che si veda bene l'infortunio e poi la parte di prevenzione.
+V2: storia vera "a 180 la schiena si blocca -> non mi fermo, cambio cosa allenare -> 3 esercizi che restano fissi anche
+senza dolore", con la voce di Manuel, ogni esercizio 2,5-3 s col nome e il perche', reel volutamente incompleto
+(serie e ripetizioni a chi commenta SCHIENA), CTA a schermo dal 6° s. Mancano i nomi esatti dei 3 esercizi.
