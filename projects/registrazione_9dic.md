@@ -109,3 +109,30 @@ Stile delle 4 nuove del feed: alzata a tutto schermo, kg in riquadro arancio, "U
 
 ## Prossima sessione (sabato o lunedi'): panca "la spinta parte dai piedi" (150 kg), squat tecnico; reel solo testo
 "Non ti serve una scheda nuova. Ti serve finire quella che hai." si monta senza registrare (squat IMG_9126).
+
+## PRIORITA' 09/12: reel fissato "INIZIA QUI" (al posto del fissato di Nicolo', primo in griglia)
+Obiettivo (Manuel): chi arriva sul profilo, anche amatore (es. una viaggiatrice con dubbi sulla costanza), capisce in
+<20 s chi e' Manuel, che il metodo si adatta a tutti (palestra, corpo libero, casa), come funziona il coaching, le prove
+con gli atleti, e l'unica azione: scrivere ANALISI. Target principale invariato (atleta che vuole fare gare).
+Copy (in camera, viso intero, 1,1x, ~18 s):
+1. "Ho allenato piu' di 100 persone: da chi non faceva una trazione a chi sale in pedana."
+2. "Il metodo e' lo stesso, cambia dove ti alleni: palestra, corpo libero, anche a casa."
+3. "Prima guardo come ti muovi, poi costruisco la programmazione sul tuo obiettivo, e ogni settimana correggo i tuoi video."
+4. "Jasmin: 200 kg di squat. Lorenzo: 75 kg di dip. Nicolo': 70 kg alle trazioni."
+5. "Vuoi capire da dove partire? Scrivimi ANALISI."
+Montaggio: 0-3 s raffica di alzate vere (squat 200, dip 75, gara in pedana) con "100+ ATLETI"; frase 2 tre riquadri
+PALESTRA / CORPO LIBERO / CASA; frase 3 split con Manuel sotto e 3 passi animati ANALISI -> PROGRAMMAZIONE -> CORREZIONE
+VIDEO; frase 4 le alzate con nome + kg; "Scrivimi ANALISI 📩" fisso dal 12° s. Niente loop (e' un fissato).
+Girato: parlato in camera; Manuel che guarda/corregge al telefono il video di un atleta; la scheda sul telefono o pc;
+un esercizio a corpo libero (parco o casa); i video degli atleti (squat 200 Jasmin, dip 75 Lorenzo, trazione Nicolo',
+un momento di gara in pedana) da ricaricare su Drive.
+Copertina: "INIZIA QUI" grande + "COME LAVORO" in arancio, Manuel davanti con un'alzata/gara dietro, ritaglio 3:4.
+Caption:
+  Se sei appena arrivato qui, parti da questo video.
+  Sono Manuel, atleta di streetlifting e coach di forza online. Ho allenato oltre 100 persone: chi non faceva una
+  trazione, chi si allena a casa o in viaggio, chi prepara una gara. Il metodo e' sempre lo stesso: guardo come ti
+  muovi, costruisco la programmazione sul tuo obiettivo e correggo i tuoi video ogni settimana.
+  Vuoi capire da dove partire? Scrivimi ANALISI in DM e guardo la tua alzata, gratis 📩
+Commento fissato: Scrivimi ANALISI in DM: guardo la tua alzata e ti dico da dove partirei 📩
+Fissati consigliati: 1) Inizia qui (nuovo) 2) Risultati dei miei atleti (carosello da aggiornare: gare di Elia e
+Nicolo', Lorenzo 75 kg di dip e muscle up, test sui massimali; nuova copertina) 3) Da 0 a 75 (trazioni, resta).
