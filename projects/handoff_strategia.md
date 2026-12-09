@@ -72,3 +72,7 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   fermo immagine) in allenamento guardando in camera.
 - Reel infortunio: materiale analizzato e prompt per la chat editor in `projects/infortunio_reel.md`; da confermare
   data/kg di IMG_7840 e degli squat di novembre e nomi degli esercizi di rehab.
+- Riferimento 09/12 (carosello di _themarketingclub, "Boring vs Viral"): stesso contenuto, cambia la cornice. I ganci
+  "virali" hanno 4 leve: punto di vista personale/autorita' ("come fiorista"), posta in gioco o negazione ("eviterei",
+  "smetti di"), dettaglio preciso ("10 minuti prima"), sguardo dell'esperto ("cosa vorrebbe il tuo parrucchiere").
+  Coerente con i nostri dati (numero + caso + contrasto batte la domanda generica). Applicazioni nei ganci dei prossimi reel.
