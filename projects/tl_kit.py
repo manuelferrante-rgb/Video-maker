@@ -390,7 +390,7 @@ def build(out, total, shots, layers, sfx=(), voice=(), sfx_target=-20.0, cut_swo
         af = f"{comp}volume={gain:.2f}dB,alimiter=limit=0.89:attack=4:release=60:level=disabled"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmpv, "-f", "f32le", "-ar", str(sr), "-ac", "2",
                         "-i", raw, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", af, "-c:a", "aac",
-                        "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
+                        "-b:a", "192k", "-t", f"{total}", "-movflags", "+faststart", out], check=True)
         if target is None or not np.any(mixa):
             break
         li = lufs(out)

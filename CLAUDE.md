@@ -747,3 +747,13 @@ sbloccato i salvataggi. Cause: la regola da salvare arriva a ~14-17 s, quando gu
 programmazione) sta in caption, non a schermo; la regola "due gare vicine" riguarda pochi. Lezione: il motivo per
 salvare va MOSTRATO a schermo entro l'8° s e deve valere per molti. Decisione: Vincenzo nel feed (prova dei risultati
 per chi visita il profilo), tema chiuso come trial.
+
+## Reel "+100 kg di dip: non spingo me stesso" (09/12/2026, `projects/dip_100.py`, girato in `src_9dic/`)
+11,1 s a 1,1x (le frasi registrate sono corte). Apre sul dip di gara in discesa con "UN DETTAGLIO" + "+100 KG"; split
+(6841 in alto con 3 frecce che spingono la parallela giu', Manuel sotto); split 7834 con SPALLE IN AVANTI / ADDOME DURO;
+9693 a tutto schermo con il riquadro BLOCCO UNICO che segue il busto (`TORSO` misurato ogni 0,2 s); 7834 su "Salvalo";
+ponte "Perche'?" sulla discesa di gara (loop esatto). CTA fissa dal 6,2 s "TU: DIP A CORPO LIBERO / O ZAVORRATI? 👇".
+tl_kit: il mux usava -shortest e perdeva gli ultimi 4 fotogrammi: ora `-t total`. Negli split con jump cut della camera
+la clip in alto va letta UNA volta per frase (stesso `pre` per tutti i sotto-pezzi), se no riparte a ogni taglio.
+Materiale degli altri 3 reel (trazioni, infortunio, inizia qui) gia' scaricato e trascritto in `src_9dic/`,
+`out/9dic/tr_*.json`. Infortunio: la parola chiave detta per ultima e' RINFORZO (prima MOBILITA', ROUTINE).
