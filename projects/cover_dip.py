@@ -43,7 +43,7 @@ im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
 
 box(im, "+100 KG", 40, 300, 122, ORANGE, pad=(26, 22), align="l")       # kg sopra, titolo sotto (come le altre)
 y = box(im, "UN DETTAGLIO", W / 2, 1365, 40, (255, 255, 255), fg=(0, 0, 0), pad=(20, 10))
-y = box(im, "ALLONTANA", W / 2, y + 12, 96, (0, 0, 0))
+y = box(im, "SPINGI CONTRO", W / 2, y + 12, 96, (0, 0, 0))
 box(im, "LE PARALLELE", W / 2, y, 96, ORANGE)
 im = im.convert("RGB")
 im.save(f"{D}/copertina_dip.jpg", quality=95)
