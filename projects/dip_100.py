@@ -19,10 +19,10 @@ EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 
 PIECES = [
     (P, 19.95, 23.12, "Faccio 100 kg / di dip zavorrati | e non penso / a spingermi su,", "nosplit"),
-    (P, 28.7, 30.75, "ma spingere / le parallele | verso il basso."),
+    (P, 28.7, 30.75, "ma spingere le parallele / verso il basso."),
     (P, 36.1, 38.1, "Spalle in avanti / e addome duro."),
-    (P, 45.3, 48.02, "Resta un blocco unico | dalla discesa / fino alla chiusura."),
-    (P, 61.5, 63.75, "Salvalo e provalo | nella prossima serie."),
+    (P, 45.3, 47.62, "Resta un blocco unico | dalla discesa / fino alla chiusura.", "fix_b"),   # 47,62: fine di "chiusura", poi "riesco"
+    (P, 61.5, 63.75, "Salvalo e provalo / nella prossima serie."),
     (P, 72.7, 73.45, "Perché?"),
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.14)
@@ -34,7 +34,10 @@ T_BASSO = rt(30.0)       # "verso il basso": frecce
 T_ADD = rt(37.2)         # "addome duro"
 T_CTA = max(6.0, T_BLO)  # domanda fissa dal 6° secondo
 
-GARA_SS = 35.9           # in discesa: il primo fotogramma e' gia' in movimento, spinta fino al blocco a ~38,8
+GARA_SS = 37.4           # in buca: il reel parte con la risalita (spinta fino al blocco a ~38,8)
+PON_SS = 36.3            # ponte: ultimi gradi della discesa sotto "Perche'?", arriva in buca a 37,4 = primo fotogramma
+T_PONV = T_END - (GARA_SS - PON_SS)   # il video del ponte parte prima della voce "Perche'?"
+T_SU = 2.0               # gancio a tutto schermo fino a 39,4 (in alto, fermo prima che entrino i giudici)
 CAM_Y0 = 300             # ritaglio della camera nella meta' bassa (viso intero, bocca visibile)
 
 
@@ -66,18 +69,19 @@ Y41, Y34 = 600, 400      # ritaglio della meta' alta: 6841 (parallele a y 660), 
 
 
 def shots():
-    cam_par = vo.cam_shots(G[1], T_SPA, z0=1, z1=1, c=(540, 960))
-    pre_par = split_pre(D41, 13.75, Y41, T_SPA - T_PAR)   # una sola lettura per tutta la frase (jump cut sotto)
+    # split da "e non penso..." (T_SU) a fine "verso il basso": sopra 6841 discesa -> spinta, sotto Manuel
+    cam0 = [dict(s, t0=T_SU, ss=s["ss"] + (T_SU - s["t0"]) * s["sp"]) for s in vo.cam_shots(G[0], T_PAR, z0=1, z1=1)
+            if s["t1"] > T_SU]
+    cam_par = cam0 + vo.cam_shots(G[1], T_SPA, z0=1, z1=1, c=(540, 960))
+    pre_par = split_pre(D41, 13.75 - (T_PAR - T_SU), Y41, T_SPA - T_SU)   # una sola lettura (jump cut sotto)
     for s in cam_par:
         s["pre"] = pre_par
-    cam_spa = vo.cam_shots(G[2], T_BLO, z0=1, z1=1, c=(540, 960))
-    pre_spa = split_pre(D34, 15.85, Y34, T_BLO - T_SPA)
-    for s in cam_spa:
-        s["pre"] = pre_spa
-    return ([dict(t0=0, t1=T_PAR, src=GARA, ss=GARA_SS)] + cam_par + cam_spa +
-            [dict(t0=T_BLO, t1=T_SAL, src=D93, ss=9.7),
-             dict(t0=T_SAL, t1=T_PON, src=D34, ss=20.2),
-             dict(t0=T_PON, t1=T_END, src=GARA, ss=GARA_SS - (T_END - T_PON))])
+        s["c"] = (540, 960)
+    return ([dict(t0=0, t1=T_SU, src=GARA, ss=GARA_SS)] + cam_par +
+            [dict(t0=T_SPA, t1=T_BLO, src=D34, ss=15.85),
+             dict(t0=T_BLO, t1=T_SAL, src=D93, ss=9.7),
+             dict(t0=T_SAL, t1=T_PONV, src=D34, ss=20.2),
+             dict(t0=T_PONV, t1=T_END, src=GARA, ss=PON_SS)])
 
 
 # ------------------------------------------------------------------ grafiche
@@ -92,10 +96,10 @@ def hook_labels():
     big = k.label_img("+100 KG", k.ORANGE, size=150, padx=46)
 
     def fn(im, t):
-        if t < T_PAR:
-            a = 1 - k.ease((t - (T_PAR - 0.12)) / 0.12)
-            k.put(im, serie, 540, 285, 1, a)
-            k.put(im, big, 540, 430, 1, a)
+        if t < T_SU:
+            a = 1 - k.ease((t - (T_SU - 0.12)) / 0.12)
+            k.put(im, serie, 540, 340, 1, a)
+            k.put(im, big, 540, 500, 1, a)
     return fn
 
 
@@ -126,9 +130,9 @@ def chips_spa():
     def fn(im, t):
         if not (T_SPA <= t < T_BLO):
             return
-        k.put(im, a, 540, 95, k.pop((t - T_SPA) / 0.25))
+        k.put(im, a, 540, 340, k.pop((t - T_SPA) / 0.25))
         if t >= T_ADD:
-            k.put(im, b, 540, 190, k.pop((t - T_ADD) / 0.25))
+            k.put(im, b, 540, 440, k.pop((t - T_ADD) / 0.25))
     return fn
 
 
@@ -190,13 +194,13 @@ def blocco():
                         e = (c[0] + v[0] / n * 60, c[1] + v[1] / n * 60)
                         d.line([P_(*c), P_(*e)], fill=k.ORANGE + (255,), width=12 * ss)
         k.aa(im, (min(xs) - 20, min(ys) - 20, max(xs) + 20, max(ys) + 20), draw)
-        k.put(im, chip, 540, 545, k.pop((t - T_BLO - 0.25) / 0.3))
+        k.put(im, chip, 540, 580, k.pop((t - T_BLO - 0.25) / 0.3))
     return fn
 
 
 def domanda():
-    r1 = k.label_img("TU: DIP A CORPO LIBERO", k.BLACK, size=58)
-    r2 = k.label_img("O ZAVORRATI?", k.ORANGE, size=58)
+    r1 = k.label_img("TU DOVE TI PIANTI:", k.BLACK, size=58)
+    r2 = k.label_img("BASSO O CHIUSURA?", k.ORANGE, size=58)
     em = emoji("👇", 54)
     w = max(r1.width, r2.width + 66)
     img = Image.new("RGBA", (w, r1.height + r2.height + 8), (0, 0, 0, 0))
@@ -206,8 +210,8 @@ def domanda():
     img.alpha_composite(em, (x2 + r2.width + 12, r1.height + 8 + (r2.height - 54) // 2))
 
     def fn(im, t):
-        if T_CTA <= t < T_PON:
-            k.put(im, img, 540, 345, k.pop((t - T_CTA) / 0.3))
+        if T_CTA <= t < T_END:
+            k.put(im, img, 540, 400, k.pop((t - T_CTA) / 0.3))
     return fn
 
 
@@ -218,7 +222,7 @@ def salva_icon(t0, t1):
         s = k.pop((t - t0) / 0.3) * (1 - k.ease((t - (t1 - 0.12)) / 0.12))
         if s <= 0:
             return
-        cx, cy, w, h = 950, 1250, 64 * s, 88 * s
+        cx, cy, w, h = 540, 1270, 64 * s, 88 * s
 
         def draw(d, P_, ss):
             pts = [(cx - w / 2, cy - h / 2), (cx + w / 2, cy - h / 2), (cx + w / 2, cy + h / 2), (cx, cy + h / 4),
@@ -229,14 +233,14 @@ def salva_icon(t0, t1):
 
 
 def sub_y(t):
-    return 1045 if T_PAR <= t < T_BLO else 1450
+    return 1070 if T_SU <= t < T_SPA else 1450
 
 
 def build(test=None):
     sh = shots()
     pages = vo.kara_pages(VOICE, TRJ)
-    L = [hook_labels(), arrows_par(), chips_spa(), blocco(), domanda(), salva_icon(rt(61.6), T_PON),
-         vo.kara_layer(pages, y=sub_y, size=70, end=T_END, first_from=0.0)]
+    L = [hook_labels(), arrows_par(), chips_spa(), blocco(), domanda(), salva_icon(rt(61.6), T_PONV),
+         vo.kara_layer(pages, y=sub_y, size=70, end=T_END, maxw=880, first_from=0.0)]
     sfx = [(T_PAR + 0.15, "disegno", 0.18), (T_BASSO, "pop", 0.2), (T_SPA, "pop", 0.2), (T_ADD, "pop", 0.2),
            (T_BLO + 0.05, "disegno", 0.2), (T_BLO + 0.3, "pop", 0.2), (T_CTA, "pop", 0.22),
            (rt(61.6), "pop", 0.2)]

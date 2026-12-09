@@ -753,6 +753,12 @@ per chi visita il profilo), tema chiuso come trial.
 (6841 in alto con 3 frecce che spingono la parallela giu', Manuel sotto); split 7834 con SPALLE IN AVANTI / ADDOME DURO;
 9693 a tutto schermo con il riquadro BLOCCO UNICO che segue il busto (`TORSO` misurato ogni 0,2 s); 7834 su "Salvalo";
 ponte "Perche'?" sulla discesa di gara (loop esatto). CTA fissa dal 6,2 s "TU: DIP A CORPO LIBERO / O ZAVORRATI? 👇".
+Correzioni di Manuel (09/12, valgono sempre): taglio pulito a fine frase (niente inizio della parola dopo: "chiusura"
+finisce a 47,62, poi "riesco"; controllare l'energia, l'ASR "indovina" le parole spezzate); titoli ed etichette in alto
+da y ~300 (mai sopra y 250) e niente nella colonna dei pulsanti a destra (x > 960, y 1100-1650): icona salva al centro;
+loop: il reel parte in buca con la risalita (gara 37,4) e il ponte mette gli ultimi gradi della discesa (36,3-37,4)
+sotto "Perche'?", iniziando prima della voce; domanda "TU DOVE TI PIANTI: / BASSO O CHIUSURA? 👇" dal 6° s alla fine;
+pagine dei sottotitoli = frasi di senso compiuto. Versione finale 10,7 s, -14 LUFS.
 tl_kit: il mux usava -shortest e perdeva gli ultimi 4 fotogrammi: ora `-t total`. Negli split con jump cut della camera
 la clip in alto va letta UNA volta per frase (stesso `pre` per tutti i sotto-pezzi), se no riparte a ogni taglio.
 Materiale degli altri 3 reel (trazioni, infortunio, inizia qui) gia' scaricato e trascritto in `src_9dic/`,

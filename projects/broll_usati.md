@@ -133,8 +133,8 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
   IMG_9469 1,77; IMG_9473 18,07 (0,83 s l'una); IMG_9605 5,8-6,8; IMG_9609 1,8-2,8; IMG_9299 2,9-4,9
 
 ## Reel "+100 kg di dip: non spingo me stesso" (09/12/2026, `projects/dip_100.py`)
-- Dip 100 kg gara.MOV: 35,9-38,7 (apertura) e 35,3-35,9 (ponte del loop)
-- IMG_6841: 13,75-15,5 (spinta, frecce sulle parallele)
+- Dip 100 kg gara.MOV: 37,4-39,4 (apertura dalla buca) e 36,3-37,4 (ponte del loop)
+- IMG_6841: 12,9-15,5 (discesa e spinta, frecce sulle parallele)
 - IMG_7834: 15,85-17,5 (spalle avanti / addome duro), 20,2-22,1 (salvalo)
 - IMG_9693: 9,7-12,1 (blocco unico)
-- IMG_9705 (parlato): 20,0-23,1 / 28,8-30,7 / 36,2-38,0 / 45,4-48,0 / 61,6-63,7 / 72,7-73,4
+- IMG_9705 (parlato): 20,0-23,1 / 28,8-30,7 / 36,2-38,0 / 45,4-47,62 / 61,6-63,7 / 72,7-73,4
