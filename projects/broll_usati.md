@@ -137,4 +137,4 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 - IMG_6841: 12,9-15,5 (discesa e spinta, frecce sulle parallele)
 - IMG_7834: 15,85-17,5 (spalle avanti / addome duro), 20,2-22,1 (salvalo)
 - IMG_9693: 9,7-12,1 (blocco unico)
-- IMG_9705 (parlato): 20,0-23,1 / 28,8-30,7 / 36,2-38,0 / 45,4-46,51 + 54,74-56,4 / 61,6-63,7 / 72,7-73,4
+- IMG_9705 (parlato): 20,0-23,1 / 28,8-30,7 / 36,2-38,0 / 45,4-47,83 / 61,6-63,7 / 72,7-73,4
