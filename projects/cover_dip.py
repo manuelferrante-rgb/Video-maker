@@ -8,10 +8,10 @@ from PIL import Image, ImageDraw, ImageFont
 
 R, W, H = "/home/user/Video-maker", 1080, 1920
 D = f"{R}/out/cover_dip"
-SRC, T = f"{R}/src_9dic/b2/dip_gara_100.mov", 34.3
+SRC, T = f"{R}/src_9dic/b2/dip_gara_100.mov", 36.9   # in buca (Manuel 09/12)
 ORANGE = (232, 102, 44)
 FB = "/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf"
-Z, CX, CY = 1.3, 500, 930          # zoom e centro (Manuel in chiusura sulle parallele)
+Z, CX, CY = 1.6, 505, 1030         # zoom e centro: Manuel in buca al centro
 subprocess.run(["mkdir", "-p", D])
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(T), "-i", SRC, "-frames:v", "1", "-vf",
                 "scale=in_color_matrix=bt2020:out_color_matrix=bt709,scale=1080:1920", f"{D}/frame.png"], check=True)
@@ -33,15 +33,20 @@ cw, ch = W / Z, H / Z
 x0 = min(max(CX - cw / 2, 0), W - cw)
 y0 = min(max(CY - ch / 2, 0), H - ch)
 im = src.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.LANCZOS)
+from PIL import ImageEnhance, ImageFilter            # HLG letto come SDR e' piatto: un filo di contrasto e colore
+im = ImageEnhance.Contrast(im).enhance(1.12)
+im = ImageEnhance.Color(im).enhance(1.06)
+im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=50, threshold=2))
 a = np.asarray(im).astype(np.float32)
 yy = np.linspace(0, 1, H)[:, None, None]
-a *= 1 - 0.5 * np.clip((yy - 0.7) / 0.18, 0, 1)
+a *= 1 - 0.45 * np.clip((0.3 - yy) / 0.18, 0, 1)        # piu' scuro in alto, dove va il titolo
 im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
 
-box(im, "+100 KG", 40, 300, 122, ORANGE, pad=(26, 22), align="l")
-y = box(im, "UN DETTAGLIO", W / 2, 1365, 40, (255, 255, 255), fg=(0, 0, 0), pad=(20, 10))
-y = box(im, "NON SPINGO", W / 2, y + 12, 96, (0, 0, 0))
-box(im, "ME STESSO", W / 2, y, 96, ORANGE)
+# titolo in alto sul muro (libero), kg in basso accanto ai dischi: Manuel in buca resta tutto visibile
+y = box(im, "UN DETTAGLIO", W / 2, 270, 40, (255, 255, 255), fg=(0, 0, 0), pad=(20, 10))
+y = box(im, "NON PENSARE", W / 2, y + 12, 96, (0, 0, 0))
+box(im, "A QUESTO", W / 2, y, 96, ORANGE)
+box(im, "+100 KG", 30, 1430, 100, ORANGE, pad=(22, 20), align="l")
 im = im.convert("RGB")
 im.save(f"{D}/copertina_dip.jpg", quality=95)
 im.crop((0, 240, W, 1680)).resize((540, 720), Image.LANCZOS).save(f"{D}/anteprima_griglia.jpg", quality=92)
