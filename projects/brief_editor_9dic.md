@@ -85,3 +85,9 @@ dell'alzata, NESSUN nome. I video degli atleti arrivano dopo: prepara la struttu
   1030673239531310614.mp4 squat pesante, 2628203543149829975.mp4 trazioni (donna), 7919076589929810437.mp4 muscle up
   zavorrato a petto nudo, 9104836285343693652.mov stacco sumo, -8681201910435450195.mov panca. Kg: chiedili a Manuel per
   ogni clip; senza kg certi, niente numero.
+
+## Messaggio 2 (09/12 sera): indicazioni di stile per Trazioni, Infortunio V2, Inizia qui
+Manuel: piu' animati, alternando animazioni fatte da Claude (SOLO a meta' schermo, in split) e i suoi B-roll fatti bene
+(un po' a tutto schermo, un po' a meta'). Inizia qui: la scheda (ScreenRecording) va ricreata come animazione pulita
+sul passo PROGRAMMAZIONE / CORREZIONE VIDEO, insieme a IMG_9172 (correzione al pc) e alle alzate. Tutti: titoli da
+y >= 300 (safe zone), tagli audio puliti, loop anticipato, controllo completo di audio e sottotitoli.
