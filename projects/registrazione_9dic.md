@@ -118,7 +118,8 @@ Copy (in camera, viso intero, 1,1x, ~18 s):
 1. "Ho allenato piu' di 100 persone: da chi non faceva una trazione a chi sale in pedana."
 2. "Il metodo e' lo stesso, cambia dove ti alleni: palestra, corpo libero, anche a casa."
 3. "Prima guardo come ti muovi, poi costruisco la programmazione sul tuo obiettivo, e ogni settimana correggo i tuoi video."
-4. "Jasmin: 200 kg di squat. Lorenzo: 75 kg di dip. Nicolo': 70 kg alle trazioni."
+4. "Quelli che vedi sono atleti che alleno: ognuno con il suo punto di partenza e il suo obiettivo."
+(Manuel 09/12: niente nomi in questo reel; sotto la voce scorrono i suoi atleti con solo i kg dell'alzata.)
 5. "Vuoi capire da dove partire? Scrivimi ANALISI."
 Montaggio: 0-3 s raffica di alzate vere (squat 200, dip 75, gara in pedana) con "100+ ATLETI"; frase 2 tre riquadri
 PALESTRA / CORPO LIBERO / CASA; frase 3 split con Manuel sotto e 3 passi animati ANALISI -> PROGRAMMAZIONE -> CORREZIONE
@@ -136,3 +137,7 @@ Caption:
 Commento fissato: Scrivimi ANALISI in DM: guardo la tua alzata e ti dico da dove partirei 📩
 Fissati consigliati: 1) Inizia qui (nuovo) 2) Risultati dei miei atleti (carosello da aggiornare: gare di Elia e
 Nicolo', Lorenzo 75 kg di dip e muscle up, test sui massimali; nuova copertina) 3) Da 0 a 75 (trazioni, resta).
+
+## Caricamento (09/12): tutto in UNA cartella Drive, "nuova" (1Ko5w_pQKPRjSpGm9DkB8uOMUMCLhHmxh), nomi con prefisso:
+iniziaqui_parlato, iniziaqui_telefono, iniziaqui_scheda, iniziaqui_corpolibero, atleta_<alzata>_<kg> (es. atleta_squat_200),
+trazioni_parlato, trazioni_frontale, trazioni_lato, dip_parlato, dip_lato, dip_34, schiena_voce, schiena_es1/2/3, squat_lato.
