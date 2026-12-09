@@ -76,3 +76,27 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   "virali" hanno 4 leve: punto di vista personale/autorita' ("come fiorista"), posta in gioco o negazione ("eviterei",
   "smetti di"), dettaglio preciso ("10 minuti prima"), sguardo dell'esperto ("cosa vorrebbe il tuo parrucchiere").
   Coerente con i nostri dati (numero + caso + contrasto batte la domanda generica). Applicazioni nei ganci dei prossimi reel.
+
+## Stato al 09/12 sera (passaggio alla nuova chat strategia)
+- DIP +100 (gara): pronto da pubblicare come trial. Copertina `projects/cover_dip.py` ("+100 KG" sopra la testa,
+  "UN DETTAGLIO", "SPINGI CONTRO / LE PARALLELE", punto piu' basso 37,8 s, tonemap mobius). Caption e commento
+  definitivi in `projects/registrazione_9dic.md` (CTA "Tu dove ti pianti, in BASSO o in CHIUSURA? Scrivimelo nei
+  commenti 👇"). Correzioni mandate all'editor: audio dopo "chiusura", titoli dentro la safe zone (da y 300), loop
+  anticipato, domanda a schermo BASSO/CHIUSURA. Da Manuel dopo 24 ore: % di salti.
+- In montaggio dall'editor (brief `projects/brief_editor_9dic.md`, due messaggi): TRAZIONI "Da 3 a +75 kg" (commenta
+  TRAZIONI, programma gratis: ok di Manuel), INFORTUNIO V2 "3 esercizi che non tolgo piu'" (parola chiave da verificare:
+  forse ROUTINE), INIZIA QUI (fissato, senza nomi degli atleti, scheda animata). Per ognuno: copertina, caption e
+  commento li fa la chat strategia quando arriva il montato, nello stile delle copertine del feed.
+- Stile copertine: alzata vera, kg in arancio, "UN DETTAGLIO", titolo nero + arancio in basso, ritaglio 3:4 controllato.
+  Manuel vuole titoli che incuriosiscano MA si capiscano; frasi brevi; CTA semplici ("Scrivimelo nei commenti"), niente
+  formule tipo "rispondo a tutti". Clip HDR: tonemap mobius (non HLG letto come SDR: bianchi bruciati).
+- Fissati: 1) Inizia qui (da pubblicare) 2) Risultati dei miei atleti (carosello da aggiornare: gare di Elia e Nicolo',
+  Lorenzo 75 kg dip, muscle up da chiarire: 21/22/25?) 3) Da 0 a 75.
+- Copertine nuove del feed fatte (`projects/cover_feed_tecnici.py`); foto profilo: Manuel alla sbarra guardando in camera.
+- Collaborazione: Sally (civuolecoraggio___, travel creator 46,6K) interessata a farsi allenare gratis in cambio di tag;
+  serve preparare la chiamata e un percorso flessibile (calisthenics, in viaggio, costanza).
+- DM: leggibili via API (conversations su pagina 1266592886533986, platform=instagram): contare quelli con parole chiave.
+- Report settimanale automatico: il 07/12 fallito per limite di utilizzo; rifatto a mano (`projects/report_settimanale_2026-12-07.md`).
+  Prossimo lunedi' 14/12 alle 9:13.
+- Prossima sessione di registrazione: panca "la spinta parte dai piedi" (150 kg), squat tecnico; reel solo testo
+  "Non ti serve una scheda nuova. Ti serve finire quella che hai." (senza registrare).
