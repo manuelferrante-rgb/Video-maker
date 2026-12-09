@@ -8,13 +8,14 @@ from PIL import Image, ImageDraw, ImageFont
 
 R, W, H = "/home/user/Video-maker", 1080, 1920
 D = f"{R}/out/cover_dip"
-SRC, T = f"{R}/src_9dic/b2/dip_gara_100.mov", 36.9   # in buca (Manuel 09/12)
+SRC, T = f"{R}/src_9dic/b2/dip_gara_100.mov", 36.95  # punto piu' basso della discesa (Manuel 09/12)
 ORANGE = (232, 102, 44)
 FB = "/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf"
 Z, CX, CY = 1.6, 505, 1030         # zoom e centro: Manuel in buca al centro
 subprocess.run(["mkdir", "-p", D])
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(T), "-i", SRC, "-frames:v", "1", "-vf",
-                "scale=in_color_matrix=bt2020:out_color_matrix=bt709,scale=1080:1920", f"{D}/frame.png"], check=True)
+                "zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:param=0.3:desat=0,"
+                "zscale=t=bt709:m=bt709:r=tv,format=yuv420p,scale=1080:1920", f"{D}/frame.png"], check=True)
 
 
 def box(im, txt, cx, y, size, bg, fg=(255, 255, 255), pad=(34, 18), align="c"):
@@ -33,9 +34,7 @@ cw, ch = W / Z, H / Z
 x0 = min(max(CX - cw / 2, 0), W - cw)
 y0 = min(max(CY - ch / 2, 0), H - ch)
 im = src.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.LANCZOS)
-from PIL import ImageEnhance, ImageFilter            # HLG letto come SDR e' piatto: un filo di contrasto e colore
-im = ImageEnhance.Contrast(im).enhance(1.12)
-im = ImageEnhance.Color(im).enhance(1.06)
+from PIL import ImageEnhance, ImageFilter            # HLG: tonemap mobius (colori naturali, bianchi non bruciati)
 im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=50, threshold=2))
 a = np.asarray(im).astype(np.float32)
 yy = np.linspace(0, 1, H)[:, None, None]
