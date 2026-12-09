@@ -223,9 +223,12 @@ CTA: "Se ti interessano questi contenuti, seguimi." oppure "Se vuoi farti analiz
   (il sito non e' raggiungibile dalla sessione: proxy). Upload su Drive dal connettore: max 10 MB.
 
 ## In sospeso
+## Instagram Graph API (collegata il 05/12/2026)
 
-- Analisi Instagram via Graph API (solo lettura): partire SOLO quando Manuel dà il via. Servono account
-  professionale, app Meta, token come secret d'ambiente (mai in chat), host graph.instagram.com/graph.facebook.com.
+- Solo lettura, token della pagina (non scade) salvato come network secret per graph.facebook.com: il proxy lo inietta.
+  `python3 projects/ig_api.py 12` = tabella degli ultimi reel (views, reach, media visione, like, commenti, salvataggi,
+  condivisioni). Dettagli e limiti in `projects/automazione_instagram.md` (salti, curva e follow per reel: screenshot).
+  I numeri dell'API includono le interazioni di Manuel (1 like, 1 commento, 1 salvataggio): toglierle sempre.
 
 ## Vecchia pipeline (legacy)
 
@@ -702,3 +705,45 @@ momento in cui si piega e il bilanciere si appoggia sulle sicure (5,9 ->); ponte
 (7,1-9,1) che si ricollega alla buca del primo fotogramma; ritorno al carico 10-11 s = IMG_9126 14,0.
 2a correzione (06/12): via la risalita; si parte ESATTAMENTE da dove si spezza la schiena (IMG_7840 1,35-3,5), poi
 taglio sul bilanciere che si appoggia (5,9); ponte = IMG_9126 8,3-10,3 (scende e risale) che rientra sul primo fotogramma.
+## Insight 05/12: "16 anni, 160 kg di stacco" (Vincenzo, 19 s, trial pubblicato il 04/12 alle 20:30)
+Netti: 1.326 views (fatte in ~1,5 ore, poi ferme per 13 ore), 1.175 persone, salti 25,8% (RECORD, "lower"), media 9 s
+su 19, 8 like, 0 commenti, 0 repost, 0 salvataggi, 0 condivisioni, 1 visita, 0 follow; 99,4% non follower; 18-24 34,7%,
+25-34 45,9%, 35-44 12%, 13-17 0,3%; uomini 97,3%; 81,5% tab Reels, 13,6% Esplora. Curva: cala fino a ~5 s, poi piatta.
+Lettura: il gancio e il caso reale trattengono (salti migliori di sempre), ma senza salvataggi/condivisioni Instagram non
+passa al secondo giro di distribuzione. Il caso studio racconta Vincenzo ma non lascia a chi guarda niente da salvare o
+mandare a un amico. I tecnici che sono andati lontano avevano 14-38 salvataggi. Regola: anche nei casi studio serve una
+regola pratica che chi guarda puo' applicare a se' (motivo per salvare) e una CTA che chiede poco.
+
+## Come lavora Manuel da qui in avanti (05/12/2026)
+- Manuel vuole fare il meno possibile: registrare e pubblicare. Tutto il resto (idee, script, montaggio, caption, storie,
+  caroselli, analisi) lo prepara Claude con i dati dell'API.
+- Dati: API ogni giorno (storie) e report del lunedi'. Da Manuel SOLO, per ogni trial reel dopo ~24 ore, la percentuale di
+  salti (un numero o uno screenshot della prima schermata degli insight); la curva solo quando un reel va male.
+  Visite profilo e follow per reel: non servono, si guarda la crescita settimanale.
+- Sponsorizzate: FERME per ora (decisione di Manuel 05/12). Crescita solo organica con i trial reel; si investira' quando
+  ci sara' un prodotto/offerta specifica da spingere.
+- Ritmo (Manuel 05/12): 6 reel a settimana (uno al giorno), registrati 2-3 alla volta in poche sessioni; storie ogni
+  giorno: collegate ai reel, allenamenti di Manuel, e anche storie sui reel andati male. Il report del lunedi'
+  (scheduled task, 9:13) contiene il piano: 6 reel con copy, girato, CTA, giorno; sessioni di registrazione; storie.
+- Storie via API: quelle che ricondividono un reel/post NON compaiono nell'endpoint stories (solo foto/video caricati).
+  Il controllo giornaliero automatico delle storie e' disattivato (consumava token): si lancia `projects/ig_stories.py`
+  solo quando Manuel scrive "storie fatte".
+- Link in bio (dati API 05/12, ultimi 30 giorni): 31.510 persone raggiunte, 1.123 visite al profilo, 10 click sul link
+  (0,9% delle visite). Manuel: il click al link e' la conversione piu' importante, il funnel deve portare li'. Metrica
+  fissa del report: click al link ogni 100 visite al profilo (obiettivo 3-5).
+- Bio nuova (05/12, proposta finale): "Ti porto da intermedio ad avanzato / Streetlifting, calisthenics, powerlifting /
+  100+ atleti fino in gara / Coaching e analisi delle tue alzate 👇" (via "Scrivi ANALISI": le parole chiave restano nei
+  singoli reel). Titolo del link: "Inizia qui" -> manuelferrante.it. Foto profilo: consigliata senza occhiali (viso visibile).
+- Bio aggiornata da Manuel il 05/12 (versione sopra). Il titolo del link "Inizia qui" non compare: si vede solo
+  manuelferrante.it, va bene cosi'. Programmi PDF (9/19 EUR): NON in bio; restano l'alternativa da proporre in DM a chi e'
+  indeciso sul coaching ("intanto usa questo programma"). Prossimi passi rimandati (ponte di dicembre): foto profilo,
+  copertine, reel infortunio, "Inizia qui", registrazioni.
+
+## Insight 06/12: Vincenzo V2 (stesso reel, finale "salvalo" + programmazione in caption, ~20 s, trial 05/12)
+Netti dopo ~1 giorno: 1.425 views, 1.271 persone, salti 26,9% (lower), media 8 s su 20, 8 like (like rate 0,7% higher),
+0 commenti, 1 salvataggio, 0 condivisioni; 81,5% tab Reels, 15,8% Esplora. Curva: scende fino al 50% a ~5 s, ~38% a 7 s,
+poi piatta (~30%) fino a ~17 s, crollo finale sulla CTA. Stesso tetto della V1 (1.326): il finale "salvalo" non ha
+sbloccato i salvataggi. Cause: la regola da salvare arriva a ~14-17 s, quando guarda ~1 persona su 4; il valore (la
+programmazione) sta in caption, non a schermo; la regola "due gare vicine" riguarda pochi. Lezione: il motivo per
+salvare va MOSTRATO a schermo entro l'8° s e deve valere per molti. Decisione: Vincenzo nel feed (prova dei risultati
+per chi visita il profilo), tema chiuso come trial.

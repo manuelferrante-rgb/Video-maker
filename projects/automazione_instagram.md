@@ -59,3 +59,13 @@ Commenti e messaggi ACCESI (Manuel vuole analizzarli), solo lettura.
 Competitor e hashtag: si leggono like e commenti, quasi certamente NON le views (da verificare); i "virali" si trovano
 come post che fanno molte volte la media del loro account, e come post top degli hashtag di nicchia
 (#streetlifting #powerlifting #forza #calisthenics ...). Le views dei singoli reel: screenshot di Manuel quando servono.
+
+## COLLEGATO (05/12/2026)
+App Meta "MF analisi" (ID 1516082753815974, modalita' sviluppo, tipo Azienda, prodotto Instagram con login Facebook).
+Token della PAGINA "Manuel Ferrante" (ID 1266592886533986), tipo Page, scadenza Mai, salvato come network secret
+dell'ambiente Default per graph.facebook.com (il proxy lo inietta: niente token nei file). IG business id 17841407217344768.
+Funziona: profilo (follower 1.870), elenco reel, insight per reel (views, reach, saved, shares, likes, comments,
+total_interactions, ig_reels_avg_watch_time), follower_count giornaliero, conversazioni DM, business_discovery (competitor).
+NON per reel: profile_visits e follows (solo a livello account), salti e curva di visione (servono gli screenshot).
+Account pubblicitari: non leggibili col token della pagina (servirebbe il token utente con ads_read, scade in 60 gg).
+Script: `projects/ig_api.py` (ultimi reel in tabella; funzione competitor(username)).
