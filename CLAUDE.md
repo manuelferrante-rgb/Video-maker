@@ -758,7 +758,9 @@ finisce a 47,62, poi "riesco"; controllare l'energia, l'ASR "indovina" le parole
 da y ~300 (mai sopra y 250) e niente nella colonna dei pulsanti a destra (x > 960, y 1100-1650): icona salva al centro;
 loop: il reel parte in buca con la risalita (gara 37,4) e il ponte mette gli ultimi gradi della discesa (36,3-37,4)
 sotto "Perche'?", iniziando prima della voce; domanda "TU DOVE TI PIANTI: / BASSO O CHIUSURA? 👇" dal 6° s alla fine;
-pagine dei sottotitoli = frasi di senso compiuto. Versione finale 10,7 s, -14 LUFS.
+pagine dei sottotitoli = frasi di senso compiuto. Ultima correzione: a 47,62 "chiusura" restava "chiusu" -> "Resta un
+blocco unico" dalla 1a take (45,4-46,45) + "dalla discesa fino alla chiusura" dalla 2a (54,72-56,4, finisce intera).
+Giunzioni tra take: provarle con l'ASR DOPO l'atempo 1,1x (a 46,53/54,68 usciva "unico che e' dalla"). Finale 11,2 s.
 tl_kit: il mux usava -shortest e perdeva gli ultimi 4 fotogrammi: ora `-t total`. Negli split con jump cut della camera
 la clip in alto va letta UNA volta per frase (stesso `pre` per tutti i sotto-pezzi), se no riparte a ogni taglio.
 Materiale degli altri 3 reel (trazioni, infortunio, inizia qui) gia' scaricato e trascritto in `src_9dic/`,

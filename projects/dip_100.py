@@ -21,14 +21,15 @@ PIECES = [
     (P, 19.95, 23.12, "Faccio 100 kg / di dip zavorrati | e non penso / a spingermi su,", "nosplit"),
     (P, 28.7, 30.75, "ma spingere le parallele / verso il basso."),
     (P, 36.1, 38.1, "Spalle in avanti / e addome duro."),
-    (P, 45.3, 47.62, "Resta un blocco unico | dalla discesa / fino alla chiusura.", "fix_b"),   # 47,62: fine di "chiusura", poi "riesco"
+    (P, 45.3, 46.45, "Resta un blocco unico", "fix_b"),   # 46,45: fine di "unico" (dopo inizia "dalla")
+    (P, 54.72, 56.5, "dalla discesa / fino alla chiusura.", "fix_a"),   # 2a take: "chiusura" intera a fine frase (Manuel 09/12)
     (P, 61.5, 63.75, "Salvalo e provalo / nella prossima serie."),
     (P, 72.7, 73.45, "Perché?"),
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.14)
 G = vo.groups(VOICE)
 T = [g[0] for g in G] + [TOTAL]
-T_HOOK, T_PAR, T_SPA, T_BLO, T_SAL, T_PON, T_END = T
+T_HOOK, T_PAR, T_SPA, T_BLO, T_BLO2, T_SAL, T_PON, T_END = T
 rt = lambda s: vo.src_to_reel(VOICE, P, s)
 T_BASSO = rt(30.0)       # "verso il basso": frecce
 T_ADD = rt(37.2)         # "addome duro"
@@ -140,7 +141,8 @@ def chips_spa():
 TORSO = [(9.7, (820, 770), (850, 1150)), (9.9, (820, 770), (850, 1150)), (10.1, (830, 790), (860, 1160)),
          (10.3, (815, 830), (860, 1200)), (10.5, (800, 800), (870, 1240)), (10.7, (770, 870), (920, 1280)),
          (10.9, (760, 915), (960, 1300)), (11.1, (780, 955), (960, 1340)), (11.3, (790, 940), (940, 1340)),
-         (11.5, (810, 900), (880, 1300)), (11.7, (820, 870), (860, 1260)), (11.9, (810, 820), (840, 1220))]
+         (11.5, (810, 900), (880, 1300)), (11.7, (820, 870), (860, 1260)), (11.9, (810, 820), (840, 1220)),
+         (12.1, (830, 775), (860, 1200)), (12.4, (840, 745), (860, 1195))]
 
 
 def torso_at(s):
@@ -244,7 +246,7 @@ def build(test=None):
     sfx = [(T_PAR + 0.15, "disegno", 0.18), (T_BASSO, "pop", 0.2), (T_SPA, "pop", 0.2), (T_ADD, "pop", 0.2),
            (T_BLO + 0.05, "disegno", 0.2), (T_BLO + 0.3, "pop", 0.2), (T_CTA, "pop", 0.22),
            (rt(61.6), "pop", 0.2)]
-    print({n: round(x, 2) for n, x in zip(["hook", "par", "spa", "blo", "sal", "pon", "end"], T)},
+    print({n: round(x, 2) for n, x in zip(["hook", "par", "spa", "blo", "blo2", "sal", "pon", "end"], T)},
           "basso", round(T_BASSO, 2), "addome", round(T_ADD, 2), "cta", round(T_CTA, 2))
     if test is not None:
         return sh, L
