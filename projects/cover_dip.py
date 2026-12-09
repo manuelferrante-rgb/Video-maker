@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 R, W, H = "/home/user/Video-maker", 1080, 1920
 D = f"{R}/out/cover_dip"
-SRC, T = f"{R}/src_9dic/b2/dip_gara_100.mov", 36.95  # punto piu' basso della discesa (Manuel 09/12)
+SRC, T = f"{R}/src_9dic/b2/dip_gara_100.mov", 37.8   # punto piu' basso (disco al minimo, misurato)
 ORANGE = (232, 102, 44)
 FB = "/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf"
 Z, CX, CY = 1.6, 505, 1030         # zoom e centro: Manuel in buca al centro
@@ -38,14 +38,13 @@ from PIL import ImageEnhance, ImageFilter            # HLG: tonemap mobius (colo
 im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=50, threshold=2))
 a = np.asarray(im).astype(np.float32)
 yy = np.linspace(0, 1, H)[:, None, None]
-a *= 1 - 0.45 * np.clip((0.3 - yy) / 0.18, 0, 1)        # piu' scuro in alto, dove va il titolo
+a *= 1 - 0.5 * np.clip((yy - 0.7) / 0.18, 0, 1)         # piu' scuro in basso, dove va il titolo
 im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
 
-# titolo in alto sul muro (libero), kg in basso accanto ai dischi: Manuel in buca resta tutto visibile
-y = box(im, "UN DETTAGLIO", W / 2, 270, 40, (255, 255, 255), fg=(0, 0, 0), pad=(20, 10))
+box(im, "+100 KG", 40, 300, 122, ORANGE, pad=(26, 22), align="l")       # kg sopra, titolo sotto (come le altre)
+y = box(im, "UN DETTAGLIO", W / 2, 1365, 40, (255, 255, 255), fg=(0, 0, 0), pad=(20, 10))
 y = box(im, "NON PENSARE", W / 2, y + 12, 96, (0, 0, 0))
 box(im, "A QUESTO", W / 2, y, 96, ORANGE)
-box(im, "+100 KG", 30, 1430, 100, ORANGE, pad=(22, 20), align="l")
 im = im.convert("RGB")
 im.save(f"{D}/copertina_dip.jpg", quality=95)
 im.crop((0, 240, W, 1680)).resize((540, 720), Image.LANCZOS).save(f"{D}/anteprima_griglia.jpg", quality=92)
