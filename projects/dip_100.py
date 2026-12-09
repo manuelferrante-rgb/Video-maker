@@ -21,12 +21,16 @@ PIECES = [
     (P, 19.95, 23.12, "Faccio 100 kg / di dip zavorrati | e non penso / a spingermi su,", "nosplit"),
     (P, 28.7, 30.75, "ma spingere le parallele / verso il basso."),
     (P, 36.1, 38.1, "Spalle in avanti / e addome duro."),
-    (P, 45.3, 46.45, "Resta un blocco unico", "fix_b"),   # 46,45: fine di "unico" (dopo inizia "dalla")
-    (P, 54.72, 56.5, "dalla discesa / fino alla chiusura.", "fix_a"),   # 2a take: "chiusura" intera a fine frase (Manuel 09/12)
+    (P, 45.3, 46.51, "Resta un blocco unico", "fix_b"),   # 46,51: fine di "unico" (dopo inizia "dalla")
+    (P, 54.74, 56.5, "dalla discesa / fino alla chiusura.", "fix_a"),   # 2a take: "chiusura" intera a fine frase (Manuel 09/12)
     (P, 61.5, 63.75, "Salvalo e provalo / nella prossima serie."),
     (P, 72.7, 73.45, "Perché?"),
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.14)
+# stacco tra le due take ("unico" | "dalla"): 50 ms di respiro, cosi' "unico" si chiude e non si attacca a "dalla"
+_j = next(i for i, v in enumerate(VOICE) if v[2] >= 54.7)
+VOICE = VOICE[:_j] + [(v[0] + 0.05,) + tuple(v[1:]) for v in VOICE[_j:]]
+TOTAL += 0.05
 G = vo.groups(VOICE)
 T = [g[0] for g in G] + [TOTAL]
 T_HOOK, T_PAR, T_SPA, T_BLO, T_BLO2, T_SAL, T_PON, T_END = T

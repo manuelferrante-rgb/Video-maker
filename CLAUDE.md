@@ -760,7 +760,9 @@ loop: il reel parte in buca con la risalita (gara 37,4) e il ponte mette gli ult
 sotto "Perche'?", iniziando prima della voce; domanda "TU DOVE TI PIANTI: / BASSO O CHIUSURA? 👇" dal 6° s alla fine;
 pagine dei sottotitoli = frasi di senso compiuto. Ultima correzione: a 47,62 "chiusura" restava "chiusu" -> "Resta un
 blocco unico" dalla 1a take (45,4-46,45) + "dalla discesa fino alla chiusura" dalla 2a (54,72-56,4, finisce intera).
-Giunzioni tra take: provarle con l'ASR DOPO l'atempo 1,1x (a 46,53/54,68 usciva "unico che e' dalla"). Finale 11,2 s.
+Giunzioni tra take: provarle con l'ASR DOPO l'atempo 1,1x (a 46,53/54,68 usciva "unico che e' dalla"). Poi Manuel:
+"unico" finiva troppo presto (46,45) -> 46,51 (ultimo istante prima della "d" di "dalla") + 50 ms di respiro tra le take,
+"dalla" da 54,74. Finale 11,3 s.
 tl_kit: il mux usava -shortest e perdeva gli ultimi 4 fotogrammi: ora `-t total`. Negli split con jump cut della camera
 la clip in alto va letta UNA volta per frase (stesso `pre` per tutti i sotto-pezzi), se no riparte a ogni taglio.
 Materiale degli altri 3 reel (trazioni, infortunio, inizia qui) gia' scaricato e trascritto in `src_9dic/`,
