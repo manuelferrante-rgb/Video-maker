@@ -41,7 +41,7 @@ yy = np.linspace(0, 1, H)[:, None, None]
 a *= 1 - 0.5 * np.clip((yy - 0.7) / 0.18, 0, 1)         # piu' scuro in basso, dove va il titolo
 im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
 
-box(im, "+100 KG", 40, 300, 122, ORANGE, pad=(26, 22), align="l")       # kg sopra, titolo sotto (come le altre)
+box(im, "+100 KG", 150, 485, 122, ORANGE, pad=(26, 22), align="l")       # kg sopra, titolo sotto (come le altre)
 y = box(im, "UN DETTAGLIO", W / 2, 1365, 40, (255, 255, 255), fg=(0, 0, 0), pad=(20, 10))
 y = box(im, "SPINGI CONTRO", W / 2, y + 12, 96, (0, 0, 0))
 box(im, "LE PARALLELE", W / 2, y, 96, ORANGE)
