@@ -75,3 +75,13 @@ Manca (verifica): la chiusura "Scrivimi ANALISI". Se non c'e', mettila solo a sc
 Immagini: apertura su una raffica di alzate vere con "100+ ATLETI"; tre riquadri PALESTRA / PARCO / CASA (parco 2021,
 anelli 9686, palestra); 3 passi animati ANALISI -> PROGRAMMAZIONE -> CORREZIONE VIDEO; atleti con SOLO i kg
 dell'alzata, NESSUN nome. I video degli atleti arrivano dopo: prepara la struttura e lascia gli spazi.
+
+## Aggiunte 09/12 sera (nuovi file in "Broll IG")
+- "Trazioni 75 kg gara.MOV" (16 s, HLG) = primo fotogramma TRAZIONI; "Dip 100 kg gara.MOV" (43 s, HLG) = primo DIP.
+- IMG_9172 (4K) = Manuel al pc che corregge un video -> Inizia qui, passo CORREZIONE VIDEO.
+- "ScreenRecording 12-09-2026 8-29-13 PM" = la scheda di allenamento sul telefono -> passo PROGRAMMAZIONE.
+- Atleti (Inizia qui, NESSUN nome): IMG_5416 trazioni zavorrate (atleta donna), IMG_5770 dip zavorrato (donna),
+  IMG_6079 muscle up zavorrato in gara, IMG_6371 muscle up zavorrato, IMG_6375 dip zavorrato con disco giallo,
+  1030673239531310614.mp4 squat pesante, 2628203543149829975.mp4 trazioni (donna), 7919076589929810437.mp4 muscle up
+  zavorrato a petto nudo, 9104836285343693652.mov stacco sumo, -8681201910435450195.mov panca. Kg: chiedili a Manuel per
+  ogni clip; senza kg certi, niente numero.
