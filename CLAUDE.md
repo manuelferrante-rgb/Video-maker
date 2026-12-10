@@ -805,3 +805,5 @@ Passaggio all'altra chat (10/12): `projects/consegna_10dic/README.md` con parlat
 sheet dei 4 reel (dip, trazioni, infortunio V2, inizia qui) per analisi, caption, commento fissato e copertine.
 Inizia qui: riquadro PALESTRA = video dell'atleta mandato da Manuel (`src_10dic/up3.mov`, muscle up zavorrato, ritaglio dall'alto per tenere la faccia sempre dentro), non Manuel.
 Inizia qui: caption "Scrivimi ANALISI in DM per info sul coaching 📩" (stessa parola del video, decisione di Manuel).
+Nuova chat editor dall'10/12 sera: punto di partenza `projects/stato_10dic.md` (stato, regole ribadite, prossimi video);
+clip mandate in chat il 10/12 salvate in `assets/clip_10dic/`.
