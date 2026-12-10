@@ -133,3 +133,7 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   (`projects/brief_editor_trazioni_v2.md`). DIP spostato nel feed. Inizia qui: direttamente nel feed e fissato.
 - 10/12 ~18:20: INIZIA QUI pubblicato nel feed e fissato. Dip nel feed: 2.652 views, 12 salvataggi netti (17:26 UTC).
   Prossimo: infortunio V2 trial 11/12 20:30 (serve la guida RINFORZO), trazioni V2 sabato 12/12 sera.
+- 10/12: GUIDA RINFORZO pronta (`projects/guida_rinforzo/make_pdf.py`, 7 esercizi con serie/rip/carichi di Manuel e link
+  ai video nella cartella Drive "Infortunio" 1xnb1998nUXKgUy7wK3GVfa5pFPA2h-6G, visibile con link). PDF su Drive:
+  https://drive.google.com/file/d/1ajABF3WimuMVwclmXy00ZDfuxtAHo8t6/view -> da mandare in DM a chi commenta RINFORZO.
+  Da confermare: side bend 2x10 per lato?
