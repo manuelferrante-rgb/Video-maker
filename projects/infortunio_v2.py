@@ -30,12 +30,13 @@ PIECES = [
     (P, 109.42, 111.14, "Lavoro specifico / per gli obliqui.", "fix_b"),
     (P, 131.88, 133.9, "Tollerabilità del carico / sulla schiena.", "fix_b"),
     (P, 173.66, 176.22, "Adesso 180 kg sono tornati / in una seduta leggera.", "fix_b"),
-    (P, 239.52, 241.14, f"Commenta con {KEYWORD.lower()}.", "fix_b"),
+    (P, 221.6, 224.15, "Se vuoi capire cosa può essere utile | alla tua situazione,", "fix_b"),
+    (P, 239.52, 241.14, f"commenta con {KEYWORD.lower()}.", "fix_b"),
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.2)
 G = vo.groups(VOICE)
 T = [g[0] for g in G] + [TOTAL]
-T_HOOK, T_SEMB, T_FERMO, T_EX1, T_EX1B, T_EX2, T_EX3, T_180, T_CTAV, T_END = T
+T_HOOK, T_SEMB, T_FERMO, T_EX1, T_EX1B, T_EX2, T_EX3, T_180, T_CTAV, T_CTAV2, T_END = T
 T_CTA = 6.0
 
 CAD_SS, CAD_SP = 5.9, 0.8            # caduta rallentata: 5,8 -> ~8,8 (a terra, mani sulla testa), poi fermo
@@ -81,10 +82,14 @@ def split_pre(y0, y1):
     return pre
 
 
+NEW_HOOK = "/home/user/Video-maker/src_10dic/IMG_7840.mov"   # Manuel 10/12: la risalita in cui la schiena si spezza
+T_A = 2.5                                                    # 2,0 s del nuovo video a 0,8x, poi la caduta sul bilanciere
+
+
 def shots():
-    t_cad1 = T_FREEZE
-    return [dict(t0=0, t1=T_FERMO, src=CAD, ss=CAD_SS, sp=CAD_SP, mi=True, live=t_cad1, z0=1.2, z1=1.38,
-                 c=(700, 1250), ez=True),
+    return [dict(t0=0, t1=T_A, src=NEW_HOOK, ss=0.0, sp=CAD_SP, mi=True, z0=1.15, z1=1.25, c=(720, 1150), ez=True),
+            dict(t0=T_A, t1=T_FERMO, src=CAD, ss=6.0, sp=CAD_SP, mi=True, live=T_FERMO - T_A - 0.15, z0=1.25,
+                 z1=1.38, c=(700, 1250), ez=True),
             dict(t0=T_FERMO, t1=T_EX1, src=EST, ss=19.2),
             dict(t0=T_EX1, t1=T_EX2, src=EST, ss=40.2, pre=split_pre(430, 1690)),
             dict(t0=T_EX2, t1=T_EX3, src=SID, ss=6.6, pre=split_pre(330, 1690)),
@@ -101,15 +106,12 @@ def emoji(ch, size):
 
 def hook_labels():
     big = k.label_img("180 KG", k.ORANGE, size=150, padx=46)
-    heart = emoji("💔", 130)
 
     def fn(im, t):
         if t >= T_FERMO:
             return
         a = 1 - k.ease((t - (T_FERMO - 0.12)) / 0.12)
-        k.put(im, big, 540, 420, 1, a)
-        if t >= T_FREEZE:
-            k.put(im, heart, 540 + big.width / 2 + 70, 420, k.pop((t - T_FREEZE) / 0.3), a)
+        k.put(im, big, 540, 1180, 1, a)   # in basso: nella risalita la testa sale fino a y ~150
     return fn
 
 
@@ -135,7 +137,7 @@ def cta():
     d = ImageDraw.Draw(r1)
     d.text((30, 42), pre, font=f, fill=k.WHITE + (255,), anchor="lm")
     d.text((30 + f.getlength(pre), 42), KEYWORD, font=f, fill=k.ORANGE + (255,), anchor="lm")
-    r2 = k.label_img("TI MANDO SERIE E RIPETIZIONI", k.ORANGE, size=42)
+    r2 = k.label_img("TI MANDO LA GUIDA CON GLI ESERCIZI", k.ORANGE, size=40)
     em = emoji("📩", 46)
     r3 = k.text_img("sempre con il via libera del tuo fisioterapista", size=30, stroke=4, maxw=1000)
     w = max(r1.width, r2.width + 58, r3.width)
@@ -276,11 +278,17 @@ def sub_y(t):
 def build(test=None):
     sh = shots()
     pages = vo.kara_pages(VOICE, TRJ)
+    for tg, _ in G:      # la prima pagina di ogni frase parte esattamente con la voce
+        for p in pages:
+            i0 = next(j for j, (w, tt) in enumerate(p) if tt is not None)
+            if tg - 0.05 <= p[i0][1] <= tg + 0.6:
+                p[i0] = (p[i0][0], tg)
+                break
     L = [hook_labels(), title_3(), names(), anim_ex1(), anim_ex2(), anim_ex3(), sq_label(), cta(),
          vo.kara_layer(pages, y=sub_y, size=66, end=T_END, maxw=900, first_from=0.0)]
-    sfx = [(T_FREEZE, "pop", 0.2), (T_FERMO + 0.1, "pop", 0.2), (T_CTA, "pop", 0.22),
+    sfx = [(T_FERMO + 0.1, "pop", 0.2), (T_CTA, "pop", 0.22),
            (T_EX1, "punto_1", 0.18), (T_EX2, "punto_2", 0.18), (T_EX3, "punto_3", 0.18), (T_180, "pop", 0.2)]
-    print({n: round(x, 2) for n, x in zip(["hook", "semb", "fermo", "ex1", "ex1b", "ex2", "ex3", "180", "ctav", "end"], T)},
+    print({n: round(x, 2) for n, x in zip(["hook", "semb", "fermo", "ex1", "ex1b", "ex2", "ex3", "180", "ctav", "ctav2", "end"], T)},
           "freeze", round(T_FREEZE, 2))
     if test is not None:
         return sh, L

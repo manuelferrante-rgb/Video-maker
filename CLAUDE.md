@@ -780,6 +780,11 @@ fermo; "3 ESERCIZI / CHE NON TOLGO PIU'" in alto fino al 6° s; poi CTA fissa "C
 RIPETIZIONI 📩" + riga fisioterapista; i 3 esercizi in split (sopra nome + animazione: colonna che si flette, busto con
 obliqui, bilanciere + barra CARICO; sotto l'esercizio intero, ridimensionato con i lati sfocati `fit_half`); finale 180x4
 che scende in buca (loop sulla caduta). Parola chiave RINFORZO = l'ultima detta (prima MOBILITA', ROUTINE): da confermare.
+Correzioni Manuel 10/12: apertura = nuovo IMG_7840 mandato in chat (`src_10dic/IMG_7840.mov`, 2 s: la risalita in cui la
+schiena si spezza) rallentato 0,8x e ingrandito, poi la caduta sul bilanciere (inf_caduta 6,0); NIENTE cuore spezzato;
+"180 KG" in basso (y 1180) perche' nella risalita la testa sale in alto; CTA a voce intera "Se vuoi capire cosa puo' essere
+utile alla tua situazione, commenta con rinforzo" (221,6-224,15 + 239,52) e a schermo "TI MANDO LA GUIDA CON GLI ESERCIZI".
+18,6 s.
 
 ## Reel fissato "Inizia qui" (10/12/2026, `projects/inizia_qui.py`)
 19,2 s a 1,1x, niente loop. Raffica di alzate degli atleti con "100+ ATLETI" (+ "IN PEDANA" sulla gara); split "IL METODO
