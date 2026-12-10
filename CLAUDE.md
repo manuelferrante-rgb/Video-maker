@@ -780,3 +780,11 @@ fermo; "3 ESERCIZI / CHE NON TOLGO PIU'" in alto fino al 6° s; poi CTA fissa "C
 RIPETIZIONI 📩" + riga fisioterapista; i 3 esercizi in split (sopra nome + animazione: colonna che si flette, busto con
 obliqui, bilanciere + barra CARICO; sotto l'esercizio intero, ridimensionato con i lati sfocati `fit_half`); finale 180x4
 che scende in buca (loop sulla caduta). Parola chiave RINFORZO = l'ultima detta (prima MOBILITA', ROUTINE): da confermare.
+
+## Reel fissato "Inizia qui" (10/12/2026, `projects/inizia_qui.py`)
+19,2 s a 1,1x, niente loop. Raffica di alzate degli atleti con "100+ ATLETI" (+ "IN PEDANA" sulla gara); split "IL METODO
+E' LO STESSO" con 3 riquadri PALESTRA / PARCO / CASA (mini video 9503, parco 2021, casa disegnata) che si accendono sulle
+parole; squat dell'atleta a tutto schermo con linee di analisi (traiettoria, profondita') su "guardo come ti muovi";
+passi 1 ANALISI > 2 PROGRAMMAZIONE > 3 CORREZIONE VIDEO + scheda ricostruita dalla registrazione schermo (righe che si
+compilano, poi SQUAT LB passa a WEEK 2 5@9 + 1rir1 con "▲ PROGRESSO") sopra Manuel e poi sopra IMG_9172 al pc;
+"SCRIVIMI ANALISI 📩" fisso dal 12° s; raffica finale di atleti. Atleti SENZA nomi; kg in `KG` solo se Manuel li conferma.
