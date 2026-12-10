@@ -581,3 +581,11 @@ sbloccato i salvataggi. Cause: la regola da salvare arriva a ~14-17 s, quando gu
 programmazione) sta in caption, non a schermo; la regola "due gare vicine" riguarda pochi. Lezione: il motivo per
 salvare va MOSTRATO a schermo entro l'8° s e deve valere per molti. Decisione: Vincenzo nel feed (prova dei risultati
 per chi visita il profilo), tema chiuso come trial.
+
+## Insight 10/12: dip "Spingi contro le parallele" (+100 KG gara, ~11 s, trial pubblicato il 09/12 alle 21:30) - dopo 12 ore
+Netti: 2.196 views, 1.721 persone, salti 37,0% (lower), media 6 s su ~11, 6 like, 0 commenti, 0 repost, 8 SALVATAGGI
+(0,4%), 0 follow; 99,9% non follower; 83,5% tab Reels, 14% Esplora; 18-24 25,4%, 25-34 44,2%, 35-44 16,3%, 13-17 3,3%;
+uomini 96%. Curva: -35% nei primi 3 s, poi discesa regolare senza crolli; like a inizio e fine.
+Lettura: i salvataggi ci sono (il segno da ricordare funziona), ma il gancio perde piu' dei tecnici migliori (29-31%) e
+la CTA "BASSO o CHIUSURA" ha portato 0 commenti netti. Pubblicare alle 20:30-21:30 non penalizza (panca leve alle 20:30
+= record): la fascia serale va bene. Decisione sul feed alle 24 ore (sotto ~35% o salvataggi in crescita -> feed).

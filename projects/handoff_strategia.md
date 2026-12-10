@@ -100,3 +100,4 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   Prossimo lunedi' 14/12 alle 9:13.
 - Prossima sessione di registrazione: panca "la spinta parte dai piedi" (150 kg), squat tecnico; reel solo testo
   "Non ti serve una scheda nuova. Ti serve finire quella che hai." (senza registrare).
+- 10/12 dip dopo 12 ore: 2.196 views, salti 37,0%, media 6 s, 8 salvataggi netti, 0 commenti netti, 0 follow (vedi CLAUDE.md).
