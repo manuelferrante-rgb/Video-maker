@@ -63,8 +63,9 @@ def save(im, name):
 
 # ---------------- INFORTUNIO
 im = top_half(frame(INF, 2.0), 1010)
-y = box(im, "3 ESERCIZI", W / 2, 905, 96, (0, 0, 0))
-box(im, "CHE NON TOLGO PIÙ", W / 2, y, 88, ORANGE)
+y = box(im, "INFORTUNIO", W / 2, 745, 128, (200, 30, 30), pad=(40, 22))   # rosso: si capisce subito il tema
+y = box(im, "3 ESERCIZI", W / 2, y + 14, 84, (0, 0, 0))
+box(im, "CHE NON TOLGO PIÙ", W / 2, y, 78, ORANGE)
 ex = [(8.5, "FLESSO-ESTENSIONE"), (9.5, "SIDE BEND"), (11.0, "GOOD MORNING")]
 cw, chh, gap = 316, 420, 26
 x = (W - (3 * (cw + 10) + 2 * gap)) / 2
