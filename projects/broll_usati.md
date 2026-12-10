@@ -156,3 +156,8 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
   IMG_6371 0,6 / IMG_6375 0,4 / at_m8681201 0,6 (finale); at_1030673 0,9-2,1 con le linee di analisi
 - IMG_9503 6,0 (PALESTRA), src_10dic/up2 0,6 (PARCO), src_10dic/up1 0,0 (CASA, panca in garage); IMG_9172 0,0-3,2 (al pc)
 - IMG_9701: 18,76-23,6 / 50,02-54,6 / 66,6-70,48 / 89,27-90,45 / 98,2-100,5 / 112,69-114,78 / 119,48-121,93
+
+## Trazioni V2 (`trazioni_75_v2.py`, 10/12/2026, rimontaggio)
+- Trazioni 75 kg gara.MOV: 12,55-15,6 (apertura stretta z 2,1 c 790,850: giudice fuori) e 12,0-12,55 (ponte del loop).
+  Nota: nel file su Drive la tirata e' a 12,7-14,1 (il giudice passa davanti da ~15,4).
+- Inizi trazioni al parco: 11,9-13,5 (riquadro "3 TRAZIONI"); IMG_9686 2,9-4,15; IMG_9503 6,0-8,1.

@@ -807,3 +807,11 @@ Inizia qui: riquadro PALESTRA = video dell'atleta mandato da Manuel (`src_10dic/
 Inizia qui: caption "Scrivimi ANALISI in DM per info sul coaching 📩" (stessa parola del video, decisione di Manuel).
 Nuova chat editor dall'10/12 sera: punto di partenza `projects/stato_10dic.md` (stato, regole ribadite, prossimi video);
 clip mandate in chat il 10/12 salvate in `assets/clip_10dic/`.
+## Trazioni V2 (10/12/2026, `projects/trazioni_75_v2.py`, brief `projects/brief_editor_trazioni_v2.md`)
+V1 nel trial: salti 49,5%, archiviato. V2 11,4 s a 1,1x: gara stretta su Manuel (giudice fuori), "HO SMESSO DI ANDARE A
+CEDIMENTO" + "+75 KG" fisso fino a 3,05; parco 2021 in riquadro a destra con "3 TRAZIONI"; "La prima cosa che ho cambiato:"
+(taglio 20,65, tolto "e' avere un metodo") + "non tirare sempre al cedimento, ma costruire la giusta programmazione" in
+split con grafico (rosse alla linea CEDIMENTO che crollano / arancio sotto la linea che salgono, titolo "NON OGNI SERIE A
+CEDIMENTO" 3 s); tagliate fasi e lacune; CTA dal 6° s; ponte = gara 12,0-12,55 (prima il giudice e' nell'angolo).
+I brief della chat strategia stanno sul branch claude/festive-darwin-qzi04p: NON fare git pull (cancellerebbe gli
+script), prendere solo i file nuovi con `git checkout origin/claude/festive-darwin-qzi04p -- <file>`.

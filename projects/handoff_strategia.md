@@ -76,3 +76,58 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   "virali" hanno 4 leve: punto di vista personale/autorita' ("come fiorista"), posta in gioco o negazione ("eviterei",
   "smetti di"), dettaglio preciso ("10 minuti prima"), sguardo dell'esperto ("cosa vorrebbe il tuo parrucchiere").
   Coerente con i nostri dati (numero + caso + contrasto batte la domanda generica). Applicazioni nei ganci dei prossimi reel.
+
+## Stato al 09/12 sera (passaggio alla nuova chat strategia)
+- DIP +100 (gara): pronto da pubblicare come trial. Copertina `projects/cover_dip.py` ("+100 KG" sopra la testa,
+  "UN DETTAGLIO", "SPINGI CONTRO / LE PARALLELE", punto piu' basso 37,8 s, tonemap mobius). Caption e commento
+  definitivi in `projects/registrazione_9dic.md` (CTA "Tu dove ti pianti, in BASSO o in CHIUSURA? Scrivimelo nei
+  commenti 👇"). Correzioni mandate all'editor: audio dopo "chiusura", titoli dentro la safe zone (da y 300), loop
+  anticipato, domanda a schermo BASSO/CHIUSURA. Da Manuel dopo 24 ore: % di salti.
+- In montaggio dall'editor (brief `projects/brief_editor_9dic.md`, due messaggi): TRAZIONI "Da 3 a +75 kg" (commenta
+  TRAZIONI, programma gratis: ok di Manuel), INFORTUNIO V2 "3 esercizi che non tolgo piu'" (parola chiave da verificare:
+  forse ROUTINE), INIZIA QUI (fissato, senza nomi degli atleti, scheda animata). Per ognuno: copertina, caption e
+  commento li fa la chat strategia quando arriva il montato, nello stile delle copertine del feed.
+- Stile copertine: alzata vera, kg in arancio, "UN DETTAGLIO", titolo nero + arancio in basso, ritaglio 3:4 controllato.
+  Manuel vuole titoli che incuriosiscano MA si capiscano; frasi brevi; CTA semplici ("Scrivimelo nei commenti"), niente
+  formule tipo "rispondo a tutti". Clip HDR: tonemap mobius (non HLG letto come SDR: bianchi bruciati).
+- Fissati: 1) Inizia qui (da pubblicare) 2) Risultati dei miei atleti (carosello da aggiornare: gare di Elia e Nicolo',
+  Lorenzo 75 kg dip, muscle up da chiarire: 21/22/25?) 3) Da 0 a 75.
+- Copertine nuove del feed fatte (`projects/cover_feed_tecnici.py`); foto profilo: Manuel alla sbarra guardando in camera.
+- Collaborazione: Sally (civuolecoraggio___, travel creator 46,6K) interessata a farsi allenare gratis in cambio di tag;
+  serve preparare la chiamata e un percorso flessibile (calisthenics, in viaggio, costanza).
+- DM: leggibili via API (conversations su pagina 1266592886533986, platform=instagram): contare quelli con parole chiave.
+- Report settimanale automatico: il 07/12 fallito per limite di utilizzo; rifatto a mano (`projects/report_settimanale_2026-12-07.md`).
+  Prossimo lunedi' 14/12 alle 9:13.
+- Prossima sessione di registrazione: panca "la spinta parte dai piedi" (150 kg), squat tecnico; reel solo testo
+  "Non ti serve una scheda nuova. Ti serve finire quella che hai." (senza registrare).
+- 10/12 dip dopo 12 ore: 2.196 views, salti 37,0%, media 6 s, 8 salvataggi netti, 0 commenti netti, 0 follow (vedi CLAUDE.md).
+
+## Stato al 10/12 (passaggio alla nuova chat strategia)
+- DIP +100 (trial 09/12 21:30): dopo 12 ore 2.196 views, salti 37,0%, media 6 s, 8 salvataggi netti, 0 commenti netti.
+  Manuel deve mandare la % di salti alle 24 ore (10/12 21:30): sotto ~35% o salvataggi in crescita -> feed.
+- TRAZIONI "Da 3 a +75 kg" (montato editor `trazioni_75.py`, 15,8 s): PUBBLICATO come trial la mattina del 10/12.
+  Copertina V2 `projects/cover_trazioni75.py` (meta' gara +75 col mento sopra la sbarra, meta' grafico a barre dal parco
+  "gli inizi / 3 TRAZIONI" a "+75 KG", titolo "LA PRIMA COSA / CHE HO CAMBIATO"; la V1 era troppo simile a "tira giu'").
+  Testi: `projects/trazioni75_testi.md` (CTA "Commenta TRAZIONI", programma gratis in DM). Insight da chiedere ~24 ore.
+- INIZIA QUI (montato editor `inizia_qui.py`, 19 s): da pubblicare la sera del 10/12 DIRETTAMENTE nel feed (non trial)
+  e fissare in prima posizione. Fissati: 1) Inizia qui 2) Risultati dei miei atleti 3) Da 0 a 75.
+  Copertina `projects/cover_inf_iniziaqui.py` (Manuel in camera 4,9 s + "INIZIA QUI / COME LAVORO" + 3 atleti: muscle up,
+  trazione zavorrata, squat 200 kg di Jasmin da screenshot di Manuel, + "100+ ATLETI").
+  Caption V3 dettata da Manuel (CTA in prima riga "Scrivimi ANALISI in DM e iniziamo il percorso insieme 📩", poi
+  presentazione breve, chiusura "Vuoi iniziare? Scrivimi ANALISI in DM.") in `projects/testi_inf_iniziaqui.md`.
+- INFORTUNIO V2 "3 esercizi che non tolgo piu'" (montato editor `infortunio_v2.py`, 18,6 s, parola RINFORZO): trial
+  11/12 ~20:30. Copertina in `cover_inf_iniziaqui.py` ("INFORTUNIO" grande in rosso al posto di "180 KG", titolo e 3
+  riquadri numerati alzati). Caption e commento in `projects/testi_inf_iniziaqui.md`. MANCA la guida RINFORZO da mandare
+  a chi commenta: chiedere a Manuel serie/ripetizioni dei 3 esercizi e preparare il PDF nello stile del brand.
+- Montati dell'editor controllati il 10/12: -13,9 LUFS, testi leggibili, nessun flash.
+- Regole nuove: copertine con titoli/riquadri entro y ~1550 (il numero delle views copre il fondo nella griglia);
+  stile "meta' foto + meta' grafico/riquadri" per non ripetere le copertine del feed; fascia serale 20:30-21:30 ok.
+  Corretto 10/12 (Manuel): il limite "un trial al giorno" veniva da 4 versioni QUASI UGUALI dello stesso reel; per
+  reel diversi non c'e' prova (il dip era ancora trial quando sono uscite le trazioni). Inizia qui non conta per il test
+  (non e' fatto per la portata: solo da tenere fissato in alto). Testare due trial nello stesso giorno con due reel
+  tecnici. Dip spostato nel feed il 10/12 ~14.
+- Manuel vuole sempre le caption e i primi commenti in chat, pronti da copiare, in blocchi separati.
+- Drive: i montati dell'editor non arrivano su Drive, Manuel li carica in chat. Il sito manuelferrante-rgb.github.io non e'
+  raggiungibile dalla sessione (403): i video degli atleti vanno chiesti a Manuel.
+- 10/12 pomeriggio: TRAZIONI archiviato (49,5% salti dopo ~5 ore); rimontaggio V2 chiesto all'editor
+  (`projects/brief_editor_trazioni_v2.md`). DIP spostato nel feed. Inizia qui: direttamente nel feed e fissato.

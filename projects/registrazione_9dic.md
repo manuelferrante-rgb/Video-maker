@@ -141,3 +141,15 @@ Nicolo', Lorenzo 75 kg di dip e muscle up, test sui massimali; nuova copertina) 
 ## Caricamento (09/12): tutto in UNA cartella Drive, "nuova" (1Ko5w_pQKPRjSpGm9DkB8uOMUMCLhHmxh), nomi con prefisso:
 iniziaqui_parlato, iniziaqui_telefono, iniziaqui_scheda, iniziaqui_corpolibero, atleta_<alzata>_<kg> (es. atleta_squat_200),
 trazioni_parlato, trazioni_frontale, trazioni_lato, dip_parlato, dip_lato, dip_34, schiena_voce, schiena_es1/2/3, squat_lato.
+
+## DIP: versione definitiva approvata da Manuel (09/12)
+Copertina: `projects/cover_dip.py` (dip in gara, punto piu' basso 37,8 s, tonemap mobius), "+100 KG" / "UN DETTAGLIO" /
+"SPINGI CONTRO" / "LE PARALLELE".
+Caption:
+  Nel dip la spinta non si perde in basso: si perde quando il corpo si apre.
+  Per restare compatto spingi contro le parallele e tieni l'addome attivo, dalla discesa fino alla chiusura. Mantieni
+  sempre quella pressione: cosi' non disperdi energia, il setting resta ottimale e il gesto diventa efficiente 💪
+  Salvalo e provalo alla prossima serie.
+  Tu dove ti pianti, in BASSO o in CHIUSURA? Scrivimelo nei commenti 👇
+Commento fissato: BASSO o CHIUSURA? Scrivimelo nei commenti 👇
+(Manuel non vuole formule tipo "rispondo a tutti, uno a uno": CTA semplici.)
