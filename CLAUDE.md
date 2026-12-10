@@ -788,3 +788,6 @@ parole; squat dell'atleta a tutto schermo con linee di analisi (traiettoria, pro
 passi 1 ANALISI > 2 PROGRAMMAZIONE > 3 CORREZIONE VIDEO + scheda ricostruita dalla registrazione schermo (righe che si
 compilano, poi SQUAT LB passa a WEEK 2 5@9 + 1rir1 con "▲ PROGRESSO") sopra Manuel e poi sopra IMG_9172 al pc;
 "SCRIVIMI ANALISI 📩" fisso dal 12° s; raffica finale di atleti. Atleti SENZA nomi; kg in `KG` solo se Manuel li conferma.
+Correzione 10/12: riquadri PARCO e CASA con i video mandati da Manuel (`src_10dic/up2` trazioni al parco, `up1` panca in
+casa: niente casa disegnata); il "buco" tra "obiettivo" e "correzione video" = coda di voce + pagina di sottotitolo
+rimasta sullo stacco: tagli stretti (70,3 / 89,29) e la prima pagina di ogni frase parte esattamente con la voce.

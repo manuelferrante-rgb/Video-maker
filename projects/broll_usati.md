@@ -154,5 +154,5 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 ## Reel fissato "Inizia qui" (10/12/2026, `projects/inizia_qui.py`)
 - Atleti (raffica): at_9104836 0,6 / at_7919076 1,7 / IMG_5416 1,2 / IMG_6079 1,0 (apertura); IMG_5770 1,0 / at_2628203 1,4 /
   IMG_6371 0,6 / IMG_6375 0,4 / at_m8681201 0,6 (finale); at_1030673 0,9-2,1 con le linee di analisi
-- IMG_9503 6,0 e inizi_parco 12,0 nei riquadri PALESTRA / PARCO; IMG_9172 0,0-3,2 (al pc)
+- IMG_9503 6,0 (PALESTRA), src_10dic/up2 0,6 (PARCO), src_10dic/up1 0,0 (CASA, panca in garage); IMG_9172 0,0-3,2 (al pc)
 - IMG_9701: 18,76-23,6 / 50,02-54,6 / 66,6-70,48 / 89,27-90,45 / 98,2-100,5 / 112,69-114,78 / 119,48-121,93

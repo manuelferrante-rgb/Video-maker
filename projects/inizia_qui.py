@@ -16,6 +16,8 @@ P = f"{S}/IMG_9701.MOV"
 TRJ = {P: "/home/user/Video-maker/out/9dic/tr_9701.json"}
 OUT = "/home/user/Video-maker/out/inizia_qui"
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+PARCO_V = "/home/user/Video-maker/src_10dic/up2.mov"   # parco (mandato da Manuel 10/12)
+CASA_V = "/home/user/Video-maker/src_10dic/up1.mov"    # casa: panca in garage (mandato da Manuel 10/12)
 A = {n: f"{S}/{f}" for n, f in [("stacco", "at_9104836.mov"), ("mu_nudo", "at_7919076.mp4"), ("traz_d", "IMG_5416.mov"),
                                 ("mu_gara", "IMG_6079.mov"), ("squat", "at_1030673.mp4"), ("dip_d", "IMG_5770.mov"),
                                 ("traz_d2", "at_2628203.mp4"), ("mu_zav", "IMG_6371.mov"), ("dip_g", "IMG_6375.mov"),
@@ -25,8 +27,8 @@ KG = {}   # es. {"squat": "120 KG"}: solo i numeri confermati da Manuel
 PIECES = [
     (P, 18.76, 23.6, "Ho allenato oltre 100 persone, | da chi non sapeva fare / una trazione | fino ad atleti / portati in pedana.", "fix_b", "nosplit"),
     (P, 50.02, 54.6, "Il metodo è lo stesso, | cambia dove ti alleni: | in palestra, in parco / o in casa.", "fix_b"),
-    (P, 66.6, 70.48, "Prima guardo / come ti muovi, | poi costruisco / la programmazione | sul tuo obiettivo.", "fix_b"),
-    (P, 89.27, 90.45, "Correzione video", "fix_a", "fix_b"),
+    (P, 66.6, 70.3, "Prima guardo / come ti muovi, | poi costruisco / la programmazione | sul tuo obiettivo.", "fix_b"),
+    (P, 89.29, 90.45, "Correzione video", "fix_a", "fix_b"),   # tagli stretti: niente buco dopo "obiettivo" (Manuel 10/12)
     (P, 98.2, 100.5, "e aggiornamento / della programmazione | in base ai progressi.", "fix_a", "fix_b"),
     (P, 112.69, 114.78, "Quelli che vedi | sono atleti e atlete / che alleno,", "fix_b"),
     (P, 119.48, 121.93, "ognuno con il suo / punto di partenza | e il suo obiettivo.", "fix_b"),
@@ -168,14 +170,13 @@ def tre_luoghi():
             return
         if "m" not in st:
             st["m"] = [Mini(f"{S}/IMG_9503.MOV", 6.0, n, (190, 420, 790, 1140), (W_, H_)),
-                       Mini(f"{S}/inizi_parco.mp4", 12.0, n, (90, 0, 900, 972), (W_, H_))]
-        frames = [st["m"][0].get(), st["m"][1].get(), None]
+                       Mini(PARCO_V, 0.6, n, (200, 0, 880, 816), (W_, H_)),
+                       Mini(CASA_V, 0.0, n, (90, 700, 990, 1780), (W_, H_))]
+        frames = [m.get() for m in st["m"]]
         k.put(im, title, 540, 400, k.pop((t - T_DOVE) / 0.3))
         for i, x in enumerate(xs):
             on = t >= ton[i]
-            card = frames[i].convert("RGBA") if frames[i] is not None else house(k.ease((t - ton[i]) / 0.5) if on else 0)
-            if i == 2 and not on:
-                card = house(0)
+            card = frames[i].convert("RGBA")
             fr = Image.new("RGBA", (W_ + 12, H_ + 12), (k.ORANGE if on else (70, 70, 78)) + (255,))
             fr.paste(card, (6, 6))
             a = 1.0 if on else 0.35
@@ -344,6 +345,14 @@ def sub_y(t):
 def build(test=None):
     sh = shots()
     pages = vo.kara_pages(VOICE, TRJ)
+    # la prima pagina di ogni frase parte esattamente con la voce (i tempi parola dell'ASR qui erano in ritardo e la
+    # pagina vecchia restava sullo stacco: il "buco" tra "obiettivo" e "correzione video" segnalato da Manuel)
+    for tg, _ in G:
+        for p in pages:
+            i0 = next(j for j, (w, tt) in enumerate(p) if tt is not None)
+            if tg - 0.05 <= p[i0][1] <= tg + 0.6:
+                p[i0] = (p[i0][0], tg)
+                break
     L = [atleti_label(), tre_luoghi(), analisi(), steps_bar(), scheda(), cta(),
          vo.kara_layer(pages, y=sub_y, size=66, end=T_END, maxw=900, first_from=0.0)]
     sfx = [(T_FINO + 0.5, "pop", 0.18), (T_DOVE, "comparsa", 0.15), (T_PAL, "punto_1", 0.16), (T_PAR, "punto_2", 0.16),
