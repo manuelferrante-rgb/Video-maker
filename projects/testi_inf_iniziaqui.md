@@ -3,7 +3,7 @@ Copertine: `projects/cover_inf_iniziaqui.py` (stile meta' foto + meta' grafico/r
 Controllo montati 10/12: entrambi -13,9 LUFS, testi leggibili, nessun flash; infortunio 18,6 s, Inizia qui 19,0 s.
 
 ## Infortunio V2 "3 esercizi che non tolgo piu'" (trial, 11/12 ~20:30)
-Copertina: squat 180 kg (dal montato, 2,0 s) + "INFORTUNIO" grande in rosso (Manuel 10/12) + "3 ESERCIZI / CHE NON TOLGO PIÙ" + 3 riquadri numerati
+Copertina: squat 180 kg (dal montato, 2,0 s) + "INFORTUNIO" grande in rosso al posto di "180 KG" (Manuel 10/12) + "3 ESERCIZI / CHE NON TOLGO PIÙ" + 3 riquadri numerati
 (FLESSO-ESTENSIONE, SIDE BEND, GOOD MORNING).
 Caption:
 Quando la schiena si blocca, fermarsi del tutto non è l'unica strada.
