@@ -64,14 +64,14 @@ def save(im, name):
 # ---------------- INFORTUNIO
 im = top_half(frame(INF, 2.0), 1010)
 box(im, "INFORTUNIO", 539, 250, 128, (200, 30, 30), pad=(40, 36))   # rosso, copre il "180 KG" del montato (310-768 x 260-418)
-y = box(im, "3 ESERCIZI", W / 2, 905, 96, (0, 0, 0))
+y = box(im, "3 ESERCIZI", W / 2, 760, 96, (0, 0, 0))     # piu' in alto: sotto ~1500 l'interfaccia copre
 box(im, "CHE NON TOLGO PIÙ", W / 2, y, 88, ORANGE)
 ex = [(8.5, "FLESSO-ESTENSIONE"), (9.5, "SIDE BEND"), (11.0, "GOOD MORNING")]
 cw, chh, gap = 316, 420, 26
 x = (W - (3 * (cw + 10) + 2 * gap)) / 2
 for i, (t, lab) in enumerate(ex):
     f = frame(INF, t).crop((240, 1130, 840, 1920))
-    cell(im, f, x + i * (cw + 10 + gap), 1190, cw, chh, label=lab, num=str(i + 1))
+    cell(im, f, x + i * (cw + 10 + gap), 1040, cw, chh, label=lab, num=str(i + 1))
 save(im, "copertina_infortunio")
 
 # ---------------- INIZIA QUI
@@ -89,7 +89,7 @@ A = f"{R}/src_10dic/atleti"
 HLG = ("zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:param=0.3:desat=0,"
        "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
 at = [("muscleup_nudo.mp4", 2.0, None, 0.0), ("trazioni_donna.mov", 2.0, HLG, 0.5), ("jasmin_squat.png", 0, None, 0.3)]   # Jasmin 200 kg (screenshot di Manuel, 10/12)
-cw, chh, gap = 316, 440, 26
+cw, chh, gap = 316, 390, 26
 x = (W - (3 * (cw + 10) + 2 * gap)) / 2
 for i, (fn, t, vf, vy) in enumerate(at):
     if fn.endswith(".png"):                       # screenshot: tolgo le bande nere sopra e sotto
@@ -110,7 +110,7 @@ for i, (fn, t, vf, vy) in enumerate(at):
     th = tw * chh / cw
     y0 = (fh - th) * vy
     f = f.crop((int((fw - tw) / 2), int(y0), int((fw + tw) / 2), int(y0 + th)))
-    cell(im, f, x + i * (cw + 10 + gap), 1205, cw, chh)
-box(im, "100+ ATLETI", W / 2, 1205 + chh - 20, 48, ORANGE, pad=(20, 10))
+    cell(im, f, x + i * (cw + 10 + gap), 1160, cw, chh)
+box(im, "100+ ATLETI", W / 2, 1160 + chh - 20, 48, ORANGE, pad=(20, 10))
 save(im, "copertina_inizia_qui")
 print("ok")
