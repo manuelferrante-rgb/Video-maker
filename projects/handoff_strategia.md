@@ -101,3 +101,28 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 - Prossima sessione di registrazione: panca "la spinta parte dai piedi" (150 kg), squat tecnico; reel solo testo
   "Non ti serve una scheda nuova. Ti serve finire quella che hai." (senza registrare).
 - 10/12 dip dopo 12 ore: 2.196 views, salti 37,0%, media 6 s, 8 salvataggi netti, 0 commenti netti, 0 follow (vedi CLAUDE.md).
+
+## Stato al 10/12 (passaggio alla nuova chat strategia)
+- DIP +100 (trial 09/12 21:30): dopo 12 ore 2.196 views, salti 37,0%, media 6 s, 8 salvataggi netti, 0 commenti netti.
+  Manuel deve mandare la % di salti alle 24 ore (10/12 21:30): sotto ~35% o salvataggi in crescita -> feed.
+- TRAZIONI "Da 3 a +75 kg" (montato editor `trazioni_75.py`, 15,8 s): PUBBLICATO come trial la mattina del 10/12.
+  Copertina V2 `projects/cover_trazioni75.py` (meta' gara +75 col mento sopra la sbarra, meta' grafico a barre dal parco
+  "gli inizi / 3 TRAZIONI" a "+75 KG", titolo "LA PRIMA COSA / CHE HO CAMBIATO"; la V1 era troppo simile a "tira giu'").
+  Testi: `projects/trazioni75_testi.md` (CTA "Commenta TRAZIONI", programma gratis in DM). Insight da chiedere ~24 ore.
+- INIZIA QUI (montato editor `inizia_qui.py`, 19 s): da pubblicare la sera del 10/12 DIRETTAMENTE nel feed (non trial)
+  e fissare in prima posizione. Fissati: 1) Inizia qui 2) Risultati dei miei atleti 3) Da 0 a 75.
+  Copertina `projects/cover_inf_iniziaqui.py` (Manuel in camera 4,9 s + "INIZIA QUI / COME LAVORO" + 3 atleti: muscle up,
+  trazione zavorrata, squat 200 kg di Jasmin da screenshot di Manuel, + "100+ ATLETI").
+  Caption V3 dettata da Manuel (CTA in prima riga "Scrivimi ANALISI in DM e iniziamo il percorso insieme 📩", poi
+  presentazione breve, chiusura "Vuoi iniziare? Scrivimi ANALISI in DM.") in `projects/testi_inf_iniziaqui.md`.
+- INFORTUNIO V2 "3 esercizi che non tolgo piu'" (montato editor `infortunio_v2.py`, 18,6 s, parola RINFORZO): trial
+  11/12 ~20:30. Copertina in `cover_inf_iniziaqui.py` ("INFORTUNIO" grande in rosso al posto di "180 KG", titolo e 3
+  riquadri numerati alzati). Caption e commento in `projects/testi_inf_iniziaqui.md`. MANCA la guida RINFORZO da mandare
+  a chi commenta: chiedere a Manuel serie/ripetizioni dei 3 esercizi e preparare il PDF nello stile del brand.
+- Montati dell'editor controllati il 10/12: -13,9 LUFS, testi leggibili, nessun flash.
+- Regole nuove: copertine con titoli/riquadri entro y ~1550 (il numero delle views copre il fondo nella griglia);
+  stile "meta' foto + meta' grafico/riquadri" per non ripetere le copertine del feed; due video NON lo stesso giorno
+  come trial (Instagram ne spinge uno); fascia serale 20:30-21:30 ok.
+- Manuel vuole sempre le caption e i primi commenti in chat, pronti da copiare, in blocchi separati.
+- Drive: i montati dell'editor non arrivano su Drive, Manuel li carica in chat. Il sito manuelferrante-rgb.github.io non e'
+  raggiungibile dalla sessione (403): i video degli atleti vanno chiesti a Manuel.
