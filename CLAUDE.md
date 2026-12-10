@@ -801,3 +801,6 @@ rimasta sullo stacco: tagli stretti (70,3 / 89,29) e la prima pagina di ogni fra
 2a correzione: su "Il metodo e' lo stesso" Manuel a tutto schermo con titolo grande "STESSO METODO" (sul petto, sotto la
 barba), che sparisce su "cambia dove ti alleni" quando entra lo split dei 3 riquadri; CTA finale: nel parlato non c'e'
 "Scrivimi ANALISI" -> sull'ultima frase la CTA diventa grande ("VUOI CAPIRE DA DOVE PARTIRE?" + "SCRIVIMI ANALISI 📩").
+Passaggio all'altra chat (10/12): `projects/consegna_10dic/README.md` con parlato, scritte, CTA, anteprime e contact
+sheet dei 4 reel (dip, trazioni, infortunio V2, inizia qui) per analisi, caption, commento fissato e copertine.
+Inizia qui: caption "Scrivimi ANALISI in DM per info sul coaching 📩" (stessa parola del video, decisione di Manuel).
