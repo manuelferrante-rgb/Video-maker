@@ -94,7 +94,22 @@ def shots():
             dict(t0=T_EX1, t1=T_EX2, src=EST, ss=40.2, pre=split_pre(430, 1690)),
             dict(t0=T_EX2, t1=T_EX3, src=SID, ss=6.6, pre=split_pre(330, 1690)),
             dict(t0=T_EX3, t1=T_180, src=GM, ss=8.6, pre=split_pre(260, 1700)),
-            dict(t0=T_180, t1=T_END, src=SQ, ss=SQ_END - (T_END - T_180))]
+            dict(t0=T_180, t1=T_CTAV, src=SQ, ss=2.4)] + cam_cta() + \
+           [dict(t0=T_PONV, t1=T_END, src=CAD, ss=0.0, sp=CAD_SP, mi=True, z0=1.15, z1=1.15, c=(720, 1150))]
+
+
+# Manuel 10/12: 180x4 solo la prima ripetizione; sulla CTA lui in camera a tutto schermo; ponte = la clip lunga 0,0-0,68
+# (in buca, subito prima del nuovo IMG_7840 che parte da 0,68): il loop riparte senza stacco
+T_PONV = T_END - 0.68 / CAD_SP
+
+
+def cam_cta():
+    out = []
+    for gi, te in ((8, T_CTAV2), (9, T_END)):
+        for s in vo.cam_shots(G[gi], te, z0=1, z1=1, c=(540, 960)):
+            if s["t0"] < T_PONV:
+                out.append(dict(s, t1=min(s["t1"], T_PONV)))
+    return out
 
 
 # ------------------------------------------------------------------ grafiche
@@ -105,13 +120,13 @@ def emoji(ch, size):
 
 
 def hook_labels():
-    big = k.label_img("180 KG", k.ORANGE, size=150, padx=46)
+    big = k.label_img("180 KG", k.ORANGE, size=110, padx=36)
 
     def fn(im, t):
         if t >= T_FERMO:
             return
         a = 1 - k.ease((t - (T_FERMO - 0.12)) / 0.12)
-        k.put(im, big, 540, 1180, 1, a)   # in basso: nella risalita la testa sale fino a y ~150
+        k.put(im, big, 540, 340, 1, a)    # sopra (Manuel 10/12: in basso copriva la schiena che si spezza)
     return fn
 
 
@@ -266,7 +281,7 @@ def sq_label():
     big = k.label_img("180 KG", k.ORANGE, size=90, padx=30)
 
     def fn(im, t):
-        if T_180 <= t < T_END:
+        if T_180 <= t < T_CTAV:
             k.put(im, big, 250, 650, k.pop((t - T_180) / 0.3))
     return fn
 

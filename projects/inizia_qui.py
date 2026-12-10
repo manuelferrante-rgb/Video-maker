@@ -41,6 +41,7 @@ rt = lambda s: vo.src_to_reel(VOICE, P, s)
 T_DACHI = rt(20.15)
 T_FINO = rt(21.7)
 T_PAL, T_PAR, T_CASA = rt(52.5), rt(53.3), rt(54.15)
+T_CAMBIA = rt(51.15)          # "cambia dove ti alleni": da qui lo split con i 3 riquadri (prima Manuel a tutto schermo)
 T_POI = rt(67.95)              # "poi costruisco la programmazione"
 T_CTA = 12.0
 CAM_Y0 = 300
@@ -80,6 +81,16 @@ def cam_split(gi, t0, t_end):
     return shots
 
 
+def cam_full(gi, t0, t1):
+    """Manuel a tutto schermo (jump cut a tempo con la voce) tra t0 e t1."""
+    out = []
+    for s in vo.cam_shots(G[gi], 99, z0=1, z1=1, c=(540, 960)):
+        if s["t0"] >= t1:
+            continue
+        out.append(dict(s, t1=min(s["t1"], t1)))
+    return out
+
+
 def raffica(t0, t1, clips):
     """clips: [(nome, ss)] divisi in parti uguali tra t0 e t1."""
     n = len(clips)
@@ -96,7 +107,7 @@ SH5 = raffica(T_QUELLI, T_END, [("dip_d", 1.0), ("traz_d2", 1.4), ("mu_zav", 0.6
 
 
 def shots():
-    return (SH1 + cam_split(1, T_DOVE, T_GUARDO) +
+    return (SH1 + cam_full(1, T_DOVE, T_CAMBIA) + cam_split(1, T_CAMBIA, T_GUARDO) +
             [dict(t0=T_GUARDO, t1=T_POI, src=A["squat"], ss=0.9)] +
             cam_split(2, T_POI, T_CORR) +
             [dict(t0=T_CORR, t1=T_QUELLI, src=f"{S}/IMG_9172.MOV", ss=0.0, pre=split_pre(500))] + SH5)
@@ -145,9 +156,9 @@ def tre_luoghi():
     y0 = 520
     labs = [k.label_img(n, k.BLACK, size=36, padx=16) for n in ("PALESTRA", "PARCO", "CASA")]
     labs_on = [k.label_img(n, k.ORANGE, size=36, padx=16) for n in ("PALESTRA", "PARCO", "CASA")]
-    title = k.label_img("IL METODO È LO STESSO", k.WHITE, size=50, padx=22, fg=k.BLACK)
+    title = k.label_img("CAMBIA DOVE TI ALLENI", k.WHITE, size=50, padx=22, fg=k.BLACK)
     ton = [T_PAL, T_PAR, T_CASA]
-    n = round((T_GUARDO - T_DOVE) * k.FPS) + 4
+    n = round((T_GUARDO - T_CAMBIA) * k.FPS) + 4
 
     def house(prog):
         im = Image.new("RGBA", (W_, H_), (24, 27, 36, 255))
@@ -166,14 +177,14 @@ def tre_luoghi():
         return im
 
     def fn(im, t):
-        if not (T_DOVE <= t < T_GUARDO):
+        if not (T_CAMBIA <= t < T_GUARDO):
             return
         if "m" not in st:
             st["m"] = [Mini(f"{S}/IMG_9503.MOV", 6.0, n, (190, 420, 790, 1140), (W_, H_)),
                        Mini(PARCO_V, 0.6, n, (200, 0, 880, 816), (W_, H_)),
                        Mini(CASA_V, 0.0, n, (90, 700, 990, 1780), (W_, H_))]
         frames = [m.get() for m in st["m"]]
-        k.put(im, title, 540, 400, k.pop((t - T_DOVE) / 0.3))
+        k.put(im, title, 540, 400, k.pop((t - T_CAMBIA) / 0.3))
         for i, x in enumerate(xs):
             on = t >= ton[i]
             card = frames[i].convert("RGBA")
@@ -316,6 +327,21 @@ def scheda():
     return fn
 
 
+def stesso_metodo():
+    """Manuel a tutto schermo su "Il metodo e' lo stesso": titolo grande che sparisce su "cambia dove ti alleni"."""
+    f = k.font(k.F_BI, 104)
+    a_, b_ = "STESSO ", "METODO"
+    img = Image.new("RGBA", (int(f.getlength(a_ + b_) + 80), 150), k.BLACK + (255,))
+    d = ImageDraw.Draw(img)
+    d.text((40, 75), a_, font=f, fill=k.WHITE + (255,), anchor="lm")
+    d.text((40 + f.getlength(a_), 75), b_, font=f, fill=k.ORANGE + (255,), anchor="lm")
+
+    def fn(im, t):
+        if T_DOVE <= t < T_CAMBIA:
+            k.put(im, img, 540, 1255, k.pop((t - T_DOVE) / 0.3), 1 - k.ease((t - T_CAMBIA + 0.12) / 0.12))   # sul petto, sotto la barba
+    return fn
+
+
 def cta():
     f = k.font(k.F_BI, 70)
     pre, kw = "SCRIVIMI ", "ANALISI"
@@ -328,14 +354,21 @@ def cta():
     img.alpha_composite(r1, (0, 0))
     img.alpha_composite(em, (r1.width + 14, 15))
 
+    q = k.label_img("VUOI CAPIRE DA DOVE PARTIRE?", k.WHITE, size=52, padx=24, fg=k.BLACK)
+    big = img.resize((int(img.width * 1.1), int(img.height * 1.1)), Image.LANCZOS)
+
     def fn(im, t):
-        if T_CTA <= t < T_END:
-            k.put(im, img, 540, 360, k.pop((t - T_CTA) / 0.3))
+        if T_CTA <= t < T_OGNUNO:
+            k.put(im, img, 540, 360, k.pop((t - T_CTA) / 0.3), 1 - k.ease((t - T_OGNUNO + 0.1) / 0.1))
+        elif t >= T_OGNUNO:     # chiusura: la CTA diventa grande al centro con la promessa
+            s = k.pop((t - T_OGNUNO) / 0.35)
+            k.put(im, q, 540, 335, s)
+            k.put(im, big, 540, 335 + q.height / 2 + 14 + big.height / 2, s)
     return fn
 
 
 def split_now(t):
-    return (T_DOVE <= t < T_GUARDO) or (T_POI <= t < T_QUELLI)
+    return (T_CAMBIA <= t < T_GUARDO) or (T_POI <= t < T_QUELLI)
 
 
 def sub_y(t):
@@ -353,9 +386,9 @@ def build(test=None):
             if tg - 0.05 <= p[i0][1] <= tg + 0.6:
                 p[i0] = (p[i0][0], tg)
                 break
-    L = [atleti_label(), tre_luoghi(), analisi(), steps_bar(), scheda(), cta(),
+    L = [atleti_label(), stesso_metodo(), tre_luoghi(), analisi(), steps_bar(), scheda(), cta(),
          vo.kara_layer(pages, y=sub_y, size=66, end=T_END, maxw=900, first_from=0.0)]
-    sfx = [(T_FINO + 0.5, "pop", 0.18), (T_DOVE, "comparsa", 0.15), (T_PAL, "punto_1", 0.16), (T_PAR, "punto_2", 0.16),
+    sfx = [(T_FINO + 0.5, "pop", 0.18), (T_DOVE, "pop", 0.18), (T_CAMBIA, "comparsa", 0.15), (T_PAL, "punto_1", 0.16), (T_PAR, "punto_2", 0.16),
            (T_CASA, "punto_3", 0.16), (T_GUARDO, "disegno", 0.16), (T_POI, "comparsa", 0.15),
            (T_POI + 0.35, "click", 0.12), (T_POI + 0.63, "click", 0.12), (T_POI + 0.91, "click", 0.12),
            (T_POI + 1.19, "click", 0.12), (T_AGG + 0.15, "pop", 0.18), (rt(99.5), "ding", 0.12), (T_CTA, "pop", 0.22)]

@@ -784,7 +784,9 @@ Correzioni Manuel 10/12: apertura = nuovo IMG_7840 mandato in chat (`src_10dic/I
 schiena si spezza) rallentato 0,8x e ingrandito, poi la caduta sul bilanciere (inf_caduta 6,0); NIENTE cuore spezzato;
 "180 KG" in basso (y 1180) perche' nella risalita la testa sale in alto; CTA a voce intera "Se vuoi capire cosa puo' essere
 utile alla tua situazione, commenta con rinforzo" (221,6-224,15 + 239,52) e a schermo "TI MANDO LA GUIDA CON GLI ESERCIZI".
-18,6 s.
+18,6 s. 2a correzione: "180 KG" di nuovo in alto ma piu' piccolo (in basso copriva la schiena che si spezza); finale =
+180x4 solo la prima ripetizione (ss 2,4), Manuel IN CAMERA a tutto schermo sulla CTA, ponte = inf_caduta 0,0-0,68 (il
+nuovo IMG_7840 combacia con la clip lunga da 0,68): loop senza stacco.
 
 ## Reel fissato "Inizia qui" (10/12/2026, `projects/inizia_qui.py`)
 19,2 s a 1,1x, niente loop. Raffica di alzate degli atleti con "100+ ATLETI" (+ "IN PEDANA" sulla gara); split "IL METODO
@@ -796,3 +798,6 @@ compilano, poi SQUAT LB passa a WEEK 2 5@9 + 1rir1 con "▲ PROGRESSO") sopra Ma
 Correzione 10/12: riquadri PARCO e CASA con i video mandati da Manuel (`src_10dic/up2` trazioni al parco, `up1` panca in
 casa: niente casa disegnata); il "buco" tra "obiettivo" e "correzione video" = coda di voce + pagina di sottotitolo
 rimasta sullo stacco: tagli stretti (70,3 / 89,29) e la prima pagina di ogni frase parte esattamente con la voce.
+2a correzione: su "Il metodo e' lo stesso" Manuel a tutto schermo con titolo grande "STESSO METODO" (sul petto, sotto la
+barba), che sparisce su "cambia dove ti alleni" quando entra lo split dei 3 riquadri; CTA finale: nel parlato non c'e'
+"Scrivimi ANALISI" -> sull'ultima frase la CTA diventa grande ("VUOI CAPIRE DA DOVE PARTIRE?" + "SCRIVIMI ANALISI 📩").
