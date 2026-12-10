@@ -589,3 +589,9 @@ uomini 96%. Curva: -35% nei primi 3 s, poi discesa regolare senza crolli; like a
 Lettura: i salvataggi ci sono (il segno da ricordare funziona), ma il gancio perde piu' dei tecnici migliori (29-31%) e
 la CTA "BASSO o CHIUSURA" ha portato 0 commenti netti. Pubblicare alle 20:30-21:30 non penalizza (panca leve alle 20:30
 = record): la fascia serale va bene. Decisione sul feed alle 24 ore (sotto ~35% o salvataggi in crescita -> feed).
+
+## Copertine: regola dal 10/12 (Manuel)
+Nella griglia del profilo il numero delle views copre il fondo della copertina: titoli e riquadri devono finire entro
+y ~1550 (non solo entro il ritaglio 3:4 a 1680). Stile nuovo per non ripetere le copertine del feed: meta' foto sopra +
+pannello scuro sotto con grafico o 3 riquadri numerati (`cover_trazioni75.py`, `cover_inf_iniziaqui.py`). Il tema va
+scritto chiaro in alto se non si capisce dalla foto (es. "INFORTUNIO" in rosso al posto dei kg).
