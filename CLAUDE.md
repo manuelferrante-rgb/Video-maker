@@ -595,3 +595,11 @@ Nella griglia del profilo il numero delle views copre il fondo della copertina: 
 y ~1550 (non solo entro il ritaglio 3:4 a 1680). Stile nuovo per non ripetere le copertine del feed: meta' foto sopra +
 pannello scuro sotto con grafico o 3 riquadri numerati (`cover_trazioni75.py`, `cover_inf_iniziaqui.py`). Il tema va
 scritto chiaro in alto se non si capisce dalla foto (es. "INFORTUNIO" in rosso al posto dei kg).
+
+## Insight 10/12: trazioni "Da 3 a +75 kg" (trial ore 10 del 10/12, 15,8 s) - dopo ~5 ore, ARCHIVIATO
+216 views, 183 persone, salti 49,5% (higher), media 5 s, al netto di Manuel 0 like, 0 commenti, 1 salvataggio,
+0 follow, 5 visite al profilo; 99,1% non follower, 79,8% tab Reels; uomini 97,5%, 25-34 46%, 18-24 33%.
+Curva: -40% nel primo secondo, meta' persi entro ~4 s. Cause: gara inquadrata larga con il giudice in fucsia davanti,
+numero grande che cambia 4 volte in 3 s, "avere un metodo" astratto con la regola concreta (cedimento) solo al 5° s,
+niente da salvare. Rimontaggio V2: `projects/brief_editor_trazioni_v2.md` (gancio scritto "HO SMESSO DI ANDARE A
+CEDIMENTO", +75 fisso e stretto, regola subito, ~13 s). Regola: un solo numero grande nei primi 3 s.

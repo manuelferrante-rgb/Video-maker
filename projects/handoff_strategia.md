@@ -129,3 +129,5 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 - Manuel vuole sempre le caption e i primi commenti in chat, pronti da copiare, in blocchi separati.
 - Drive: i montati dell'editor non arrivano su Drive, Manuel li carica in chat. Il sito manuelferrante-rgb.github.io non e'
   raggiungibile dalla sessione (403): i video degli atleti vanno chiesti a Manuel.
+- 10/12 pomeriggio: TRAZIONI archiviato (49,5% salti dopo ~5 ore); rimontaggio V2 chiesto all'editor
+  (`projects/brief_editor_trazioni_v2.md`). DIP spostato nel feed. Inizia qui: direttamente nel feed e fissato.
