@@ -138,3 +138,9 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 - IMG_7834: 15,85-17,5 (spalle avanti / addome duro), 20,2-22,1 (salvalo)
 - IMG_9693: 9,7-12,1 (blocco unico)
 - IMG_9705 (parlato): 20,0-23,1 / 28,8-30,7 / 36,2-38,0 / 45,4-47,83 / 61,6-63,7 / 72,7-73,4
+
+## Reel "Da 3 trazioni a +75 kg" (09-10/12/2026, `projects/trazioni_75.py`)
+- Trazioni 75 kg gara.MOV: 5,0-8,05 (apertura in salita) e 3,6-5,0 (ponte del loop)
+- Inizi trazioni al parco: 11,9-14,4 (riquadro "gli inizi")
+- IMG_7976: 9,5-11,6; IMG_9686: 2,9-4,2; IMG_9503: 6,0-8,7
+- IMG_9703 (parlato): 8,33-11,68 / 19,38-21,72 / 22,84-26,3 / 29,5-31,9 / 41,4-42,8 / 76,12-79,05 / 83,87-85,42

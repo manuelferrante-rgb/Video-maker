@@ -766,3 +766,10 @@ tl_kit: il mux usava -shortest e perdeva gli ultimi 4 fotogrammi: ora `-t total`
 la clip in alto va letta UNA volta per frase (stesso `pre` per tutti i sotto-pezzi), se no riparte a ogni taglio.
 Materiale degli altri 3 reel (trazioni, infortunio, inizia qui) gia' scaricato e trascritto in `src_9dic/`,
 `out/9dic/tr_*.json`. Infortunio: la parola chiave detta per ultima e' RINFORZO (prima MOBILITA', ROUTINE).
+
+## Reel "Da 3 trazioni a +75 kg" (10/12/2026, `projects/trazioni_75.py`)
+15,8 s a 1,1x. Gara +75 in salita con "UN DETTAGLIO" + "+75 KG" -> su "tre trazioni" riquadro del parco 2021 ("gli inizi",
+Instrument Serif corsivo) e "3 TRAZIONI" -> contatore fino a +75 KG; 7976 frontale su "il metodo"; split con animazioni
+sopra (serie che arrivano al CEDIMENTO con X -> scala arancio PROGRAMMAZIONE; "1 ANNO = 4 FASI" BASE/FORZA/PICCO/GARA con
+bersaglio su "obiettivi"); anelli 9686 su "lacune"; 9503 su "te lo regalo"; ponte gara 3,6-5,0 (loop). CTA "COMMENTA
+TRAZIONI / PROGRAMMA GRATIS 📩" dal 6° s. Stile di Manuel (09/12): animazioni solo a meta' schermo, B-roll alternati.
