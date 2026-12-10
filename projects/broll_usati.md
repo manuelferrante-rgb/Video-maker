@@ -144,3 +144,9 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 - Inizi trazioni al parco: 11,9-14,4 (riquadro "gli inizi")
 - IMG_7976: 9,5-11,6; IMG_9686: 2,9-4,2; IMG_9503: 6,0-8,7
 - IMG_9703 (parlato): 8,33-11,68 / 19,38-21,72 / 22,84-26,3 / 29,5-31,9 / 41,4-42,8 / 76,12-79,05 / 83,87-85,42
+
+## Reel "Infortunio V2: 3 esercizi che non tolgo piu'" (10/12/2026, `projects/infortunio_v2.py`)
+- inf_caduta (= IMG_7840): 5,9-8,5 rallentato 0,8x e zoom 1,2-1,38, poi fermo
+- inf_estensione: 19,2-21,4 (intero) e 40,2-42,9 (split); inf_sidebend: 6,6-8,2; inf_goodmorning: 8,6-10,4
+- inf_180x4: 17,4-21,2 (finale in buca)
+- IMG_9708: 2,62-4,47 / 7,05-9,82 / 33,7-36,2 / 39,28-40,68 / 86,12-87,72 / 109,42-111,14 / 131,88-133,9 / 173,66-176,22 / 239,52-241,14

@@ -773,3 +773,10 @@ Instrument Serif corsivo) e "3 TRAZIONI" -> contatore fino a +75 KG; 7976 fronta
 sopra (serie che arrivano al CEDIMENTO con X -> scala arancio PROGRAMMAZIONE; "1 ANNO = 4 FASI" BASE/FORZA/PICCO/GARA con
 bersaglio su "obiettivi"); anelli 9686 su "lacune"; 9503 su "te lo regalo"; ponte gara 3,6-5,0 (loop). CTA "COMMENTA
 TRAZIONI / PROGRAMMA GRATIS 📩" dal 6° s. Stile di Manuel (09/12): animazioni solo a meta' schermo, B-roll alternati.
+
+## Reel "Infortunio V2: 3 esercizi che non tolgo piu'" (10/12/2026, `projects/infortunio_v2.py`)
+16,4 s a 1,1x, voce di IMG_9708 (solo voce). Caduta rallentata (0,8x, minterpolate) e ingrandita con "180 KG" e 💔 sul
+fermo; "3 ESERCIZI / CHE NON TOLGO PIU'" in alto fino al 6° s; poi CTA fissa "COMMENTA RINFORZO / TI MANDO SERIE E
+RIPETIZIONI 📩" + riga fisioterapista; i 3 esercizi in split (sopra nome + animazione: colonna che si flette, busto con
+obliqui, bilanciere + barra CARICO; sotto l'esercizio intero, ridimensionato con i lati sfocati `fit_half`); finale 180x4
+che scende in buca (loop sulla caduta). Parola chiave RINFORZO = l'ultima detta (prima MOBILITA', ROUTINE): da confermare.
