@@ -123,8 +123,9 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 - Regole nuove: copertine con titoli/riquadri entro y ~1550 (il numero delle views copre il fondo nella griglia);
   stile "meta' foto + meta' grafico/riquadri" per non ripetere le copertine del feed; fascia serale 20:30-21:30 ok.
   Corretto 10/12 (Manuel): il limite "un trial al giorno" veniva da 4 versioni QUASI UGUALI dello stesso reel; per
-  reel diversi non c'e' prova (il dip era ancora trial quando sono uscite le trazioni). Test 10/12: trazioni trial ore
-  10 + Inizia qui trial ore 16-17; dip spostato nel feed il 10/12 ~14. Confrontare le 24 ore dei due.
+  reel diversi non c'e' prova (il dip era ancora trial quando sono uscite le trazioni). Inizia qui non conta per il test
+  (non e' fatto per la portata: solo da tenere fissato in alto). Testare due trial nello stesso giorno con due reel
+  tecnici. Dip spostato nel feed il 10/12 ~14.
 - Manuel vuole sempre le caption e i primi commenti in chat, pronti da copiare, in blocchi separati.
 - Drive: i montati dell'editor non arrivano su Drive, Manuel li carica in chat. Il sito manuelferrante-rgb.github.io non e'
   raggiungibile dalla sessione (403): i video degli atleti vanno chiesti a Manuel.
