@@ -131,3 +131,5 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   raggiungibile dalla sessione (403): i video degli atleti vanno chiesti a Manuel.
 - 10/12 pomeriggio: TRAZIONI archiviato (49,5% salti dopo ~5 ore); rimontaggio V2 chiesto all'editor
   (`projects/brief_editor_trazioni_v2.md`). DIP spostato nel feed. Inizia qui: direttamente nel feed e fissato.
+- 10/12 ~18:20: INIZIA QUI pubblicato nel feed e fissato. Dip nel feed: 2.652 views, 12 salvataggi netti (17:26 UTC).
+  Prossimo: infortunio V2 trial 11/12 20:30 (serve la guida RINFORZO), trazioni V2 sabato 12/12 sera.
