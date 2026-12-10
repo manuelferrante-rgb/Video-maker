@@ -181,7 +181,7 @@ def tre_luoghi():
         if not (T_CAMBIA <= t < T_GUARDO):
             return
         if "m" not in st:
-            st["m"] = [Mini(PALE_V, 0.2, n, (0, 500, 1072, 1786), (W_, H_)),
+            st["m"] = [Mini(PALE_V, 0.2, n, (0, 0, 1072, 1286), (W_, H_)),
                        Mini(PARCO_V, 0.6, n, (200, 0, 880, 816), (W_, H_)),
                        Mini(CASA_V, 0.0, n, (90, 700, 990, 1780), (W_, H_))]
         frames = [m.get() for m in st["m"]]

@@ -803,4 +803,5 @@ barba), che sparisce su "cambia dove ti alleni" quando entra lo split dei 3 riqu
 "Scrivimi ANALISI" -> sull'ultima frase la CTA diventa grande ("VUOI CAPIRE DA DOVE PARTIRE?" + "SCRIVIMI ANALISI 📩").
 Passaggio all'altra chat (10/12): `projects/consegna_10dic/README.md` con parlato, scritte, CTA, anteprime e contact
 sheet dei 4 reel (dip, trazioni, infortunio V2, inizia qui) per analisi, caption, commento fissato e copertine.
+Inizia qui: riquadro PALESTRA = video dell'atleta mandato da Manuel (`src_10dic/up3.mov`, muscle up zavorrato, ritaglio dall'alto per tenere la faccia sempre dentro), non Manuel.
 Inizia qui: caption "Scrivimi ANALISI in DM per info sul coaching 📩" (stessa parola del video, decisione di Manuel).
