@@ -20,13 +20,15 @@ PRIMA DI PUBBLICARE: serve la guida da mandare (esercizi + serie/ripetizioni di 
 
 ## Inizia qui (feed diretto, fissato in prima posizione, 10/12 sera)
 Copertina: Manuel in camera + "INIZIA QUI / COME LAVORO" + 3 atleti (muscle up, trazione zavorrata, squat 200 kg di Jasmin al posto di Arianna) + "100+ ATLETI".
-Caption (V2, Manuel 10/12: CTA nella prima riga perche' nel video non e' forte):
-Scrivimi ANALISI in DM e iniziamo dalla tua alzata 📩
+Caption (V3, dettata da Manuel 10/12):
+Scrivimi ANALISI in DM e iniziamo il percorso insieme 📩
 
-Sono Manuel, atleta di streetlifting e coach di forza. Ho allenato più di 100 persone, da chi non sapeva fare una
-trazione ad atleti portati in pedana: in palestra, al parco o in casa. Il metodo è sempre lo stesso: prima guardo come
-ti muovi, poi costruisco la programmazione sul tuo obiettivo e la aggiorno in base ai tuoi progressi, con la correzione
-dei tuoi video.
+Sono Manuel, atleta e coach di forza.
+Ho allenato più di 100 persone, da chi non sapeva fare una trazione ad atleti portati in pedana.
+In palestra, al parco o in casa.
 
-Vuoi iniziare un percorso? Scrivimi ANALISI in DM.
+Prima guardo come ti muovi e definiamo i tuoi obiettivi, poi costruisco la programmazione su di te.
+Ti seguo passo passo: correzione dei video e aggiornamento della scheda in base ai tuoi progressi.
+
+Vuoi iniziare? Scrivimi ANALISI in DM.
 Primo commento: Scrivimi ANALISI in DM: guardo la tua alzata e ti dico da dove partirei 📩
