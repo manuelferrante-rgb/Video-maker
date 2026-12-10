@@ -1,7 +1,9 @@
 # Reel "Da 3 trazioni a +75 kg" (montato dall'editor 10/12, 15,8 s): copertina, caption, primo commento
 
-Copertina: `projects/cover_trazioni75.py` (gara +75, mento sopra la sbarra a 13,75 s, tonemap mobius, zoom 1,8):
-"+75 KG" / "UN DETTAGLIO" / "HO INIZIATO" / "CON 3 TRAZIONI". Ritaglio 3:4 controllato.
+Copertina V2: `projects/cover_trazioni75.py`. La V1 (gara + "+75 KG" + "UN DETTAGLIO") era troppo simile a quella di
+"tira giu' la sbarra" nel feed (Manuel 10/12). V2: sopra la gara +75 (mento sopra la sbarra, 13,75 s), sotto pannello
+scuro con grafico a barre che sale dal riquadro del parco ("gli inizi", 3 TRAZIONI) a "+75 KG"; titolo sulla giunta
+"LA PRIMA COSA / CHE HO CAMBIATO". Ritaglio 3:4 controllato. Idea riusabile: meta' foto + meta' grafico.
 
 Caption:
 Se alle trazioni sei fermo da mesi, di solito non ti manca la forza: ti manca un metodo.
