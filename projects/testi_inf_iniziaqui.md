@@ -19,7 +19,7 @@ Primo commento: Commenta RINFORZO e ti mando la guida con i 3 esercizi 📩
 PRIMA DI PUBBLICARE: serve la guida da mandare (esercizi + serie/ripetizioni di Manuel).
 
 ## Inizia qui (feed diretto, fissato in prima posizione, 10/12 sera)
-Copertina: Manuel in camera + "INIZIA QUI / COME LAVORO" + 3 atleti (muscle up, trazione zavorrata, squat) + "100+ ATLETI".
+Copertina: Manuel in camera + "INIZIA QUI / COME LAVORO" + 3 atleti (muscle up, trazione zavorrata, squat 200 kg di Jasmin al posto di Arianna) + "100+ ATLETI".
 Caption:
 Se sei appena arrivato qui, parti da questo video.
 

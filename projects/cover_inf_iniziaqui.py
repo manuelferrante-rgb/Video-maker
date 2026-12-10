@@ -87,13 +87,22 @@ box(im, "COME LAVORO", W / 2, y, 92, ORANGE)
 A = f"{R}/src_10dic/atleti"
 HLG = ("zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:param=0.3:desat=0,"
        "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
-at = [("muscleup_nudo.mp4", 2.0, None, 0.0), ("trazioni_donna.mov", 2.0, HLG, 0.5), ("squat.mp4", 3.0, None, 0.5)]
+at = [("muscleup_nudo.mp4", 2.0, None, 0.0), ("trazioni_donna.mov", 2.0, HLG, 0.5), ("jasmin_squat.png", 0, None, 0.3)]   # Jasmin 200 kg (screenshot di Manuel, 10/12)
 cw, chh, gap = 316, 440, 26
 x = (W - (3 * (cw + 10) + 2 * gap)) / 2
 for i, (fn, t, vf, vy) in enumerate(at):
+    if fn.endswith(".png"):                       # screenshot: tolgo le bande nere sopra e sotto
+        f = Image.open(f"{A}/{fn}").convert("RGB")
+        g = np.asarray(f.convert("L"))
+        rows = np.where(g.mean(1) > 15)[0]
+        f = f.crop((0, rows.min(), f.width, rows.max()))
+        f = f.crop((0, 400, 922, 1685))              # Jasmin dal bilanciere ai piedi
+        f.save(f"{D}/at_{i}.png")
+        fn = None
     out = f"{D}/at_{i}.png"
-    cmd = ["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", f"{A}/{fn}", "-frames:v", "1"]
-    subprocess.run(cmd + (["-vf", vf] if vf else []) + [out], check=True)
+    if fn:
+        cmd = ["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", f"{A}/{fn}", "-frames:v", "1"]
+        subprocess.run(cmd + (["-vf", vf] if vf else []) + [out], check=True)
     f = Image.open(out).convert("RGB")
     fw, fh = f.size                               # ritaglio centrale con il rapporto della cella
     tw = min(fw, fh * cw / chh)
