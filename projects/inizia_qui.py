@@ -4,7 +4,7 @@
 Voce IMG_9701 (take buone: 18,76 "oltre cento persone"; scartate "800" e "10 persone"). Atleti SENZA nomi e SENZA kg
 (i kg solo se Manuel li conferma clip per clip: KG qui sotto, vuoto = niente numero).
 Girato (`src_9dic/`): atleti at_*/IMG_5416/5770/6079/6371/6375, IMG_9172 (Manuel al pc), scheda_screen (riferimento per
-la scheda animata, rifatta nello stile del brand), inizi_parco, IMG_9503 (palestra)."""
+la scheda animata, rifatta nello stile del brand), inizi_parco, up3 (palestra, un atleta)."""
 import math, sys
 sys.path.insert(0, "/home/user/Video-maker/projects")
 import tl_kit as k
@@ -17,6 +17,7 @@ TRJ = {P: "/home/user/Video-maker/out/9dic/tr_9701.json"}
 OUT = "/home/user/Video-maker/out/inizia_qui"
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 PARCO_V = "/home/user/Video-maker/src_10dic/up2.mov"   # parco (mandato da Manuel 10/12)
+PALE_V = "/home/user/Video-maker/src_10dic/up3.mov"   # palestra: atleta al muscle up zavorrato (Manuel 10/12: non io)
 CASA_V = "/home/user/Video-maker/src_10dic/up1.mov"    # casa: panca in garage (mandato da Manuel 10/12)
 A = {n: f"{S}/{f}" for n, f in [("stacco", "at_9104836.mov"), ("mu_nudo", "at_7919076.mp4"), ("traz_d", "IMG_5416.mov"),
                                 ("mu_gara", "IMG_6079.mov"), ("squat", "at_1030673.mp4"), ("dip_d", "IMG_5770.mov"),
@@ -180,7 +181,7 @@ def tre_luoghi():
         if not (T_CAMBIA <= t < T_GUARDO):
             return
         if "m" not in st:
-            st["m"] = [Mini(f"{S}/IMG_9503.MOV", 6.0, n, (190, 420, 790, 1140), (W_, H_)),
+            st["m"] = [Mini(PALE_V, 0.2, n, (0, 500, 1072, 1786), (W_, H_)),
                        Mini(PARCO_V, 0.6, n, (200, 0, 880, 816), (W_, H_)),
                        Mini(CASA_V, 0.0, n, (90, 700, 990, 1780), (W_, H_))]
         frames = [m.get() for m in st["m"]]
