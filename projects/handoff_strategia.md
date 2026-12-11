@@ -137,3 +137,6 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   ai video nella cartella Drive "Infortunio" 1xnb1998nUXKgUy7wK3GVfa5pFPA2h-6G, visibile con link). PDF su Drive:
   https://drive.google.com/file/d/1ajABF3WimuMVwclmXy00ZDfuxtAHo8t6/view -> da mandare in DM a chi commenta RINFORZO.
   Da confermare: side bend 2x10 per lato?
+- 11/12: dal trial TRAZIONI (archiviato) 2 commenti TRAZIONI: Ruben (protocollo mandato, chat passata da IG a WhatsApp)
+  + un altro. Anche un trial con 216 views porta contatti se la CTA e' un regalo concreto. Follow-up con Ruben dopo
+  ~7 giorni ("come vanno le prime sedute?") -> proposta ANALISI.
