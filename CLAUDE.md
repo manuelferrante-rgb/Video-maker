@@ -609,3 +609,7 @@ Il V1 (trial ore 10, 49,5% salti, 216 views) e' stato archiviato. La V2 (gancio 
 +75 fisso e stretto, regola subito) in ~17 ore: 1.232 views, 996 persone, media 5,5 s, 10 like netti, 2 salvataggi
 netti, 2 commenti TRAZIONI (Ruben: protocollo mandato, chat passata su WhatsApp). 5,7x il V1 a parita' di contenuto:
 il primo fotogramma stretto e un solo numero contano. Due trial nello stesso giorno (V1 mattina + V2 pomeriggio) ok.
+Insight ore 11:25 (~18 ore): durata 11 s, salti 45,4% (V1 49,5%), media 5 s, 1 follow, 6 visite al profilo, 1 repost
+netto, 0 condivisioni; 99,7% non follower; 18-34 78%, uomini 98,6%. Curva senza il crollo del primo secondo del V1
+(discesa regolare). Like concentrati all'inizio e sul loop finale. Gancio migliorato ma ancora sopra il 40%: il tema
+"da 3 a +75" porta contatti (2 TRAZIONI) piu' che portata. Decisione: resta trial, non va nel feed.
