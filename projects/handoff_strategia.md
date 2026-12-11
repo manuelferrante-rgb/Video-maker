@@ -144,3 +144,6 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   Da Manuel: % salti V2 a 24 ore (~17 dell'11/12) -> sotto ~40% nel feed.
 - 11/12 sera: infortunio V2 pubblicato, 2 commenti RINFORZO subito. Messaggio di apertura DM (dopo la guida/il
   protocollo) per qualificare: chi e', come si allena, punto debole, obiettivo -> testi in chat 11/12.
+- Approccio DM di Manuel (11/12): a chi commenta la parola chiave NON manda subito la guida: prima "dimmi un po' di te"
+  (come si allena, punto debole, obiettivo), poi manda la routine adattata e continua la conversazione. Se non
+  risponde entro ~24 ore: mandare comunque la guida (la caption la promette).
