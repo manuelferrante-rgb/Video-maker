@@ -140,3 +140,5 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 - 11/12: dal trial TRAZIONI (archiviato) 2 commenti TRAZIONI: Ruben (protocollo mandato, chat passata da IG a WhatsApp)
   + un altro. Anche un trial con 216 views porta contatti se la CTA e' un regalo concreto. Follow-up con Ruben dopo
   ~7 giorni ("come vanno le prime sedute?") -> proposta ANALISI.
+- 11/12: trazioni a 1.232 views dopo 24 ore (non 216): regola "decidere solo a 24 ore". V2 dell'editor in attesa
+  della % di salti a 24 ore (se <=40% si rimette nel feed e la V2 non serve).
