@@ -142,3 +142,5 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   ~7 giorni ("come vanno le prime sedute?") -> proposta ANALISI.
 - 11/12: TRAZIONI V2 (pubblicata 10/12 ~17) a 1.232 views la mattina dopo (V1 archiviato a 216). Lead Ruben dalla V2.
   Da Manuel: % salti V2 a 24 ore (~17 dell'11/12) -> sotto ~40% nel feed.
+- 11/12 sera: infortunio V2 pubblicato, 2 commenti RINFORZO subito. Messaggio di apertura DM (dopo la guida/il
+  protocollo) per qualificare: chi e', come si allena, punto debole, obiettivo -> testi in chat 11/12.
