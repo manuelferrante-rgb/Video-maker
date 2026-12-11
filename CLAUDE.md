@@ -604,7 +604,8 @@ numero grande che cambia 4 volte in 3 s, "avere un metodo" astratto con la regol
 niente da salvare. Rimontaggio V2: `projects/brief_editor_trazioni_v2.md` (gancio scritto "HO SMESSO DI ANDARE A
 CEDIMENTO", +75 fisso e stretto, regola subito, ~13 s). Regola: un solo numero grande nei primi 3 s.
 
-## Correzione 11/12: trazioni "Da 3 a +75 kg" dopo 24 ore
-Da 216 views (5 ore) a 1.232 views / 996 persone il mattino dopo, 10 like netti, 2 salvataggi netti, 2 commenti
-TRAZIONI (Ruben: protocollo mandato, chat passata su WhatsApp). Il trial delle 10 di mattina parte lento e riparte la
-sera/notte: MAI giudicare (o archiviare) un trial prima delle 24 ore. Il 49,5% di salti a 5 ore resta il punto debole.
+## Insight 11/12: TRAZIONI V2 (rimontata dall'editor, trial 10/12 ~17:00) - mattina dopo
+Il V1 (trial ore 10, 49,5% salti, 216 views) e' stato archiviato. La V2 (gancio "HO SMESSO DI ANDARE A CEDIMENTO",
++75 fisso e stretto, regola subito) in ~17 ore: 1.232 views, 996 persone, media 5,5 s, 10 like netti, 2 salvataggi
+netti, 2 commenti TRAZIONI (Ruben: protocollo mandato, chat passata su WhatsApp). 5,7x il V1 a parita' di contenuto:
+il primo fotogramma stretto e un solo numero contano. Due trial nello stesso giorno (V1 mattina + V2 pomeriggio) ok.
