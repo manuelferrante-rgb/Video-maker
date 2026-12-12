@@ -24,13 +24,13 @@ def dots(im, n, tot=3):
         d.ellipse([x - r, 1495 - r, x + r, 1495 + r], fill=(ORANGE if k == n else IVORY) + ((255,) if k == n else (120,)))
 
 
-# STORIA 1: ti sei mai infortunato? (sondaggio)
+# STORIA 1: ti sei mai infortunato? (sondaggio) - foto piu' piccola per lasciare ~330 px allo sticker
 im = background(f"{S}/f_0.9.png", crop_y=0.4, dark=0.72, blur=14)
-y = label(im, "TI SEI MAI INFORTUNATO", 380, 74)
-y = label(im, "ALLENANDOTI?", y + 6, 92, box=ORANGE)
-photo_card(im, f"{S}/f_0.9.png", (0, 220, 1080, 1340), 150, y + 40, 780, 520)
-y = text_block(im, ["Io sì, sotto 180 kg."], y + 40 + 520 + 30, 48, font=FX, color=(255, 255, 255), hl={"180", "KG."})
-sticker_zone(im, 1330, 1460, "RISPONDI QUI")
+y = label(im, "TI SEI MAI INFORTUNATO", 380, 70)
+y = label(im, "ALLENANDOTI?", y + 6, 86, box=ORANGE)
+photo_card(im, f"{S}/f_0.9.png", (0, 260, 1080, 1260), 230, y + 30, 620, 380)
+y = text_block(im, ["Io sì, sotto 180 kg."], y + 30 + 380 + 24, 44, font=FX, color=(255, 255, 255), hl={"180", "KG."})
+sticker_zone(im, 1180, 1460, "RISPONDI QUI")
 dots(im, 0)
 save(im, "S1_sondaggio")
 
