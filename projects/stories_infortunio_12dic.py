@@ -28,7 +28,7 @@ def dots(im, n, tot=3):
 im = background(f"{S}/f_0.9.png", crop_y=0.4, dark=0.72, blur=14)
 y = label(im, "TI SEI MAI INFORTUNATO", 380, 70)
 y = label(im, "ALLENANDOTI?", y + 6, 86, box=ORANGE)
-photo_card(im, f"{S}/f_0.9.png", (0, 260, 1080, 1260), 230, y + 30, 620, 380)
+photo_card(im, f"{S}/f_0.9.png", (0, 240, 1080, 1300), 190, y + 30, 700, 470)
 sticker_zone(im, 1180, 1460, "RISPONDI QUI")
 dots(im, 0)
 save(im, "S1_sondaggio")
