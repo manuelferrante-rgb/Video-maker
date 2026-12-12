@@ -46,16 +46,16 @@ label(im, "TI SPIEGO TUTTO NEL PROSSIMO REEL", y + 14, 42)
 dots(im, 1)
 save(im, "S2_curiosita")
 
-# STORIA 4: scrivimi RINFORZO, con la flesso-estensione da seduto (IMG_9464: flesso 2 s, esteso 4 s)
+# STORIA 4: scrivimi RINFORZO, con flesso-estensione da seduto (IMG_9464 2 s) e addome laterale (side bend IMG_9461 2 s)
 im = background(f"{S}/fe_4.png", crop_y=0.5, dark=0.72, blur=14)
 y = label(im, "VUOI LA MIA ROUTINE", 380, 76)
 y = label(im, "PER LA SCHIENA?", y + 6, 88, box=ORANGE)
-cy = y + 36
-photo_card(im, f"{S}/fe_2.png", (0, 780, 1080, 1900), 60, cy, 470, 500)
-photo_card(im, f"{S}/fe_4.png", (0, 780, 1080, 1900), 550, cy, 470, 500)
-y = text_block(im, ["Scrivimi"], cy + 500 + 36, 60, font=FX, color=(255, 255, 255))
-y = label(im, "RINFORZO", y + 6, 120, box=ORANGE)
-text_block(im, ["e te la mando in DM"], y + 22, 44, font=FS, color=IVORY)
+cy = y + 30
+photo_card(im, f"{S}/fe_2.png", (0, 700, 1080, 1900), 60, cy, 470, 580)
+photo_card(im, f"{S}/sb61_2.png", (60, 460, 1040, 1730), 550, cy, 470, 580)  # side bend IMG_9461 2 s
+y = text_block(im, ["Scrivimi"], cy + 580 + 24, 54, font=FX, color=(255, 255, 255))
+y = label(im, "RINFORZO", y + 2, 104, box=ORANGE)
+text_block(im, ["e te la mando in DM"], y + 14, 40, font=FS, color=IVORY)
 dots(im, 2)
 save(im, "S4_rinforzo")
 print("ok")
