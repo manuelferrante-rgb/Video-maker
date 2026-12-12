@@ -38,11 +38,11 @@ save(im, "S1_sondaggio")
 im = background(f"{S}/f_3.6.png", crop_y=0.4, dark=0.72, blur=14)
 y = label(im, "QUESTO È QUELLO", 380, 80)
 y = label(im, "CHE È SUCCESSO A ME", y + 6, 74, box=ORANGE)
-photo_card(im, f"{S}/f_3.6.png", (0, 220, 1080, 1340), 150, y + 40, 780, 520)
+photo_card(im, f"{S}/f_3.6.png", (0, 400, 1000, 1360), 190, y + 30, 700, 580)  # piu' alto: si vede Manuel intero
 y = text_block(im, ["La schiena si è bloccata sotto 180 kg.", "Non mi sono fermato:",
-                    "ho cambiato cosa allenare."], y + 40 + 520 + 30, 42, font=FS, color=IVORY,
+                    "ho cambiato cosa allenare."], y + 30 + 580 + 20, 38, font=FS, color=IVORY,
                hl={"BLOCCATA", "CAMBIATO"})
-label(im, "TI SPIEGO TUTTO NEL PROSSIMO 👇".replace(" 👇", ""), y + 20, 46)
+label(im, "TI SPIEGO TUTTO NEL PROSSIMO", y + 14, 44)
 dots(im, 1)
 save(im, "S2_curiosita")
 
