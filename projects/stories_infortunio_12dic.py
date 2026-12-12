@@ -42,7 +42,7 @@ photo_card(im, f"{S}/f_3.6.png", (0, 400, 1000, 1360), 190, y + 30, 700, 580)  #
 y = text_block(im, ["La schiena si è bloccata sotto 180 kg.", "Non mi sono fermato:",
                     "ho cambiato cosa allenare."], y + 30 + 580 + 20, 38, font=FS, color=IVORY,
                hl={"BLOCCATA", "CAMBIATO"})
-label(im, "TI SPIEGO TUTTO NEL PROSSIMO", y + 14, 44)
+label(im, "TI SPIEGO TUTTO NEL PROSSIMO REEL", y + 14, 42)
 dots(im, 1)
 save(im, "S2_curiosita")
 
