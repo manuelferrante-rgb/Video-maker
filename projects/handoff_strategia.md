@@ -147,3 +147,6 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 - Approccio DM di Manuel (11/12): a chi commenta la parola chiave NON manda subito la guida: prima "dimmi un po' di te"
   (come si allena, punto debole, obiettivo), poi manda la routine adattata e continua la conversazione. Se non
   risponde entro ~24 ore: mandare comunque la guida (la caption la promette).
+- 12/12: `python3 projects/lead_tracker.py` = chi ha commentato/scritto una parola chiave (RINFORZO, SCHIENA,
+  TRAZIONI, ANALISI, GARA, STREET, PANCA), se Manuel ha risposto al commento, cosa gli ha mandato in DM e se ha
+  risposto. Salva `projects/lead_tracker.md`. Entra nel report settimanale (lunedi' 9:30, riserva alle 10:01).
