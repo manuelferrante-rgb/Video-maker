@@ -9,3 +9,19 @@ Angolo da discutere: segno visivo C contro I (la linea della testa); un solo ese
 nelle storie/caption. Rischio: troppo simile a "tira giu' la sbarra" (27/11, 6.971 views) -> o lo si presenta come
 seguito dichiarato, o si tiene il focus solo sulla traiettoria.
 Decisione 14/12: oggi si registrano solo 2 reel (Elia + trazioni); panca e squat 240 rimandati.
+
+## B-roll caricati 14/12 sera (cartella 1Ko5w_pQ..., scaricati in src_broll14/)
+Errore (corpo che va indietro / arco):
+- a2429 (2,2 s, palestra rossa, ragazza, da dietro-lato): si inarca e le gambe vanno avanti, C evidentissima -> Arianna?
+- m5074 (6,2 s, rack in casa, felpa nera, di spalle all'inizio): si allontana e si inclina indietro -> Matteo?
+- m4445 (6,7 s, maglia bianca + cintura, dal basso): testa e busto indietro, arco medio. Chi?
+- m8983 (1,9 s, salta dal box, grandangolo dal basso): il corpo oscilla fino quasi orizzontale. Chi? (errore o slancio?)
+Traiettoria buona / verticale:
+- m8547 (6,2 s, a petto nudo zavorrato, di lato, inquadratura larga): verticale, vicino alla sbarra. Chi?
+- a8434 (8,4 s, maglia nera zavorrato, dal basso davanti): sale dritto. Chi?
+- m1561 (2,8 s, zavorrato, di lato, 256x480: risoluzione troppo bassa).
+Da rialzo: a6625 (box Lacertosus, zavorrato, occhiali, gia' a braccia piegate) e m1431 (all'aperto, step, cintura,
+da dietro) -> Nicola e Giacomo (chi e' chi?).
+Alla fronte: nessuna clip riconosciuta con certezza (a3525 = ragazza con elastico, lontana).
+Panca: IMG_9326, IMG_9430, IMG_9690 in ORIZZONTALE 1920x1080 (vanno nella meta' alta dello split).
+CTA scelta: "Commenta ANALISI" (risposta privata via API: "mandami qui la tua trazione di lato"), scritta fissa dal 7° s.
