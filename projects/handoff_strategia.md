@@ -216,3 +216,8 @@ Metodo: contact sheet 2 fps + un fotogramma a piena risoluzione con le linee del
 - Contatti: `python3 projects/lead_tracker.py 30`. Report del lunedi' 9:30 (+ riserva 10:01): le routine non hanno
   accesso in scrittura al repo, Manuel deve aggiungere Video-maker alle due routine (link nel messaggio del 14/12).
 - Controllo montati: checklist unica in questo file (sezione "CONTROLLO DEI MONTATI IN UN SOLO PASSAGGIO").
+
+## Metodo di lavoro (Manuel 14/12 sera: "troppo standardizzato, sempre le stesse cose")
+Un reel alla volta, a passi, con Manuel: 1) capire il caso e cosa vogliamo ottenere; 2) guardare insieme il materiale
+vero (video, numeri); 3) trovare l'angolo e il gancio PARLANDONE; 4) solo dopo il copy; 5) infine il brief per
+l'editor. NON mandare subito copy, CTA e schemi tutti uguali (stessa struttura "kg + frase + Salvalo + Commenta X").
