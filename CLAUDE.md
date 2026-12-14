@@ -613,3 +613,8 @@ Insight ore 11:25 (~18 ore): durata 11 s, salti 45,4% (V1 49,5%), media 5 s, 1 f
 netto, 0 condivisioni; 99,7% non follower; 18-34 78%, uomini 98,6%. Curva senza il crollo del primo secondo del V1
 (discesa regolare). Like concentrati all'inizio e sul loop finale. Gancio migliorato ma ancora sopra il 40%: il tema
 "da 3 a +75" porta contatti (2 TRAZIONI) piu' che portata. Decisione: resta trial, non va nel feed.
+
+## Safe zone dei reel (controllo 14/12 sul reel "scheda nuova")
+Reels a schermo intero: in alto ~0-250 c'e' l'interfaccia, in basso ~1500-1920 caption e nome, a destra (x>930,
+y 1000-1700) i pulsanti. Nel FEED il reel e' tagliato 4:5 (1080x1350): si vede solo y ~285-1635. Quindi niente testo
+sopra y ~300: un'etichetta fissa a y 260-320 nel feed si taglia. CTA fissa: in basso, y ~1350-1450, centrata.
