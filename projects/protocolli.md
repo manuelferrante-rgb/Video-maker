@@ -32,8 +32,8 @@ Ciao! Grazie per il commento 💪 Prima di mandarti il protocollo dimmi un po' d
 Anche un vocale va benissimo!
 
 ## SCHEDA (reel "Non ti serve una scheda nuova", 14/12) - Checklist 5 domande (senza risposte: le da' Manuel in DM)
-Link: https://drive.google.com/file/d/1lcHmobrppyXjswIDu7B-gg2rcjzfA_LM/view (in "Protocolli MF")
+Link: https://drive.google.com/file/d/1WVkOI2z62ok0EdHrsKm_wd5gw93cvEdQ/view (in "Protocolli MF")
 Invio: chiedere l'ok a Manuel (l'invio senza chiedere vale solo per RINFORZO e TRAZIONI). Messaggio via API:
 Ciao! Ecco la checklist che ti avevo promesso 💪 Sono 5 domande sulla scheda che stai seguendo adesso:
-https://drive.google.com/file/d/1lcHmobrppyXjswIDu7B-gg2rcjzfA_LM/view
+https://drive.google.com/file/d/1WVkOI2z62ok0EdHrsKm_wd5gw93cvEdQ/view
 Rispondimi qui con i tuoi SÌ e NO e ti dico se la tua scheda va finita, aggiustata o cambiata.

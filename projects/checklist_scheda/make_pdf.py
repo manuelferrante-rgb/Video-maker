@@ -2,7 +2,7 @@
 import pathlib, subprocess
 D = pathlib.Path(__file__).parent
 F = "/usr/share/fonts/opentype/inter/"
-Q = ["L'hai seguita per un blocco intero, almeno 8-12 settimane?",
+Q = ["L'hai seguita per un blocco intero, almeno 4-8 settimane?",
      "Nelle ultime 4 settimane i carichi o le ripetizioni sono saliti?",
      "Riesci a fare quasi tutte le sedute come sono scritte?",
      "Recuperi bene tra una seduta e l'altra? (sonno, fatica, dolori)",
@@ -26,6 +26,10 @@ h1{{font-weight:900;font-style:italic;font-size:48pt;margin:7mm 0 0;line-height:
 .yn{{display:flex;gap:2.5mm}} .yn span{{border:1.5px solid #9aa0a6;border-radius:1.5mm;padding:1.5mm 3mm;font-weight:900;font-style:italic;font-size:10pt;color:#cfcfcf}}
 .cta{{background:#e8662c;border-radius:3mm;padding:6mm;margin-top:6mm;color:#fff;font-size:11pt;line-height:1.5}}
 .cta b{{font-weight:900;font-style:italic;font-size:16pt;display:block;margin-bottom:1.5mm}}
+
+.plus{{display:flex;gap:4mm;align-items:center;background:#fff;color:#121418;border-radius:2.5mm;padding:4.5mm 5mm;margin-top:4.5mm;font-size:11pt;line-height:1.45}}
+.pi{{flex:0 0 11mm;height:11mm;background:#121418;color:#fff;border-radius:1.5mm;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20pt}}
+b2{{display:block;font-weight:900;font-style:italic;font-size:15pt;color:#e8662c;margin-bottom:1mm}}
 .note{{font-size:9.5pt;color:#9aa0a6;margin-top:5mm;line-height:1.5}}
 </style></head><body><div class="page">
 <div class="head"><img src="file://{D}/logo.png"><div class="tag">@_MANUELFERRANTE</div></div>
@@ -34,8 +38,9 @@ h1{{font-weight:900;font-style:italic;font-size:48pt;margin:7mm 0 0;line-height:
 Sono le stesse che faccio ai miei atleti prima di decidere se andare avanti o cambiare qualcosa.</div>
 {cards}
 <div class="cta"><b>MANDAMI LE TUE 5 RISPOSTE IN DM</b>Scrivimi su Instagram (@_manuelferrante) i tuoi SÌ e NO, anche solo "1 sì, 2 no...":
-ti dico io se la tua scheda va finita, aggiustata o cambiata, e da dove partirei.</div>
-<div class="note">Se puoi, aggiungi la scheda o una foto della settimana che stai facendo: così la risposta è ancora più precisa.</div>
+ti dico io se la tua scheda va finita, aggiustata o cambiata.
+<div class="plus"><div class="pi">+</div><div><b2>MANDAMI ANCHE LA TUA SCHEDA</b2>Una foto o uno screenshot della settimana che stai facendo:
+la guardo e ti dico esattamente cosa cambierei.</div></div></div>
 </div></body></html>'''
 (D / "checklist.html").write_text(html)
 subprocess.run(["/opt/pw-browsers/chromium", "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
