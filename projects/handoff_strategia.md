@@ -174,3 +174,8 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   (testo fisso del protocollo in `projects/protocolli.md`, con l'ok di Manuel).
 - Idea contenuto (Manuel 14/12): altro reel "regalo" tipo RINFORZO, es. rinforzo spalle, con guida nella cartella
   "Protocolli MF". Da definire.
+- REGOLA INVII AUTOMATICI (Manuel 14/12): quando c'e' un commento RINFORZO o TRAZIONI senza messaggio, la chat strategia
+  manda GIA' (senza chiedere) la risposta privata al commento con il messaggio standard di `projects/protocolli.md`,
+  entro 7 giorni dal commento. Solo quando lo dice Manuel o durante il report del lunedi' (lead_tracker), MAI con
+  controlli continui (spreco di token). Poi avvisa Manuel di chi ha ricevuto cosa. Altre parole chiave: chiedere.
+  Se un invio e' rifiutato (risposta privata gia' usata), dare a Manuel il testo da mandare a mano.

@@ -2,6 +2,12 @@
 Cartella: https://drive.google.com/drive/folders/1vnQFs30owWrHrAg_At2Uxz63UA3Te97J
 Condivisa "Chiunque abbia il link - Visualizzatore" (14/12): ogni file caricato qui e' gia' apribile col link.
 Ogni nuovo protocollo: caricarlo in questa cartella e aggiungere qui link + messaggio.
+Invio: risposta privata al commento via API (POST /1266592886533986/messages, recipient {"comment_id"}), arriva anche
+a chi non segue Manuel, una sola per commento, entro 7 giorni. RINFORZO e TRAZIONI: si mandano senza chiedere
+(Manuel 14/12), quando lo dice lui o nel report del lunedi'. Testo RINFORZO via API:
+Ciao! Ecco la guida che ti avevo promesso 💪 Ci sono gli esercizi che ho usato dopo l'infortunio, con serie, ripetizioni e il video di ognuno (tocca il pulsante bianco):
+https://drive.google.com/file/d/1ajABF3WimuMVwclmXy00ZDfuxtAHo8t6/view
+Come ti alleni adesso? Così ti dico come adattarla.
 
 ## RINFORZO (reel infortunio, storie) - Guida RINFORZO
 Link: https://drive.google.com/file/d/1ajABF3WimuMVwclmXy00ZDfuxtAHo8t6/view
