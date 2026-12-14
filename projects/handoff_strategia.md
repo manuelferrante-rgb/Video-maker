@@ -221,3 +221,10 @@ Metodo: contact sheet 2 fps + un fotogramma a piena risoluzione con le linee del
 Un reel alla volta, a passi, con Manuel: 1) capire il caso e cosa vogliamo ottenere; 2) guardare insieme il materiale
 vero (video, numeri); 3) trovare l'angolo e il gancio PARLANDONE; 4) solo dopo il copy; 5) infine il brief per
 l'editor. NON mandare subito copy, CTA e schemi tutti uguali (stessa struttura "kg + frase + Salvalo + Commenta X").
+
+## CTA "link in bio" in prova (Manuel 14/12)
+Oltre ai regali con parola chiave nei commenti, Manuel vuole provare FISSO anche la CTA "Compila il link in bio e
+mandami la tua [alzata]: ti diro' se..." per portare clienti nuovi dal modulo del sito. Si alternano i due tipi di CTA
+(un po' di tutto). Misura: click al link e richieste dal modulo nei giorni dopo il reel. Primo test: trazioni 14/12.
+Trazioni "Ti allontani dalla sbarra": brief `projects/brief_editor_trazioni_traiettoria.md`. Panca "leg extension":
+testi in `projects/testi_trazioni_panca_14dic.md`, brief da fare dopo la pubblicazione delle trazioni.
