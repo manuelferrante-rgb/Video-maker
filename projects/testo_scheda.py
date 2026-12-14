@@ -5,7 +5,7 @@ chiave arancio, ogni blocco entra tutto insieme senza animazioni, niente sfx, au
 Clip: IMG_9126 non c'e' piu' su Drive (l'id del brief e' un omonimo di un altro account: un sentiero nella giungla) ->
 squat di Manuel 180 x 4 (Drive "nuova", 180per4Postinfortunio.MOV), ripetizioni 1-2 (mai usate: infortunio_v2 usa
 17,4-21,2). Tempo reale, inquadratura intera. Loop: 2,9 (discesa gia' partita) -> 14,12 (posa subito prima, nella 3a discesa: controllato a occhio,
-il confronto automatico sbagliava per lo sfondo fermo): 11,2 s.
+il confronto automatico sbagliava per lo sfondo fermo). V2 (Manuel 14/12): 7,2 s, pause in piedi tagliate.
 Testa nel reel: in piedi y ~370-740 (testi a y 960 sul busto), in buca y ~900-1220; CTA piccola
 in alto a y 290 (sopra i ricci)."""
 import sys
@@ -16,17 +16,21 @@ from PIL import Image, ImageDraw, ImageFont
 SRC = "/home/user/Video-maker/src_14dic/sq180x4.MOV"
 OUT = "/home/user/Video-maker/out/testo_scheda"
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
-SS0, SS1 = 2.9, 14.12
-TOTAL = round(SS1 - SS0, 3)
-SHOTS = [dict(t0=0.0, t1=TOTAL, src=SRC, ss=SS0)]
+# Manuel 14/12: ~7 s, frasi brevi max 2 s e lunghe ~3 s, max 2 righe. Le due ripetizioni restano intere (tempo reale):
+# si tolgono solo le pause in piedi tra una e l'altra, con jump cut tra pose uguali (6,0 -> 8,1 e 11,7 -> 13,6).
+CUTS = [(2.9, 6.0), (8.1, 11.7), (13.6, 14.12)]   # l'ultimo pezzo finisce subito prima della posa del primo (loop)
+SHOTS, _t = [], 0.0
+for a, b in CUTS:
+    SHOTS.append(dict(t0=round(_t, 3), t1=round(_t + b - a, 3), src=SRC, ss=a))
+    _t += b - a
+TOTAL = round(_t, 3)
 
 YC = 960   # Manuel 20/11 (tempo in palestra): testi proprio al centro, anche se in buca passano sul viso
-T_CTA = 6.0
+T_CTA = 4.0      # CTA piccola fissa in alto sull'ultima frase (il reel ora dura 7 s)
 BLOCKS = [
-    (0.0, 2.6, "Non ti serve una\n*scheda* *nuova.*", 76, False),
-    (2.6, 5.2, "Ti serve *finire*\nquella che hai.", 76, False),
-    (5.2, 8.0, "Cambiarla ogni 3 settimane\n= *ripartire* *da* *zero*\nogni volta.", 68, False),
-    (8.0, TOTAL, "Scrivimi *ANALISI*\ncon la tua scheda:\nti dico se va finita\no cambiata", 66, True),
+    (0.0, 2.0, "Non ti serve una\n*scheda* *nuova.*", 76, False),
+    (2.0, 4.0, "Ti serve *finire*\nquella che hai.", 76, False),
+    (4.0, TOTAL, "Cambiarla ogni 3 settimane\n= *ripartire* *da* *zero.*", 68, False),
 ]
 
 
@@ -76,4 +80,4 @@ def layers():
 
 if __name__ == "__main__":
     k.build(f"{OUT}/testo_scheda.mp4", TOTAL, SHOTS, layers(), [], cut_swoosh=0)
-    k.sheet(f"{OUT}/testo_scheda.mp4", f"{OUT}/sheet.jpg", n=22, cols=11)
+    k.sheet(f"{OUT}/testo_scheda.mp4", f"{OUT}/sheet.jpg", n=16, cols=8)
