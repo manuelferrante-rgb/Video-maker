@@ -627,3 +627,5 @@ come Elisabetta), squat leggero senza numero nel primo fotogramma. Regola: nient
 vero o un numero. Il tema "finisci la scheda" si recupera solo come caso studio di un atleta con numeri.
 Squat di Manuel (14/12): 240 kg; prima della discesa leggero sbilanciamento IN AVANTI sulle punte, sente il peso
 schiacciarsi su tutto il piede, scarica a terra e poi parte (non "talloni": correzione di Manuel).
+Atleti (fatti fissi, 14/12): Vincenzo = stacco 160 kg a 57 kg (3x peso corporeo), reel gia' fatto. Jasmin = squat 200
+col tacco. Nicolo' = muscle up +30. Lorenzo = record italiano muscle up, dip 75. Prima di usare un atleta verificare qui.

@@ -198,3 +198,21 @@ Nel BRIEF all'editor scrivere gia' tutto questo; al primo video controllare TUTT
 4. Safe zone: Reels 250-1500, feed 4:5 = y 285-1635, colonna destra x>930 y 1000-1700 libera.
 5. Primo fotogramma in movimento, durata 11-15 s, loop, niente flash, loudness ~-14 LUFS.
 Metodo: contact sheet 2 fps + un fotogramma a piena risoluzione con le linee della safe zone disegnate.
+
+## Stato al 14/12 sera (passaggio alla nuova chat strategia)
+- Vincenzo = STACCO 160 kg a 57 kg di peso (reel gia' fatto). NON dip. Non riproporlo.
+- Pubblicati: infortunio V2 (11/12, 4.224 views, migliore), Inizia qui (feed, fissato), trazioni V2 (trial, 1.249,
+  45% salti, 2 contatti, NON nel feed: si puo' riprendere il tema), reel solo testo "scheda nuova" (14/12 trial:
+  72,8% salti, bocciato, vedi CLAUDE.md). Il reel "scheda" ha la checklist SCHEDA gia' pronta come regalo.
+- Report 14/12: `projects/report_settimanale_2026-12-14.md` (numeri, contatti, competitor, buco "Forte senza farti male").
+- Da registrare: PANCA "In panca faccio anche una leg press" (copy in `projects/registrazione_14dic.md`, Manuel la
+  vuole ancora sistemare). Rimandati alla prossima registrazione (troppo vicini all'infortunio appena uscito): squat
+  240 sbilanciamento avanti, caso Matte anche (+ puntata bicipite/avambraccio). Mancano 2 reel nuovi da decidere
+  con Manuel in base a report, profilo, competitor e domande del cliente target. Idea in valutazione: rispondere alla
+  domanda di Ruben ("come sei arrivato a +75 di chin up") con il formato "risposta al commento" (sticker del commento
+  a schermo, Manuel parla in camera rispondendo), CTA TRAZIONI (il protocollo ha gia' portato 1 cliente da 290 EUR).
+- Protocolli: cartella Drive "Protocolli MF" condivisa, link e messaggi in `projects/protocolli.md`. Invio via API come
+  risposta privata al commento (entro 7 giorni): RINFORZO e TRAZIONI senza chiedere; SCHEDA aspetta l'ok di Manuel.
+- Contatti: `python3 projects/lead_tracker.py 30`. Report del lunedi' 9:30 (+ riserva 10:01): le routine non hanno
+  accesso in scrittura al repo, Manuel deve aggiungere Video-maker alle due routine (link nel messaggio del 14/12).
+- Controllo montati: checklist unica in questo file (sezione "CONTROLLO DEI MONTATI IN UN SOLO PASSAGGIO").
