@@ -74,3 +74,7 @@ Strategia (aggiunte):
    basso restano solo etichetta e sottotitolo.
 Ok cosi': durata, loudness, grafico "PIU' STRADA", fermo alla fronte a schermo intero, Manuel a schermo intero su
 "Ti diro'", loop che riparte sugli atleti, sottotitoli e safe zone.
+8. Traiettoria di Arianna: ora la C e' un disegno fisso e il pallino non sta sulla testa (quando lei e' gia' indietro
+   il pallino e' gia' in alto vicino alla sbarra). Va disegnata come SCIA che segue la testa fotogramma per fotogramma
+   (pallino sempre sulla testa), e a fine ripetizione resta la C completa. Nel paragone iniziale: scia arancio su
+   Arianna + linea bianca dritta sull'altro (il contrasto a colpo d'occhio). Da sola (2-5 s): stessa scia, piu' grande.
