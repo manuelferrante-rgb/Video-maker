@@ -150,3 +150,11 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 - 12/12: `python3 projects/lead_tracker.py` = chi ha commentato/scritto una parola chiave (RINFORZO, SCHIENA,
   TRAZIONI, ANALISI, GARA, STREET, PANCA), se Manuel ha risposto al commento, cosa gli ha mandato in DM e se ha
   risposto. Salva `projects/lead_tracker.md`. Entra nel report settimanale (lunedi' 9:30, riserva alle 10:01).
+
+## Report 14/12 (`projects/report_settimanale_2026-12-14.md`)
+- La routine delle 9:30 ha fatto il report ma il push e' stato rifiutato (repo non tra le sorgenti): recuperato e
+  pushato dalla chat strategia. Prompt delle routine aggiornati: prima chiamano add_repo (push).
+- Settimana 07-13/12: 15.396 views (-44%, 4 reel, weekend vuoto), +8 follower (1.879), 260 visite profilo, 3 click,
+  8 contatti con parola chiave. Infortunio V2 migliore: 4.170 views, 9,8 s, 26 salvataggi, 4 RINFORZO.
+- Piano 14-19/12: testo fisso (lun), panca piedi (mar), stacco dopo l'infortunio RINFORZO (mer), squat talloni (gio),
+  gomito trazioni GOMITO (ven), due atleti (sab). Serie "Forte senza farti male".

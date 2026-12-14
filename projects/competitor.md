@@ -23,3 +23,10 @@ Script: `projects/ig_api.py` -> competitor(username).
 - tonioesposito 16.019, mediana 135: storytelling su atleti famosi (Larratt 1.785 like, 13x), record con numero in apertura.
 - giussiiii 3.128: carosello guida ai punti deboli, preparazione gara (9-14 commenti).
 - Prossimo a rotazione: filippo_dalbero.
+
+## Aggiornamento 14/12 (report settimanale)
+- lucian.stanut: nessun post oltre 3x la mediana; "Commenta Dip" porta commenti (29) ma meno like della media.
+- giussiiii: reel generico sul dolore, 0 commenti; Manuel sullo stesso tema con la propria storia: 4 contatti.
+- tonioesposito: Larratt 25x la mediana, storie di atleti famosi + dato/studio; ormai quasi solo braccio di ferro.
+- filippo_dalbero (rotazione): fermo da due settimane. Prossimo a rotazione: accademiaitalianaforza.
+- Buco: atleta che solleva pesante, si e' fatto male davvero e mostra come continua forte (serie "Forte senza farti male").
