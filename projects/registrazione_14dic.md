@@ -35,7 +35,7 @@ Segno (editor): punto arancio che va verso le punte e poi si allarga su tutto il
 
 Caricare: parlati in "Parlato IG", alzate in "Broll IG", con il nome del reel nel file (PANCA_, ANCHE_, SQUAT_).
 
-## Aggiunta 14/12 sera: 2 reel nuovi scelti dalla chat strategia (dopo la panca)
+## Aggiunta 14/12 sera: proposta BOCCIATA da Manuel (gomito, risposta a Ruben): consigli che puo' dare qualsiasi coach. Restano solo i dati di mercato
 Ricerca di mercato 14/12 (API business_discovery, ultimi 25 post, "x" = like sopra la mediana dell'account):
 - Dolore + esercizi pratici e' il tema che rende di piu' nei grandi account di forza: squat_university (4,9M) ernia
   3,0x e 245 commenti, "quali movimenti ti fanno male al ginocchio?" 2,8x, colonna sotto carico 3,5x; e3rehab (508K)
@@ -70,3 +70,41 @@ Manuel NON legge la domanda: la risposta parte subito, sopra il chin up +75.
 5. Commenta TRAZIONI e ti mando il protocollo di 12 settimane.
 6. Ruben me l'ha chiesto, e la risposta e' sempre questa:   (ponte per il loop)
 Girato: chin up +75 in gara stretto (c'e' gia'); una serie di oggi intorno a +60 per il "prima"; Manuel in camera.
+
+## DECISO 14/12 sera (Manuel, dopo il brainstorming `projects/brainstorm_14dic.md`)
+Regole di Manuel: niente "dicono tutti, io faccio il contrario" (polemica sterile e non vera): dare la soluzione
+pratica, la pillola. Parlare di piu' degli ATLETI. Piacciono: "perche' uso ancora X anche se faccio +75" e l'analisi
+di un follower (quando arriva un video).
+
+### PANCA (nuovo concetto di Manuel) "Le gambe spingono in avanti" - CTA PANCA
+1. 150 kg di panca: con le gambe non spingo verso il pavimento. Spingo in avanti.
+2. Spingo verso la testa: le spalle restano incastrate e il petto sale verso il mento.
+3. Cosi' il setting resta lo stesso dalla prima all'ultima ripetizione.
+4. Alla prossima serie: piedi fermi, spingi in avanti, non in giu'. Salvalo.
+5. Commenta PANCA: mandami la tua panca di lato e ti dico cosa cambierei.
+6. Guarda di nuovo i piedi:
+Segno (editor): freccia arancio dai piedi verso la testa lungo la panca + freccia dal petto verso il mento.
+Girato: serie pesante di lato (piedi, bacino, spalle in vista); 3-4 s primo piano dei piedi.
+
+### SQUAT 240 "Prima di scendere mi sbilancio in avanti" - CTA SQUAT
+1. 240 kg di squat: prima di scendere mi sbilancio in avanti.
+2. Poco, verso le punte: cosi' sento il peso schiacciarsi su tutto il piede.
+3. Scarico il peso a terra, e solo dopo parto.
+4. Alla prossima serie: prima senti tutto il piede, poi scendi. Salvalo.
+5. Commenta SQUAT: mandami il tuo squat di lato e ti dico da dove partirei.
+6. Guarda di nuovo i piedi:
+Segno: punto arancio che va verso le punte e si allarga su tutto il piede, frecce verso terra.
+
+### ELIA: lo stacco che in gara non e' entrato (analisi) - CTA STACCO, post collab con Elia
+1. [kg] di stacco in gara. Non e' entrato.
+2. Il problema non era la forza: [cosa si vede nel video, es. dove si pianta e perche'].
+3. In allenamento [cosa succedeva gia' / cosa non avevamo visto].
+4. Adesso lavoriamo su [variante], [serie x rip]: [perche' in una frase].
+5. Se il tuo stacco si pianta [li'], [la regola pratica]. Salvalo.
+6. Commenta STACCO: mandami il tuo di lato e ti dico cosa guarderei.
+7. Guarda di nuovo [il punto]:
+Girato: il tentativo in gara (primo fotogramma: il bilanciere che sale e si pianta), rallenty con linee sul punto;
+la variante in allenamento; Manuel in camera (split, viso intero).
+Storie (il giorno dopo il trial, Elia lo vede gia' come post collab): 1) video del tentativo "Cos'e' andato storto?"
+quiz a 3 opzioni 2) "Che variante gli faresti fare?" quiz 3) box "Tu cosa cambieresti?" 4) il reel = la soluzione
+5) "Vuoi che guardi il tuo stacco? Scrivimi ANALISI".
