@@ -625,3 +625,5 @@ Curva: meta' persi entro ~2 s. Il format "testo che pizzica" aveva funzionato co
 frase-consiglio generica da "guru" (il doc di Manuel: evitare "non ti serve / devi"), tema astratto (scheda/metodo,
 come Elisabetta), squat leggero senza numero nel primo fotogramma. Regola: niente consigli astratti senza un caso
 vero o un numero. Il tema "finisci la scheda" si recupera solo come caso studio di un atleta con numeri.
+Squat di Manuel (14/12): 240 kg; prima della discesa leggero sbilanciamento IN AVANTI sulle punte, sente il peso
+schiacciarsi su tutto il piede, scarica a terra e poi parte (non "talloni": correzione di Manuel).
