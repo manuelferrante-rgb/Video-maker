@@ -30,3 +30,9 @@ Script: `projects/ig_api.py` -> competitor(username).
 - tonioesposito: Larratt 25x la mediana, storie di atleti famosi + dato/studio; ormai quasi solo braccio di ferro.
 - filippo_dalbero (rotazione): fermo da due settimane. Prossimo a rotazione: accademiaitalianaforza.
 - Buco: atleta che solleva pesante, si e' fatto male davvero e mostra come continua forte (serie "Forte senza farti male").
+
+## Ricerca di mercato 14/12 (street, cali, PL, palestra; anche esteri)
+Vedi `projects/registrazione_14dic.md`, sezione "Aggiunta 14/12 sera". In sintesi: dolore + esercizi pratici
+(squat_university, e3rehab) e "come sono arrivato a X kg" (lucian) sono i temi sopra 3x; routine a N esercizi
+(thenx) porta salvataggi. Account non leggibili via API (non business o nome sbagliato): streetliftingitalia,
+projectinvictus, barbellmedicine, stefi_cohen, quaglia.liftz, final.rep.
