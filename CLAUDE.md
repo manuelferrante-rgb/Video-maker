@@ -618,3 +618,10 @@ netto, 0 condivisioni; 99,7% non follower; 18-34 78%, uomini 98,6%. Curva senza 
 Reels a schermo intero: in alto ~0-250 c'e' l'interfaccia, in basso ~1500-1920 caption e nome, a destra (x>930,
 y 1000-1700) i pulsanti. Nel FEED il reel e' tagliato 4:5 (1080x1350): si vede solo y ~285-1635. Quindi niente testo
 sopra y ~300: un'etichetta fissa a y 260-320 nel feed si taglia. CTA fissa: in basso, y ~1350-1450, centrata.
+
+## Insight 14/12: solo testo "Non ti serve una scheda nuova" (trial, ~2 ore) - BOCCIATO
+110 views, 102 persone, salti 72,8%, media 2 s su 11, 0 interazioni nette, 0 follow; 98% non follower, 18-34 85%.
+Curva: meta' persi entro ~2 s. Il format "testo che pizzica" aveva funzionato col tempo in palestra (32%), qui no:
+frase-consiglio generica da "guru" (il doc di Manuel: evitare "non ti serve / devi"), tema astratto (scheda/metodo,
+come Elisabetta), squat leggero senza numero nel primo fotogramma. Regola: niente consigli astratti senza un caso
+vero o un numero. Il tema "finisci la scheda" si recupera solo come caso studio di un atleta con numeri.
