@@ -235,3 +235,8 @@ testi in `projects/testi_trazioni_panca_14dic.md`, brief da fare dopo la pubblic
 - Loop: niente "Perche'?" o frasi-ponte aggiunte. Si taglia a meta' dell'ultima frase e l'inizio la completa; la clip
   iniziale entra qualche fotogramma prima per ricollegare.
 - Nello split Manuel piu' in basso e centrato (testa appena sotto la linea dello split), dentro la safe zone.
+- Nei riquadri dello split il video RIEMPIE il riquadro (zoom/ritaglio), mai bande o linee ai lati. Nei paragoni a due
+  l'atleta entra tutto (testa e sbarra) e si vede il movimento. Le varianti si mostrano per intero (partenza -> chiusura).
+- La CTA fissa resta nella stessa posizione per tutto il video (y ~1420-1480), anche quando cambia il layout.
+- Taglio del loop esatto sull'ultima parola: nessuna sillaba della frase successiva.
+- Nomi: rialzo dal box = Nicolo', rialzo all'aperto = Giacomo; trazione che va indietro = Arianna.

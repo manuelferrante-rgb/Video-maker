@@ -56,3 +56,21 @@ Layout per frase (non split ovunque):
    atleti entra qualche fotogramma prima della fine della voce, cosi' il loop si ricollega senza stacco.
 Posizione di Manuel nella meta' bassa dello split: un po' piu' in basso e centrato (testa sotto la linea dello split,
 y >= ~1010; mento <= ~1400), sempre nella safe zone. CTA fissa piccola a y ~1420-1480 per non coprire la bocca.
+
+## Secondo montato (16,9 s, -14,0 LUFS, TP -1,1) - correzioni di Manuel + controllo strategia (14/12 sera)
+Manuel:
+1. Paragone iniziale: Arianna non entra nel riquadro di sinistra (testa/sbarra fuori). Spostarla/ricentrarla perche'
+   si veda tutta, e che si veda andare indietro (a sinistra) durante la trazione.
+2. Taglio finale: dopo "Ti diro' se anche tu stai facendo" si sente l'inizio di "quest'errore" prima che riparta il
+   video. Tagliare esattamente dopo "facendo".
+3. Rialzo: Nicolo' (box) mostrato dalla partenza fino al mento sopra la sbarra (adesso parte ma non chiude); Giacomo
+   (all'aperto) troppo breve: mostrare la ripetizione intera.
+4. Manuel nello split: un po' piu' di zoom e un po' piu' in basso (testa appena sotto la linea dello split).
+5. Togliere le linee/bande ai lati dei video nella meta' alta (pillarbox con bordi): il video deve riempire il riquadro.
+Strategia (aggiunte):
+6. CTA "LINK IN BIO: MANDAMI LA TUA TRAZIONE" sempre nella STESSA posizione (y ~1420-1480): ora a schermo intero sta
+   a ~1470 e nello split sale a ~950 sulla linea dello split. Con Manuel abbassato la CTA va sul suo petto, sotto il mento.
+7. Nello split la meta' alta ha tre testi impilati (etichetta DA RIALZO + sottotitolo + CTA): con la CTA spostata in
+   basso restano solo etichetta e sottotitolo.
+Ok cosi': durata, loudness, grafico "PIU' STRADA", fermo alla fronte a schermo intero, Manuel a schermo intero su
+"Ti diro'", loop che riparte sugli atleti, sottotitoli e safe zone.
