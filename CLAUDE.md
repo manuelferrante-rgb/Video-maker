@@ -840,3 +840,11 @@ FINITA o CAMBIATA" (stessa grafica dei blocchi grandi; esce a 52 px perche' la 2
 V7 (14/12): blocco finale unico dall'8° s con le due righe insieme: "Commenta SCHEDA: ti mando la checklist 📩" / "per
 capire se va FINITA o CAMBIATA" (40 px: la 1a riga e' lunga; per un corpo piu' grande va accorciata).
 V8 (14/12): blocco finale (CTA) anticipato da 8,0 a 7,2 s; la frase prima finisce prima (5,0-7,2).
+## Reel trazioni "Ti allontani dalla sbarra" (14/12/2026, `projects/trazioni_traiettoria.py`)
+Brief `projects/brief_editor_trazioni_traiettoria.md` (chat strategia). 19,8 s a 1,1x, split: sopra atleti A|B con C
+arancio vs linea dritta, animazione due percorsi "PIU' STRADA", B "FERMO ALLA FRONTE", C/D "DA RIALZO", E; sotto Manuel
+(scala 0,92, lati riempiti col bordo del fotogramma levigato in verticale: il replicate semplice fa strisce). Il brief
+voleva la faccia a y 1000-1330: con questa inquadratura non si puo' senza tagliare il fondo -> CTA "LINK IN BIO: MANDAMI
+LA TUA TRAZIONE" a y 1440-1500 (sul petto, sotto la barba). Hook dalla take 8,13 (in quella a 16,15 si sente "migliore").
+"allontanarTI" (25,98) confermata da Manuel anche se l'ASR legge spesso "allontanati". Alzate a tempo reale (niente
+rallenty, regola 27/11, anche se il brief diceva "rallentato").

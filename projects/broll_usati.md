@@ -164,3 +164,10 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 
 ## "Non ti serve una scheda nuova" (`testo_scheda.py`, 14/12/2026, solo testo)
 - 180per4Postinfortunio.MOV (`src_14dic/sq180x4.MOV`): 2,9-14,12 (ripetizioni 1-2, loop sulla 3a discesa); copertina 6,6.
+
+## Trazioni "Ti allontani dalla sbarra" (14/12/2026, `trazioni_traiettoria.py`, file in `src_14dic_traz/`)
+- A ragazza traiettoria a C (Drive 1wJ4qq...): tutta (0-2,2) in gancio, frase 2, confronto, frase 8, loop
+- B fermo alla fronte (1mxDF...): 0,6-2,9 gancio, 0,3-3,7 frase 4, 3,3-5,0 confronto
+- C rialzo Lacertosus (1F0dXw...): 0,2-3,1; D rialzo all'aperto (1bawYz...): 2,6-3,6; E verticale (1-6VZf...): 0,3-2,2
+- Parlato IMG_9895: 8,08-10,59 / 35,82-38,08 / 56,45-58,78 / 100,28-104,4 / 107,48-112,12 / 151,33-153,42 /
+  155,9-157,82 / 25,98-28,05 / 160,95-161,54
