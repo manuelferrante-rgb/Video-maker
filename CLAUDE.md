@@ -835,3 +835,5 @@ FINITA o CAMBIATA").
 4a correzione (V5, 14/12): fascia in alto NERA piena #0E1014 con bordo netto (niente sfocato); etichetta fissa
 "COMMENTA SCHEDA 📩" in BASSO centrata (y 1480, x 300-780): nel feed il reel e' tagliato 4:5 (si vede y ~285-1635), in
 alto si tagliava; a y 1400 in buca passava sul mento. Regola: etichette fisse dentro y 285-1635 e x < 900.
+Ultima modifica (V6, 14/12): finale = UN SOLO blocco dal secondo 8 alla fine: "Commenta SCHEDA 📩" / "e scopri se va
+FINITA o CAMBIATA" (stessa grafica dei blocchi grandi; esce a 52 px perche' la 2a riga e' lunga e deve stare in x 60-1020).
