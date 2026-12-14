@@ -185,3 +185,6 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   esercizio ti da' fastidio, per guarire devi farlo" (caso Matte, serie Forte senza farti male), riscaldamento gambe
   "commenta GAMBE", routine mobilita' 4 esercizi solo testo, Vincenzo 160 kg a 57 kg (3x peso corporeo), case study
   "partivamo da X, problema Y, scelta Z", post collab con gli atleti.
+- 14/12: orari (Manuel): non di mattina presto; va bene dalle 16 alle 21:30 (infortunio V2 uscito verso le 16).
+  ross_m97 sistemato da Manuel (follow ricambiato, guida mandata). Reel "scheda nuova": CTA cambiata in
+  "Commenta SCHEDA" + checklist PDF (regalo) -> poi in DM l'analisi della scheda (porta all'ANALISI/coaching).
