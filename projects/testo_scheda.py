@@ -48,7 +48,7 @@ BLOCKS = [        # (inizio, fine, righe; *parola = riquadro arancio; max 2 righ
     (0.0, T1, ["NON TI SERVE UNA", "*SCHEDA *NUOVA."]),
     (T1, T2, ["Ti serve *FINIRE", "quella che hai."]),
     (T2, T3, ["Cambiarla ogni 3 settimane", "= *RIPARTIRE da zero."]),
-    (T3, TOTAL, ["Commenta *SCHEDA 📩", "e scopri se va *FINITA o *CAMBIATA"]),   # Manuel 14/12: un solo blocco finale
+    (T3, TOTAL, ["Commenta *SCHEDA: ti mando la checklist 📩", "per capire se va *FINITA o *CAMBIATA"]),  # un solo blocco
 ]
 
 

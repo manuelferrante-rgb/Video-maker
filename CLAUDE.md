@@ -837,3 +837,5 @@ FINITA o CAMBIATA").
 alto si tagliava; a y 1400 in buca passava sul mento. Regola: etichette fisse dentro y 285-1635 e x < 900.
 Ultima modifica (V6, 14/12): finale = UN SOLO blocco dal secondo 8 alla fine: "Commenta SCHEDA 📩" / "e scopri se va
 FINITA o CAMBIATA" (stessa grafica dei blocchi grandi; esce a 52 px perche' la 2a riga e' lunga e deve stare in x 60-1020).
+V7 (14/12): blocco finale unico dall'8° s con le due righe insieme: "Commenta SCHEDA: ti mando la checklist 📩" / "per
+capire se va FINITA o CAMBIATA" (40 px: la 1a riga e' lunga; per un corpo piu' grande va accorciata).
