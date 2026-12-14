@@ -10,6 +10,10 @@
 8. 155.92-157.83 + 160.99-162.29 "Ti diro' se anche tu stai facendo quest'errore. Perche'?" (ponte per il loop)
 Scartate: "precludera' la tua verticalita'", "non sara' verticale", "farai piu' strada" (ripetono la 4), "concentrandoti
 a rimanere vicino alla sbarra" (per stare sotto i ~20 s). Durata stimata a 1,1x: ~20 s.
+### TRAZIONI ordine DEFINITIVO (Manuel 14/12): 1 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8a "Ti diro' se anche tu stai facendo
+quest'errore" -> 2 "allontanarti dalla sbarra in partenza" (solo se la presa e' buona: l'ASR sente "allontanati",
+controllare che dica "allontanarti") -> "Perche'?" (160.99) -> loop sulla 1. L'errore va scritto a schermo nei primi
+secondi (titolo in alto sul paragone), visto che a voce arriva solo alla fine.
 ## PANCA
 1. 11.14-13.59 "Usa i piedi in questo modo e la tua panca migliorera'."
 2. 24.37-28.28 + 29.41-30.49 "Trova un assetto di piedi che ti permetta di spingere... in avanti!"
