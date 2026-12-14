@@ -25,3 +25,8 @@ da dietro) -> Nicola e Giacomo (chi e' chi?).
 Alla fronte: nessuna clip riconosciuta con certezza (a3525 = ragazza con elastico, lontana).
 Panca: IMG_9326, IMG_9430, IMG_9690 in ORIZZONTALE 1920x1080 (vanno nella meta' alta dello split).
 CTA scelta: "Commenta ANALISI" (risposta privata via API: "mandami qui la tua trazione di lato"), scritta fissa dal 7° s.
+Nomi dati da Manuel (stessi file ricaricati, 14/12 ~20): a2429 = "Traiettoria inefficiente va indietro";
+m4445 = "Traiettoria efficiente verticale"; m8547 = "Trazioni alla fronte come variante e si vede che verticale";
+m5074 = "Variante alla fronte, non bellissima si vede"; a6625 e m1431 = "Variante da rialzo"; m8983 = "Inarcare in
+partenza"; a8434 = "Partenza inarcata"; a3525 = "Buona ma traiettoria a C"; m1561 = "Traiettoria migliore ma sgranata".
+Panca: IMG_9326/9430/9690 = Manuel, da usare con le animazioni.
