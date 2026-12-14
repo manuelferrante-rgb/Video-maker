@@ -179,3 +179,9 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   entro 7 giorni dal commento. Solo quando lo dice Manuel o durante il report del lunedi' (lead_tracker), MAI con
   controlli continui (spreco di token). Poi avvisa Manuel di chi ha ricevuto cosa. Altre parole chiave: chiedere.
   Se un invio e' rifiutato (risposta privata gia' usata), dare a Manuel il testo da mandare a mano.
+- 14/12 dal doc di Manuel (Strategia_e_analisi_profilo_Instagram): il protocollo trazioni mandato gratis a 3 persone ha
+  portato 1 cliente (4 mesi, 290 EUR) -> i protocolli-regalo convertono. Protocolli in lista: dip (Vincenzo), squat
+  (Jasmin 200), muscle up (Nicolo' 30 kg, Lorenzo record), street4, rehab. Idee scelte per i prossimi reel: "se un
+  esercizio ti da' fastidio, per guarire devi farlo" (caso Matte, serie Forte senza farti male), riscaldamento gambe
+  "commenta GAMBE", routine mobilita' 4 esercizi solo testo, Vincenzo 160 kg a 57 kg (3x peso corporeo), case study
+  "partivamo da X, problema Y, scelta Z", post collab con gli atleti.
