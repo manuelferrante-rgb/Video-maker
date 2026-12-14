@@ -21,7 +21,9 @@ from PIL import Image, ImageDraw
 S = "/home/user/Video-maker/src_14dic_traz"
 P = f"{S}/parlato.mov"
 A, B, C, D, E = (f"{S}/{x}.mov" for x in "ABCDE")
-TRJ = {P: "/home/user/Video-maker/out/trazioni_traiettoria/tr_parlato.json"}
+FIN = f"{S}/fin2.mov"   # IMG_9902 mandato in chat (14/12): finale nuovo, traccia AAC messa per prima
+TRJ = {P: "/home/user/Video-maker/out/trazioni_traiettoria/tr_parlato.json",
+       FIN: "/home/user/Video-maker/out/trazioni_traiettoria/tr_fin.json"}   # tempi gia' corretti -0,2 (qui parakeet e' a tempo)
 OUT = "/home/user/Video-maker/out/trazioni_traiettoria"
 DARKC = (14, 16, 20)   # #0E1014
 
@@ -32,7 +34,7 @@ PIECES = [
     (P, 99.9, 104.5, "Inserisci dei fermi / alla fronte, | che ti obbligano / ad essere più verticale,"),
     (P, 107.45, 112.2, "e delle varianti / da rialzo, | che ti permettono / di mantenere | un'attivazione / più corretta."),
     (P, 151.3, 153.5, "Compila il link in bio | e mandami / le tue trazioni."),
-    (P, 155.85, 157.03, "Ti dirò se anche tu | stai facendo...", "fix_b"),   # 157,03: "facendo" finito, a 157,09 parte "que"
+    (FIN, 0.2, 2.1, "Ti dirò se anche tu | stai facendo..."),   # ripresa nuova: dopo "facendo" resta fermo
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.14)
 G = vo.groups(VOICE)
@@ -40,7 +42,7 @@ T = [g[0] for g in G] + [TOTAL]
 T1, T2, T3, T4, T5, T6, T7, T_END = T
 T_CTA = 7.0
 T_D = T5 + 2.2            # Nicolo' (C 1,4-3,6: parte e passa col mento), poi Giacomo (D 0,0-1,7: salita intera)
-T_BR = vo.src_to_reel(VOICE, P, 156.72)   # "stai facendo": ponte sulle immagini del gancio
+T_BR = vo.src_to_reel(VOICE, FIN, 1.12)   # inizio di "stai"   # "stai facendo": ponte sulle immagini del gancio
 LOOP = T_END - T_BR
 A_HOOK, B_HOOK = 0.0, 0.6
 A_LOOP, B_LOOP = A_HOOK + 2.21 - LOOP, max(B_HOOK - LOOP, 0.0)   # A a 2,2 ~ A a 0 (appesa, braccia tese)
@@ -105,7 +107,7 @@ def shots():
     out = []
     for i, g in enumerate(G):
         if i == 6:   # Manuel a tutto schermo, faccia alzata (barba a ~1270) per sottotitoli e CTA sotto il mento
-            sh = vo.cam_shots(g, T[i + 1], z0=1.15, z1=1.15, c=(540, 1135))
+            sh = vo.cam_shots(g, T[i + 1], z0=1.15, z1=1.15, c=(540, 1060))
         else:
             sh = vo.cam_shots(g, T[i + 1], z0=1, z1=1, c=(540, 960))
         for s in sh:
@@ -378,6 +380,9 @@ def build():
             i0 = next(i for i, (w, tt) in enumerate(p) if tt is not None)
             if 0 < p[i0][1] - gt < 0.4:
                 p[i0] = (p[i0][0], gt)
+    for p in pages:         # "stai facendo" entra insieme al ponte sugli atleti
+        if p[0][0].lower().startswith("stai"):
+            p[0] = (p[0][0], T_BR)
     sub_y = lambda t: 880 if SPLIT(t) else 1340
     L = [top_layer(), cta(), vo.kara_layer(pages, y=sub_y, size=70, end=T_END, maxw=980, first_from=0.0)]
     sw = 0.06

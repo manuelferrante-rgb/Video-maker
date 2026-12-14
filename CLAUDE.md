@@ -855,4 +855,6 @@ senza "Perche'?": l'ultima frase resta aperta ("Ti diro' se anche tu stai facend
 deve stare nella meta' bassa con la fronte intera, scala 1 (Manuel: niente fasce/linee ai lati, ne' accanto a lui ne'
 nei video sopra: i B-roll riempiono il riquadro). CTA fissa SEMPRE nello stesso punto (y ~1450, strategia): nello split
 cade sulla barba, sotto la bocca. Taglio "facendo" a 157,03: per trovare dove parte la parola dopo, decodificare con
-l'ASR DA vari punti di inizio verso la fine (l'ASR che finisce sul taglio "inventa" la parola successiva). 16,6 s.
+l'ASR DA vari punti di inizio verso la fine (l'ASR che finisce sul taglio "inventa" la parola successiva). Finale
+sostituito con IMG_9902 (ripresa nuova mandata in chat: la frase finisce pulita); prima traccia audio dei .mov nuovi
+illeggibile (apac): rimuxare con la traccia AAC. 17,1 s.

@@ -171,3 +171,5 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 - C rialzo Lacertosus (1F0dXw...): 0,2-3,1; D rialzo all'aperto (1bawYz...): 2,6-3,6; E verticale (1-6VZf...): 0,3-2,2
 - Parlato IMG_9895: 8,08-10,59 / 35,82-38,08 / 56,45-58,78 / 100,28-104,4 / 107,48-112,12 / 151,33-153,42 /
   155,9-157,82 / 25,98-28,05 / 160,95-161,54
+- V4 (14/12): finale = IMG_9902 mandato in chat (`src_14dic_traz/fin2.mov`, 0,28-1,93 "Ti diro' se anche tu stai facendo");
+  C 1,4-3,6 (Nicolo' fino al mento sopra la sbarra), D 0,0-1,7 (Giacomo ripetizione intera)
