@@ -4,16 +4,16 @@ regole nate sulle trazioni del 14/12. Reel su MANUEL (la sua panca). B-roll muti
 
 ## File (Drive, curl drive.usercontent ... &confirm=t)
 - Parlato: IMG_9897.MOV id 1X-aiD4QFdkPFokpwMc4qQrh3BGRUpRVw (cartella parlati, 120 s)
-- Panca di Manuel, tutti ORIZZONTALI 1920x1080: IMG_9326 id 13AdDFsPW6DXBGh_x9sLbF8HjcS2XsmPz (22,9 s, palestra scura),
+- Panca di Manuel, VERTICALI (1920x1080 con rotazione -90: ffmpeg li ruota da solo), SDR bt709: IMG_9326 id 13AdDFsPW6DXBGh_x9sLbF8HjcS2XsmPz (22,9 s, palestra scura),
   IMG_9430 id 13sjVhXIOjaxIt6l_xNJU6kYBJGIAQJgt (7,1 s, palestra chiara), IMG_9690 id 1jK1cs04FRqHD4iuYGoUkLMBzmnUadzL5
-  (5,7 s). Scegliere i pezzi dove si vedono bene PIEDI, bacino e spalle. Clip HDR: tonemap mobius.
+  (5,7 s). Scegliere i pezzi dove si vedono bene PIEDI, bacino e spalle. Niente tonemap (non sono HDR).
 
 ## Frasi, tempi (grezzi in IMG_9897) e LAYOUT per frase
 Tagliare tutte le pause, atempo 1,1, loudnorm -14 LUFS.
 | # | Frase | Tempi | Layout |
 |---|---|---|---|
 | 1 | "Usa i piedi in questo modo e la tua panca migliorera'." | 11.14-13.59 | SOLO PANCA a schermo intero, gia' in movimento dal primo fotogramma: zoom su piedi/gambe che spingono + freccia arancio dai piedi verso la testa. Manuel in camera NON c'e'. Titolo in alto "I PIEDI IN PANCA" (y 300-500) |
-| 2 | "Trova un assetto di piedi che ti permetta di spingere... in avanti!" | 24.37-28.28 + 29.41-30.49 | SPLIT: panca orizzontale sopra (riempie il riquadro) con freccia arancio lungo la panca verso la testa; Manuel sotto |
+| 2 | "Trova un assetto di piedi che ti permetta di spingere... in avanti!" | 24.37-28.28 + 29.41-30.49 | SPLIT: panca sopra (zoom su piedi-bacino-spalle, riempie il riquadro) con freccia arancio lungo la panca verso la testa; Manuel sotto |
 | 3 | "Spingi come se fosse una leg extension." | 47.83-49.77 | SPLIT: sopra animazione a linee (gamba che si estende come alla leg extension, freccia in avanti) + etichetta "COME UNA LEG EXTENSION"; Manuel sotto |
 | 4 | "Incastrando le spalle ti permettera' di puntare il petto verso il mento." | 64.55-67.85 | SPLIT: panca sopra con due frecce: spalle incastrate nella panca e petto verso il mento (etichetta "PETTO VERSO IL MENTO"); Manuel sotto |
 | 5 | "Migliorera' la tua stabilita' e utilizzerai al 100% i muscoli coinvolti." | 73.72-75.37 + 81.64-84.11 | SOLO PANCA a schermo intero: una ripetizione pesante e stabile, intera (discesa e spinta) |
@@ -21,8 +21,7 @@ Tagliare tutte le pause, atempo 1,1, loudnorm -14 LUFS.
 | 7 | "Ti diro' se stai usando un ottimo leg drive." | 106.08-~108.6 | MANUEL a schermo intero; taglio ESATTO dopo "drive" (niente "Perche'?", niente sillabe dopo). La prima clip di panca entra qualche fotogramma prima della fine della voce: il video riparte senza stacco |
 
 ## Regole fisse (dalle correzioni di Manuel sulle trazioni)
-- Il video riempie sempre il riquadro (zoom/ritaglio): MAI bande o linee ai lati. Le clip orizzontali vanno nella meta'
-  alta dello split riempiendola, o a schermo intero zoomate sulla parte che serve (piedi/spalle), mai rimpicciolite.
+- Il video riempie sempre il riquadro (zoom/ritaglio): MAI bande o linee ai lati, mai clip rimpicciolite.
 - Manuel nello split: zoom un po' piu' stretto e un po' piu' in basso, centrato, testa appena sotto la linea dello split,
   mento entro y ~1400.
 - CTA fissa dal 7° s alla fine, SEMPRE nella stessa posizione: "LINK IN BIO: MANDAMI LA TUA PANCA", piccola, centrata,
