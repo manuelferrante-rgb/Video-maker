@@ -839,3 +839,4 @@ Ultima modifica (V6, 14/12): finale = UN SOLO blocco dal secondo 8 alla fine: "C
 FINITA o CAMBIATA" (stessa grafica dei blocchi grandi; esce a 52 px perche' la 2a riga e' lunga e deve stare in x 60-1020).
 V7 (14/12): blocco finale unico dall'8° s con le due righe insieme: "Commenta SCHEDA: ti mando la checklist 📩" / "per
 capire se va FINITA o CAMBIATA" (40 px: la 1a riga e' lunga; per un corpo piu' grande va accorciata).
+V8 (14/12): blocco finale (CTA) anticipato da 8,0 a 7,2 s; la frase prima finisce prima (5,0-7,2).
