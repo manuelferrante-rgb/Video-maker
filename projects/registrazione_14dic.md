@@ -108,3 +108,12 @@ la variante in allenamento; Manuel in camera (split, viso intero).
 Storie (il giorno dopo il trial, Elia lo vede gia' come post collab): 1) video del tentativo "Cos'e' andato storto?"
 quiz a 3 opzioni 2) "Che variante gli faresti fare?" quiz 3) box "Tu cosa cambieresti?" 4) il reel = la soluzione
 5) "Vuoi che guardi il tuo stacco? Scrivimi ANALISI".
+
+## FINALE 14/12 sera: si registrano tutti e 4 (scalette, Manuel parla con parole sue)
+Montaggio: prima PANCA (su Manuel) e TRAZIONI (sugli atleti), la prossima volta SQUAT 240 ed ELIA.
+Regola di Manuel: soluzioni vere e complete (anche due), niente "pillola magica" unica; contenuti fatti bene.
+- TRAZIONI: concetto = trazione piu' efficiente restando vicino alla sbarra (non a C). Due soluzioni: trazioni alla
+  fronte senza chiudere (traiettoria verticale) + trazioni da rialzo (parti dalla seconda fase, senti come restare vicino).
+- PANCA: gambe che spingono in avanti, non verso il pavimento -> petto verso il mento, setting che resta.
+- SQUAT 240: leggero sbilanciamento avanti, peso su tutto il piede, scarico a terra e poi parto.
+- ELIA: posizione iniziale (bilanciere avanti, spalla non sopra il bilanciere) + rialzo con elastico + fermo in incastro.
