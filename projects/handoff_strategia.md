@@ -165,3 +165,6 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 - 14/12: PRIMO DM MANDATO VIA API (ok di Manuel): risposta privata al commento "Trazioni" di giulio_testa_625
   (POST /1266592886533986/messages, recipient {"comment_id": ...}) con il link del protocollo. Funziona: un solo
   messaggio per commento, entro 7 giorni dal commento. Ogni invio solo con l'ok di Manuel sul testo.
+- 14/12: risposta privata RINFORZO mandata a giusubbo (ok). ross_m97 rifiutato da Instagram ("commento non valido per
+  una risposta privata", subcode 2534025): probabilmente la risposta privata a quel commento era gia' stata usata da
+  Manuel dall'app. In quel caso il messaggio lo manda Manuel a mano.
