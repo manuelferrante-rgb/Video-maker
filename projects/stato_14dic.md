@@ -52,3 +52,13 @@ Da fare se Manuel lo chiede: copertina (metodo standard `cover_panca_v2.py`), ca
 - Tagli: per sapere dove INIZIA la parola successiva decodificare con l'ASR da vari punti di partenza (l'ASR che
   finisce sul taglio inventa la parola dopo). Quando una frase non si taglia pulita, Manuel puo' mandare una ripresa nuova.
 - Le indicazioni di Manuel in chat valgono piu' del brief della strategia quando sono in conflitto (dirlo nel messaggio).
+
+## Panca "Spingi come se fosse una leg extension" (14/12 sera, `projects/panca_legdrive.py`)
+Brief `projects/brief_editor_panca_legdrive.md` (preso dal branch strategia con checkout del solo file). 18,4 s a 1,1x,
+-14 LUFS. Panche in `src_panca_ld/` (le clip sono verticali una volta ruotate, non orizzontali come diceva il brief:
+riempiono senza bande). Gancio 9430 a tutto schermo con zoom 1,05->1,3 su gambe/piedi e freccia arancio piedi->testa,
+titolo I PIEDI IN PANCA; split 9326 rip. 1 con freccia; split animazione leg extension (etichetta in alto a destra);
+split 9690 zoomato con frecce spalle/petto + PETTO VERSO IL MENTO; 9326 rip. 2 a tutto schermo (zoom 1,2);
+Manuel a tutto schermo su link in bio; taglio dopo "drive" (108,34), ponte = 9430 0,15 s prima del gancio.
+Manuel nello split scala 1,1 (occhi ~1144): il mento entro 1400 non e' compatibile con la fronte intera, la CTA sta
+sulla barba sotto la bocca (come trazioni). Frase 2 detta "assetto corretto... ti permette" (non "permetta").

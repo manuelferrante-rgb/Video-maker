@@ -173,3 +173,6 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
   155,9-157,82 / 25,98-28,05 / 160,95-161,54
 - V4 (14/12): finale = IMG_9902 mandato in chat (`src_14dic_traz/fin2.mov`, 0,28-1,93 "Ti diro' se anche tu stai facendo");
   C 1,4-3,6 (Nicolo' fino al mento sopra la sbarra), D 0,0-1,7 (Giacomo ripetizione intera)
+| IMG_9430 (panca palestra chiara) | 3,9-6,4 | panca_legdrive (gancio + ponte loop) |
+| IMG_9326 (panca palestra scura) | 2,4-6,9 / 12,9-16,6 | panca_legdrive (split "trova un assetto" / rip. intera "stabilita'") |
+| IMG_9690 (panca maglia rosa) | 2,6-5,6 | panca_legdrive (spalle incastrate, petto verso il mento) |
