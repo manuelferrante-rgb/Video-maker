@@ -822,4 +822,6 @@ un sentiero nella giungla): usato lo squat 180x4 (ripetizioni 1-2, 2,9-14,12, lo
 automatico dei fotogrammi sbagliava per lo sfondo fermo).
 Correzione Manuel 14/12 (vale per i reel solo testo): durata ~7 s; frasi brevi max 2 s, lunghe ~3 s (se non si fa in
 tempo a leggere tutto si riguarda: va bene); MAX 2 RIGHE per scritta, sempre nella safe zone. V2 7,2 s: tolte le pause
-in piedi con jump cut tra pose uguali (6,0->8,1 e 11,7->13,6), tolta la frase con ANALISI (resta la CTA piccola in alto dal 4° s).
+in piedi con jump cut tra pose uguali, tolta la frase con ANALISI. 2a correzione (V3, 11,2 s): la prima scritta 3 s (in 2 s
+non si leggeva), zoom lento 1,0->1,07 su "Ti serve finire" con stacco netto dopo, la CTA a voce/scritta NON si toglie
+mai ("Ti dico se finirla o cambiarla: / scrivimi ANALISI 📩" alla fine), quindi video piu' lungo: si allunga quanto serve.
