@@ -153,7 +153,7 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 
 ## Report 14/12 (`projects/report_settimanale_2026-12-14.md`)
 - La routine delle 9:30 ha fatto il report ma il push e' stato rifiutato (repo non tra le sorgenti): recuperato e
-  pushato dalla chat strategia. Prompt delle routine aggiornati: prima chiamano add_repo (push).
+  pushato dalla chat strategia. DA FARE: dare alle routine l'accesso in scrittura al repo, se no il push fallisce ancora.
 - Settimana 07-13/12: 15.396 views (-44%, 4 reel, weekend vuoto), +8 follower (1.879), 260 visite profilo, 3 click,
   8 contatti con parola chiave. Infortunio V2 migliore: 4.170 views, 9,8 s, 26 salvataggi, 4 RINFORZO.
 - Piano 14-19/12: testo fisso (lun), panca piedi (mar), stacco dopo l'infortunio RINFORZO (mer), squat talloni (gio),
