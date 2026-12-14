@@ -12,3 +12,9 @@ Lavoro adesso:
 Angolo da discutere: il bilanciere che parte in avanti (si vede nel video, linea della traiettoria) -> perche' -> l'elastico
 che "lo tira avanti quando sbaglia" (lo strumento che corregge da solo). Possibile seconda puntata "dopo N settimane".
 Da chiarire: alzata valida o nulla? kg, gara, data; video di lato della gara; da quando fa i due esercizi (video).
+Aggiornamento 14/12 (Manuel): seconda valida ma brutta, terza nulla (175-180, da confermare quale peso a quale
+tentativo). UN SOLO reel: problema = posizione iniziale (bilanciere troppo avanti, la spalla non cade sopra il
+bilanciere) + le due varianti che lo sistemano. Video delle varianti nuove non ci sono: seconda parte con animazioni
+(linee, stile panca leve) o stacchi di Elia gia' girati col fermo appena si stacca. Poi follow-up (post/carosello) a
+lavoro fatto. Video della gara: Drive "Gara PL Elia" (1dMMjRHugELbUdkhTkDe4_2pDbU_hC7ek) NON pubblica -> curl
+restituisce la pagina di login; serve "chiunque abbia il link".
