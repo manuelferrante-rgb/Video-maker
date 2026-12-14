@@ -162,3 +162,6 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   https://drive.google.com/file/d/1dijLTL5Hy1MTB5VE4AyMvzpt4tCfS-uz/view -> da mandare in DM a chi commenta TRAZIONI
   (giulio_testa_625). Il PDF dice che nasce dal percorso di Nicolo', la caption "il programma che ho
   usato io": va bene cosi' (Manuel 14/12), non cambiare.
+- 14/12: PRIMO DM MANDATO VIA API (ok di Manuel): risposta privata al commento "Trazioni" di giulio_testa_625
+  (POST /1266592886533986/messages, recipient {"comment_id": ...}) con il link del protocollo. Funziona: un solo
+  messaggio per commento, entro 7 giorni dal commento. Ogni invio solo con l'ok di Manuel sul testo.
