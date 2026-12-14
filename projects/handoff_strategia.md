@@ -168,3 +168,9 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 - 14/12: risposta privata RINFORZO mandata a giusubbo (ok). ross_m97 rifiutato da Instagram ("commento non valido per
   una risposta privata", subcode 2534025): probabilmente la risposta privata a quel commento era gia' stata usata da
   Manuel dall'app. In quel caso il messaggio lo manda Manuel a mano.
+- 14/12 regola DM: la risposta privata via API arriva anche a chi NON segue Manuel (finisce nelle richieste). Quindi
+  sotto i commenti con parola chiave NON scrivere "seguimi/accetta la richiesta" e NON mandare il DM dall'app:
+  rispondere in pubblico "Ti ho mandato tutto in DM 📩 controlla nelle richieste" e lasciare l'invio alla chat strategia
+  (testo fisso del protocollo in `projects/protocolli.md`, con l'ok di Manuel).
+- Idea contenuto (Manuel 14/12): altro reel "regalo" tipo RINFORZO, es. rinforzo spalle, con guida nella cartella
+  "Protocolli MF". Da definire.
