@@ -9,6 +9,11 @@ import tl_kit as k
 
 SP = 1.1
 _aud = {}
+SPD = {}   # (file, inizio sotto-pezzo) -> velocita' del pezzo, se diversa da SP (flag float in layout)
+
+
+def spd(path, a, sp=SP):
+    return SPD.get((path, round(a, 4)), sp)
 
 
 def audio(path, sr=16000):
@@ -80,6 +85,7 @@ def layout(pieces, t0=0.0, gap=0.0, sp=SP, cut_inner=True, min_gap=0.11):
     for pc in pieces:
         path, a, b, txt = pc[:4]
         flags = pc[4:] if len(pc) > 4 else ()
+        psp = next((f for f in flags if isinstance(f, float)), sp)
         a2, b2 = refine(path, a, b)
         if "fix_a" in flags:
             a2 = a
@@ -88,7 +94,9 @@ def layout(pieces, t0=0.0, gap=0.0, sp=SP, cut_inner=True, min_gap=0.11):
         subs = split_gaps(path, a2, b2, min_gap=min_gap) if (cut_inner and "nosplit" not in flags) else [(a2, b2)]
         for i, (x, y) in enumerate(subs):
             voice.append((t, path, x, y, txt if i == 0 else None))
-            t += (y - x) / sp
+            if psp != sp:
+                SPD[(path, round(x, 4))] = psp
+            t += (y - x) / psp
         t += gap
     return voice, t
 
@@ -99,11 +107,12 @@ def src_to_reel(voice, path, s, sp=SP):
     for t_reel, p, a, b, _ in voice:
         if p != path:
             continue
+        q = spd(p, a, sp)
         if a <= s <= b:
-            return t_reel + (s - a) / sp
+            return t_reel + (s - a) / q
         d = min(abs(s - a), abs(s - b))
         if best is None or d < best[0]:
-            best = (d, t_reel + (min(max(s, a), b) - a) / sp)
+            best = (d, t_reel + (min(max(s, a), b) - a) / q)
     return best[1]
 
 
@@ -209,6 +218,6 @@ def cam_shots(group, t_end, sp=SP, z0=1.0, z1=1.06, c=(540, 820)):
         t1 = subs[i + 1][0] if i + 1 < len(subs) else t_end
         u0 = (t - subs[0][0]) / max(t_end - subs[0][0], 1e-3)
         u1 = (t1 - subs[0][0]) / max(t_end - subs[0][0], 1e-3)
-        out.append(dict(t0=t, t1=t1, src=path, ss=a, sp=sp, z0=z0 + (z1 - z0) * u0, z1=z0 + (z1 - z0) * u1, c=c,
+        out.append(dict(t0=t, t1=t1, src=path, ss=a, sp=spd(path, a, sp), z0=z0 + (z1 - z0) * u0, z1=z0 + (z1 - z0) * u1, c=c,
                         nosw=i > 0))
     return out

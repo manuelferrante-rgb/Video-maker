@@ -62,3 +62,9 @@ split 9690 zoomato con frecce spalle/petto + PETTO VERSO IL MENTO; 9326 rip. 2 a
 Manuel a tutto schermo su link in bio; taglio dopo "drive" (108,34), ponte = 9430 0,15 s prima del gancio.
 Manuel nello split scala 1,1 (occhi ~1144): il mento entro 1400 non e' compatibile con la fronte intera, la CTA sta
 sulla barba sotto la bocca (come trazioni). Frase 2 detta "assetto corretto... ti permette" (non "permetta").
+Correzioni di Manuel (14/12 sera): su "Ti diro' se stai usando un ottimo leg drive" c'e' GIA' la panca del gancio
+(9430 dai fotogrammi prima del primo, zoom lento 1,0->1,05 fino al 1o fotogramma, titolo che rientra negli ultimi 0,4 s):
+il loop si ricollega; freccia del gancio DRITTA piedi->spalle (la spinta), quella che segue il corpo resta nello split;
+"Trova un assetto... in avanti" a 1,2x (velocita' per pezzo: float tra i flag di `vo.layout`, `vo.spd`, tl_kit accetta
+la velocita' come 5o campo della voce); frecce che si disegnano con una "penna" luminosa sulla punta + micro zoom
+1,0->1,07 sulla panca nello split. 18,1 s.

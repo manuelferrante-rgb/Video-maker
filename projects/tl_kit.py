@@ -344,8 +344,9 @@ def build(out, total, shots, layers, sfx=(), voice=(), sfx_target=-20.0, cut_swo
     L = int((total + 1) * sr)
     vo = np.zeros((L, 2), np.float32)
     # ogni pezzo portato allo stesso livello (RMS dei tratti di voce), cosi' le frasi da take diverse non saltano
-    for t0, path, a, b in voice:
-        x = voice_piece(path, a, b, sp=voice_sp).copy()
+    for v in voice:   # (t0, file, a, b[, velocita' del pezzo])
+        t0, path, a, b = v[:4]
+        x = voice_piece(path, a, b, sp=v[4] if len(v) > 4 else voice_sp).copy()
         m = np.abs(x).mean(axis=1)
         hop = sr // 100
         n = len(m) // hop
