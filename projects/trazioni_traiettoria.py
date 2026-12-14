@@ -32,14 +32,14 @@ PIECES = [
     (P, 99.9, 104.5, "Inserisci dei fermi / alla fronte, | che ti obbligano / ad essere più verticale,"),
     (P, 107.45, 112.2, "e delle varianti / da rialzo, | che ti permettono / di mantenere | un'attivazione / più corretta."),
     (P, 151.3, 153.5, "Compila il link in bio | e mandami / le tue trazioni."),
-    (P, 155.85, 157.28, "Ti dirò se anche tu | stai facendo...", "fix_b"),   # 157,28: chiusura del "qu"
+    (P, 155.85, 157.03, "Ti dirò se anche tu | stai facendo...", "fix_b"),   # 157,03: "facendo" finito, a 157,09 parte "que"
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.14)
 G = vo.groups(VOICE)
 T = [g[0] for g in G] + [TOTAL]
 T1, T2, T3, T4, T5, T6, T7, T_END = T
 T_CTA = 7.0
-T_D = T6 - 1.0            # ultimo secondo della frase 5: rialzo all'aperto
+T_D = T5 + 2.2            # Nicolo' (C 1,4-3,6: parte e passa col mento), poi Giacomo (D 0,0-1,7: salita intera)
 T_BR = vo.src_to_reel(VOICE, P, 156.72)   # "stai facendo": ponte sulle immagini del gancio
 LOOP = T_END - T_BR
 A_HOOK, B_HOOK = 0.0, 0.6
@@ -52,10 +52,10 @@ SPLIT = lambda t: not FULL(t) and not MAN_FULL(t)
 # faccia: sopracciglia a y ~924, barba ~1398 (fotogramma 1080x1920). Scala 0,92: sopracciglia a ~1000, barba ~1436,
 # la CTA (1440-1500) sta sul petto. Piu' piccolo di cosi' mancherebbe il fondo del fotogramma. I lati (43 px) sono il
 # muro/maglia del bordo del fotogramma di riferimento, levigato in verticale (niente strisce).
-MS = 0.87
+MS = 1.0   # Manuel 14/12: piu' zoom, niente fasce ai lati
 MW, MH = round(1080 * MS), round(1920 * MS)
 MX = (1080 - MW) // 2
-MT = MH - 960   # testa piu' giu' (Manuel 14/12): fronte intera, sopracciglia ~1054, barba ~1466
+MT = 800        # un po' piu' in basso: sopracciglia ~1084, fronte intera
 
 
 def grab(path, ss):
@@ -151,13 +151,16 @@ def fit_half(fr, y0, y1):
 def pair_full(fa, fb):
     """A | B a tutta altezza (540x1920 ciascuno), ritagliati attorno all'atleta."""
     im = Image.new("RGB", (1080, 1920), DARKC)
-    im.paste(fa.crop((A_X0, 0, A_X0 + 540, 1920)), (0, 0))
+    # Arianna intera nel riquadro (scala 0,93, finestra x 130-710 che contiene tutta la C), cielo scuro in alto
+    fa2 = fa.resize((round(1080 * A_S), round(1920 * A_S)), Image.LANCZOS)
+    im.paste(fa2.crop((A_OX, 0, A_OX + 540, fa2.height)), (0, 1920 - fa2.height))
     im.paste(fb.crop((B_X0, 0, B_X0 + 540, 1920)), (540, 0))
     ImageDraw.Draw(im).rectangle([537, 0, 542, 1920], fill=(0, 0, 0))
     return im
 
 
-A_X0, B_X0 = 160, 290
+A_S, B_X0 = 0.93, 290
+A_OX, A_OY = round(130 * A_S), 1920 - round(1920 * A_S)
 
 
 def pair(fa, fb):
@@ -257,7 +260,7 @@ def top_layer():
         if t < T2:                          # 1) gancio: A | B a tutto schermo, C arancio contro linea dritta
             fa, fb = TOP.frame("hook", [A, B], [A_HOOK, B_HOOK], 0, t)
             im.paste(pair_full(fa, fb), (0, 0))
-            draw_c(im, t + A_HOOK, 1.0, ox=-A_X0)
+            draw_c(im, t + A_HOOK, A_S, ox=-A_OX, oy=A_OY)
             draw_vline(im, k.ease(t / 0.6), B_LINE_X, *B_LINE, ox=540 - B_X0)
             k.put(im, title, 540, 820, 1, 1 - k.ease((t - (T2 - 0.1)) / 0.1))
         elif t < T3:                        # 2) A a tutto schermo con la C
@@ -272,12 +275,12 @@ def top_layer():
             draw_vline(im, k.ease((t - T4 - 0.15) / 0.45), B_LINE_X, *B_LINE)
             k.put(im, lab_fermo, 540, 1150, k.pop((t - T4 - 0.1) / 0.28))
         elif t < T_D:                       # 5) rialzo (box) + Manuel
-            fc, = TOP.frame("c5", [C], [0.2], T5, t)
-            im.paste(fit_half(fc, 420, 1700), (0, 0))
+            fc, = TOP.frame("c5", [C], [1.4], T5, t)
+            im.paste(cover_half(fc, 300), (0, 0))   # riempie il riquadro (niente bande)
             k.put(im, lab_rialzo, 760, 600, k.pop((t - T5 - 0.1) / 0.28))
         elif t < T6:                        # 5b) rialzo all'aperto
-            fd, = TOP.frame("d5", [D], [2.6], T_D, t)
-            im.paste(fit_half(fd, 560, 1760), (0, 0))
+            fd, = TOP.frame("d5", [D], [0.0], T_D, t)
+            im.paste(cover_half(fd, 450), (0, 0))
             k.put(im, lab_rialzo, 760, 600, 1)
         elif t < T7:                        # 6) traiettoria verticale (link in bio) + Manuel
             fe, = TOP.frame("e6", [E], [0.3], T6, t)
@@ -363,8 +366,8 @@ def cta():
     assert img.width <= 780, img.width
 
     def fn(im, t):
-        if T_CTA <= t:   # sul petto non c'e' piu' spazio: nelle parti a meta' sta sopra la linea arancio
-            k.put(im, img, 510, 915 if SPLIT(t) else 1470, k.pop((t - T_CTA) / 0.3))
+        if T_CTA <= t:   # sempre nello stesso punto (strategia 14/12): sotto la bocca nello split
+            k.put(im, img, 510, 1450, k.pop((t - T_CTA) / 0.3))
     return fn
 
 
@@ -375,7 +378,7 @@ def build():
             i0 = next(i for i, (w, tt) in enumerate(p) if tt is not None)
             if 0 < p[i0][1] - gt < 0.4:
                 p[i0] = (p[i0][0], gt)
-    sub_y = lambda t: (880 if t < T4 else 800) if SPLIT(t) else 1340
+    sub_y = lambda t: 880 if SPLIT(t) else 1340
     L = [top_layer(), cta(), vo.kara_layer(pages, y=sub_y, size=70, end=T_END, maxw=980, first_from=0.0)]
     sw = 0.06
     sfx = [(0.05, "disegno", 0.10), (T2 - 0.05, "swoosh", sw), (T2 + 0.1, "disegno", 0.08),

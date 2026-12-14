@@ -852,5 +852,7 @@ V2 (correzioni Manuel 14/12, valgono anche dopo): niente Manuel nel gancio, subi
 tutta altezza); split solo dove serve (grafico, rialzo, link in bio); frase intera di un atleta a tutto schermo; chiusura
 senza "Perche'?": l'ultima frase resta aperta ("Ti diro' se anche tu stai facendo...") con Manuel a tutto schermo e su
 "stai facendo" ripartono le immagini del gancio, cosi' il loop la completa ("...quest'errore"). Nello split la testa
-deve stare tutta nella meta' bassa (fronte intera, non troppo in alto): scala 0,87; la CTA fissa allora sta appena sopra
-la linea arancio nelle parti a meta' e a y 1470 in quelle a tutto schermo. 16,9 s.
+deve stare nella meta' bassa con la fronte intera, scala 1 (Manuel: niente fasce/linee ai lati, ne' accanto a lui ne'
+nei video sopra: i B-roll riempiono il riquadro). CTA fissa SEMPRE nello stesso punto (y ~1450, strategia): nello split
+cade sulla barba, sotto la bocca. Taglio "facendo" a 157,03: per trovare dove parte la parola dopo, decodificare con
+l'ASR DA vari punti di inizio verso la fine (l'ASR che finisce sul taglio "inventa" la parola successiva). 16,6 s.
