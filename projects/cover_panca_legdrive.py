@@ -10,19 +10,27 @@ R, W, H = "/home/user/Video-maker", 1080, 1920
 D = f"{R}/out/cover_panca_legdrive"
 ORANGE, DARK = (232, 102, 44), (14, 16, 20)
 FB = "/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf"
-Y0, PH = 340, 1340                              # parte del sorgente usata e altezza della foto in copertina
+# finestra del sorgente: dal disco in alto (y 520) alle scarpe (y 1660), rimpicciolita del 5% e messa tra y 290 e 1370
+# cosi' tutto entra nel ritaglio 3:4 e nel 4:5 del feed (y 285-1635); i 28 px ai lati sono la stessa foto sfocata.
+SY0, SY1, TOP = 520, 1660, 290
+SC = (1370 - TOP) / (SY1 - SY0)
 subprocess.run(["mkdir", "-p", D])
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "3.85", "-i", f"{R}/src_broll14/IMG_9430.MOV", "-frames:v", "1",
                 f"{D}/raw.png"], check=True)
-src = Image.open(f"{D}/raw.png").convert("RGB").crop((0, Y0, W, Y0 + PH))
-src = src.filter(ImageFilter.UnsharpMask(radius=2, percent=50, threshold=2))
-a = np.asarray(src).astype(np.float32)
-yy = np.linspace(0, 1, PH)[:, None, None]
-k = np.clip((yy - 0.92) / 0.08, 0, 1)
-a = a * (1 - k) + np.array(DARK) * k
+raw = Image.open(f"{D}/raw.png").convert("RGB").crop((0, SY0, W, SY1))
+pw, ph = round(W * SC), round((SY1 - SY0) * SC)
+XO = (W - pw) // 2
 im = Image.new("RGBA", (W, H), DARK + (255,))
-im.paste(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)), (0, 0))
+bg = raw.resize((W, ph)).filter(ImageFilter.GaussianBlur(25))
+im.paste(bg, (0, TOP))
+im.paste(raw.resize((pw, ph), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=50, threshold=2)), (XO, TOP))
+a = np.asarray(im.convert("RGB")).astype(np.float32)
+yy = np.arange(H)[:, None, None]
+k = np.clip((yy - 1290) / 90, 0, 1) + np.clip((TOP + 60 - yy) / 120, 0, 1)
+a = a * (1 - np.clip(k, 0, 1)) + np.array(DARK) * np.clip(k, 0, 1)
+im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
 d = ImageDraw.Draw(im)
+P = lambda x, y: (XO + x * SC, TOP + (y - SY0) * SC)   # coordinate del sorgente -> copertina
 
 
 def arrow(p0, p1, w=16, head=46):
@@ -43,11 +51,10 @@ def label(txt, x, y, size=38, bg=ORANGE):
     d.text((x + 16 - l, y + 10 - t), txt, font=ft, fill=(255, 255, 255))
 
 
-# coordinate del sorgente (1080x1920) - Y0
-arrow((150, 1470 - Y0), (470, 1170 - Y0))        # dai piedi verso la testa, lungo la panca
-label("IN AVANTI", 70, 1520 - Y0 + 0)
-arrow((640, 900 - Y0), (760, 760 - Y0), w=12, head=38)   # petto verso il mento
-label("PETTO VERSO IL MENTO", 200, 800 - Y0, size=32, bg=(0, 0, 0))
+arrow(P(150, 1470), P(470, 1170))        # dai piedi verso la testa, lungo la panca
+label("IN AVANTI", *P(70, 1500))
+arrow(P(640, 900), P(760, 760), w=12, head=38)   # petto verso il mento
+label("PETTO VERSO IL MENTO", *P(200, 800), size=32, bg=(0, 0, 0))
 
 
 def box(txt, y, size, bg):
@@ -60,8 +67,8 @@ def box(txt, y, size, bg):
     return y + h
 
 
-y = box("USA I PIEDI COSÌ", 1370, 70, (0, 0, 0))
-box("E LA PANCA MIGLIORA", y, 70, ORANGE)
+y = box("USA I PIEDI COSÌ", 1380, 58, (0, 0, 0))
+box("E LA PANCA MIGLIORA", y, 58, ORANGE)
 
 out = im.convert("RGB")
 out.save(f"{D}/cover_panca_legdrive.jpg", quality=95)
