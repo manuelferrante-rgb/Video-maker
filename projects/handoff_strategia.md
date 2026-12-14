@@ -188,3 +188,13 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
 - 14/12: orari (Manuel): non di mattina presto; va bene dalle 16 alle 21:30 (infortunio V2 uscito verso le 16).
   ross_m97 sistemato da Manuel (follow ricambiato, guida mandata). Reel "scheda nuova": CTA cambiata in
   "Commenta SCHEDA" + checklist PDF (regalo) -> poi in DM l'analisi della scheda (porta all'ANALISI/coaching).
+
+## CONTROLLO DEI MONTATI IN UN SOLO PASSAGGIO (Manuel 14/12: troppi giri = token sprecati)
+Nel BRIEF all'editor scrivere gia' tutto questo; al primo video controllare TUTTO insieme e mandare UN solo messaggio:
+1. CTA e parola chiave giuste (quelle decise per ultime) e scritta fissa in BASSO y ~1350-1450, centrata, x < 900.
+2. Testi grandi su riquadro, leggibili in <1 s, tra y ~300 e ~1300, mai su faccia/bilanciere.
+3. Niente fasce sfocate/ingrandite: se serve una fascia, NERA piena #0E1014 a bordo netto; video non tagliato
+   (piedi e bilanciere visibili).
+4. Safe zone: Reels 250-1500, feed 4:5 = y 285-1635, colonna destra x>930 y 1000-1700 libera.
+5. Primo fotogramma in movimento, durata 11-15 s, loop, niente flash, loudness ~-14 LUFS.
+Metodo: contact sheet 2 fps + un fotogramma a piena risoluzione con le linee della safe zone disegnate.
