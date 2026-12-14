@@ -1,12 +1,11 @@
 # Protocolli da mandare in DM (cartella Drive "Protocolli MF")
 Cartella: https://drive.google.com/drive/folders/1vnQFs30owWrHrAg_At2Uxz63UA3Te97J
-Deve essere condivisa "Chiunque abbia il link - Visualizzatore" (lo fa Manuel dall'app: il connettore non puo').
+Condivisa "Chiunque abbia il link - Visualizzatore" (14/12): ogni file caricato qui e' gia' apribile col link.
 Ogni nuovo protocollo: caricarlo in questa cartella e aggiungere qui link + messaggio.
 
 ## RINFORZO (reel infortunio, storie) - Guida RINFORZO
 Link: https://drive.google.com/file/d/1ajABF3WimuMVwclmXy00ZDfuxtAHo8t6/view
-(per ora resta nella cartella "Infortunio", gia' condivisa; si sposta in "Protocolli MF" appena e' condivisa,
-il link non cambia)
+(in "Protocolli MF" dal 14/12; i video degli esercizi restano nella cartella "Infortunio")
 Messaggio:
 Eccola 💪 Qui trovi gli esercizi che ho usato dopo l'infortunio, con serie, ripetizioni e il video di ognuno (tocca il pulsante bianco):
 https://drive.google.com/file/d/1ajABF3WimuMVwclmXy00ZDfuxtAHo8t6/view
