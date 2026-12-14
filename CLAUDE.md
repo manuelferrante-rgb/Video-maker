@@ -819,4 +819,7 @@ script), prendere solo i file nuovi con `git checkout origin/claude/festive-darw
 11,2 s, muto, stile "tempo in palestra" (testi centrati y 960 senza animazioni, parole chiave arancio), CTA piccola fissa
 "SCRIVIMI ANALISI 📩" dal 6° s a y 290. IMG_9126 NON e' piu' su Drive (l'id 1Lohp_... e' un omonimo di un altro account:
 un sentiero nella giungla): usato lo squat 180x4 (ripetizioni 1-2, 2,9-14,12, loop controllato a occhio: il confronto
-automatico dei fotogrammi sbagliava per lo sfondo fermo). Durata 11,2 s = due ripetizioni intere (il loop non permette 12-13).
+automatico dei fotogrammi sbagliava per lo sfondo fermo).
+Correzione Manuel 14/12 (vale per i reel solo testo): durata ~7 s; frasi brevi max 2 s, lunghe ~3 s (se non si fa in
+tempo a leggere tutto si riguarda: va bene); MAX 2 RIGHE per scritta, sempre nella safe zone. V2 7,2 s: tolte le pause
+in piedi con jump cut tra pose uguali (6,0->8,1 e 11,7->13,6), tolta la frase con ANALISI (resta la CTA piccola in alto dal 4° s).

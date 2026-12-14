@@ -163,4 +163,4 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 - Inizi trazioni al parco: 11,9-13,5 (riquadro "3 TRAZIONI"); IMG_9686 2,9-4,15; IMG_9503 6,0-8,1.
 
 ## "Non ti serve una scheda nuova" (`testo_scheda.py`, 14/12/2026, solo testo)
-- 180per4Postinfortunio.MOV (`src_14dic/sq180x4.MOV`): 2,9-14,12 (ripetizioni 1-2, loop sulla 3a discesa); copertina 6,6.
+- 180per4Postinfortunio.MOV (`src_14dic/sq180x4.MOV`): 2,9-6,0 + 8,1-11,7 + 13,6-14,12 (ripetizioni 1-2, loop sulla 3a discesa); copertina 6,6.
