@@ -42,3 +42,17 @@ risoluzione), "Variante alla fronte, non bellissima".
 4. Safe zone: Reels 250-1500, feed 4:5 y 285-1635, colonna destra x>930 y 1000-1700 libera.
 5. Primo fotogramma in movimento (paragone A|B), durata ~19 s, loop pulito sul "Perche'?", niente flash, -14 LUFS.
 Metodo: contact sheet 2 fps + un fotogramma a piena risoluzione con le linee della safe zone.
+
+## CORREZIONI di Manuel al primo montato (14/12) - valgono anche per i prossimi
+Layout per frase (non split ovunque):
+1. "Questo e' l'errore..." + "Ti fa mantenere una traiettoria inefficiente": SOLO ATLETI a schermo intero (paragone
+   A|B e poi A con la C). Manuel NON compare all'inizio.
+2. "Allungherai la strada...": SPLIT, grafico sopra, Manuel sotto.
+3. "Inserisci dei fermi alla fronte..." (tutta la frase): SOLO l'atleta B a schermo intero, Manuel non c'e'.
+4. "...e delle varianti da rialzo...": SPLIT, atleti (C, D) sopra, Manuel sotto.
+5. "Compila il link in bio e mandami le tue trazioni. Ti diro' se anche tu stai facendo": MANUEL A SCHERMO INTERO.
+6. Chiusura: tagliare dopo "stai facendo" (senza "quest'errore", senza "allontanarti dalla sbarra", senza "Perche'?").
+   Il video riparte e la frase iniziale "Questo e' l'errore..." la completa. Raccordo: l'inquadratura iniziale degli
+   atleti entra qualche fotogramma prima della fine della voce, cosi' il loop si ricollega senza stacco.
+Posizione di Manuel nella meta' bassa dello split: un po' piu' in basso e centrato (testa sotto la linea dello split,
+y >= ~1010; mento <= ~1400), sempre nella safe zone. CTA fissa piccola a y ~1420-1480 per non coprire la bocca.

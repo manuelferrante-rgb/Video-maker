@@ -228,3 +228,10 @@ mandami la tua [alzata]: ti diro' se..." per portare clienti nuovi dal modulo de
 (un po' di tutto). Misura: click al link e richieste dal modulo nei giorni dopo il reel. Primo test: trazioni 14/12.
 Trazioni "Ti allontani dalla sbarra": brief `projects/brief_editor_trazioni_traiettoria.md`. Panca "leg extension":
 testi in `projects/testi_trazioni_panca_14dic.md`, brief da fare dopo la pubblicazione delle trazioni.
+
+## Regole di montaggio dal primo montato trazioni (Manuel 14/12)
+- Nel brief decidere il LAYOUT FRASE PER FRASE (atleti a schermo intero / split / Manuel a schermo intero), non "split
+  ovunque". Se il reel parla degli atleti, si apre sugli ATLETI a schermo intero, senza Manuel.
+- Loop: niente "Perche'?" o frasi-ponte aggiunte. Si taglia a meta' dell'ultima frase e l'inizio la completa; la clip
+  iniziale entra qualche fotogramma prima per ricollegare.
+- Nello split Manuel piu' in basso e centrato (testa appena sotto la linea dello split), dentro la safe zone.
