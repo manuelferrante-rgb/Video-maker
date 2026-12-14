@@ -815,3 +815,8 @@ split con grafico (rosse alla linea CEDIMENTO che crollano / arancio sotto la li
 CEDIMENTO" 3 s); tagliate fasi e lacune; CTA dal 6° s; ponte = gara 12,0-12,55 (prima il giudice e' nell'angolo).
 I brief della chat strategia stanno sul branch claude/festive-darwin-qzi04p: NON fare git pull (cancellerebbe gli
 script), prendere solo i file nuovi con `git checkout origin/claude/festive-darwin-qzi04p -- <file>`.
+## Reel solo testo "Non ti serve una scheda nuova" (14/12/2026, `projects/testo_scheda.py`, copertina `cover_20nov.py scheda`)
+11,2 s, muto, stile "tempo in palestra" (testi centrati y 960 senza animazioni, parole chiave arancio), CTA piccola fissa
+"SCRIVIMI ANALISI 📩" dal 6° s a y 290. IMG_9126 NON e' piu' su Drive (l'id 1Lohp_... e' un omonimo di un altro account:
+un sentiero nella giungla): usato lo squat 180x4 (ripetizioni 1-2, 2,9-14,12, loop controllato a occhio: il confronto
+automatico dei fotogrammi sbagliava per lo sfondo fermo). Durata 11,2 s = due ripetizioni intere (il loop non permette 12-13).

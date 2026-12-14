@@ -21,6 +21,9 @@ COVERS = {
     # 25/11: squat con lo sticker di Strava (dal video V2 gia' montato, sticker compreso)
     "strava": (f"{R}/out/strava_squat/strava_squat_V2.mp4", 0.35, False, 1.0, (540, 960), "IL MIO CARDIO",
                "0 KM IN 2H 50M", 1180),
+    # 14/12: "Non ti serve una scheda nuova" (solo testo), squat 180x4 in piedi col bilanciere, viso libero
+    "scheda": (f"{R}/src_14dic/sq180x4.MOV", 6.6, False, 1.08, (560, 900), "NON TI SERVE",
+               "UNA SCHEDA NUOVA", 1180),
     "panca": (f"{R}/src_20nov/IMG_5153.MOV", 1.3, False, 1.6, (470, 1250), "DITA O PALMO?",
               "LA LINEA DELLA PANCA", 1150),
 }

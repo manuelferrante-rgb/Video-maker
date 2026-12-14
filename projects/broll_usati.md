@@ -161,3 +161,6 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 - Trazioni 75 kg gara.MOV: 12,55-15,6 (apertura stretta z 2,1 c 790,850: giudice fuori) e 12,0-12,55 (ponte del loop).
   Nota: nel file su Drive la tirata e' a 12,7-14,1 (il giudice passa davanti da ~15,4).
 - Inizi trazioni al parco: 11,9-13,5 (riquadro "3 TRAZIONI"); IMG_9686 2,9-4,15; IMG_9503 6,0-8,1.
+
+## "Non ti serve una scheda nuova" (`testo_scheda.py`, 14/12/2026, solo testo)
+- 180per4Postinfortunio.MOV (`src_14dic/sq180x4.MOV`): 2,9-14,12 (ripetizioni 1-2, loop sulla 3a discesa); copertina 6,6.
