@@ -31,3 +31,5 @@ Video visti 14/12 (scaricati in src_elia/, verticali 4K HLG; screen recording 10
   setup con spalle avanti e bilanciere lontano si vede bene (6-12 s); SR_c alzata completa. SR_1112: squat in allenamento.
 Nessun video di lato puro: la traiettoria si disegna sulla 6528 (bilanciere) e il setup su SR_a/SR_b.
 Da chiedere: quale video e' il 175 (valido) e quale il 180 (nullo).
+14/12 sera (Manuel): Elia si fa domani. Reel un po' piu' breve: errore + varianti. Le varianti e gli schemi con
+animazioni fatte da Claude (linee/grafici, NON video generati da AI esterne). Oggi focus su trazioni e panca.
