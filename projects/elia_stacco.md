@@ -22,3 +22,12 @@ Confermato 14/12: 2° tentativo 175 kg VALIDO ma brutto, 3° tentativo 180 kg NU
 Formato: split a meta' schermo come gli ultimi tecnici (Manuel in camera + animazioni a linee e scritte). "Stiamo
 iniziando adesso". Manuel vuole comparire mentre STUDIA l'alzata (si vede che la analizza: es. riguarda il video sul
 telefono/tablet, ferma il fotogramma) e dire che la gara serve anche a questo.
+Video visti 14/12 (scaricati in src_elia/, verticali 4K HLG; screen recording 1046x1678 SDR):
+- IMG_6517 squat in gara; IMG_6520/6522/6524 panca in gara.
+- Stacchi in gara: IMG_6526 (da dietro in diagonale, giudice in primo piano a sinistra, stacco ~8-13 s),
+  IMG_6527 (coperto da un uomo in nero, poco utile), IMG_6528 (MIGLIORE: davanti in diagonale, bilanciere e dischi
+  in vista; setup 8-16 s con le spalle ben davanti al bilanciere, stacco ~16,7-17,5 s, poi esce dall'inquadratura).
+- SR_a, SR_b, SR_c: stacchi sumo in allenamento (altra palestra, dischi Rogue, davanti in diagonale): in SR_a/SR_b il
+  setup con spalle avanti e bilanciere lontano si vede bene (6-12 s); SR_c alzata completa. SR_1112: squat in allenamento.
+Nessun video di lato puro: la traiettoria si disegna sulla 6528 (bilanciere) e il setup su SR_a/SR_b.
+Da chiedere: quale video e' il 175 (valido) e quale il 180 (nullo).
