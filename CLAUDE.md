@@ -832,3 +832,6 @@ e' in piedi l'inquadratura scende di 240 px (`shift_down`: fascia sfocata in alt
 sotto la caption). Grandezza dei blocchi adattata alla fascia libera (y 262-595 prima della CTA, 335-595 dopo).
 La CTA lunga va divisa in due blocchi da 2 righe ("Commenta SCHEDA: / ti mando la checklist 📩" + "per capire se va /
 FINITA o CAMBIATA").
+4a correzione (V5, 14/12): fascia in alto NERA piena #0E1014 con bordo netto (niente sfocato); etichetta fissa
+"COMMENTA SCHEDA 📩" in BASSO centrata (y 1480, x 300-780): nel feed il reel e' tagliato 4:5 (si vede y ~285-1635), in
+alto si tagliava; a y 1400 in buca passava sul mento. Regola: etichette fisse dentro y 285-1635 e x < 900.

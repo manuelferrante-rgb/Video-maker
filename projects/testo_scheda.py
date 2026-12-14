@@ -25,14 +25,14 @@ TOTAL = round(SS1 - SS0, 3)
 T1, T2, T3, T4 = 3.0, 5.0, 8.0, 9.7     # cambi di blocco
 ZC = (560, 820)                         # centro dello zoom lento su "Ti serve finire"
 SHIFT = 240                             # l'inquadratura scende: in alto spazio libero per i blocchi
+BAND = (14, 16, 20)                     # #0E1014
 
 
 def shift_down(fr, t):
-    """Abbassa il fotogramma di SHIFT px; la fascia in alto e' la cima del fotogramma stirata e sfocata."""
-    im = Image.new("RGB", (k.W, k.H))
+    """Abbassa il fotogramma di SHIFT px; in alto fascia NERA piena #0E1014 con bordo netto (Manuel 14/12, come la
+    copertina; la fascia sfocata e' stata bocciata)."""
+    im = Image.new("RGB", (k.W, k.H), BAND)
     im.paste(fr.crop((0, 0, k.W, k.H - SHIFT)), (0, SHIFT))
-    top = fr.crop((0, 0, k.W, 120)).resize((k.W, SHIFT + 40)).filter(ImageFilter.GaussianBlur(18))
-    im.paste(top.crop((0, 0, k.W, SHIFT)), (0, 0))
     return im
 
 
@@ -42,7 +42,8 @@ SHOTS = [dict(t0=0.0, t1=T1, src=SRC, ss=SS0, pre=shift_down),
 
 # fascia libera sopra i ricci (in piedi partono da y ~600): prima della CTA y 262-595, dopo y 335-595
 ZONE_FREE, ZONE_CTA = (262, 595), (335, 595)
-T_CTA = 6.0       # "COMMENTA SCHEDA" piccola e fissa in alto dal 6° s
+T_CTA = 6.0       # "COMMENTA SCHEDA" piccola e fissa dal 6° s
+Y_CTA = 1480      # in basso, centrata: in buca il mento arriva a y ~1410, nel feed 4:5 si vede fino a 1635
 BLOCKS = [        # (inizio, fine, righe; *parola = riquadro arancio; max 2 righe)
     (0.0, T1, ["NON TI SERVE UNA", "*SCHEDA *NUOVA."]),
     (T1, T2, ["Ti serve *FINIRE", "quella che hai."]),
@@ -130,9 +131,9 @@ def layers():
     print("blocchi (grandezza, ingombro)", sizes)
     cta = cta_small()
 
-    def fixed(im, t):   # piccola, in alto (y ~290), sopra i blocchi
+    def fixed(im, t):   # Manuel 14/12: in BASSO (nel feed 4:5 si vede y ~285-1635: in alto si tagliava), x lontano dai pulsanti
         if t >= T_CTA:
-            k.put(im, cta, 540, 292, k.pop((t - T_CTA) / 0.25))
+            k.put(im, cta, 540, Y_CTA, k.pop((t - T_CTA) / 0.25))
     L.append(fixed)
     return L
 
