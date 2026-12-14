@@ -848,3 +848,9 @@ voleva la faccia a y 1000-1330: con questa inquadratura non si puo' senza taglia
 LA TUA TRAZIONE" a y 1440-1500 (sul petto, sotto la barba). Hook dalla take 8,13 (in quella a 16,15 si sente "migliore").
 "allontanarTI" (25,98) confermata da Manuel anche se l'ASR legge spesso "allontanati". Alzate a tempo reale (niente
 rallenty, regola 27/11, anche se il brief diceva "rallentato").
+V2 (correzioni Manuel 14/12, valgono anche dopo): niente Manuel nel gancio, subito gli atleti a tutto schermo (A|B a
+tutta altezza); split solo dove serve (grafico, rialzo, link in bio); frase intera di un atleta a tutto schermo; chiusura
+senza "Perche'?": l'ultima frase resta aperta ("Ti diro' se anche tu stai facendo...") con Manuel a tutto schermo e su
+"stai facendo" ripartono le immagini del gancio, cosi' il loop la completa ("...quest'errore"). Nello split la testa
+deve stare tutta nella meta' bassa (fronte intera, non troppo in alto): scala 0,87; la CTA fissa allora sta appena sopra
+la linea arancio nelle parti a meta' e a y 1470 in quelle a tutto schermo. 16,9 s.

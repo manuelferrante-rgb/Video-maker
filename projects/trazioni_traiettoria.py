@@ -4,8 +4,11 @@ Split verticale: meta' alta = atleti + linee bianche/arancio, meta' bassa = Manu
 Girato in `src_14dic_traz/` (Drive): parlato.mov (IMG_9895), A ragazza traiettoria a C, B fermo alla fronte (di lato),
 C rialzo Lacertosus, D rialzo all'aperto, E traiettoria verticale.
 Tagli controllati con l'ASR sul pezzo isolato. Hook dalla take 8,13 ("migliorare": in quella a 16,15 si sente
-"migliore"). Frase 8 "allontanarTI dalla sbarra in partenza" confermata da Manuel. Loop: "Perche'?" con taglio secco,
-sotto la coppia A|B nei fotogrammi che precedono il primo del reel."""
+"migliore").
+V2 (correzioni di Manuel 14/12): gancio e "traiettoria inefficiente" solo atleti a tutto schermo; "allungherai la
+strada" meta' grafico / meta' Manuel; "fermi alla fronte" il ragazzo a tutto schermo; rialzo e link in bio a meta';
+"Ti diro' se anche tu" Manuel a tutto schermo, su "stai facendo" ripartono A|B nei fotogrammi prima del primo del reel
+e il loop completa la frase con "Quest'errore...". Tolti "allontanarti dalla sbarra" e "Perche'?"."""
 import sys
 sys.path.insert(0, "/home/user/Video-maker/projects")
 import math
@@ -29,28 +32,30 @@ PIECES = [
     (P, 99.9, 104.5, "Inserisci dei fermi / alla fronte, | che ti obbligano / ad essere più verticale,"),
     (P, 107.45, 112.2, "e delle varianti / da rialzo, | che ti permettono / di mantenere | un'attivazione / più corretta."),
     (P, 151.3, 153.5, "Compila il link in bio | e mandami / le tue trazioni."),
-    (P, 155.85, 157.95, "Ti dirò se anche tu | stai facendo / quest'errore:"),
-    (P, 25.9, 28.15, "allontanarti / dalla sbarra | in partenza."),
-    (P, 160.9, 161.7, "Perché?"),
+    (P, 155.85, 157.28, "Ti dirò se anche tu | stai facendo...", "fix_b"),   # 157,28: chiusura del "qu"
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.14)
 G = vo.groups(VOICE)
 T = [g[0] for g in G] + [TOTAL]
-T1, T2, T3, T4, T5, T6, T7, T8, T9, T_END = T
+T1, T2, T3, T4, T5, T6, T7, T_END = T
 T_CTA = 7.0
 T_D = T6 - 1.0            # ultimo secondo della frase 5: rialzo all'aperto
-LOOP = T_END - T9         # durata del "Perche'?"
+T_BR = vo.src_to_reel(VOICE, P, 156.72)   # "stai facendo": ponte sulle immagini del gancio
+LOOP = T_END - T_BR
 A_HOOK, B_HOOK = 0.0, 0.6
 A_LOOP, B_LOOP = A_HOOK + 2.21 - LOOP, max(B_HOOK - LOOP, 0.0)   # A a 2,2 ~ A a 0 (appesa, braccia tese)
+FULL = lambda t: t < T3 or T4 <= t < T5 or t >= T_BR             # atleti a tutto schermo
+MAN_FULL = lambda t: T7 <= t < T_BR                              # Manuel a tutto schermo
+SPLIT = lambda t: not FULL(t) and not MAN_FULL(t)
 
 # ------------------------------------------------------------------ Manuel nella meta' bassa
 # faccia: sopracciglia a y ~924, barba ~1398 (fotogramma 1080x1920). Scala 0,92: sopracciglia a ~1000, barba ~1436,
 # la CTA (1440-1500) sta sul petto. Piu' piccolo di cosi' mancherebbe il fondo del fotogramma. I lati (43 px) sono il
 # muro/maglia del bordo del fotogramma di riferimento, levigato in verticale (niente strisce).
-MS = 0.92
+MS = 0.87
 MW, MH = round(1080 * MS), round(1920 * MS)
 MX = (1080 - MW) // 2
-MT = round(924 * MS) - 40
+MT = MH - 960   # testa piu' giu' (Manuel 14/12): fronte intera, sopracciglia ~1054, barba ~1466
 
 
 def grab(path, ss):
@@ -92,12 +97,19 @@ def split_pre(fr, t):
     return im
 
 
+def dark_pre(fr, t):
+    return Image.new("RGB", (k.W, k.H), DARKC)
+
+
 def shots():
     out = []
     for i, g in enumerate(G):
-        sh = vo.cam_shots(g, T[i + 1], z0=1, z1=1, c=(540, 960))
+        if i == 6:   # Manuel a tutto schermo, faccia alzata (barba a ~1270) per sottotitoli e CTA sotto il mento
+            sh = vo.cam_shots(g, T[i + 1], z0=1.15, z1=1.15, c=(540, 1135))
+        else:
+            sh = vo.cam_shots(g, T[i + 1], z0=1, z1=1, c=(540, 960))
         for s in sh:
-            s["pre"] = split_pre
+            s["pre"] = None if i == 6 else (split_pre if i in (2, 4, 5) else dark_pre)
             s["nosw"] = True
         out += sh
     return out
@@ -134,6 +146,18 @@ def fit_half(fr, y0, y1):
     im = Image.new("RGB", (1080, 960), DARKC)
     im.paste(fr.crop((0, y0, 1080, y1)).resize((w, 960), Image.LANCZOS), ((1080 - w) // 2, 0))
     return im
+
+
+def pair_full(fa, fb):
+    """A | B a tutta altezza (540x1920 ciascuno), ritagliati attorno all'atleta."""
+    im = Image.new("RGB", (1080, 1920), DARKC)
+    im.paste(fa.crop((A_X0, 0, A_X0 + 540, 1920)), (0, 0))
+    im.paste(fb.crop((B_X0, 0, B_X0 + 540, 1920)), (540, 0))
+    ImageDraw.Draw(im).rectangle([537, 0, 542, 1920], fill=(0, 0, 0))
+    return im
+
+
+A_X0, B_X0 = 160, 290
 
 
 def pair(fa, fb):
@@ -230,45 +254,41 @@ def top_layer():
     lab_rialzo = k.label_img("DA RIALZO", k.ORANGE, size=50, padx=24)
 
     def fn(im, t):
-        if t < T2:                          # 1) gancio: A | B affiancati, C arancio contro linea dritta
+        if t < T2:                          # 1) gancio: A | B a tutto schermo, C arancio contro linea dritta
             fa, fb = TOP.frame("hook", [A, B], [A_HOOK, B_HOOK], 0, t)
-            im.paste(pair(fa, fb), (0, 0))
-            draw_c(im, t + A_HOOK, 0.5)
-            draw_vline(im, k.ease(t / 0.6), B_LINE_X, *B_LINE, scale=0.5, ox=540)
-            k.put(im, title, 540, 470, 1, 1 - k.ease((t - (T2 - 0.1)) / 0.1))
-        elif t < T3:                        # 2) A a tutta meta' con la C
+            im.paste(pair_full(fa, fb), (0, 0))
+            draw_c(im, t + A_HOOK, 1.0, ox=-A_X0)
+            draw_vline(im, k.ease(t / 0.6), B_LINE_X, *B_LINE, ox=540 - B_X0)
+            k.put(im, title, 540, 820, 1, 1 - k.ease((t - (T2 - 0.1)) / 0.1))
+        elif t < T3:                        # 2) A a tutto schermo con la C
             fa, = TOP.frame("a2", [A], [0.0], T2, t)
-            im.paste(cover_half(fa, 0), (0, 0))
+            im.paste(fa, (0, 0))
             draw_c(im, t - T2)
-        elif t < T4:                        # 3) animazione: due percorsi
+        elif t < T4:                        # 3) animazione (meta' alta) + Manuel
             anim_strada(im, t)
-        elif t < T5:                        # 4) B fermo alla fronte
+        elif t < T5:                        # 4) B fermo alla fronte a tutto schermo
             fb, = TOP.frame("b4", [B], [0.3], T4, t)
-            im.paste(cover_half(fb, 150), (0, 0))
-            draw_vline(im, k.ease((t - T4 - 0.15) / 0.45), B_LINE_X, B_LINE[0] - 150, B_LINE[1] - 150)
-            k.put(im, lab_fermo, 540, 690, k.pop((t - T4 - 0.1) / 0.28))
-        elif t < T_D:                       # 5) rialzo (box)
+            im.paste(fb, (0, 0))
+            draw_vline(im, k.ease((t - T4 - 0.15) / 0.45), B_LINE_X, *B_LINE)
+            k.put(im, lab_fermo, 540, 1150, k.pop((t - T4 - 0.1) / 0.28))
+        elif t < T_D:                       # 5) rialzo (box) + Manuel
             fc, = TOP.frame("c5", [C], [0.2], T5, t)
             im.paste(fit_half(fc, 420, 1700), (0, 0))
-            k.put(im, lab_rialzo, 760, 690, k.pop((t - T5 - 0.1) / 0.28))
+            k.put(im, lab_rialzo, 760, 600, k.pop((t - T5 - 0.1) / 0.28))
         elif t < T6:                        # 5b) rialzo all'aperto
             fd, = TOP.frame("d5", [D], [2.6], T_D, t)
             im.paste(fit_half(fd, 560, 1760), (0, 0))
-            k.put(im, lab_rialzo, 760, 690, 1)
-        elif t < T7:                        # 6) traiettoria verticale (link in bio)
+            k.put(im, lab_rialzo, 760, 600, 1)
+        elif t < T7:                        # 6) traiettoria verticale (link in bio) + Manuel
             fe, = TOP.frame("e6", [E], [0.3], T6, t)
             im.paste(cover_half(fe, 250), (0, 0))
-        elif t < T8:                        # 7) di nuovo il confronto
-            fa, fb = TOP.frame("p7", [A, B], [0.25, 3.3], T7, t)
-            im.paste(pair(fa, fb), (0, 0))
-        elif t < T9:                        # 8) A con la C: "allontanarti dalla sbarra"
-            fa, = TOP.frame("a8", [A], [0.0], T8, t)
-            im.paste(cover_half(fa, 0), (0, 0))
-            draw_c(im, t - T8)
-        else:                               # 9) "Perche'?": A | B nei fotogrammi prima del gancio (loop)
-            fa, fb = TOP.frame("loop", [A, B], [A_LOOP, B_LOOP], T9, t)
-            im.paste(pair(fa, fb), (0, 0))
-        ImageDraw.Draw(im).rectangle([0, 957, k.W, 962], fill=k.ORANGE)
+        elif t < T_BR:                      # 7) Manuel a tutto schermo: niente sopra
+            pass
+        else:                               # ponte: A | B nei fotogrammi prima del gancio (loop)
+            fa, fb = TOP.frame("loop", [A, B], [A_LOOP, B_LOOP], T_BR, t)
+            im.paste(pair_full(fa, fb), (0, 0))
+        if SPLIT(t):
+            ImageDraw.Draw(im).rectangle([0, 957, k.W, 962], fill=k.ORANGE)
     return fn
 
 
@@ -343,8 +363,8 @@ def cta():
     assert img.width <= 780, img.width
 
     def fn(im, t):
-        if T_CTA <= t:
-            k.put(im, img, 510, 1470, k.pop((t - T_CTA) / 0.3))
+        if T_CTA <= t:   # sul petto non c'e' piu' spazio: nelle parti a meta' sta sopra la linea arancio
+            k.put(im, img, 510, 915 if SPLIT(t) else 1470, k.pop((t - T_CTA) / 0.3))
     return fn
 
 
@@ -355,15 +375,17 @@ def build():
             i0 = next(i for i, (w, tt) in enumerate(p) if tt is not None)
             if 0 < p[i0][1] - gt < 0.4:
                 p[i0] = (p[i0][0], gt)
-    L = [top_layer(), cta(), vo.kara_layer(pages, y=880, size=66, end=T_END, maxw=980, first_from=0.0)]
+    sub_y = lambda t: (880 if t < T4 else 800) if SPLIT(t) else 1340
+    L = [top_layer(), cta(), vo.kara_layer(pages, y=sub_y, size=70, end=T_END, maxw=980, first_from=0.0)]
     sw = 0.06
     sfx = [(0.05, "disegno", 0.10), (T2 - 0.05, "swoosh", sw), (T2 + 0.1, "disegno", 0.08),
            (T3 - 0.05, "swoosh", sw), (T3 + 0.45, "trascina", 0.10), (T3 + 1.2, "pop", 0.16),
            (T4 - 0.05, "swoosh", sw), (T4 + 0.1, "pop", 0.16), (T4 + 0.2, "disegno", 0.08),
            (T5 - 0.05, "swoosh", sw), (T5 + 0.1, "pop", 0.16), (T_D - 0.05, "swoosh", sw),
            (T6 - 0.05, "swoosh", sw), (T_CTA, "pop", 0.18), (T7 - 0.05, "swoosh", sw),
-           (T8 - 0.05, "swoosh", sw), (T8 + 0.1, "disegno", 0.08), (T9 - 0.05, "swoosh", sw)]
-    print({f"T{i+1}": round(x, 2) for i, x in enumerate(T)}, "D", round(T_D, 2), "loop", round(LOOP, 2))
+           (T_BR - 0.05, "swoosh", sw)]
+    print({f"T{i+1}": round(x, 2) for i, x in enumerate(T)}, "D", round(T_D, 2), "ponte", round(T_BR, 2),
+          round(LOOP, 2))
     out = f"{OUT}/trazioni_traiettoria.mp4"
     k.build(out, round(TOTAL, 3), shots(), L, sfx, [x[:4] for x in VOICE], cut_swoosh=0)
     k.sheet(out, f"{OUT}/sheet.jpg", n=40, cols=10)
