@@ -1,51 +1,54 @@
 #!/usr/bin/env python3
 """Reel SOLO TESTO "Non ti serve una scheda nuova" (14/12/2026, brief projects/brief_editor_testo_scheda.md).
-Format del "tempo in palestra" (tempo_palestra.py, approvato da Manuel il 20/11): testo bianco con bordo nero, parole
-chiave arancio, ogni blocco entra tutto insieme senza animazioni, niente sfx, audio muto (musica di Manuel).
-Clip: IMG_9126 non c'e' piu' su Drive (l'id del brief e' un omonimo di un altro account: un sentiero nella giungla) ->
-squat di Manuel 180 x 4 (Drive "nuova", 180per4Postinfortunio.MOV), ripetizioni 1-2 (mai usate: infortunio_v2 usa
-17,4-21,2). Tempo reale, inquadratura intera. Loop: 2,9 (discesa gia' partita) -> 14,12 (posa subito prima, nella 3a discesa: controllato a occhio,
-il confronto automatico sbagliava per lo sfondo fermo). V3 (Manuel 14/12): 11,2 s, 4 scritte su 2 righe, zoom lento sulla 2a.
-Testa nel reel: in piedi y ~370-740 (testi a y 960 sul busto), in buca y ~900-1220; CTA piccola
-in alto a y 290 (sopra i ricci)."""
+Clip: IMG_9126 non c'e' piu' su Drive (l'id del brief e' un omonimo di un altro account) -> squat di Manuel 180 x 4
+(Drive "nuova", 180per4Postinfortunio.MOV), ripetizioni 1-2, tempo reale. Loop: 2,9 (discesa gia' partita) -> 14,12
+(posa subito prima, nella 3a discesa, controllato a occhio). Audio muto: la musica la mette Manuel.
+Storia delle correzioni di Manuel (14/12):
+- V2: ~7 s, frasi brevi max 2 s / lunghe ~3 s, MAX 2 RIGHE per scritta.
+- V3: prima scritta 3 s, zoom lento su "Ti serve finire", la CTA non si toglie mai -> 11,2 s.
+- V4: parola chiave SCHEDA nei commenti (non piu' ANALISI) con la checklist; testi come make_text_reel.py ("tempo in
+  palestra"): blocchi grandi su riquadri bianchi, parola chiave su riquadro arancio, un blocco alla volta con pop, nella
+  parte alta libera, MAI sopra la faccia. In piedi la testa sta a y ~365-640 del girato: l'inquadratura scende di 240 px
+  (sopra resta una fascia sfocata che sta sotto l'intestazione di Instagram; sotto si perdono solo i piedi, che starebbero
+  sotto la caption) e i blocchi stanno a y ~340-580, sopra i ricci."""
 import sys
 sys.path.insert(0, "/home/user/Video-maker/projects")
 import tl_kit as k
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 SRC = "/home/user/Video-maker/src_14dic/sq180x4.MOV"
 OUT = "/home/user/Video-maker/out/testo_scheda"
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
-# Manuel 14/12 (2a correzione): la prima scritta piu' a lungo (3 s, prima non si leggeva), su "Ti serve finire" il video
-# si avvicina piano, la CTA con ANALISI torna alla fine su 2 righe -> video piu' lungo: le due ripetizioni intere senza
-# tagli (2,9 -> 14,12, loop sulla 3a discesa). Max 2 righe per scritta, sempre nella safe zone.
+F_BLK = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
 SS0, SS1 = 2.9, 14.12
 TOTAL = round(SS1 - SS0, 3)
-T1, T2, T3 = 3.0, 5.0, 8.0          # cambi di scritta
-ZC = (560, 820)                     # centro dello zoom lento: busto e viso
-SHOTS = [dict(t0=0.0, t1=T1, src=SRC, ss=SS0),
-         dict(t0=T1, t1=T2, src=SRC, ss=SS0 + T1, z0=1.0, z1=1.07, c=ZC),   # "Ti serve finire": zoom leggero
-         dict(t0=T2, t1=TOTAL, src=SRC, ss=SS0 + T2)]                        # stacco netto (niente zoom indietro)
-
-YC = 960   # Manuel 20/11 (tempo in palestra): testi proprio al centro, anche se in buca passano sul viso
-T_CTA = T2       # CTA piccola fissa in alto dalla 3a scritta
-CTA_TXT = "Ti dico se finirla o cambiarla:\nscrivimi *ANALISI*"
+T1, T2, T3, T4 = 3.0, 5.0, 8.0, 9.7     # cambi di blocco
+ZC = (560, 820)                         # centro dello zoom lento su "Ti serve finire"
+SHIFT = 240                             # l'inquadratura scende: in alto spazio libero per i blocchi
 
 
-def fit_size(tx, mail, maxw=900, start=76):
-    f_len = lambda sz: max(k.font(k.F_EB, sz).getlength(l.replace("*", "")) + (sz + 26 if mail and i == len(
-        tx.split("\n")) - 1 else 0) for i, l in enumerate(tx.split("\n")))
-    sz = start
-    while f_len(sz) > maxw:
-        sz -= 2
-    return sz
+def shift_down(fr, t):
+    """Abbassa il fotogramma di SHIFT px; la fascia in alto e' la cima del fotogramma stirata e sfocata."""
+    im = Image.new("RGB", (k.W, k.H))
+    im.paste(fr.crop((0, 0, k.W, k.H - SHIFT)), (0, SHIFT))
+    top = fr.crop((0, 0, k.W, 120)).resize((k.W, SHIFT + 40)).filter(ImageFilter.GaussianBlur(18))
+    im.paste(top.crop((0, 0, k.W, SHIFT)), (0, 0))
+    return im
 
 
-BLOCKS = [
-    (0.0, T1, "Non ti serve una\n*scheda* *nuova.*", 76, False),
-    (T1, T2, "Ti serve *finire*\nquella che hai.", 76, False),
-    (T2, T3, "Cambiarla ogni 3 settimane\n= *ripartire* *da* *zero.*", fit_size("Cambiarla ogni 3 settimane", False), False),
-    (T3, TOTAL, CTA_TXT, fit_size(CTA_TXT, True), True),
+SHOTS = [dict(t0=0.0, t1=T1, src=SRC, ss=SS0, pre=shift_down),
+         dict(t0=T1, t1=T2, src=SRC, ss=SS0 + T1, z0=1.0, z1=1.07, c=ZC, pre=shift_down),  # zoom leggero
+         dict(t0=T2, t1=TOTAL, src=SRC, ss=SS0 + T2, pre=shift_down)]                       # stacco netto
+
+# fascia libera sopra i ricci (in piedi partono da y ~600): prima della CTA y 262-595, dopo y 335-595
+ZONE_FREE, ZONE_CTA = (262, 595), (335, 595)
+T_CTA = 6.0       # "COMMENTA SCHEDA" piccola e fissa in alto dal 6° s
+BLOCKS = [        # (inizio, fine, righe; *parola = riquadro arancio; max 2 righe)
+    (0.0, T1, ["NON TI SERVE UNA", "*SCHEDA *NUOVA."]),
+    (T1, T2, ["Ti serve *FINIRE", "quella che hai."]),
+    (T2, T3, ["Cambiarla ogni 3 settimane", "= *RIPARTIRE da zero."]),
+    (T3, T4, ["Commenta *SCHEDA:", "ti mando la checklist 📩"]),
+    (T4, TOTAL, ["per capire se va", "*FINITA o *CAMBIATA"]),
 ]
 
 
@@ -55,44 +58,85 @@ def emoji(ch, size):
     return em.crop(em.getbbox()).resize((size, size), Image.LANCZOS)
 
 
-def block(tx, sz, mail):
-    im = k.text_img(tx, size=sz, maxw=1000)
-    if not mail:
-        return im
-    # 📩 in fondo all'ultima riga (il testo e' centrato: l'emoji va subito dopo la fine della riga)
-    f = k.font(k.F_EB, sz)
-    last = tx.split("\n")[-1].replace("*", "")
-    lw = f.getlength(last)
-    lines = tx.count("\n") + 1
-    es = int(sz * 0.95)
-    out = Image.new("RGBA", (im.width + 2 * (es + 14), im.height), (0, 0, 0, 0))
-    out.alpha_composite(im, (es + 14, 0))
-    x = (es + 14) + im.width / 2 + lw / 2 + 12
-    y = 7 + 12 + (lines - 1) * (sz * 1.12 + 8) + (sz * 1.12 - es) / 2 + 4
-    out.alpha_composite(emoji("📩", es), (int(x), int(y)))
-    return out
+def render(lines, maxw=940, start=96, maxh=245):
+    """Righe su riquadri bianchi arrotondati (testo nero), parole con * su riquadro arancio (testo bianco).
+    La grandezza si adatta perche' il blocco stia nella safe zone (x 60-1020) e sopra la testa."""
+    def measure(sz):
+        f = ImageFont.truetype(F_BLK, sz)
+        pad = int(sz * 0.3)
+        rows = []
+        for line in lines:
+            ws = []
+            for w in line.split():
+                if w == "📩":
+                    ws.append(("📩", False, sz * 1.05))
+                else:
+                    ws.append((w.lstrip("*"), w.startswith("*"), f.getlength(w.lstrip("*"))))
+            sp = f.getlength(" ")
+            rows.append((ws, sum(x[2] for x in ws) + sp * (len(ws) - 1), sp))
+        asc, desc = f.getmetrics()
+        rh = asc + int(desc * 0.3) + 2 * pad
+        return f, pad, rows, max(r[1] for r in rows) + 2 * pad, rh * len(rows) + int(sz * 0.14) * (len(rows) - 1)
+    sz = start
+    while True:
+        f, pad, rows, bw, bh = measure(sz)
+        if bw <= maxw and bh <= maxh:
+            break
+        sz -= 2
+    asc, desc = f.getmetrics()
+    rh = asc + int(desc * 0.3) + 2 * pad
+    gap, r = int(sz * 0.14), int(sz * 0.28)
+    img = Image.new("RGBA", (k.W, (rh + gap) * len(rows) + 20), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    y = 10
+    for ws, tw, sp in rows:
+        x0 = (k.W - tw) / 2 - pad
+        d.rounded_rectangle([x0, y, x0 + tw + 2 * pad, y + rh], r, fill=(255, 255, 255, 255))
+        x = x0 + pad
+        for w, hl, wd in ws:
+            if w == "📩":
+                es = int(sz * 1.0)
+                img.alpha_composite(emoji("📩", es), (int(x), int(y + (rh - es) / 2)))
+            else:
+                if hl:
+                    d.rounded_rectangle([x - pad * 0.4, y + pad * 0.3, x + wd + pad * 0.4, y + rh - pad * 0.3],
+                                        int(r * 0.7), fill=k.ORANGE + (255,))
+                d.text((x, y + pad), w, font=f, fill=(k.WHITE if hl else k.BLACK) + (255,))
+            x += wd + sp
+        y += rh + gap
+    return img.crop(img.getbbox()), sz
 
 
 def cta_small():
-    f = k.font(k.F_BI, 42)
-    pre, kw = "SCRIVIMI ", "ANALISI"
+    f = k.font(k.F_BI, 40)
+    pre, kw = "COMMENTA ", "SCHEDA"
     w = f.getlength(pre + kw)
-    es = 44
-    r = Image.new("RGBA", (int(w + 48 + es + 12), 66), k.BLACK + (255,))
+    es = 42
+    r = Image.new("RGBA", (int(w + 48 + es + 12), 62), k.BLACK + (255,))
     d = ImageDraw.Draw(r)
-    d.text((24, 33), pre, font=f, fill=k.WHITE + (255,), anchor="lm")
-    d.text((24 + f.getlength(pre), 33), kw, font=f, fill=k.ORANGE + (255,), anchor="lm")
-    r.alpha_composite(emoji("📩", es), (int(24 + w + 12), 11))
+    d.text((24, 31), pre, font=f, fill=k.WHITE + (255,), anchor="lm")
+    d.text((24 + f.getlength(pre), 31), kw, font=f, fill=k.ORANGE + (255,), anchor="lm")
+    r.alpha_composite(emoji("📩", es), (int(24 + w + 12), 10))
     return r
 
 
 def layers():
-    L = [k.popped(lambda tx=tx, sz=sz, m=m: block(tx, sz, m), t0, t1, 540, YC, dur_out=0.001, still=True)
-         for t0, t1, tx, sz, m in BLOCKS]
-    L.append(k.popped(cta_small, T_CTA, TOTAL + 1, 540, 290, dur_out=0.001, still=True))
+    L, sizes = [], []
+    for t0, t1, lines in BLOCKS:
+        y0, y1 = ZONE_FREE if t1 <= T_CTA else ZONE_CTA
+        img, sz = render(lines, start=120, maxh=y1 - y0)
+        sizes.append((sz, img.size))
+        L.append(k.popped(img, t0, t1, 540, (y0 + y1) / 2, dur_in=0.2, dur_out=0.001))
+    print("blocchi (grandezza, ingombro)", sizes)
+    cta = cta_small()
+
+    def fixed(im, t):   # piccola, in alto (y ~290), sopra i blocchi
+        if t >= T_CTA:
+            k.put(im, cta, 540, 292, k.pop((t - T_CTA) / 0.25))
+    L.append(fixed)
     return L
 
 
 if __name__ == "__main__":
     k.build(f"{OUT}/testo_scheda.mp4", TOTAL, SHOTS, layers(), [], cut_swoosh=0)
-    k.sheet(f"{OUT}/testo_scheda.mp4", f"{OUT}/sheet.jpg", n=16, cols=8)
+    k.sheet(f"{OUT}/testo_scheda.mp4", f"{OUT}/sheet.jpg", n=24, cols=12)

@@ -12,8 +12,8 @@ Se e' la stessa clip del reel "tempo in palestra", usa un altro tratto/ripetizio
 | 0-3 | NON TI SERVE UNA *SCHEDA NUOVA. |
 | 3-6 | Ti serve *FINIRE quella che hai. |
 | 6-9,5 | Cambiarla ogni 3 settimane = *RIPARTIRE da zero ogni volta. |
-| 9,5-13 | Scrivimi *ANALISI con la tua scheda: ti dico se va finita o cambiata 📩 |
-Dal 6° s, piccola e fissa in alto: "SCRIVIMI ANALISI 📩". Ultima ripetizione che si chiude sul primo fotogramma (loop).
+| 9,5-13 | Commenta *SCHEDA: ti mando la checklist per capire se va finita o cambiata 📩 |
+Dal 6° s, piccola e fissa in alto: "COMMENTA SCHEDA 📩" (aggiornato 14/12: parola nei commenti, non ANALISI in DM). Ultima ripetizione che si chiude sul primo fotogramma (loop).
 Controlli: contact sheet, testi interi dentro la safe zone (y 250-1550), soggetto mai coperto, niente flash,
 loudness (se c'e' audio ambiente), durata. Copertina: "NON TI SERVE / UNA SCHEDA NUOVA" (nero/arancio, entro y 1550).
 Script in projects/, SendUserFile, commit e push sul branch claude/festive-darwin-qzi04p.

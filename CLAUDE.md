@@ -825,3 +825,10 @@ tempo a leggere tutto si riguarda: va bene); MAX 2 RIGHE per scritta, sempre nel
 in piedi con jump cut tra pose uguali, tolta la frase con ANALISI. 2a correzione (V3, 11,2 s): la prima scritta 3 s (in 2 s
 non si leggeva), zoom lento 1,0->1,07 su "Ti serve finire" con stacco netto dopo, la CTA a voce/scritta NON si toglie
 mai ("Ti dico se finirla o cambiarla: / scrivimi ANALISI 📩" alla fine), quindi video piu' lungo: si allunga quanto serve.
+3a correzione (V4, 14/12): parola chiave SCHEDA nei commenti con la checklist (non ANALISI); "COMMENTA SCHEDA 📩" piccola
+fissa in alto dal 6° s; testi come make_text_reel.py: blocchi grandi su riquadri bianchi (Inter Black, testo nero), parola
+chiave su riquadro arancio, pop d'ingresso, nella parte alta MAI sulla faccia. Per liberare la fascia alta quando Manuel
+e' in piedi l'inquadratura scende di 240 px (`shift_down`: fascia sfocata in alto sotto l'intestazione IG, piedi persi
+sotto la caption). Grandezza dei blocchi adattata alla fascia libera (y 262-595 prima della CTA, 335-595 dopo).
+La CTA lunga va divisa in due blocchi da 2 righe ("Commenta SCHEDA: / ti mando la checklist 📩" + "per capire se va /
+FINITA o CAMBIATA").
