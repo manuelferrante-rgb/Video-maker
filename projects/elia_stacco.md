@@ -18,3 +18,7 @@ bilanciere) + le due varianti che lo sistemano. Video delle varianti nuove non c
 (linee, stile panca leve) o stacchi di Elia gia' girati col fermo appena si stacca. Poi follow-up (post/carosello) a
 lavoro fatto. Video della gara: Drive "Gara PL Elia" (1dMMjRHugELbUdkhTkDe4_2pDbU_hC7ek) NON pubblica -> curl
 restituisce la pagina di login; serve "chiunque abbia il link".
+Confermato 14/12: 2° tentativo 175 kg VALIDO ma brutto, 3° tentativo 180 kg NULLO.
+Formato: split a meta' schermo come gli ultimi tecnici (Manuel in camera + animazioni a linee e scritte). "Stiamo
+iniziando adesso". Manuel vuole comparire mentre STUDIA l'alzata (si vede che la analizza: es. riguarda il video sul
+telefono/tablet, ferma il fotogramma) e dire che la gara serve anche a questo.
