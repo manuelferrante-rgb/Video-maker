@@ -11,6 +11,7 @@ worktree temporaneo (`git worktree add <dir> origin/claude/festive-darwin-qzi04p
 |---|---|---|---|
 | Trazioni V2 "Ho smesso di andare a cedimento" | `trazioni_75_v2.py` | 11,4 s | consegnato 10/12 |
 | Solo testo "Non ti serve una scheda nuova" | `testo_scheda.py` (copertina `cover_20nov.py scheda`) | 11,2 s, muto, loop | V8 consegnata 14/12 (pubblicazione 20:30) |
+| Trazioni "Ti allontani dalla sbarra" | `trazioni_traiettoria.py` (brief `brief_editor_trazioni_traiettoria.md`) | 17,1 s, -14 LUFS, loop | V4 consegnata 14/12 sera, copertina e caption NON ancora fatte |
 
 Testo scheda, versione finale (V8): squat 180x4 (`src_14dic/sq180x4.MOV`, Drive "nuova" id
 `1Ku0byS3w6G_BTaOa5Xh9AcX4pD4btdSN`), 2,9-14,12 a tempo reale, zoom lento 1,0->1,07 su 3-5 s; inquadratura abbassata di
@@ -34,3 +35,20 @@ omonimo di un altro account).
 - Squat tecnico (tema da definire con Manuel).
 - MOLTO IMPORTANTE: reel GoodLift (squat 200 kg, profondita') appena l'app e' pronta.
 - Report settimanale automatico il lunedi' alle 9:13.
+
+## Trazioni "Ti allontani dalla sbarra" (14/12 sera, V4)
+Girato in `src_14dic_traz/` (gitignored: riscaricare da Drive con gli id del brief; `fin2.mov` = IMG_9902 mandato in
+chat, rimuxato con la traccia AAC: `ffmpeg -i IMG_9902.mov -map 0:v:0 -map 0:a:1 -c copy fin2.mov`; la clip originale
+NON e' su Drive, se serve chiederla a Manuel). Struttura approvata dopo 3 giri di correzioni (dettagli in CLAUDE.md):
+gancio solo atleti a tutto schermo (Arianna | ragazzo, C arancio vs linea dritta, titolo); "traiettoria inefficiente"
+Arianna a tutto schermo; "allungherai la strada" split grafico/Manuel; "fermi alla fronte" atleta a tutto schermo;
+rialzo (Nicolo' fino al mento sopra la sbarra, Giacomo ripetizione intera) e link in bio in split; "Ti diro' se anche tu
+stai facendo..." Manuel a tutto schermo con ponte sugli atleti del gancio (loop). CTA fissa y 1450 dal 7 s.
+Da fare se Manuel lo chiede: copertina (metodo standard `cover_panca_v2.py`), caption (`caption_style.md`).
+
+## Regole emerse il 14/12 sera
+- Manuel in split: scala 1, testa sotto la linea dello split con la fronte intera; niente fasce/linee ai lati di nessun
+  video (i B-roll riempiono il riquadro).
+- Tagli: per sapere dove INIZIA la parola successiva decodificare con l'ASR da vari punti di partenza (l'ASR che
+  finisce sul taglio inventa la parola dopo). Quando una frase non si taglia pulita, Manuel puo' mandare una ripresa nuova.
+- Le indicazioni di Manuel in chat valgono piu' del brief della strategia quando sono in conflitto (dirlo nel messaggio).
