@@ -158,3 +158,7 @@ Leggi PRIMA `CLAUDE.md` (memoria completa: dalle sezioni del 12/11 in giu' ci so
   8 contatti con parola chiave. Infortunio V2 migliore: 4.170 views, 9,8 s, 26 salvataggi, 4 RINFORZO.
 - Piano 14-19/12: testo fisso (lun), panca piedi (mar), stacco dopo l'infortunio RINFORZO (mer), squat talloni (gio),
   gomito trazioni GOMITO (ven), due atleti (sab). Serie "Forte senza farti male".
+- 14/12: PROTOCOLLO TRAZIONI (PDF di Manuel, "70 kg trazione zavorrata", 12 settimane, 3 sedute) su Drive:
+  https://drive.google.com/file/d/1dijLTL5Hy1MTB5VE4AyMvzpt4tCfS-uz/view -> da mandare in DM a chi commenta TRAZIONI
+  (giulio_testa_625). Nota: il PDF dice che nasce dal percorso di Nicolo', la caption del reel "il programma che ho
+  usato io": allineare la caption o la frase del PDF.
