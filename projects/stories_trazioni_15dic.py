@@ -31,7 +31,7 @@ y = label(im, "COM'È LA TUA", 380, 88)
 y = label(im, "TRAZIONE?", y + 6, 96, box=ORANGE)
 cy = y + 34
 photo_card(im, A, (60, 0, 660, 820), 70, cy, 455, 500)
-photo_card(im, M, (130, 0, 630, 820), 555, cy, 455, 500)
+photo_card(im, M, (90, 0, 690, 660), 555, cy, 455, 500)   # da y 0: si vedono sbarra e fronte
 label(im, "TI ALLONTANI", cy + 500 - 34, 44, cx=70 + 455 / 2)       # etichette sotto le foto: le teste restano libere
 label(im, "RIMANI VICINO", cy + 500 - 34, 44, box=ORANGE, cx=555 + 455 / 2)
 sticker_zone(im, 1270, 1460, "RISPONDI QUI")
