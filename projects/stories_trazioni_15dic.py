@@ -27,13 +27,13 @@ A, M, N = f"{D}/arianna_lontana.png", f"{D}/matteo.png", f"{D}/rialzo.png"   # A
 
 # STORIA 1: la tua trazione e' la A o la B? (sondaggio)
 im = background(M, crop_y=0.3, dark=0.75, blur=16)
-y = label(im, "LA TUA TRAZIONE", 380, 82)
-y = label(im, "È LA A O LA B?", y + 6, 92, box=ORANGE)
+y = label(im, "COM'È LA TUA", 380, 88)
+y = label(im, "TRAZIONE?", y + 6, 96, box=ORANGE)
 cy = y + 34
 photo_card(im, A, (60, 0, 660, 820), 70, cy, 455, 500)
 photo_card(im, M, (130, 0, 630, 820), 555, cy, 455, 500)
-label(im, "A", cy + 500 - 40, 58, cx=70 + 455 / 2)                 # etichette sotto le foto: le teste restano libere
-label(im, "B", cy + 500 - 40, 58, box=ORANGE, cx=555 + 455 / 2)
+label(im, "TI ALLONTANI", cy + 500 - 34, 44, cx=70 + 455 / 2)       # etichette sotto le foto: le teste restano libere
+label(im, "RIMANI VICINO", cy + 500 - 34, 44, box=ORANGE, cx=555 + 455 / 2)
 sticker_zone(im, 1270, 1460, "RISPONDI QUI")
 dots(im, 0)
 save(im, "S1_sondaggio")
