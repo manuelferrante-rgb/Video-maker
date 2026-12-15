@@ -629,3 +629,13 @@ Squat di Manuel (14/12): 240 kg; prima della discesa leggero sbilanciamento IN A
 schiacciarsi su tutto il piede, scarica a terra e poi parte (non "talloni": correzione di Manuel).
 Atleti (fatti fissi, 14/12): Vincenzo = stacco 160 kg a 57 kg (3x peso corporeo), reel gia' fatto. Jasmin = squat 200
 col tacco. Nicolo' = muscle up +30. Lorenzo = record italiano muscle up, dip 75. Prima di usare un atleta verificare qui.
+
+## Insight 15/12: trazioni "Ti allontani dalla sbarra" (Arianna/Matteo/Nicolo'/Giacomo, 17 s, trial 14/12 sera) - dopo ~18 ore
+1.242 views, 1.039 persone, salti 35,9% (lower), media 9 s su 17, al netto di Manuel 5 like, 0 commenti, 3 salvataggi,
+0 condivisioni, 2 visite profilo, 1 follow; 99,6% non follower; 87,8% tab Reels, 11,7% Esplora; 18-24 31,7%, 25-34 41,1%,
+35-44 12%, 13-17 7,3%; uomini 91,2%; Italia 94,4%. Curva: -30% nei primi ~1,5 s, poi discesa regolare (~50% a 6 s),
+calo finale sulla CTA a schermo intero. Like a inizio, ~2 s, ~9 s e sul loop.
+Lettura: il migliore dei trial sulle trazioni dopo "tira giu'" (trazioni V1/V2 45-49% salti e 5 s di media): apertura
+sugli atleti a schermo intero + layout frase per frase + un errore preciso funzionano. CTA "link in bio": 2 visite al
+profilo, nessun segnale forte (click al link da guardare nel report). Decisione proposta: feed alle 24 ore se i salti
+restano intorno al 35-36% (copre il buco delle trazioni nel feed).
