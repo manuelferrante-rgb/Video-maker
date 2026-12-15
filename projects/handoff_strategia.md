@@ -250,3 +250,10 @@ payoff. Coerente coi nostri dati: i cali di fine curva sono sempre sulla CTA dop
 entrato?") e la soluzione piu' utile arriva per ULTIMA; CTA solo scritta a schermo dal 7° s (o a voce PRIMA del
 payoff), il video chiude sul payoff e riparte in loop. Primo test: Elia (175 valido/180 nullo -> causa -> l'elastico
 come chiusura).
+Visto il video (screen recording di Manuel, 15/12 sera, ~30 s): struttura mostrata con una barra a schermo
+HOOK -> DOMANDA/ATTESA 1 -> REHOOK (a meta', un elemento nuovo che riaccende) -> DOMANDA/ATTESA 2 -> RISPOSTA (payoff in
+fondo, poi loop). Elementi: confronto di due curve di visione (67 views contro 2,1M), grafico animato, barra-timeline,
+Manuel... cioe' il creator in camera con sottotitoli a UNA parola alla volta, grandi e centrati. Per Manuel: usare la
+struttura a doppia attesa + rehook verso il 6°-8° s (dove cade la nostra media visione); i sottotitoli parola per parola
+da provare in un trial. Applicazione su Elia: hook 175 valido/180 nullo -> "non era la forza" (perche'?) -> rehook: lo
+stesso errore in allenamento -> "come si sistema senza togliere il sumo?" -> l'elastico (fine, loop).
