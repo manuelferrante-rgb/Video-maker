@@ -23,7 +23,7 @@ def dots(im, n, tot=3, yd=1495):
         d.ellipse([x - r, yd - r, x + r, yd + r], fill=(ORANGE if k == n else IVORY) + ((255,) if k == n else (120,)))
 
 
-def link_zone_low(im, zy, title, side_dy=70):
+def link_zone_low(im, zy, title, side_dy=70, side_x=455):
     """come link_zone, ma con le frecce laterali piu' in basso (Manuel 15/12)."""
     d = ImageDraw.Draw(im)
     ft = f(FB, 60)
@@ -31,9 +31,9 @@ def link_zone_low(im, zy, title, side_dy=70):
     chevrons_down(im, W / 2, zy - 100, n=3, size=40)
     zy2 = zy + side_dy
     for side in (-1, 1):
-        x = W / 2 + side * 380
+        x = W / 2 + side * side_x                 # frecce laterali piu' larghe: lo sticker (~700 px) ci sta in mezzo
         for k in range(3):
-            xx = x - side * k * 34
+            xx = x - side * k * 30
             d.line([(xx, zy2 - 26), (xx - side * 30, zy2 + 10), (xx, zy2 + 46)],
                    fill=ORANGE + (int(255 * (0.4 + 0.2 * k)),), width=11, joint="curve")
 
