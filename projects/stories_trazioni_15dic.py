@@ -50,7 +50,7 @@ photo_card(im, M, (90, 0, 690, 660), 555, cy, 455, 500)   # da y 0: si vedono sb
 label(im, "TI ALLONTANI", cy + 500 - 34, 44, cx=70 + 455 / 2)       # etichette sotto le foto: le teste restano libere
 label(im, "RIMANI VICINO", cy + 500 - 34, 44, box=ORANGE, cx=555 + 455 / 2)
 sticker_zone(im, 1270, 1460, "RISPONDI QUI")
-dots(im, 0)
+dots(im, 0, yd=1600)              # puntini e tag piu' in basso: piu' spazio per il sondaggio
 save(im, "S1_sondaggio")
 
 # STORIA 3 (dopo il reel): se ti allontani dalla sbarra, le varianti + link (puntini piu' in basso per lo sticker)
