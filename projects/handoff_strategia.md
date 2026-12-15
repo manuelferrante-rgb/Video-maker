@@ -240,4 +240,4 @@ testi in `projects/testi_trazioni_panca_14dic.md`, brief da fare dopo la pubblic
 - La CTA fissa resta nella stessa posizione per tutto il video (y ~1420-1480), anche quando cambia il layout.
 - Taglio del loop esatto sull'ultima parola: nessuna sillaba della frase successiva.
 - Nomi: rialzo dal box = Nicolo', rialzo all'aperto = Giacomo; trazione che va indietro = Arianna; fermo alla fronte in felpa
-  nera (m5074, B nelle storie) = Stefano secondo Manuel 15/12 (non Matteo).
+  nera (m5074, B nelle storie) = Stefano; a petto nudo che sale verticale alla fronte (m8547) = Matteo (Manuel 15/12).

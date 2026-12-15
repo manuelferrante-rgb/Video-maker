@@ -43,7 +43,7 @@ im = background(N, crop_y=0.3, dark=0.75, blur=16)
 y = label(im, "TI ALLONTANI DALLA SBARRA?", 380, 64)
 y = label(im, "USA LE VARIANTI DEL REEL", y + 6, 64, box=ORANGE)
 cy = y + 40
-photo_card(im, M, (100, 0, 660, 560), 70, cy, 455, 440)
+photo_card(im, f"{D}/matteo_fronte.png", (170, 70, 570, 490), 70, cy, 455, 440)   # Matteo (m8547, 1,0 s) fronte alla sbarra
 photo_card(im, N, (60, 200, 1010, 1040), 555, cy, 455, 440)
 label(im, "FERMI ALLA FRONTE", cy + 440 - 34, 36, cx=70 + 455 / 2)
 label(im, "DA RIALZO", cy + 440 - 34, 36, box=ORANGE, cx=555 + 455 / 2)
