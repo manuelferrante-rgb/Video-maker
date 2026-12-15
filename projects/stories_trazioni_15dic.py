@@ -23,6 +23,21 @@ def dots(im, n, tot=3, yd=1495):
         d.ellipse([x - r, yd - r, x + r, yd + r], fill=(ORANGE if k == n else IVORY) + ((255,) if k == n else (120,)))
 
 
+def link_zone_low(im, zy, title, side_dy=70):
+    """come link_zone, ma con le frecce laterali piu' in basso (Manuel 15/12)."""
+    d = ImageDraw.Draw(im)
+    ft = f(FB, 60)
+    d.text(((W - ft.getlength(title)) / 2, zy - 190), title, font=ft, fill=(255, 255, 255))
+    chevrons_down(im, W / 2, zy - 100, n=3, size=40)
+    zy2 = zy + side_dy
+    for side in (-1, 1):
+        x = W / 2 + side * 380
+        for k in range(3):
+            xx = x - side * k * 34
+            d.line([(xx, zy2 - 26), (xx - side * 30, zy2 + 10), (xx, zy2 + 46)],
+                   fill=ORANGE + (int(255 * (0.4 + 0.2 * k)),), width=11, joint="curve")
+
+
 A, M, N = f"{D}/arianna_lontana.png", f"{D}/matteo.png", f"{D}/rialzo.png"   # A: Arianna nel punto piu' lontano (0,6 s); B: Stefano vicino alla sbarra
 
 # STORIA 1: la tua trazione e' la A o la B? (sondaggio)
@@ -47,7 +62,7 @@ photo_card(im, f"{D}/matteo_fronte.png", (170, 70, 570, 490), 70, cy, 455, 440) 
 photo_card(im, N, (60, 200, 1010, 1040), 555, cy, 455, 440)
 label(im, "FERMI ALLA FRONTE", cy + 440 - 34, 36, cx=70 + 455 / 2)
 label(im, "DA RIALZO", cy + 440 - 34, 36, box=ORANGE, cx=555 + 455 / 2)
-link_zone(im, 1400, "MANDAMI LA TUA TRAZIONE")
+link_zone_low(im, 1400, "MANDAMI LA TUA TRAZIONE")
 dots(im, 2, yd=1600)
 save(im, "S3_varianti_link")
 print("ok")
