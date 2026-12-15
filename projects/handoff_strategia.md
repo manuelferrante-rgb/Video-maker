@@ -241,3 +241,12 @@ testi in `projects/testi_trazioni_panca_14dic.md`, brief da fare dopo la pubblic
 - Taglio del loop esatto sull'ultima parola: nessuna sillaba della frase successiva.
 - Nomi: rialzo dal box = Nicolo', rialzo all'aperto = Giacomo; trazione che va indietro = Arianna; fermo alla fronte in felpa
   nera (m5074, B nelle storie) = Stefano; a petto nudo che sale verticale alla fronte (m8547) = Matteo (Manuel 15/12).
+
+## Riferimento 15/12 (reel di viewcci, mandato da Manuel: "interessante per i prossimi video")
+Visto solo la caption (il video non si apre senza login): il gancio non e' il problema, conta cosa viene subito dopo;
+la gente se ne va appena ha la risposta, quindi la risposta va tenuta per ultima e il video finisce appena arriva il
+payoff. Coerente coi nostri dati: i cali di fine curva sono sempre sulla CTA dopo il payoff (Vincenzo V2, trazioni
+15/12 su Manuel a schermo intero). Applicazione: dopo il gancio si apre una domanda chiara (es. "perche' il 180 non e'
+entrato?") e la soluzione piu' utile arriva per ULTIMA; CTA solo scritta a schermo dal 7° s (o a voce PRIMA del
+payoff), il video chiude sul payoff e riparte in loop. Primo test: Elia (175 valido/180 nullo -> causa -> l'elastico
+come chiusura).
