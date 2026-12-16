@@ -37,3 +37,13 @@ Invio: chiedere l'ok a Manuel (l'invio senza chiedere vale solo per RINFORZO e T
 Ciao! Ecco la checklist che ti avevo promesso 💪 Sono 5 domande sulla scheda che stai seguendo adesso:
 https://drive.google.com/file/d/1WVkOI2z62ok0EdHrsKm_wd5gw93cvEdQ/view
 Rispondimi qui con i tuoi SÌ e NO e ti dico se la tua scheda va finita, aggiustata o cambiata.
+
+## ADDOME (reel routine addome, 16/12) - Routine base gratis + programma completo a pagamento
+Base (gratis, in "Protocolli MF"): https://drive.google.com/file/d/1RoUNpypD1WB3QQz2FHygAi9dpSPMeeIY/view
+Completo (a pagamento): https://drive.google.com/file/d/1E0Ua9SvskK87UUeGMQYOgYh6sugXXGyn/view -> ATTENZIONE: e' nella
+cartella pubblica "Protocolli MF": chi ha il link della cartella lo vede gratis. Da spostare/limitare finche' non e' sul sito.
+Il reel dice "Scrivimi ADDOME" (DM, non commento): il messaggio lo manda Manuel a mano. Testo:
+Eccola 💪 Questa è la routine base: 2 sedute con serie e ripetizioni, e il video di ogni esercizio (tocca il pulsante bianco):
+https://drive.google.com/file/d/1RoUNpypD1WB3QQz2FHygAi9dpSPMeeIY/view
+Se vuoi il programma completo, con 12 esercizi e la progressione di 4 settimane, scrivimi COMPLETA e ti dico come averlo.
+Tu come alleni l'addome adesso?
