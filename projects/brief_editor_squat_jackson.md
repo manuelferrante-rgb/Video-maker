@@ -1,0 +1,26 @@
+# Brief editor: SQUAT "Mi sbilancio in avanti come Michael Jackson" (16/12) - trial, ~18 s
+Reel su MANUEL. Struttura: GANCIO -> ATTESA -> REHOOK a ~6-7 s -> RISPOSTA in fondo, chiude sulla risposta e riparte.
+
+## File
+- Parlato: IMG_9945.MOV id 1awOayctcvtpIVl8DJIzRSzeoZ7Vx7UjD (cartella parlati, 116 s)
+- Squat di Manuel (DA CARICARE da Manuel): il video del carico detto nel parlato (230 kg), di lato con i piedi in
+  vista, + se c'e' un primo piano del piede all'inizio della discesa.
+
+## Frasi (tempi grezzi in IMG_9945), LAYOUT e grafiche - tagliare tutte le pause, atempo 1,1, -14 LUFS
+| # | Frase | Tempi | Layout / grafica |
+|---|---|---|---|
+| 1 GANCIO | "230 kg di squat e mi sbilancio in avanti come Michael Jackson." | 18.86-22.80 | SQUAT a schermo intero gia' in movimento (Manuel in camera non c'e'). Titolo "230 KG". Su "Michael Jackson": per ~1 s compare accanto una SAGOMA disegnata (silhouette nera con cappello, inclinata in avanti come nel passo famoso), poi si "trasforma" in una linea arancio inclinata sopra il busto di Manuel. NIENTE foto vere di Michael Jackson (diritti d'immagine): solo sagoma grafica |
+| 2 ATTESA | "No, non e' un errore: lo faccio apposta." | 29.51-31.35 | SPLIT: squat sopra (il momento dello sbilanciamento), Manuel sotto |
+| 3 | "Se parti troppo verticale, rimani con il peso sul tallone." | 32.60-39.65 (tagliare le pause interne) | SPLIT: sopra animazione a linee del piede: pallino del peso fermo sul TALLONE (grigio), etichetta "TROPPO VERTICALE" |
+| 4 REHOOK | "Dopo che prendi aria, l'intenzione e' avere il peso distribuito su tutto il piede." | prendere la presa DOPO "ripeto" (~42.5-46.86) | A SCHERMO INTERO animazione del piede: il pallino va verso le punte e si ALLARGA su tutto il piede (mappa di pressione arancio). Sfx leggero |
+| 5 | "Quello che sento e' una pressione omogenea." | 57.98-60.12 | primo piano del piede di Manuel nello squat (se c'e'), altrimenti squat zoomato sui piedi con la mappa arancio sopra |
+| 6 | "Concentrati a sentire il peso a terra..." | ~79.0-81.77 (ultima presa dopo "ripeto") | SPLIT: squat sopra con frecce arancio verso terra, Manuel sotto |
+| 7 FINE | "...e solo dopo parti." | ~90.5-93.74 (seconda presa, dopo "ripeto") | squat a schermo intero: parte la discesa. Taglio ESATTO dopo "parti"; il primo fotogramma dello squat rientra qualche fotogramma prima: loop |
+Scartato il "Salva il video" a voce (dopo la risposta rompe il loop e fa uscire): va SCRITTO a schermo.
+
+## Testi e CTA
+- CTA fissa dal 7° s, stessa posizione (y ~1420-1480, x 120-900, riquadro nero): "SALVALO PER IL PROSSIMO SQUAT".
+- Sottotitoli standard, mai su bocca o faccia; etichette nella zona alta, mai sul bilanciere o sui piedi indicati.
+
+## Regole fisse e controllo in un solo passaggio: come in projects/brief_editor_elia_stacco.md (layout per frase, video
+che riempie il riquadro, Manuel piu' in basso nello split, loop esatto, safe zone, ~18 s, -14 LUFS, contact sheet).
