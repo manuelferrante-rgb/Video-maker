@@ -56,6 +56,7 @@ G = vo.groups(VOICE)
 T = [g[0] for g in G] + [TOTAL]
 T_END = TOTAL
 T_BR = T_END - BRIDGE
+T_ADD = T[1] - 0.5                 # Manuel 16/12: addome 0,5 s piu' corto, gli esercizi entrano prima
 
 
 def ex_shot(name, t0, t1):
@@ -69,12 +70,12 @@ def cuts(names, t0, t1):
 
 
 def shots():
-    out = [dict(t0=0.0, t1=T[1], src=ADD, ss=ADD_SS, sp=1.0, z0=ADD_Z[0], z1=ADD_Z[1], c=ADD_C)]
+    out = [dict(t0=0.0, t1=T_ADD, src=ADD, ss=ADD_SS, sp=1.0, z0=ADD_Z[0], z1=ADD_Z[1], c=ADD_C)]
     if VER == "v1":
-        out += cuts(["russian", "legraise", "situp", "pallof"], T[1], T[2])     # ~0,5 s l'uno
+        out += cuts(["russian", "legraise", "situp", "pallof"], T_ADD, T[2])     # ~0,5 s l'uno
         out += cuts(["sidehyper", "landmine"], T[2], T_BR)                      # ultimo sotto la CTA
     else:
-        out += cuts(["ghd", "sidehyper"], T[1], T[2])
+        out += cuts(["ghd", "sidehyper"], T_ADD, T[2])
         out += cuts(["legraise", "pallof", "situp"], T[2], T[3])
         out += [ex_shot("russian", T[3], T[4]), ex_shot("situp", T[4], T[5]), ex_shot("plank", T[5], T[6])]
         out += [ex_shot("landmine", T[6], T_BR)]
@@ -85,23 +86,24 @@ def shots():
 
 
 def cta_img():
-    f = k.font(k.F_BI, 40)
+    f = k.font(k.F_BI, 54)                       # Manuel 16/12: un po' piu' grande
     parts = [("SCRIVIMI ", k.WHITE), ("ADDOME", k.ORANGE), (" IN DM", k.WHITE)]
     w = sum(f.getlength(p) for p, _ in parts)
-    im = Image.new("RGBA", (int(w + 48), 64), k.BLACK + (255,))
+    im = Image.new("RGBA", (int(w + 56), 84), k.BLACK + (255,))
     d = ImageDraw.Draw(im)
-    x = 24
+    x = 28
     for p, c in parts:
-        d.text((x, 33), p, font=f, fill=c + (255,), anchor="lm")
+        d.text((x, 43), p, font=f, fill=c + (255,), anchor="lm")
         x += f.getlength(p)
     return im
 
 
-T_CTA = max(3.0, T[1])            # Manuel 16/12: CTA dal 3° s in tutte e due, quando l'addome non c'e' piu'
+T_CTA = max(3.0, T_ADD)            # Manuel 16/12: CTA dal 3° s in tutte e due, quando l'addome non c'e' piu'
 
 
 def cta():
     img = cta_img()
+    assert img.width <= 840, img.width
 
     def fn(im, t):
         if T_CTA <= t < T_BR:
@@ -124,7 +126,7 @@ def titles():
 
 
 def sub_y(t):
-    return 380 if t < T[1] else 1310      # gancio: sul muro sopra la testa, poi sopra la CTA
+    return 380 if t < T_ADD else 1310      # gancio: sul muro sopra la testa, poi sopra la CTA
 
 
 def build():
