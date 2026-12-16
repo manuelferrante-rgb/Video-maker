@@ -1,0 +1,153 @@
+"""Routine ADDOME (16/12): PDF gratis (base, 4 esercizi, solo serie x rip) e PDF completo a pagamento (8 esercizi,
+2 sedute A/B, progressione di 4 settimane). Esercizi e carichi dalla scheda di Manuel ("Manuel 4") + leg raises 3 x max,
+plank zavorrato 3 x 20-30", good morning e russian twist aggiunti. Foto = fotogrammi dei video, link ai video su Drive
+(cartella 1v35UYwKGfgUFYo07FdaJdYZtvN8Acj0r, visibile con il link).
+Uso: python3 make_pdf.py -> routine_addome_base.pdf, routine_addome_completa.pdf"""
+import pathlib
+import subprocess
+
+D = pathlib.Path(__file__).parent
+SRC = pathlib.Path("/home/user/Video-maker/src_addome")
+V = lambda i: f"https://drive.google.com/file/d/{i}/view"
+# chiave: nome, schema base, come, video id, file sorgente, secondo del fotogramma
+EX = {
+ "legraise": ("Leg raises alla sbarra", "3 x max", "Appeso alla sbarra, sali con le gambe tese senza dondolare e scendi lento. Le ripetizioni finiscono quando non riesci più a salire senza slancio.", "1U-DlWm9cQBMhBJktwzR1TqrbB0jouU51", "IMG_9790.mov", 3.0),
+ "situp": ("Sit-up al GHD lenti con rotazione", "3 x max", "Piedi bloccati, scendi lento fino a busto parallelo al terreno, risali e ruota il busto verso un lato, alternando. Niente slanci.", "1iEjP6QJxZpFySp85bdpRS2iUuFR3iii3", "IMG_9865.MOV", 9.0),
+ "pallof": ("Pallof press in ginocchio + rotazione", "3 x 12 per lato", "In ginocchio, elastico fissato di lato: spingi le mani in avanti senza farti tirare, poi ruota il busto lontano dall'elastico e torna. Io aggiungo un disco da 5 kg.", "15wrIPouG50-6p7TVAUKUu6PBB18MD42z", "IMG_9867.MOV", 26.0),
+ "plank": ("Plank zavorrato", "3 x 20-30\"", "Avambracci a terra e disco sulla schiena: corpo in linea, glutei e addome contratti, respira senza perdere la posizione.", "1YGznFzDZUHD-De1cx1JmXY4xkZBEeJhe", "IMG_5524.MOV", 3.0),
+ "russian": ("Russian twist landmine", "3 x 10 per lato", "Seduto a terra con il bilanciere fissato in un angolo: portalo da un fianco all'altro ruotando il busto, braccia quasi tese.", "1Z-RG91YBT_xfF7Z8MK77iIcgQ1bd2FJQ", "IMG_9956.MOV", 10.0),
+ "landmine": ("Landmine twist in piedi", "3 x 8 per lato", "In piedi, bilanciere fissato a terra e braccia tese sopra la testa: portalo da un lato all'altro ruotando busto e piedi insieme.", "1IhBM4n1UFsdIviscS_eWlA-wyd036F3I", "IMG_9473.MOV", 30.0),
+ "sidehyper": ("Side hyperextension", "3 x 12-15 per lato", "Di fianco sul GHD con i piedi bloccati: scendi di lato e risali fino a corpo allineato, lento e controllato.", "115nxRnizk_DpOqPMWVDMvTjIeAtTlkO_", "IMG_9958.MOV", 5.0),
+ "gm": ("Good morning", "3 x 10-12", "Bilanciere sulle spalle, scendi con il busto fino a parallelo al terreno senza inarcare la schiena. Risali spingendo il bacino in avanti. Carico moderato.", "1aqfD1gKEWyE1UZ7tAIzU_pFP6gI3xXP3", "IMG_9454.MOV", 12.0),
+}
+for k, e in EX.items():                                   # fotogrammi per le foto degli esercizi
+    out = D / f"ph_{k}.jpg"
+    if not out.exists():
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(e[5]), "-i", str(SRC / e[4]), "-frames:v", "1",
+                        "-vf", "scale=480:-2", "-q:v", "3", str(out)], check=True)
+cover = D / "ph_cover.jpg"
+if not cover.exists():
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(SRC / "live.mov"), "-frames:v", "1",
+                    "-vf", "scale=720:-2", "-q:v", "2", str(cover)], check=True)
+
+# progressione 4 settimane (seduta A e B), da confermare con Manuel
+A = ["situp", "legraise", "plank", "gm"]
+B = ["pallof", "russian", "landmine", "sidehyper"]
+PROG = {
+ "situp": ["3 x 8", "3 x 10", "4 x 10", "4 x max"],
+ "legraise": ["3 x 6-8", "3 x 8-10", "4 x 8-10", "3 x max"],
+ "plank": ["3 x 20\"", "3 x 25\"", "3 x 30\"", "4 x 30\""],
+ "gm": ["3 x 12 (facile)", "3 x 12", "4 x 10", "3 x 10 (impegnativo)"],
+ "pallof": ["3 x 10/lato", "3 x 12/lato", "3 x 12/lato + 5 kg", "4 x 12/lato + 5 kg"],
+ "russian": ["3 x 8/lato", "3 x 10/lato", "4 x 10/lato", "4 x 12/lato"],
+ "landmine": ["3 x 6/lato", "3 x 8/lato", "3 x 10/lato", "4 x 8/lato + carico"],
+ "sidehyper": ["3 x 10/lato", "3 x 12/lato", "3 x 15/lato", "4 x 12/lato + disco"],
+}
+
+
+def card(n, k, sch=None):
+    nome, s, come, vid = EX[k][:4]
+    return f'''<div class="card"><img class="ph" src="file://{D}/ph_{k}.jpg"><div class="body">
+<div class="top"><div class="num">{n}</div><h3>{nome}</h3></div><div class="sch">{sch or s}</div><p>{come}</p>
+<a class="btn" href="{V(vid)}">▶ GUARDA IL VIDEO</a></div></div>'''
+
+
+F = "/usr/share/fonts/opentype/inter/"
+CSS = f'''@font-face{{font-family:I;src:url(file://{F}Inter-Regular.otf);font-weight:400}}
+@font-face{{font-family:I;src:url(file://{F}Inter-SemiBold.otf);font-weight:600}}
+@font-face{{font-family:I;src:url(file://{F}Inter-Black.otf);font-weight:900}}
+@font-face{{font-family:I;src:url(file://{F}Inter-BlackItalic.otf);font-weight:900;font-style:italic}}
+@page{{size:A4;margin:0}} *{{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+body{{margin:0;font-family:I;background:#121418;color:#f2f2f2}}
+.page{{width:210mm;height:297mm;overflow:hidden;padding:12mm 14mm 10mm;page-break-after:always;background:#121418;position:relative}}
+.page:last-child{{page-break-after:auto}}
+.head{{display:flex;justify-content:space-between;align-items:center}} .head img{{height:15mm}}
+.tag{{font-weight:900;font-style:italic;font-size:9pt;letter-spacing:.5px;color:#9aa0a6}}
+h1{{font-weight:900;font-style:italic;font-size:58pt;margin:5mm 0 0;line-height:1}}
+.hl{{display:inline-block;background:#e8662c;color:#fff;font-weight:900;font-style:italic;font-size:15pt;padding:2mm 4mm;margin-top:3mm}}
+.hero{{display:flex;gap:5mm;margin:5mm 0 4mm;align-items:stretch}} .hero img{{width:52mm;height:70mm;object-fit:cover;border-radius:3mm}}
+.intro{{font-size:11pt;line-height:1.5;color:#d6d6d6}}
+.rules{{border:1.5px solid #e8662c;border-radius:3mm;padding:3.5mm 5mm;margin-bottom:4mm}}
+.rules h4{{margin:0 0 2mm;font-weight:900;font-style:italic;color:#e8662c;font-size:11pt}}
+.rules li{{font-size:10pt;line-height:1.55;color:#e6e6e6}} .rules ul{{margin:0;padding-left:5mm}}
+h2{{font-weight:900;font-style:italic;font-size:15pt;margin:4mm 0 3mm}} h2 span{{color:#e8662c}}
+.card{{display:flex;gap:4mm;background:#1d2026;border-radius:3mm;padding:3.5mm;margin-bottom:3mm;break-inside:avoid}}
+.ph{{width:30mm;height:40mm;object-fit:cover;border-radius:2mm;flex:0 0 30mm}}
+.num{{width:8mm;height:8mm;background:#e8662c;color:#fff;font-weight:900;font-style:italic;font-size:12pt;display:flex;align-items:center;justify-content:center;border-radius:1.5mm;flex:0 0 8mm}}
+.body{{flex:1}} .top{{display:flex;gap:3mm;align-items:center}}
+h3{{margin:0;font-weight:900;font-style:italic;font-size:12.5pt}} .sch{{font-weight:900;font-style:italic;font-size:14pt;color:#e8662c;margin:1.5mm 0 0}}
+p{{font-size:9.5pt;line-height:1.42;color:#d6d6d6;margin:1.5mm 0 2.5mm}}
+.btn{{display:inline-block;background:#fff;color:#121418;text-decoration:none;font-weight:900;font-style:italic;font-size:9pt;padding:1.8mm 3.5mm;border-radius:1.5mm}}
+.cta{{background:#e8662c;border-radius:3mm;padding:5mm;margin-top:5mm;color:#fff;font-size:10.5pt;line-height:1.45}}
+.cta b{{font-weight:900;font-style:italic;font-size:14pt;display:block;margin-bottom:1mm}}
+table{{width:100%;border-collapse:collapse;font-size:9.5pt;margin-bottom:4mm}}
+th{{background:#e8662c;color:#fff;font-weight:900;font-style:italic;padding:2mm;text-align:left}}
+td{{padding:2mm;border-bottom:1px solid #2c3038;color:#e6e6e6}} td:first-child{{font-weight:600;color:#fff}}
+.note{{font-size:9.5pt;line-height:1.5;color:#bdbdbd}}'''
+
+
+def head(tag):
+    return f'<div class="head"><img src="file://{D}/logo.png"><div class="tag">{tag}</div></div>'
+
+
+def render(name, body):
+    h = D / f"{name}.html"
+    h.write_text(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>')
+    subprocess.run(["/opt/pw-browsers/chromium", "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
+                    "--allow-file-access-from-files", f"--print-to-pdf={D / (name + '.pdf')}", f"file://{h}"],
+                   check=True, capture_output=True)
+
+
+INTRO = ("La routine che mi ha permesso di ottenere questo risultato: non solo estetica, ma anche rinforzo. "
+         "Un core forte regge la schiena sotto i carichi pesanti e ti fa spingere meglio in ogni alzata.")
+
+# ---------- BASE (gratis): 4 esercizi, solo serie x ripetizioni
+base = f'''<div class="page">{head("@_MANUELFERRANTE")}
+<h1>ADDOME</h1><div class="hl">LA ROUTINE BASE</div>
+<div class="hero"><img src="file://{cover}"><div class="intro">{INTRO}<br><br>Qui trovi i 4 esercizi da cui partire, con
+serie e ripetizioni. Tocca il pulsante bianco per guardare il video di ognuno.</div></div>
+<div class="rules"><h4>COME FARLA</h4><ul>
+<li>2 volte a settimana, a fine allenamento.</li>
+<li>Recupero 1'30" tra le serie.</li>
+<li>Ogni ripetizione lenta e controllata: niente slanci.</li></ul></div>
+<div class="cta"><b>VUOI LA VERSIONE COMPLETA?</b>8 esercizi, 2 sedute e una progressione di 4 settimane.
+Scrivimi COMPLETA in DM su Instagram (@_manuelferrante).</div></div>
+<div class="page">{head("ROUTINE ADDOME BASE")}
+<h2>I 4 ESERCIZI <span>DELLA ROUTINE</span></h2>
+{"".join(card(i + 1, k) for i, k in enumerate(["legraise", "situp", "pallof", "plank"]))}
+</div>'''
+render("routine_addome_base", base)
+
+# ---------- COMPLETA (a pagamento): 8 esercizi, sedute A/B, progressione 4 settimane
+rows = lambda ks: "".join(f"<tr><td>{EX[k][0]}</td>" + "".join(f"<td>{x}</td>" for x in PROG[k]) + "</tr>" for k in ks)
+full = f'''<div class="page">{head("@_MANUELFERRANTE")}
+<h1>ADDOME</h1><div class="hl">IL PROGRAMMA COMPLETO · 4 SETTIMANE</div>
+<div class="hero"><img src="file://{cover}"><div class="intro">{INTRO}<br><br>Questo è il programma completo: 8 esercizi divisi
+in 2 sedute e una progressione di 4 settimane, per lavorare su tutti i lati del core: flessione, anti-estensione,
+rotazione, fianchi e catena posteriore.</div></div>
+<div class="rules"><h4>COME USARLO</h4><ul>
+<li>2 sedute a settimana a fine allenamento: seduta A in un giorno, seduta B almeno 2 giorni dopo.</li>
+<li>Recupero 1'30" tra le serie. Ogni ripetizione lenta e controllata.</li>
+<li>Segui la tabella settimana per settimana. Se una settimana non riesci a completare le serie, ripetila.</li>
+<li>Dopo la settimana 4: riparti dalla 1 con un carico o una variante più difficile.</li></ul></div>
+<h2>SEDUTA A <span>· FLESSIONE E ANTI-ESTENSIONE</span></h2>
+{"".join(card(i + 1, k, "Settimana 1: " + PROG[k][0]) for i, k in enumerate(A[:1]))}
+</div>
+<div class="page">{head("PROGRAMMA ADDOME · SEDUTA A")}
+{"".join(card(i + 2, k, "Settimana 1: " + PROG[k][0]) for i, k in enumerate(A[1:]))}
+</div>
+<div class="page">{head("PROGRAMMA ADDOME · SEDUTA B")}
+<h2>SEDUTA B <span>· ROTAZIONE E FIANCHI</span></h2>
+{"".join(card(i + 5, k, "Settimana 1: " + PROG[k][0]) for i, k in enumerate(B))}
+</div>
+<div class="page">{head("PROGRAMMA ADDOME · PROGRESSIONE")}
+<h2>LA PROGRESSIONE <span>DI 4 SETTIMANE</span></h2>
+<table><tr><th>SEDUTA A</th><th>SETT. 1</th><th>SETT. 2</th><th>SETT. 3</th><th>SETT. 4</th></tr>{rows(A)}</table>
+<table><tr><th>SEDUTA B</th><th>SETT. 1</th><th>SETT. 2</th><th>SETT. 3</th><th>SETT. 4</th></tr>{rows(B)}</table>
+<div class="note">"max" = fino a quando riesci a fare ripetizioni pulite, senza slancio. Nel plank e nel pallof il carico
+lo scegli tu: deve permetterti di finire tutte le serie in buona posizione.</div>
+<div class="cta"><b>VUOI UNA PROGRAMMAZIONE COSTRUITA SU DI TE?</b>Compila il form su manuelferrante.it: analizzo le tue
+alzate e ti dico da dove partirei.</div>
+</div>'''
+render("routine_addome_completa", full)
+print("ok")
