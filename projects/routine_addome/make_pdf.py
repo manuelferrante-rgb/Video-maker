@@ -52,7 +52,7 @@ PROG = {   # progressione su TUTTI gli esercizi: carico o ripetizioni, mai serie
  "sidehyper": ["3 x 12-15/lato corpo libero", "3 x 12-15/lato +2,5 kg", "3 x 12-15/lato +5 kg", "3 x 12-15/lato +7,5 kg"],
  "sidebend": ["2 x 10/lato base", "2 x 10/lato +2,5 kg", "2 x 10/lato +5 kg", "2 x 10/lato +7,5 kg"],
  "flesso": ["2 x 14", "2 x 16", "2 x 18", "2 x 20"],
- "jefferson": ["2 x 8 base", "2 x 8 base", "2 x 8 +2,5 kg", "2 x 8 +2,5 kg"],
+ "jefferson": ["2 x 8 base", "2 x 9 base", "2 x 8 +0/2,5 kg", "2 x 9 +0/2,5 kg"],   # progressione minima
 }
 
 
@@ -172,7 +172,8 @@ settimana 1), negli esercizi a corpo libero aumentano le ripetizioni. RPE 7 = ti
 <table><tr><th>SEDUTA A</th><th>SETT. 1</th><th>SETT. 2</th><th>SETT. 3</th><th>SETT. 4</th></tr>{rows(A)}</table>
 <table><tr><th>SEDUTA B</th><th>SETT. 1</th><th>SETT. 2</th><th>SETT. 3</th><th>SETT. 4</th></tr>{rows(B)}</table>
 <div class="note">Il carico base lo scegli tu: deve permetterti di chiudere tutte le serie in buona posizione.
-Ogni ripetizione pulita, senza slancio.</div>
+Ogni ripetizione pulita, senza slancio. Jefferson curl: progressione minima, una ripetizione in più o +0/2,5 kg
+solo se il movimento resta lento e controllato.</div>
 <div class="cta"><b>VUOI UNA PROGRAMMAZIONE COSTRUITA SU DI TE?</b>Compila il form su <a href=\"https://manuelferrante.it\" style=\"color:#fff;font-weight:900;text-decoration:underline\">manuelferrante.it</a>: analizzo le tue
 alzate e ti dico da dove partirei.</div>
 </div>'''
