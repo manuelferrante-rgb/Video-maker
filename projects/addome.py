@@ -19,7 +19,7 @@ TRJ = {V1: f"{OUT}/tr_voce1.json", V2: f"{OUT}/tr_voce2.json"}
 SPV = 1.03
 X = lambda n: f"{S}/IMG_{n}.mov"
 ADD = f"{S}/addome.mov"
-ADD_SS, ADD_C, ADD_Z = 0.3, (605, 1140), (3.0, 3.1)   # zoom lento sull'addome (busto in x 460-760, y 960-1400)
+ADD_SS, ADD_C, ADD_Z = 0.3, (605, 1040), (2.2, 2.3)   # Manuel 16/12: meno zoom (piu' curiosita'), bordo dello specchio fuori
 BRIDGE = 0.15
 
 # esercizi: (file, inizio della ripetizione piu' pulita, centro dello zoom, zoom)
@@ -79,7 +79,7 @@ def shots():
         out += [ex_shot("russian", T[3], T[4]), ex_shot("situp", T[4], T[5]), ex_shot("plank", T[5], T[6])]
         out += [ex_shot("landmine", T[6], T_BR)]
     # ponte: l'addome rientra con i fotogrammi appena prima del primo (loop)
-    out.append(dict(t0=T_BR, t1=T_END + 0.1, src=ADD, ss=ADD_SS - BRIDGE, sp=1.0, z0=ADD_Z[0] - 0.02,
+    out.append(dict(t0=T_BR, t1=T_END + 0.1, src=ADD, ss=ADD_SS - BRIDGE, sp=1.0, z0=ADD_Z[0] - 0.015,
                     z1=ADD_Z[0], c=ADD_C))
     return out
 
@@ -97,7 +97,7 @@ def cta_img():
     return im
 
 
-T_CTA = 3.0 if VER == "v1" else T[6]
+T_CTA = max(3.0, T[1])            # Manuel 16/12: CTA dal 3° s in tutte e due, quando l'addome non c'e' piu'
 
 
 def cta():
@@ -124,7 +124,7 @@ def titles():
 
 
 def sub_y(t):
-    return 470 if t < T[1] else 1310      # gancio: sopra l'addome (sotto il telefono), poi sopra la CTA
+    return 380 if t < T[1] else 1310      # gancio: sul muro sopra la testa, poi sopra la CTA
 
 
 def build():
