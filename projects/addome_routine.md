@@ -9,3 +9,11 @@ Struttura ~10-12 s: 0-2 s foto/clip dell'addome (meglio clip breve in movimento)
 Regalo: PDF "routine ADDOME" come la guida RINFORZO (esercizi, serie/rip, video) da caricare in "Protocolli MF" PRIMA
 di pubblicare. Servono da Manuel: esercizi + serie/rip + frequenza, da quanto la fa, foto/clip dell'addome, clip degli
 esercizi, audio.
+
+## Decisioni 16/12 (Manuel)
+- Niente frase in piu': script di Manuel com'e' ("...non solo estetica ma anche rinforzo"), CTA "Commenta ADDOME".
+- Schema: routine BASE gratis in DM a chi commenta + versione COMPLETA a pagamento (programma core/forza con
+  progressione e video, prezzo basso tipo 9 EUR sul sito) proposta nello stesso messaggio o dopo qualche giorno.
+  Misure: commenti, risposte in DM, acquisti.
+- Le due versioni si preparano insieme dagli esercizi veri di Manuel (in attesa della lista).
+- Live photo dell'addome: su iPhone Condividi -> "Salva come video" e caricare il video.
