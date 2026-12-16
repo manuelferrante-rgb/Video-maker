@@ -51,8 +51,8 @@ HuggingFace è bloccato: i modelli arrivano da GitHub (già fatto dall'hook).
 
 ## Regole del reel (approvate da Manuel)
 
-- **Nessun punto morto.** Voce senza pause e senza respiri, **velocità 1,0-1,05x al massimo** (Manuel 16/12: non accelerare
-  piu' di poco, ma tagliare TUTTE le pause e i respiri; prima era 1,1x), loudnorm -14 LUFS. B-roll muti.
+- **Nessun punto morto.** Voce senza pause, **velocità 1,1x** (atempo), loudnorm -14 LUFS. B-roll muti.
+  (Eccezione solo per il reel ADDOME del 16/12: voce 1,0-1,05x, tagliando tutte le pause e i respiri.)
 - Durata: quella che serve senza buchi (reel parlati 15-19 s; reel virali/POV 7-9 s).
 - **Hook forte** nei primi 1-2 s, Manuel grande o un'animazione (es. riquadro che parte dal dito e si apre a tutto
   schermo seguendo la mano, `card.mov` in `piede_esterno.py`).

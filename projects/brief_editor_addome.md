@@ -1,7 +1,7 @@
 # Brief editor: ADDOME "La routine che mi ha permesso di ottenere questo risultato" (16/12) - 2 TRIAL a confronto
 Voce fuori campo di Manuel. Due versioni con lo STESSO materiale, la stessa copertina e la stessa caption: cambia solo
 la lunghezza del parlato. Si pubblicano in momenti diversi (non insieme alla stessa ora); quella che va meglio resta.
-Velocita' voce: 1,0-1,05x al massimo, ma tagliare TUTTE le pause e i respiri (regola nuova di Manuel). -14 LUFS.
+Velocita' voce: 1,0-1,05x al massimo, ma tagliare TUTTE le pause e i respiri (vale SOLO per questo reel, Manuel 16/12). -14 LUFS.
 Loop: la voce finisce su "...e ti mando" e il video riparte su "La routine che..." che completa la frase. Taglio esatto
 dopo "mando"; il primo fotogramma (addome) rientra qualche fotogramma prima.
 
