@@ -40,19 +40,19 @@ BB = ["pallof", "russian", "sidehyper"]
 A = ["gm", "situp", "ghd", "legraise", "plank", "landmine"]          # giorno 1 parte con il good morning
 B = ["pallof", "russian", "sidehyper", "sidebend", "flesso", "jefferson"]  # Jefferson curl sempre ultimo
 STEP = ["carico base", "+2,5 kg", "+5 kg", "+7,5 kg"]
-PROG = {   # progressione su TUTTI gli esercizi: carico o ripetizioni, mai serie in piu' (Manuel 16/12)
+PROG = {   # progressione di carico dove serve; leg raises, sit-up, flesso-estensione e Jefferson restano uguali (+ peso se riesci)
  "gm": ["3 x 12 @RPE 7", "3 x 12 @RPE 8", "3 x 12 @RPE 7", "3 x 12 @RPE 8"],     # come nella scheda di Manuel (12@7/12@8)
- "situp": ["3 x 8", "3 x 10", "3 x 12", "3 x 15"],
+ "situp": ["3 x max", "3 x max", "3 x max (+ peso se riesci)", "3 x max (+ peso se riesci)"],
  "ghd": ["3 x 10-12 corpo libero", "3 x 10-12 +5 kg", "3 x 10-12 +7,5 kg", "3 x 10-12 +10 kg"],
- "legraise": ["3 x 6", "3 x 8", "3 x 10", "3 x 12"],
+ "legraise": ["3 x max", "3 x max", "3 x max", "3 x max"],
  "plank": ["3 x 20-30\" base", "3 x 20-30\" +2,5 kg", "3 x 20-30\" +5 kg", "3 x 20-30\" +7,5 kg"],
  "landmine": ["3 x 8/lato base", "3 x 8/lato +2,5 kg", "3 x 8/lato +5 kg", "3 x 8/lato +7,5 kg"],
  "pallof": ["3 x 12/lato elastico", "3 x 12/lato +2,5 kg", "3 x 12/lato +5 kg", "3 x 12/lato +7,5 kg"],
  "russian": ["3 x 10/lato base", "3 x 10/lato +2,5 kg", "3 x 10/lato +5 kg", "3 x 10/lato +7,5 kg"],
  "sidehyper": ["3 x 12-15/lato corpo libero", "3 x 12-15/lato +2,5 kg", "3 x 12-15/lato +5 kg", "3 x 12-15/lato +7,5 kg"],
  "sidebend": ["2 x 10/lato base", "2 x 10/lato +2,5 kg", "2 x 10/lato +5 kg", "2 x 10/lato +7,5 kg"],
- "flesso": ["2 x 14", "2 x 16", "2 x 18", "2 x 20"],
- "jefferson": ["2 x 8 base", "2 x 9 base", "2 x 8 +0/2,5 kg", "2 x 9 +0/2,5 kg"],   # progressione minima
+ "flesso": ["2 x 20", "2 x 20", "2 x 20 (+ peso se riesci)", "2 x 20 (+ peso se riesci)"],
+ "jefferson": ["2 x 8", "2 x 8", "2 x 8 (+ peso se riesci)", "2 x 8 (+ peso se riesci)"],
 }
 
 
@@ -143,12 +143,12 @@ rows = lambda ks: "".join(f"<tr><td>{EX[k][0]}</td>" + "".join(f"<td>{x}</td>" f
 full = f'''<div class="page">{head("@_MANUELFERRANTE")}
 <h1>ADDOME</h1><div class="hl">IL PROGRAMMA COMPLETO · 4 SETTIMANE</div>
 <div class="hero"><img src="file://{cover}"><div class="intro">{INTRO}<br><br>Questo è il programma completo: 12 esercizi divisi
-in 2 sedute e una progressione di 4 settimane su carico e ripetizioni, per lavorare su tutti i lati del core: flessione,
+in 2 sedute e una progressione di 4 settimane sul carico, per lavorare su tutti i lati del core: flessione,
 anti-estensione, rotazione, fianchi e schiena.</div></div>
 <div class="rules"><h4>COME USARLO</h4><ul>
 <li>2 sedute a settimana a fine allenamento: seduta A in un giorno, seduta B almeno 2 giorni dopo.</li>
 <li>Recupero 1'30" tra le serie. Ogni ripetizione lenta e controllata.</li>
-<li>Le serie restano sempre uguali: ogni settimana aumenti il carico o le ripetizioni (tabella in fondo).
+<li>Le serie restano sempre uguali: dove indicato aumenti il carico ogni settimana (tabella in fondo).
 Aumenti solo se la settimana prima hai chiuso tutte le serie pulite, altrimenti la ripeti.</li></ul></div>
 </div>
 <div class="page">{head("PROGRAMMA ADDOME · SEDUTA A")}
@@ -167,13 +167,12 @@ Aumenti solo se la settimana prima hai chiuso tutte le serie pulite, altrimenti 
 </div>
 <div class="page">{head("PROGRAMMA ADDOME · PROGRESSIONE")}
 <h2>LA PROGRESSIONE <span>DI 4 SETTIMANE</span></h2>
-<div class="note" style="margin-bottom:3mm">Le serie restano sempre uguali. Dove si può aumenta il carico (rispetto alla
-settimana 1), negli esercizi a corpo libero aumentano le ripetizioni. RPE 7 = ti restano 3 ripetizioni, RPE 8 = te ne restano 2.</div>
+<div class="note" style="margin-bottom:3mm">Le serie restano sempre uguali. Dove indicato aumenta il carico (rispetto alla
+settimana 1). Leg raises, sit-up, flesso-estensione e Jefferson curl restano uguali: se riesci, alza un po' il peso. RPE 7 = ti restano 3 ripetizioni, RPE 8 = te ne restano 2.</div>
 <table><tr><th>SEDUTA A</th><th>SETT. 1</th><th>SETT. 2</th><th>SETT. 3</th><th>SETT. 4</th></tr>{rows(A)}</table>
 <table><tr><th>SEDUTA B</th><th>SETT. 1</th><th>SETT. 2</th><th>SETT. 3</th><th>SETT. 4</th></tr>{rows(B)}</table>
 <div class="note">Il carico base lo scegli tu: deve permetterti di chiudere tutte le serie in buona posizione.
-Ogni ripetizione pulita, senza slancio. Jefferson curl: progressione minima, una ripetizione in più o +0/2,5 kg
-solo se il movimento resta lento e controllato.</div>
+Ogni ripetizione pulita, senza slancio. "max" = fino a quando riesci a fare ripetizioni pulite.</div>
 <div class="cta"><b>VUOI UNA PROGRAMMAZIONE COSTRUITA SU DI TE?</b>Compila il form su <a href=\"https://manuelferrante.it\" style=\"color:#fff;font-weight:900;text-decoration:underline\">manuelferrante.it</a>: analizzo le tue
 alzate e ti dico da dove partirei.</div>
 </div>'''
