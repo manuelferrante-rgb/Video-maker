@@ -35,16 +35,24 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(SRC / "li
 
 # BASE (gratis): 2 sedute, solo serie x ripetizioni. PRO: 2 sedute da 6 esercizi + progressione di CARICO sugli
 # esercizi zavorrabili (Manuel 16/12: progressione solo dove si puo' aumentare il peso)
-BA = ["legraise", "situp", "plank", "ghd"]
+BA = ["situp", "ghd", "legraise", "plank"]           # ordine di Manuel 16/12
 BB = ["pallof", "russian", "sidehyper"]
-A = ["situp", "legraise", "plank", "ghd", "gm", "jefferson"]
-B = ["pallof", "russian", "landmine", "sidehyper", "sidebend", "flesso"]
+A = ["gm", "situp", "ghd", "legraise", "plank", "landmine"]          # giorno 1 parte con il good morning
+B = ["pallof", "russian", "sidehyper", "sidebend", "flesso", "jefferson"]  # Jefferson curl sempre ultimo
 STEP = ["carico base", "+2,5 kg", "+5 kg", "+7,5 kg"]
-PROG = {                                      # solo esercizi con carico; gli altri restano fissi
- "plank": STEP, "ghd": ["corpo libero", "+5 kg", "+7,5 kg", "+10 kg"], "gm": ["carico base", "+5 kg", "+10 kg", "+15 kg"],
- "jefferson": ["carico base", "carico base", "+2,5 kg", "+2,5 kg"], "pallof": ["elastico", "elastico + 2,5 kg",
- "elastico + 5 kg", "elastico + 7,5 kg"], "russian": STEP, "landmine": STEP,
- "sidehyper": ["corpo libero", "+2,5 kg", "+5 kg", "+7,5 kg"], "sidebend": STEP,
+PROG = {   # progressione su TUTTI gli esercizi: carico o ripetizioni, mai serie in piu' (Manuel 16/12)
+ "gm": ["3 x 12 @RPE 7", "3 x 12 @RPE 8", "3 x 12 @RPE 7", "3 x 12 @RPE 8"],     # come nella scheda di Manuel (12@7/12@8)
+ "situp": ["3 x 8", "3 x 10", "3 x 12", "3 x 15"],
+ "ghd": ["3 x 10-12 corpo libero", "3 x 10-12 +5 kg", "3 x 10-12 +7,5 kg", "3 x 10-12 +10 kg"],
+ "legraise": ["3 x 6", "3 x 8", "3 x 10", "3 x 12"],
+ "plank": ["3 x 20-30\" base", "3 x 20-30\" +2,5 kg", "3 x 20-30\" +5 kg", "3 x 20-30\" +7,5 kg"],
+ "landmine": ["3 x 8/lato base", "3 x 8/lato +2,5 kg", "3 x 8/lato +5 kg", "3 x 8/lato +7,5 kg"],
+ "pallof": ["3 x 12/lato elastico", "3 x 12/lato +2,5 kg", "3 x 12/lato +5 kg", "3 x 12/lato +7,5 kg"],
+ "russian": ["3 x 10/lato base", "3 x 10/lato +2,5 kg", "3 x 10/lato +5 kg", "3 x 10/lato +7,5 kg"],
+ "sidehyper": ["3 x 12-15/lato corpo libero", "3 x 12-15/lato +2,5 kg", "3 x 12-15/lato +5 kg", "3 x 12-15/lato +7,5 kg"],
+ "sidebend": ["2 x 10/lato base", "2 x 10/lato +2,5 kg", "2 x 10/lato +5 kg", "2 x 10/lato +7,5 kg"],
+ "flesso": ["2 x 14", "2 x 16", "2 x 18", "2 x 20"],
+ "jefferson": ["2 x 8 base", "2 x 8 base", "2 x 8 +2,5 kg", "2 x 8 +2,5 kg"],
 }
 
 
@@ -89,7 +97,12 @@ td{{padding:2mm;border-bottom:1px solid #2c3038;color:#e6e6e6}} td:first-child{{
 .note{{font-size:9.5pt;line-height:1.5;color:#bdbdbd}}'''
 
 
+IG = "https://www.instagram.com/_manuelferrante"
+
+
 def head(tag):
+    if tag == "@_MANUELFERRANTE":
+        tag = f'<a href="{IG}" style="color:#9aa0a6;text-decoration:none">@_MANUELFERRANTE</a>'
     return f'<div class="head"><img src="file://{D}/logo.png"><div class="tag">{tag}</div></div>'
 
 
@@ -114,9 +127,9 @@ serie e ripetizioni. Tocca il pulsante bianco per guardare il video di ognuno.</
 <li>Recupero 1'30" tra le serie.</li>
 <li>Ogni ripetizione lenta e controllata: niente slanci.</li></ul></div>
 <div class="cta"><b>VUOI LA VERSIONE COMPLETA?</b>12 esercizi, 2 sedute e una progressione di 4 settimane.
-Scrivimi COMPLETA in DM su Instagram (@_manuelferrante).</div></div>
+Scrivimi COMPLETA in DM su Instagram (<a href="{IG}" style="color:#fff;font-weight:900;text-decoration:underline">@_manuelferrante</a>).</div></div>
 <div class="page">{head("ROUTINE ADDOME BASE")}
-<h2>SEDUTA A <span>· FLESSIONE E SCHIENA</span></h2>
+<h2>SEDUTA A <span>· FLESSIONE, ESTENSIONE E ISOMETRIA</span></h2>
 {"".join(card(i + 1, k) for i, k in enumerate(BA))}
 </div>
 <div class="page">{head("ROUTINE ADDOME BASE")}
@@ -126,42 +139,40 @@ Scrivimi COMPLETA in DM su Instagram (@_manuelferrante).</div></div>
 render("routine_addome_base", base)
 
 # ---------- COMPLETA (a pagamento): 8 esercizi, sedute A/B, progressione 4 settimane
-rows = lambda ks: "".join(f"<tr><td>{EX[k][0]} <span style='color:#9aa0a6'>({EX[k][1]})</span></td>" + "".join(f"<td>{x}</td>" for x in PROG[k]) + "</tr>" for k in ks if k in PROG)
+rows = lambda ks: "".join(f"<tr><td>{EX[k][0]}</td>" + "".join(f"<td>{x}</td>" for x in PROG[k]) + "</tr>" for k in ks)
 full = f'''<div class="page">{head("@_MANUELFERRANTE")}
 <h1>ADDOME</h1><div class="hl">IL PROGRAMMA COMPLETO · 4 SETTIMANE</div>
 <div class="hero"><img src="file://{cover}"><div class="intro">{INTRO}<br><br>Questo è il programma completo: 12 esercizi divisi
-in 2 sedute e una progressione di 4 settimane sul carico, per lavorare su tutti i lati del core: flessione,
+in 2 sedute e una progressione di 4 settimane su carico e ripetizioni, per lavorare su tutti i lati del core: flessione,
 anti-estensione, rotazione, fianchi e schiena.</div></div>
 <div class="rules"><h4>COME USARLO</h4><ul>
 <li>2 sedute a settimana a fine allenamento: seduta A in un giorno, seduta B almeno 2 giorni dopo.</li>
 <li>Recupero 1'30" tra le serie. Ogni ripetizione lenta e controllata.</li>
-<li>Serie e ripetizioni restano uguali: negli esercizi con il carico aumenti il peso ogni settimana (tabella in fondo).
-Aumenti solo se la settimana prima hai chiuso tutte le serie pulite, altrimenti la ripeti.</li>
-<li>Dopo la settimana 4: riparti dalla 1 con un carico o una variante più difficile.</li></ul></div>
+<li>Le serie restano sempre uguali: ogni settimana aumenti il carico o le ripetizioni (tabella in fondo).
+Aumenti solo se la settimana prima hai chiuso tutte le serie pulite, altrimenti la ripeti.</li></ul></div>
 </div>
 <div class="page">{head("PROGRAMMA ADDOME · SEDUTA A")}
-<h2>SEDUTA A <span>· FLESSIONE E SCHIENA</span></h2>
-{"".join(card(i + 1, k) for i, k in enumerate(A[:4]))}
+<h2>SEDUTA A <span>· FLESSIONE, ESTENSIONE E ISOMETRIA</span></h2>
+{"".join(card(i + 1, k, "Settimana 1: " + PROG[k][0]) for i, k in enumerate(A[:4]))}
 </div>
 <div class="page">{head("PROGRAMMA ADDOME · SEDUTA A")}
-{"".join(card(i + 5, k) for i, k in enumerate(A[4:]))}
+{"".join(card(i + 5, k, "Settimana 1: " + PROG[k][0]) for i, k in enumerate(A[4:]))}
 </div>
 <div class="page">{head("PROGRAMMA ADDOME · SEDUTA B")}
 <h2>SEDUTA B <span>· ROTAZIONE E FIANCHI</span></h2>
-{"".join(card(i + 7, k) for i, k in enumerate(B[:4]))}
+{"".join(card(i + 7, k, "Settimana 1: " + PROG[k][0]) for i, k in enumerate(B[:4]))}
 </div>
 <div class="page">{head("PROGRAMMA ADDOME · SEDUTA B")}
-{"".join(card(i + 11, k) for i, k in enumerate(B[4:]))}
+{"".join(card(i + 11, k, "Settimana 1: " + PROG[k][0]) for i, k in enumerate(B[4:]))}
 </div>
 <div class="page">{head("PROGRAMMA ADDOME · PROGRESSIONE")}
 <h2>LA PROGRESSIONE <span>DI 4 SETTIMANE</span></h2>
-<div class="note" style="margin-bottom:3mm">Serie e ripetizioni restano quelle della scheda. Cambia il carico rispetto alla
-settimana 1. Leg raises, sit-up e flesso-estensione restano uguali: lavora sulla qualità e sul controllo.</div>
+<div class="note" style="margin-bottom:3mm">Le serie restano sempre uguali. Dove si può aumenta il carico (rispetto alla
+settimana 1), negli esercizi a corpo libero aumentano le ripetizioni. RPE 7 = ti restano 3 ripetizioni, RPE 8 = te ne restano 2.</div>
 <table><tr><th>SEDUTA A</th><th>SETT. 1</th><th>SETT. 2</th><th>SETT. 3</th><th>SETT. 4</th></tr>{rows(A)}</table>
 <table><tr><th>SEDUTA B</th><th>SETT. 1</th><th>SETT. 2</th><th>SETT. 3</th><th>SETT. 4</th></tr>{rows(B)}</table>
 <div class="note">Il carico base lo scegli tu: deve permetterti di chiudere tutte le serie in buona posizione.
-"max" = fino a quando riesci a fare ripetizioni pulite, senza slancio. Dopo la settimana 4 riparti dalla 1 con un
-carico base più alto.</div>
+Ogni ripetizione pulita, senza slancio.</div>
 <div class="cta"><b>VUOI UNA PROGRAMMAZIONE COSTRUITA SU DI TE?</b>Compila il form su <a href=\"https://manuelferrante.it\" style=\"color:#fff;font-weight:900;text-decoration:underline\">manuelferrante.it</a>: analizzo le tue
 alzate e ti dico da dove partirei.</div>
 </div>'''
