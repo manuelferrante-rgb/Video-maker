@@ -18,7 +18,7 @@ EX = {
  "russian": ("Russian twist landmine", "3 x 10 per lato", "Seduto a terra con il bilanciere fissato in un angolo: portalo da un fianco all'altro ruotando il busto, braccia quasi tese.", "1Z-RG91YBT_xfF7Z8MK77iIcgQ1bd2FJQ", "IMG_9956.MOV", 10.0),
  "landmine": ("Landmine twist in piedi", "3 x 8 per lato", "In piedi, bilanciere fissato a terra e braccia tese sopra la testa: portalo da un lato all'altro ruotando busto e piedi insieme.", "1IhBM4n1UFsdIviscS_eWlA-wyd036F3I", "IMG_9473.MOV", 30.0),
  "sidehyper": ("Side hyperextension", "3 x 12-15 per lato", "Di fianco sul GHD con i piedi bloccati: scendi di lato e risali fino a corpo allineato, lento e controllato.", "115nxRnizk_DpOqPMWVDMvTjIeAtTlkO_", "IMG_9958.MOV", 5.0),
- "gm": ("Good morning", "3 x 10-12", "Bilanciere sulle spalle, scendi con il busto fino a parallelo al terreno senza inarcare la schiena. Risali spingendo il bacino in avanti. Carico moderato.", "1aqfD1gKEWyE1UZ7tAIzU_pFP6gI3xXP3", "IMG_9454.MOV", 12.0),
+ "jefferson": ("Jefferson curl", "2 x 8", "In piedi su un rialzo con un bilanciere leggero: scendi arrotolando la schiena una vertebra alla volta verso i piedi, poi risali srotolando. Lento, carico leggero.", "19Fb3n6UjwO0G-mKHsdndH3iJRpBsop5A", "IMG_9787.MOV", 24.0),
 }
 for k, e in EX.items():                                   # fotogrammi per le foto degli esercizi
     out = D / f"ph_{k}.jpg"
@@ -31,13 +31,13 @@ if not cover.exists():
                     "-vf", "scale=720:-2", "-q:v", "2", str(cover)], check=True)
 
 # progressione 4 settimane (seduta A e B), da confermare con Manuel
-A = ["situp", "legraise", "plank", "gm"]
+A = ["situp", "legraise", "plank", "jefferson"]   # Jefferson curl al posto del good morning (Manuel 16/12)
 B = ["pallof", "russian", "landmine", "sidehyper"]
 PROG = {
  "situp": ["3 x 8", "3 x 10", "4 x 10", "4 x max"],
  "legraise": ["3 x 6-8", "3 x 8-10", "4 x 8-10", "3 x max"],
  "plank": ["3 x 20\"", "3 x 25\"", "3 x 30\"", "4 x 30\""],
- "gm": ["3 x 12 (facile)", "3 x 12", "4 x 10", "3 x 10 (impegnativo)"],
+ "jefferson": ["2 x 8 (leggero)", "2 x 10", "3 x 8", "3 x 10"],
  "pallof": ["3 x 10/lato", "3 x 12/lato", "3 x 12/lato + 5 kg", "4 x 12/lato + 5 kg"],
  "russian": ["3 x 8/lato", "3 x 10/lato", "4 x 10/lato", "4 x 12/lato"],
  "landmine": ["3 x 6/lato", "3 x 8/lato", "3 x 10/lato", "4 x 8/lato + carico"],
@@ -124,7 +124,7 @@ full = f'''<div class="page">{head("@_MANUELFERRANTE")}
 <h1>ADDOME</h1><div class="hl">IL PROGRAMMA COMPLETO · 4 SETTIMANE</div>
 <div class="hero"><img src="file://{cover}"><div class="intro">{INTRO}<br><br>Questo è il programma completo: 8 esercizi divisi
 in 2 sedute e una progressione di 4 settimane, per lavorare su tutti i lati del core: flessione, anti-estensione,
-rotazione, fianchi e catena posteriore.</div></div>
+rotazione, fianchi e schiena.</div></div>
 <div class="rules"><h4>COME USARLO</h4><ul>
 <li>2 sedute a settimana a fine allenamento: seduta A in un giorno, seduta B almeno 2 giorni dopo.</li>
 <li>Recupero 1'30" tra le serie. Ogni ripetizione lenta e controllata.</li>
