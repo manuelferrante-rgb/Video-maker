@@ -25,10 +25,9 @@ for k, e in EX.items():                                   # fotogrammi per le fo
     if not out.exists():
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(e[5]), "-i", str(SRC / e[4]), "-frames:v", "1",
                         "-vf", "scale=480:-2", "-q:v", "3", str(out)], check=True)
-cover = D / "ph_cover.jpg"
-if not cover.exists():
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(SRC / "live.mov"), "-frames:v", "1",
-                    "-vf", "scale=720:-2", "-q:v", "2", str(cover)], check=True)
+cover = D / "ph_cover.jpg"                               # foto iniziale zoomata sull'addome (Manuel 16/12)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(SRC / "live.mov"), "-frames:v", "1",
+                "-vf", "crop=440:592:560:820", "-q:v", "2", str(cover)], check=True)
 
 # progressione 4 settimane (seduta A e B), da confermare con Manuel
 A = ["situp", "legraise", "plank", "jefferson"]   # Jefferson curl al posto del good morning (Manuel 16/12)
@@ -146,7 +145,7 @@ rotazione, fianchi e schiena.</div></div>
 <table><tr><th>SEDUTA B</th><th>SETT. 1</th><th>SETT. 2</th><th>SETT. 3</th><th>SETT. 4</th></tr>{rows(B)}</table>
 <div class="note">"max" = fino a quando riesci a fare ripetizioni pulite, senza slancio. Nel plank e nel pallof il carico
 lo scegli tu: deve permetterti di finire tutte le serie in buona posizione.</div>
-<div class="cta"><b>VUOI UNA PROGRAMMAZIONE COSTRUITA SU DI TE?</b>Compila il form su manuelferrante.it: analizzo le tue
+<div class="cta"><b>VUOI UNA PROGRAMMAZIONE COSTRUITA SU DI TE?</b>Compila il form su <a href=\"https://manuelferrante.it\" style=\"color:#fff;font-weight:900;text-decoration:underline\">manuelferrante.it</a>: analizzo le tue
 alzate e ti dico da dove partirei.</div>
 </div>'''
 render("routine_addome_completa", full)
