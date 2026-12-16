@@ -68,3 +68,9 @@ il loop si ricollega; freccia del gancio DRITTA piedi->spalle (la spinta), quell
 "Trova un assetto... in avanti" a 1,2x (velocita' per pezzo: float tra i flag di `vo.layout`, `vo.spd`, tl_kit accetta
 la velocita' come 5o campo della voce); frecce che si disegnano con una "penna" luminosa sulla punta + micro zoom
 1,0->1,07 sulla panca nello split. 18,1 s.
+
+## Reel ADDOME (16/12, `projects/addome.py v1|v2`, brief `projects/brief_editor_addome.md`)
+Due trial: V1 5,6 s (addome -> 6 esercizi -> CTA dal 3 s), V2 9,5 s (addome -> 360 gradi -> TORSIONI/FLESSIONI/
+ISOMETRIA -> CTA). Voce a 1,03x con tutte le pause tagliate: con le frasi registrate le durate escono piu' corte del
+brief (7/13 s). La chiusura della V2 e' presa dalla V1 (nella take V2 si sente "Scrimi"). Addome zoom 3,0->3,1 su
+(605,1140): piu' largo si vede il bordo dello specchio. Sottotitoli del gancio a y 470 (sopra l'addome), poi 1310.
