@@ -32,6 +32,7 @@ EX = {
     "plank": (X(5524), 4.0, (420, 1050), 1.3),        # plank zavorrato (HLG: tonemap automatico)
     "sidehyper": (X(9958), 6.5, (480, 1150), 1.3),    # side hyperextension
     "ghd": (X(9469), 6.6, (480, 1150), 1.3),          # GHD
+    "jefferson": (X(9787), 7.8, (450, 1000), 1.3),    # Jefferson curl sul box (scende vertebra per vertebra)
 }
 
 VER = sys.argv[1] if len(sys.argv) > 1 else "v1"
@@ -76,7 +77,7 @@ def shots():
         out += cuts(["sidehyper", "landmine"], T[2], T_BR)                      # ultimo sotto la CTA
     else:
         out += cuts(["ghd", "sidehyper"], T_ADD, T[2])
-        out += cuts(["legraise", "pallof", "situp"], T[2], T[3])
+        out += cuts(["legraise", "pallof", "jefferson"], T[2], T[3])   # Manuel 16/12: niente sit-up due volte di fila
         out += [ex_shot("russian", T[3], T[4]), ex_shot("situp", T[4], T[5]), ex_shot("plank", T[5], T[6])]
         out += [ex_shot("landmine", T[6], T_BR)]
     # ponte: l'addome rientra con i fotogrammi appena prima del primo (loop)
