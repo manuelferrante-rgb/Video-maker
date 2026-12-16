@@ -45,3 +45,11 @@ dopo "mando"; il primo fotogramma (addome) rientra qualche fotogramma prima.
 ## Controllo in un solo passaggio prima di consegnare
 Primo fotogramma = addome nitido; stacchi senza flash; CTA stessa posizione; testi tra y 300 e 1480; safe zone (Reels
 250-1500, feed 4:5 y 285-1635, colonna destra libera); loop esatto; nessuna pausa o respiro; -14 LUFS.
+
+## Controllo dei montati (16/12): V1 5,6 s, V2 9,5 s, -14,2 / -14,1 LUFS, TP -0,6 / -0,9 - quasi pronti
+1. Tutte e due: si stacca dall'addome a ~2,0 s mentre la voce dice ancora "questo risultato". Tenere l'addome fino alla
+   fine della parola "risultato" (e' la foto a cui si riferisce), poi gli esercizi.
+2. V2: il sit-up al GHD compare due volte di fila ("360 gradi" e "FLESSIONI"). Sul "360 gradi" usare un altro
+   esercizio (good morning, Jefferson curl o side bend) cosi' nessuna clip si ripete.
+Ok: primo fotogramma, CTA fissa nella stessa posizione (y ~1450), titoli TORSIONI/FLESSIONI/ISOMETRIA alla stessa
+altezza, sottotitoli, loop su "e ti mando" con l'addome che rientra, loudness.
