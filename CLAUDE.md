@@ -640,3 +640,11 @@ Lettura: il migliore dei trial sulle trazioni dopo "tira giu'" (trazioni V1/V2 4
 sugli atleti a schermo intero + layout frase per frase + un errore preciso funzionano. CTA "link in bio": 2 visite al
 profilo, nessun segnale forte (click al link da guardare nel report). Decisione proposta: feed alle 24 ore se i salti
 restano intorno al 35-36% (copre il buco delle trazioni nel feed).
+
+## Insight 17/12: ADDOME (2 trial, voce fuori campo, selfie addome come primo fotogramma) - BOCCIATI
+V1 5,6 s: 138 views, salti 63,1%, media 2 s; V2 9,5 s: 115 views, salti 73,1%, media 2 s. Al netto di Manuel ~0 like,
+0 commenti, 0-1 salvataggi, 0 follow, nessun ADDOME in commenti/DM. Pubblico giusto (25-34 ~50%, uomini 96%, Italia 97%).
+Curva V2: -60% entro 2 s. Cause: primo fotogramma = selfie fermo allo specchio con il telefono sulla faccia (niente
+movimento, niente numero, faccia coperta); gancio vago ("questo risultato") e tema estetica per un pubblico che segue
+la forza; nessun problema concreto; piu' lungo = peggio. Regola: l'estetica non apre mai un reel; l'addome si vende come
+strumento per i kg (squat/stacco pesanti). Rimontaggio V3 in `projects/brief_editor_addome.md`.

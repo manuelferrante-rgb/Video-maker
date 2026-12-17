@@ -52,3 +52,17 @@ Primo fotogramma = addome nitido; stacchi senza flash; CTA stessa posizione; tes
    esercizio (good morning, Jefferson curl o side bend) cosi' nessuna clip si ripete.
 Ok: primo fotogramma, CTA fissa nella stessa posizione (y ~1450), titoli TORSIONI/FLESSIONI/ISOMETRIA alla stessa
 altezza, sottotitoli, loop su "e ti mando" con l'addome che rientra, loudness.
+
+## V3 (17/12) - rimontaggio dopo gli insight (V1 63%, V2 73% di salti, media 2 s)
+Stessa voce della V1, ~6-7 s, una sola versione. Cambia il primo fotogramma e il senso di "questo risultato":
+| Voce | Video / testo |
+|---|---|
+| "La routine che mi ha permesso di ottenere questo risultato," | dal fotogramma 0 lo SQUAT 200 KG di Manuel (quello di "L'aria in pancia"), gia' in movimento, stretto; "200 KG" grande in riquadro arancio fisso (y ~300-420) |
+| "non solo estetica," | flash dell'addome (0,5-0,6 s, solo zoom sul busto, telefono fuori inquadratura) |
+| "ma anche rinforzo." | stacchi veloci tra plank zavorrato, sit-up GHD con rotazione, russian twist landmine, pallof |
+| "Scrivimi ADDOME e ti mando..." | ultimo esercizio + CTA, loop sullo squat |
+- Scritta fissa dal primo secondo sotto il riquadro: "L'ADDOME CHE REGGE 200 KG" (una sola scritta + "200 KG", niente
+  sottotitoli nel primo secondo).
+- CTA: "COMMENTA ADDOME: TE LA MANDO" (y ~1420-1480, ADDOME in arancio): i commenti alzano la distribuzione e
+  le parole chiave le prende il tracker.
+- Mai il selfie con il telefono sulla faccia; nessuna clip ripetuta; niente pause; -14 LUFS.
