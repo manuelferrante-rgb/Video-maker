@@ -32,7 +32,7 @@ EX = {   # (file, inizio, centro zoom, zoom)
     "russian": (X(9956), 1.0, (540, 1100), 1.15),
     "landmine": (X(9473), 16.6, (540, 960), 1.0),
     "situp": (X(9865), 27.2, (520, 1100), 1.25),     # Manuel: dall'allungamento dietro fino al parallelo
-    "legraise": (X(9790), 13.5, (540, 900), 1.35),
+    "legraise": (X(9790), 14.2, (540, 1120), 1.35),   # Manuel: gambe a 90 gradi (14,4-14,8), sopra la CTA
     "plank": (X(5524), 4.0, (420, 1050), 1.3),
     "pallof": (X(9867), 11.95, (491, 1000), 1.1),    # Manuel: mani alte con l'elastico e rotazione; faccia a destra dei titoli
     "sidehyper": (X(9958), 6.3, (540, 1060), 1.1),    # addome laterale alla GHD
