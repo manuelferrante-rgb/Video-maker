@@ -3,8 +3,13 @@ Reel su MANUEL. Struttura: GANCIO -> ATTESA -> REHOOK a ~6-7 s -> RISPOSTA in fo
 
 ## File
 - Parlato: IMG_9945.MOV id 1awOayctcvtpIVl8DJIzRSzeoZ7Vx7UjD (cartella parlati, 116 s)
-- Squat di Manuel (DA CARICARE da Manuel): il video del carico detto nel parlato (230 kg), di lato con i piedi in
-  vista, + se c'e' un primo piano del piede all'inizio della discesa.
+- Squat 230 in GARA (caricato 17/12): IMG_4930.MOV id 1nkIZ6J7oCzatQd4VM_y5XjHlxHNJIaPK (cartella "nuova"
+  1Ko5w_pQKPRjSpGm9DkB8uOMUMCLhHmxh), 1080p HLG ruotato, 37 s, ripreso DI FRONTE e da lontano (pubblico davanti, assistenti
+  in rosa ai lati). Comando del giudice ~23-25 s, Manuel si sistema ~25-29 s, discesa ~30 s, buca ~32-33 s, in piedi ~36 s.
+  Ritaglio stretto su Manuel (dalla testa ai piedi), niente pubblico in primo piano; colore come gli altri HLG cinematici.
+  Ripreso di fronte: lo sbilanciamento in avanti NON si vede bene -> nelle frasi 2-3-4-6 lo mostrano le ANIMAZIONI a linee
+  (omino di lato che si inclina sulle punte, linea arancio del busto, piede con il pallino del peso). Il video resta per
+  gancio (frase 1), comando + setup (attesa) e discesa finale (frase 7, loop). Titolo "230 KG" fisso.
 
 ## Frasi (tempi grezzi in IMG_9945), LAYOUT e grafiche - tagliare tutte le pause, atempo 1,1, -14 LUFS
 | # | Frase | Tempi | Layout / grafica |
