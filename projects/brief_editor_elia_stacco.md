@@ -28,7 +28,7 @@ Scartate: "in allenamento li avremmo gia' fatti", "dopo tre ore di gara la stanc
 Se resta sopra i 25 s: accorciare la 7 a "Inseriremo delle varianti con il fermo in incastro".
 
 ## Testi e CTA
-- CTA fissa dal 7° s, sempre nella STESSA posizione (y ~1420-1480, x 120-900, riquadro nero): "COMMENTA STACCO: TI MANDO I 2 ESERCIZI" (aggiornata 17/12).
+- CTA fissa dal 7° s, sempre nella STESSA posizione (y ~1420-1480, x 120-900, riquadro nero): "COMMENTA STACCO: TI MANDO LE 2 VARIANTI" (aggiornata 17/12).
 - Etichette nella zona alta/centrale, mai su testa, bilanciere o linee. Sottotitoli standard (bianchi, Inter ExtraBold
   ~80, parola chiave arancio), mai su bocca o faccia.
 
@@ -59,9 +59,9 @@ Caption:
   Ora lavoriamo con i fermi in incastro e lo stacco da rialzo con l'elastico: se non resta in spinta, l'elastico lo
   tira avanti e se ne accorge subito 💪
 
-  Se anche a te il bilanciere scappa in avanti, commenta STACCO: ti mando in DM i 2 esercizi che sta facendo Elia, con
-  serie, carichi e come inserirli nella tua scheda 👇
-Commento fissato: "Commenta STACCO e ti mando in DM i 2 esercizi che usiamo per non perdere la spinta: fermo in incastro e stacco con l'elastico, con serie e carichi 👇"
+  Se anche a te il bilanciere scappa in avanti, commenta STACCO: ti mando in DM le due varianti che stiamo usando
+  e come applicarle al tuo caso 👇
+Commento fissato: "Commenta STACCO e ti mando in DM le due varianti che stiamo usando con Elia (fermo in incastro e stacco con l'elastico) e come applicarle al tuo caso 👇"
 A chi commenta: prima una domanda ("Quanto tiri adesso e dove ti si pianta?"), poi gli esercizi; se risponde, proporre
 di mandare il video di lato per l'analisi.
 Collab: invito a @elia__teot.
