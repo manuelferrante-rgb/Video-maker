@@ -81,3 +81,10 @@ colore scelto da Manuel (tonemap hable, filtro esatto in HABLE) e ritaglio fisso
 `src_addome/sq200_cut.mp4`), "200 KG" + "L'ADDOME CHE REGGE 200 KG" fissi; addome zoom 3,8 senza telefono; CTA
 "COMMENTA ADDOME: TE LA MANDO" (39 px: piu' grande esce da x 120-900). Corta 5,8 s, lunga 9,8 s (voce 1,0x senza pause:
 piu' lunghe di cosi' non vengono). Lunga: CTA sul pallof (sul side hyper copriva la faccia).
+
+## Addome V4 (17/12, `projects/addome_v4.py`) - LUNGA come trial (corta V3 archiviata: 44% di salti, media 4 s)
+Voce 1,15x, nessun silenzio >= 0,08 s (misurato a -25 e -30 dB): 8,5 s (10-11 non si raggiunge senza rimettere aria).
+Squat da 19,0; "200 KG" da solo fino a 1 s, poi "L'ADDOME CHE REGGE 200 KG" (solo sullo squat, non nel ponte).
+Addome distanza B su tutta "non solo estetica, ma anche rinforzo" (~1,6 s). TORSIONI/FLESSIONI/ISOMETRIA impilati
+(y 336/436/536, l'ultimo arancio) fino alla fine; CTA "SCRIVI ADDOME NEI COMMENTI" sul GHD (sul pallof i titoli
+coprivano la faccia).
