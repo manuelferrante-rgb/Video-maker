@@ -29,6 +29,12 @@ Se resta sopra i 25 s: accorciare la 7 a "Inseriremo delle varianti con il fermo
 
 ## Testi e CTA
 - CTA fissa dal 7° s, sempre nella STESSA posizione (y ~1420-1480, x 120-900, riquadro nero): "COMMENTA STACCO: TI MANDO LE 2 VARIANTI" (aggiornata 17/12).
+- CTA FINALE "salva" (Manuel 17/12, senza aggiungere secondi): dall'inizio della frase 7 (la soluzione, "Inseriremo
+  delle varianti...") fino alla fine, titolo in ALTO in riquadro arancio, Inter Black Italic: "SALVALO PER IL TUO
+  PROSSIMO STACCO" (2 righe, y ~300-470, x 90-990), entrata con pop + sfx leggero. La CTA in basso (COMMENTA STACCO)
+  resta ferma dov'e'. Le etichette delle animazioni (FERMO IN INCASTRO, SE NON SPINGI...) si spostano al centro
+  (y ~600-1300) per non toccare il titolo; omino, elastico e bilanciere non vanno coperti. Il loop non cambia:
+  sul ritorno al 180 il titolo sparisce.
 - Etichette nella zona alta/centrale, mai su testa, bilanciere o linee. Sottotitoli standard (bianchi, Inter ExtraBold
   ~80, parola chiave arancio), mai su bocca o faccia.
 
