@@ -95,7 +95,7 @@ isometria, con il carico che sale ogni settimana. / L'estetica arriva lo stesso.
 davvero. / Commenta ADDOME e ti mando la routine che uso 💪"
 Commento fissato: "Commenta ADDOME e ti mando la routine che uso io: 2 sedute, esercizi e progressioni settimana per settimana 👇"
 
-## V4 (17/12 pomeriggio): CORTA rimontata, voce 1,15x, tagli stretti (la lunga V3 e' pubblicata cosi')
+## V4 (17/12 pomeriggio): LUNGA rimontata, voce 1,15x, tagli stretti, poi trial
 La corta V3 e' archiviata (44% salti dopo 2 ore). Si tiene l'apertura (squat 200 + "200 KG" + "L'ADDOME CHE REGGE 200
 KG"), che ha tolto ~19 punti di salti. Cambia la voce: 1,15x, tolti tutti i silenzi oltre ~0,08 s, i respiri e gli
-attacchi lenti; obiettivo ~5 s. Il resto come la corta V3 (messaggio in chat del 17/12).
+attacchi lenti; obiettivo ~10-11 s. Il resto come la lunga V3 (messaggio in chat del 17/12).
