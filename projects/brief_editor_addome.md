@@ -77,3 +77,9 @@ Corta = voce V1; lunga = voce V2 senza clip ripetute (sit-up GHD solo su FLESSIO
 Colore approvato come naturale (17/12, Manuel non voleva il rosa/HDR): dopo la conversione di matrice
 `colorbalance=rm=-0.03:gm=0.03:bm=-0.02:rh=-0.02:gh=0.02:bh=-0.02,hue=s=0.92,eq=contrast=1.05`
 (pareti bianche, pelle naturale; la versione piu' forte con gm 0.07 diventava verde).
+10 opzioni di colore mandate a Manuel il 17/12 (out/addome_squat_10colori.jpg), M = scale=in_color_matrix=bt2020:out_color_matrix=bt709,
+Z = zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709 ... ,zscale=t=bt709:m=bt709:r=tv,format=yuv420p:
+1 M | 2 M,eq=contrast=1.12:saturation=1.1:gamma=0.95 | 3 M,eq=contrast=1.18:gamma=0.92,colorbalance=rh=-0.03:bh=-0.02 |
+4 M,curves=preset=medium_contrast | 5 4 + eq=saturation=1.12 | 6 Z tonemap=hable:desat=0 | 7 Z tonemap=mobius:desat=0 |
+8 Z tonemap=reinhard:param=0.6:desat=0 | 9 Z npl=203 hable + eq=gamma=1.15:contrast=1.05 |
+10 M,eq=contrast=1.1:brightness=0.02:saturation=0.95,colortemperature=temperature=6000
