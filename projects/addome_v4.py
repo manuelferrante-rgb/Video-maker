@@ -26,8 +26,7 @@ SQ_SS = 19.0 - 18.5
 BRIDGE = 0.15
 
 EX = {   # (file, inizio, centro zoom, zoom)
-    "ghd": (X(9469), 6.6, (540, 960), 1.0),           # sotto la CTA: testa a destra in basso (y 1140-1350), parte alta libera per i titoli
-    "goodmorning": (X(9454), 1.8, (420, 1000), 1.2),
+    "goodmorning": (X(9454), 1.8, (420, 860), 1.2),     # testa sotto i titoli impilati
     "jefferson": (X(9787), 7.8, (450, 1000), 1.3),
     "sidebend": (X(9462), 10.75, (540, 900), 1.15),
     "russian": (X(9956), 1.0, (540, 1100), 1.15),
@@ -36,6 +35,7 @@ EX = {   # (file, inizio, centro zoom, zoom)
     "legraise": (X(9790), 13.5, (540, 900), 1.35),
     "plank": (X(5524), 4.0, (420, 1050), 1.3),
     "pallof": (X(9867), 10.3, (540, 1000), 1.1),
+    "sidehyper": (X(9958), 6.3, (540, 1060), 1.1),    # addome laterale alla GHD
 }
 
 PIECES = [(V2, 2.45, 5.15, "La routine | che mi ha permesso | di ottenere / questo risultato,"),
@@ -47,7 +47,17 @@ VOICE, TOTAL = vo.layout(PIECES, sp=SPV, min_gap=0.08)
 G = vo.groups(VOICE)
 T = [g[0] for g in G] + [TOTAL]
 T_END, T_BR, T_CTA = TOTAL, TOTAL - BRIDGE, T[6]
-T_ADD = T[2]                        # addome su tutta la frase (~1,6 s)
+PAGES = vo.kara_pages(VOICE, TRJ, sp=SPV)
+for _gt in T[1:-1]:                  # la prima pagina di ogni frase parte con la voce
+    for _p in PAGES:
+        _i0 = next(i for i, (w, tt) in enumerate(_p) if tt is not None)
+        if 0 < _p[_i0][1] - _gt < 0.4:
+            _p[_i0] = (_p[_i0][0], _gt)
+PSTART = [next(tt for w, tt in p if tt is not None) for p in PAGES]
+# Manuel 17/12: l'addome finisce su "estetica" (ultimo fotogramma nello specchio), poi pallof su "ma anche rinforzo"
+T_ADD = next(t for p, t in zip(PAGES, PSTART) if p[0][0].lower() == "ma")
+# sottotitoli: non a meta' pagina dopo il primo secondo, partono con la prima pagina che inizia da 0,95 s in poi
+T_SUB = next(t for t in PSTART if t >= 0.95)
 
 
 def ex_shot(name, t0, t1):
@@ -62,11 +72,15 @@ def cuts(names, t0, t1):
 
 def shots():
     out = [dict(t0=0.0, t1=T[1], src=SQ, ss=SQ_SS, sp=1.0, hdr=False),
-           dict(t0=T[1], t1=T_ADD, src=ADD, ss=ADD_SS, sp=1.0, z0=ADD_Z[0], z1=ADD_Z[1], c=ADD_C)]
-    out += cuts(["goodmorning", "jefferson", "sidebend"], T[2], T[3])
-    out += cuts(["russian", "landmine"], T[3], T[4])
-    out += cuts(["situp", "legraise"], T[4], T[5])
-    out += [ex_shot("plank", T[5], T[6]), ex_shot("ghd", T[6], T_BR)]        # GHD: i titoli impilati non coprono la faccia
+           dict(t0=T[1], t1=T_ADD, src=ADD, ss=ADD_SS, sp=1.0, z0=ADD_Z[0], z1=ADD_Z[1], c=ADD_C),
+           ex_shot("pallof", T_ADD, T[2])]
+    # Manuel 17/12: sit-up GHD -> torsioni -> addome laterale alla GHD (side hyper) -> plank zavorrato -> good morning;
+    # niente Jefferson curl; un esercizio per frase, cosi' scorre senza intoppi
+    out += [ex_shot("situp", T[2], T[3]),          # "Lavoro a 360 gradi"
+            ex_shot("russian", T[3], T[4]),        # "torsioni"
+            ex_shot("sidehyper", T[4], T[5]),      # "flessioni" (flessione laterale)
+            ex_shot("plank", T[5], T[6]),          # "e isometria"
+            ex_shot("goodmorning", T[6], T_BR)]    # CTA
     out.append(dict(t0=T_BR, t1=T_END + 0.1, src=SQ, ss=SQ_SS - BRIDGE, sp=1.0, hdr=False))
     return out
 
@@ -123,24 +137,24 @@ def cta():
 
 
 def build():
-    pages = vo.kara_pages(VOICE, TRJ, sp=SPV)
+    pages = PAGES
     for gt in T[1:-1]:
         for p in pages:
             i0 = next(i for i, (w, tt) in enumerate(p) if tt is not None)
             if 0 < p[i0][1] - gt < 0.4:
                 p[i0] = (p[i0][0], gt)
     # squat: sotto il mento; addome: sulla tuta; esercizi: sopra la CTA
-    kara = vo.kara_layer(pages, y=lambda t: 1440 if t < T[1] else (1470 if t < T_ADD else 1310), size=72,
+    kara = vo.kara_layer(pages, y=lambda t: 1440 if t < T[1] else (1470 if t < T_ADD or T[4] <= t < T[5] else 1310), size=72,
                          end=T_BR, maxw=960)
 
     def subs(im, t):
-        if t >= 1.0:                     # niente sottotitoli nel primo secondo
+        if t >= T_SUB:                   # niente sottotitoli nel primo secondo, poi da inizio pagina
             kara(im, t)
     L = [hook_layer(), titles(), cta(), subs]
     sh = shots()
     sfx = [(s["t0"] - 0.03, "swoosh", 0.05) for s in sh[1:-1]] + [(T_CTA, "pop", 0.14), (1.0, "pop", 0.08)]
     sfx += [(T[i] + 0.01, "pop", 0.1) for i in (3, 4, 5)]
-    print({f"T{i}": round(x, 2) for i, x in enumerate(T)}, "addome fino a", round(T_ADD, 2))
+    print({f"T{i}": round(x, 2) for i, x in enumerate(T)}, "addome fino a", round(T_ADD, 2), "sottotitoli da", round(T_SUB, 2))
     out = f"{OUT}/addome_v4.mp4"
     k.build(out, round(TOTAL, 3), sh, L, sfx, [x[:4] + (SPV,) for x in VOICE], cut_swoosh=0)
     k.sheet(out, f"{OUT}/sheet_v4.jpg", n=30, cols=10)
