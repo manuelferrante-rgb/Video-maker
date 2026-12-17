@@ -35,6 +35,10 @@ Se resta sopra i 25 s: accorciare la 7 a "Inseriremo delle varianti con il fermo
   resta ferma dov'e'. Le etichette delle animazioni (FERMO IN INCASTRO, SE NON SPINGI...) si spostano al centro
   (y ~600-1300) per non toccare il titolo; omino, elastico e bilanciere non vanno coperti. Il loop non cambia:
   sul ritorno al 180 il titolo sparisce.
+  + PULSANTE SALVA (Manuel 17/12): a sinistra del testo, dentro il riquadro, icona segnalibro disegnata da noi (stile
+  icona "salva", contorno bianco spesso, niente loghi Instagram). Animazione: entra vuota, dopo ~0,4 s un "tap"
+  (cerchio bianco che si allarga e sparisce + leggero rimbalzo) e si RIEMPIE di bianco; sfx "pop" leggerissimo. Il tap
+  si ripete una volta ~1,5 s prima della fine. Testo accanto: "SALVALO: TI SERVIRA' AL PROSSIMO STACCO" (2 righe).
 - Etichette nella zona alta/centrale, mai su testa, bilanciere o linee. Sottotitoli standard (bianchi, Inter ExtraBold
   ~80, parola chiave arancio), mai su bocca o faccia.
 
