@@ -45,3 +45,20 @@ Se resta sopra i 25 s: accorciare la 7 a "Inseriremo delle varianti con il fermo
 4. Safe zone: Reels 250-1500, feed 4:5 y 285-1635, colonna destra x>930 y 1000-1700 libera.
 5. Durata ~24 s, loop pulito, niente flash tra gli stacchi, -14 LUFS.
 Metodo: contact sheet 2 fps + un fotogramma a piena risoluzione con le linee della safe zone.
+
+## Copertina, caption, commento fissato (17/12)
+Copertina (stile 10/12, testi entro y 1550): meta' alta = fermo del setup del 180 in gara (IMG_6528 ~14-16 s) stretto su
+Elia, con la linea arancio dalla spalla che cade davanti al bilanciere; meta' bassa pannello scuro. Riquadro nero
+"180 KG DI STACCO" + riquadro arancio "NON SONO SALITI: ECCO PERCHE'". Niente sfocature, faccia nitida.
+Caption:
+  Hai la forza per alzarlo, ma il bilanciere resta incollato a terra?
+
+  Spesso non e' la forza. Nel 180 di @elia__teot le spalle partono troppo avanti e il bilanciere e' lontano dalla tibia:
+  quando tira, la spinta va in avanti invece che verso l'alto.
+
+  Ora lavoriamo con i fermi in incastro e lo stacco da rialzo con l'elastico: se non resta in spinta, l'elastico lo
+  tira avanti e se ne accorge subito 💪
+
+  Commenta STACCO e mandami il tuo video di lato: te lo analizzo io 👇
+Commento fissato: "Commenta STACCO e mandami un video di lato del tuo stacco: ti dico io dove perdi la spinta 👇"
+Collab: invito a @elia__teot.
