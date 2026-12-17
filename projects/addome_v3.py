@@ -23,7 +23,7 @@ TRJ = {V1: f"{OUT}/tr_voce1.json", V2: f"{OUT}/tr_voce2.json"}
 SPV = 1.0
 X = lambda n: f"{S}/IMG_{n}.mov"
 ADD = f"{S}/addome.mov"
-ADD_SS, ADD_C, ADD_Z = 0.5, (605, 1240), (3.8, 3.9)   # busto sotto il telefono (mano fino a y ~985), bordo specchio fuori
+ADD_SS, ADD_C, ADD_Z = 0.5, (605, 1215), (2.8, 2.88)   # Manuel 17/12: distanza B (meno zoom, telefono davanti alla faccia)
 SQ_RAW, SQ = f"{S}/IMG_6947.MOV", f"{S}/sq200_cut.mp4"
 SQ_T0 = 18.5                  # inizio del pre-render (secondi di IMG_6947)
 SQ_SS = 18.7 - SQ_T0          # in discesa; buca a 19,7, espressione forte a 20,6
@@ -156,7 +156,10 @@ def build():
             i0 = next(i for i, (w, tt) in enumerate(p) if tt is not None)
             if 0 < p[i0][1] - gt < 0.4:
                 p[i0] = (p[i0][0], gt)
-    kara = vo.kara_layer(pages, y=lambda t: 1440 if t < T[1] else 1310, size=72, end=T_BR, maxw=960)   # in buca il mento arriva a ~1300
+    t_add_end = (T[2] + 0.3) if VER == "corta" else (T[1] + 1.5)
+    # squat: sotto il mento (in buca arriva a ~1300); addome: sulla tuta, non sugli addominali; poi sopra la CTA
+    kara = vo.kara_layer(pages, y=lambda t: 1440 if t < T[1] else (1470 if t < t_add_end else 1310), size=72,
+                         end=T_BR, maxw=960)
 
     def subs(im, t):
         if 1.0 <= t:                   # niente sottotitoli nel primo secondo
