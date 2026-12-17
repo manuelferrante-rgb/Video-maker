@@ -74,3 +74,6 @@ libero, espressione forte in risalita a 20,6). Il montante del rack passa davant
 Colore: HLG letto come SDR (scale=in_color_matrix=bt2020:out_color_matrix=bt709), niente tonemap zscale; ritaglio
 ~1800x3200 che segue il corpo (la camera si muove), schiena e bilanciere interi, scala lanczos.
 Corta = voce V1; lunga = voce V2 senza clip ripetute (sit-up GHD solo su FLESSIONI).
+Colore approvato come naturale (17/12, Manuel non voleva il rosa/HDR): dopo la conversione di matrice
+`colorbalance=rm=-0.03:gm=0.03:bm=-0.02:rh=-0.02:gh=0.02:bh=-0.02,hue=s=0.92,eq=contrast=1.05`
+(pareti bianche, pelle naturale; la versione piu' forte con gm 0.07 diventava verde).
