@@ -20,6 +20,8 @@ Reel su MANUEL. Struttura: GANCIO -> ATTESA -> REHOOK a ~6-7 s -> RISPOSTA in fo
   l'inclinazione in avanti di Smooth Criminal (di lato, stessa luce della palestra, se c'e' un cappello nero meglio):
   split di 1 s "lui che fa MJ | lui nello squat che si inclina", poi linea arancio inclinata uguale sui due. Se il
   video non arriva: sagoma disegnata come prima.
+  DECISO 17/12: Manuel non lo gira -> SAGOMA disegnata (silhouette nera con cappello, inclinata come Smooth Criminal),
+  in split per ~1 s accanto allo squat di lato (IMG_7646 ~4-5 s) e linea arancio inclinata uguale sui due.
 
 ## Frasi (tempi grezzi in IMG_9945), LAYOUT e grafiche - tagliare tutte le pause, atempo 1,1, -14 LUFS
 | # | Frase | Tempi | Layout / grafica |
