@@ -7,17 +7,18 @@ Grafiche fatte da Claude (linee bianche + accenti arancio #E8662C, stile panca l
 - Parlato: IMG_9944.MOV id 1lHkq9fpL9cKYgEOQ7VvcJcDZnrM1aIlm (cartella parlati, 231 s)
 - Gara (cartella "Gara PL Elia" 1dMMjRHugELbUdkhTkDe4_2pDbU_hC7ek, verticali 4K HLG -> tonemap mobius):
   IMG_6526 (da dietro in diagonale, stacco ~8-13 s), IMG_6527 (coperto, NON usare), IMG_6528 (MIGLIORE: davanti in
-  diagonale, setup 8-16 s con spalle avanti, stacco ~16,7-17,5 s). Quale e' il 180 NULLO lo conferma Manuel.
+  diagonale, setup 8-16 s con spalle avanti, stacco ~16,7-17,5 s). CONFERMATO (17/12, orari dei file): IMG_6526 = 165 (12:14, 1a), IMG_6527 = 175 (12:21, coperto), IMG_6528 = 180 NULLO
+  (12:28, 3a): il bilanciere non si stacca proprio da terra (~16,5-17,5 s), poi Elia si rialza. Instagram di Elia: @elia__teot (tag + collab).
 - Allenamento (stessa cartella, SDR): SR_a e SR_b (setup con spalle avanti e bilanciere lontano 6-12 s), SR_c (alzata intera).
 
 ## Frasi (tempi grezzi in IMG_9944), LAYOUT e grafiche - tagliare tutte le pause, atempo 1,1, -14 LUFS
 | # | Frase | Tempi | Layout / grafica |
 |---|---|---|---|
 | 1 GANCIO | "Questi sono 180 kg di stacco." | 4.18-6.00 | SOLO GARA a schermo intero (il 180 nullo, gia' in movimento). Titolo in alto "180 KG" (un solo numero) |
-| 2 ATTESA | "Ecco il motivo per cui non sono saliti e come risolverlo." | 35.44-38.43 | gara ancora a schermo intero, rallentata sul punto in cui il bilanciere si pianta |
+| 2 ATTESA | "Ecco il motivo per cui non sono saliti e come risolverlo." | 35.44-38.43 | gara ancora a schermo intero (IMG_6528), rallentata sulla tirata in cui il bilanciere NON si stacca da terra |
 | 3 | "Il problema non e' la forza." | 22.85-24.36 | SPLIT: allenamento (SR_c alzata intera) sopra, Manuel sotto |
 | 4 REHOOK | "Guarda come il bilanciere e' lontano dalla tibia." | 86.99-89.84 | FERMO IMMAGINE del setup in gara (IMG_6528 ~14-16 s) a schermo intero: linea verticale arancio dal bilanciere, linea bianca della tibia, distanza evidenziata. Etichetta "LONTANO DALLA TIBIA". Sfx leggero sul fermo |
-| 5 | "La spalla e' troppo avanti: appena il bilanciere si stacca da terra, slitta in avanti." | 91.55-97.13 | stesso video che riparte: linea verticale dalla spalla (cade DAVANTI al bilanciere) + freccia arancio del bilanciere che scivola in avanti appena stacca. Poi 1 s di animazione a linee del BARICENTRO: omino sumo di lato, pallino del baricentro che si sposta davanti al piede |
+| 5 | "La spalla e' troppo avanti: appena il bilanciere si stacca da terra, slitta in avanti." | 91.55-97.13 | IMG_6526 (165, tirata ~12-13 s) o SR_c se piu' leggibile: linea verticale dalla spalla (cade DAVANTI al bilanciere) + freccia arancio del bilanciere che scivola in avanti appena stacca. Poi 1 s di animazione a linee del BARICENTRO: omino sumo di lato, pallino del baricentro che si sposta davanti al piede |
 | 6 ATTESA 2 | "Adesso sappiamo come risolverlo." | 103.85-105.70 | SPLIT: SR_a (lo stesso errore in allenamento: "c'era gia'") sopra, Manuel sotto |
 | 7 | "Inseriremo delle varianti con il fermo in incastro..." | 173.12-~177 (fino a "incastro"; se serve "per avere la percezione di rimanere in spinta" fino a 181.44) | SPLIT: animazione a linee sopra (omino sumo, bilanciere appena staccato da terra, timer "2 s" che si riempie), etichetta "FERMO IN INCASTRO"; Manuel sotto |
 | 8 RISPOSTA | "...e uno stacco da rialzo con l'elastico." | 193.30-196.36 | animazione a linee a SCHERMO INTERO: omino su un rialzo, elastico ancorato davanti al bilanciere |
