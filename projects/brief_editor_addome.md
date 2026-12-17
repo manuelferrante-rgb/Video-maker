@@ -45,3 +45,24 @@ dopo "mando"; il primo fotogramma (addome) rientra qualche fotogramma prima.
 ## Controllo in un solo passaggio prima di consegnare
 Primo fotogramma = addome nitido; stacchi senza flash; CTA stessa posizione; testi tra y 300 e 1480; safe zone (Reels
 250-1500, feed 4:5 y 285-1635, colonna destra libera); loop esatto; nessuna pausa o respiro; -14 LUFS.
+
+## Controllo dei montati (16/12): V1 5,6 s, V2 9,5 s, -14,2 / -14,1 LUFS, TP -0,6 / -0,9 - quasi pronti
+1. (ritirato) L'addome dura ~1,5-2 s apposta: scelta di Manuel per dare subito lo stacco. Non toccare.
+2. V2: il sit-up al GHD compare due volte di fila ("360 gradi" e "FLESSIONI"). Sul "360 gradi" usare un altro
+   esercizio (good morning, Jefferson curl o side bend) cosi' nessuna clip si ripete.
+Ok: primo fotogramma, CTA fissa nella stessa posizione (y ~1450), titoli TORSIONI/FLESSIONI/ISOMETRIA alla stessa
+altezza, sottotitoli, loop su "e ti mando" con l'addome che rientra, loudness.
+
+## V3 (17/12) - rimontaggio dopo gli insight (V1 63%, V2 73% di salti, media 2 s)
+Stessa voce della V1, ~6-7 s, una sola versione. Cambia il primo fotogramma e il senso di "questo risultato":
+| Voce | Video / testo |
+|---|---|
+| "La routine che mi ha permesso di ottenere questo risultato," | dal fotogramma 0 lo SQUAT 200 KG di Manuel (quello di "L'aria in pancia"), gia' in movimento, stretto; "200 KG" grande in riquadro arancio fisso (y ~300-420) |
+| "non solo estetica," | ADDOME ~1,5 s (come nelle V1/V2, scelta di Manuel), zoom sul busto, telefono fuori inquadratura, leggero zoom lento |
+| "ma anche rinforzo." | stacchi veloci tra plank zavorrato, sit-up GHD con rotazione, russian twist landmine, pallof |
+| "Scrivimi ADDOME e ti mando..." | ultimo esercizio + CTA, loop sullo squat |
+- Scritta fissa dal primo secondo sotto il riquadro: "L'ADDOME CHE REGGE 200 KG" (una sola scritta + "200 KG", niente
+  sottotitoli nel primo secondo).
+- CTA: "COMMENTA ADDOME: TE LA MANDO" (y ~1420-1480, ADDOME in arancio): i commenti alzano la distribuzione e
+  le parole chiave le prende il tracker.
+- Mai il selfie con il telefono sulla faccia; nessuna clip ripetuta; niente pause; -14 LUFS.
