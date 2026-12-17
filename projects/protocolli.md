@@ -47,3 +47,16 @@ Eccola 💪 Questa è la routine base: 2 sedute con serie e ripetizioni, e il vi
 https://drive.google.com/file/d/1RoUNpypD1WB3QQz2FHygAi9dpSPMeeIY/view
 Se vuoi il programma completo, con 12 esercizi e la progressione di 4 settimane, scrivimi COMPLETA e ti dico come averlo.
 Tu come alleni l'addome adesso?
+
+## STACCO (reel Elia 180, 17/12) - risposte a chi commenta STACCO
+Numeri (serie, %, settimane) PROPOSTI, da confermare da Manuel prima del primo invio.
+1. Risposta al commento: "Ti ho scritto in DM 💪"
+2. DM 1: "Ciao [nome]! Ti mando subito le due varianti. Prima dimmi: quanto tiri adesso di stacco e in che punto ti si
+   pianta il bilanciere (appena si stacca da terra, al ginocchio o in chiusura)? Cosi' ti dico come usarle nel tuo caso."
+3. DM 2 (dopo la risposta): fermo in incastro (bilanciere appena staccato da terra, fermo 2 s con spalle sopra il
+   bilanciere e spinta nei piedi, poi completi; 3-4x2 al 65-75%) + stacco da rialzo con elastico (rialzo 3-5 cm, elastico
+   ancorato davanti; se perdi la spinta ti tira avanti; 3x3 al 60-70%). Applicazione: pianta da terra -> tutte e due,
+   prima il fermo; al ginocchio -> fermo appena sotto il ginocchio; al posto del primo complementare, 1 volta a
+   settimana, 4-6 settimane.
+4. DM 3: "Se vuoi mandami un video di lato del tuo stacco (anche una serie pesante di allenamento): te lo guardo e ti
+   dico se anche tu perdi la spinta in avanti e dove."
