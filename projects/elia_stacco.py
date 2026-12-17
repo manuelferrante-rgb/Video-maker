@@ -385,8 +385,8 @@ def top_layer():
 
 
 def cta_img():
-    f = k.font(k.F_BI, 36)
-    parts = [("COMMENTA STACCO: ", k.ORANGE), ("ANALIZZO IL TUO", WH)]
+    f = k.font(k.F_BI, 32)      # Manuel 17/12: "COMMENTA STACCO: TI MANDO I 2 ESERCIZI"
+    parts = [("COMMENTA STACCO: ", k.ORANGE), ("TI MANDO I 2 ESERCIZI", WH)]
     w = sum(f.getlength(p) for p, _ in parts)
     im = Image.new("RGBA", (int(w + 44), 64), k.BLACK + (255,))
     d = ImageDraw.Draw(im)
