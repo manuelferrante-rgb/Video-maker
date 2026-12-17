@@ -653,3 +653,4 @@ salti 44,2% (V1 vecchia 63,1%), media 4 s, al netto di Manuel 2 like, 0 commenti
 follower; 82,4% tab Reels, 16% Esplora; 18-24 29%, 25-34 47,5%, 35-44 13%, 45-54 9,2%. Curva: ~45% arriva alla fine,
 nessun crollo iniziale. Aprire sull'alzata con il numero ha tolto ~19 punti di salti; ancora sopra il 35%. Lunga alle ~21.
 Decisione 17/12: CORTA V3 archiviata da Manuel. Si tiene l'apertura sullo squat 200; la LUNGA viene rimontata (V4) con voce 1,15x e tagli stretti su pause/respiri, poi pubblicata come trial.
+Musica 17/12 (ADDOME V4): Manuel cambia brano, da GTA a "Someday" (Nickelback, 11K reel) e alza il volume della musica da 5 a 7. Da confrontare nei salti; la voce deve restare chiara (brano cantato sopra il parlato).
