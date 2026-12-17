@@ -25,13 +25,13 @@ DARKC = (14, 16, 20)
 WH, GREY = (255, 255, 255), (150, 150, 150)
 
 PIECES = [
-    (P, 18.86, 22.40, "230 kg di squat | e mi sbilancio in avanti / come Michael Jackson."),
-    (P, 29.51, 31.35, "No, non è un errore: / lo faccio apposta."),
-    (P, 32.60, 36.15, "Se parti troppo verticale, | rimani con il peso / sul tallone."),
-    (P, 43.08, 46.86, "Dopo che prendi aria, | l'intenzione è avere il peso / distribuito su tutto il piede.", "fix_a"),   # "Do" parte a 43,1
-    (P, 57.98, 60.12, "Quello che sento / è una pressione omogenea."),
-    (P, 79.65, 81.77, "Concentrati a sentire / il peso a terra"),
-    (P, 89.75, 90.95, "e solo dopo parti."),
+    (P, 18.86, 22.40, "230 kg di squat | e mi sbilancio in avanti / come Michael Jackson.", 1.15),
+    (P, 29.51, 31.35, "No, non è un errore: / lo faccio apposta.", 1.15),
+    (P, 32.60, 36.15, "Se parti troppo verticale, | rimani con il peso / sul tallone.", 1.28),
+    (P, 43.08, 46.86, "Dopo che prendi aria, | l'intenzione è avere il peso / distribuito su tutto il piede.", "fix_a", 1.12),   # "Do" parte a 43,1
+    (P, 57.98, 60.12, "Quello che sento / è una pressione omogenea.", 1.17),
+    (P, 79.65, 81.77, "Concentrati a sentire / il peso a terra", 1.22),
+    (P, 89.75, 90.95, "e solo dopo parti.", 1.25),
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.14)
 G = vo.groups(VOICE)
@@ -303,35 +303,57 @@ def top_layer():
     return fn
 
 
-def cta_img():
-    f = k.font(k.F_BI, 36)
-    parts = [("SALVALO ", k.ORANGE), ("PER IL PROSSIMO SQUAT", WH)]
-    w = sum(f.getlength(p) for p, _ in parts)
-    im = Image.new("RGBA", (int(w + 44), 64), k.BLACK + (255,))
-    d = ImageDraw.Draw(im)
-    x = 22
-    for p, c in parts:
-        d.text((x, 33), p, font=f, fill=c + (255,), anchor="lm")
-        x += f.getlength(p)
-    return im
-
-
 def cta():
-    img = cta_img()
-    assert img.width <= 780, img.width
+    """CTA dal 7 s (Manuel 17/12: dinamica come Elia): riquadro arancio a 2 righe con il segnalibro a sinistra; entra
+    con pop + suono, dopo 0,7 s un tap (cerchio che si allarga + rimbalzo) lo riempie di bianco, con suono."""
+    f = k.font(k.F_BI, 46)
+    lines = ("SALVALO PER IL", "PROSSIMO SQUAT")
+    tw = max(f.getlength(x) for x in lines)
+    bw, bh = int(tw + 150), 116
+    box = Image.new("RGBA", (bw, bh), k.ORANGE + (255,))
+    d = ImageDraw.Draw(box)
+    for i, ln in enumerate(lines):
+        d.text((118 + tw / 2, 33 + i * 50), ln, font=f, fill=WH + (255,), anchor="mm")
+    BM = (62, 58)
+
+    def mark(filled, sc):
+        def fn(d2, P_, ss):
+            w, h = 22 * sc, 33 * sc
+            cx, cy = BM
+            pts = [(cx - w, cy - h), (cx + w, cy - h), (cx + w, cy + h), (cx, cy + h - 16 * sc), (cx - w, cy + h)]
+            if filled:
+                d2.polygon([P_(*p) for p in pts], fill=WH + (255,))
+            d2.line([P_(*p) for p in pts + [pts[0]]], fill=WH + (255,), width=int(7 * sc) * ss, joint="curve")
+        return fn
 
     def fn(im, t):
-        if T_CTA <= t < T[6]:
-            k.put(im, img, 510, 1450, k.pop((t - T_CTA) / 0.3))
+        if not (T_CTA <= t < T[6]):
+            return
+        lay = box.copy()
+        v = t - TAP
+        sc = 1 + 0.2 * math.sin(math.pi * v / 0.35) if 0 <= v < 0.35 else 1.0
+        k.aa(lay, (BM[0] - 50, BM[1] - 56, BM[0] + 50, BM[1] + 56), mark(t >= TAP, sc))
+        if 0 <= v < 0.45:
+            r = 16 + 52 * k.ease_out(v / 0.45)
+            al = int(230 * (1 - v / 0.45))
+
+            def fc(d2, P_, ss):
+                d2.ellipse([P_(BM[0] - r, BM[1] - r), P_(BM[0] + r, BM[1] + r)], outline=WH + (al,), width=5 * ss)
+            k.aa(lay, (0, 0, 130, bh), fc)
+        k.put(im, lay, 510, 1441, k.pop((t - T_CTA) / 0.28))
+    assert bw <= 780, bw
     return fn
+
+
+TAP = T_CTA + 0.7
 
 
 def sub_y(t):
     if SPLIT(t):
         return 870
     if t < T[1] or t >= T[6]:
-        return 1450 if t < T_CTA else 1300
-    return 1300
+        return 1450 if t < T_CTA else 1270
+    return 1270
 
 
 def build():
@@ -347,7 +369,7 @@ def build():
     sfx = [(MJ_T - 0.05, "whoosh", 0.08), (MJ_T + 0.15, "disegno", 0.07), (T[1] - 0.05, "swoosh", sw),
            (T[2] - 0.05, "swoosh", sw), (T[2] + 0.1, "pop", 0.10), (T[3] - 0.05, "swoosh", sw),
            (T[3] + 1.8, "comparsa", 0.09), (T[4] - 0.05, "swoosh", sw), (T[4] + 0.6, "pop", 0.10),
-           (T[5] - 0.05, "swoosh", sw), (T[5] + 0.25, "trascina", 0.07), (T_CTA, "pop", 0.14),
+           (T[5] - 0.05, "swoosh", sw), (T[5] + 0.25, "trascina", 0.07), (T_CTA, "pop", 0.14), (TAP, "click", 0.10), (TAP + 0.02, "pop", 0.07),
            (T[6] - 0.05, "swoosh", sw)]
     print({f"T{i}": round(x, 2) for i, x in enumerate(T)}, "MJ", round(MJ_T, 2))
     out = f"{OUT}/squat_jackson.mp4"
