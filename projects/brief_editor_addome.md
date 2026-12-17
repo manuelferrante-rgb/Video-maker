@@ -58,7 +58,7 @@ Stessa voce della V1, ~6-7 s, una sola versione. Cambia il primo fotogramma e il
 | Voce | Video / testo |
 |---|---|
 | "La routine che mi ha permesso di ottenere questo risultato," | dal fotogramma 0 lo SQUAT 200 KG di Manuel (quello di "L'aria in pancia"), gia' in movimento, stretto; "200 KG" grande in riquadro arancio fisso (y ~300-420) |
-| "non solo estetica," | flash dell'addome (0,5-0,6 s, solo zoom sul busto, telefono fuori inquadratura) |
+| "non solo estetica," | ADDOME ~1,5 s (come nelle V1/V2, scelta di Manuel), zoom sul busto, telefono fuori inquadratura, leggero zoom lento |
 | "ma anche rinforzo." | stacchi veloci tra plank zavorrato, sit-up GHD con rotazione, russian twist landmine, pallof |
 | "Scrivimi ADDOME e ti mando..." | ultimo esercizio + CTA, loop sullo squat |
 - Scritta fissa dal primo secondo sotto il riquadro: "L'ADDOME CHE REGGE 200 KG" (una sola scritta + "200 KG", niente
