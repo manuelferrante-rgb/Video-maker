@@ -11,6 +11,16 @@ Reel su MANUEL. Struttura: GANCIO -> ATTESA -> REHOOK a ~6-7 s -> RISPOSTA in fo
   (omino di lato che si inclina sulle punte, linea arancio del busto, piede con il pallino del peso). Il video resta per
   gancio (frase 1), comando + setup (attesa) e discesa finale (frase 7, loop). Titolo "230 KG" fisso.
 
+- Squat DI LATO in allenamento (caricato 17/12): IMG_7646.MOV id 1HbkHCobf6Ct7WW7-0OLfPXQdKzN3CqG3 (cartella "nuova"),
+  1080p SDR ruotato, 8 s, nel rack (montante davanti al busto), piedi in vista: setup 0-5 s (sbilanciamento in avanti
+  prima della discesa ~4-5 s), discesa 5-6,5, buca ~6,5, risalita 7-8. Va sotto le frasi 2-3-4-6 (con le linee sopra:
+  busto, pallino del peso sul piede), le animazioni restano per il piede (3-4-5).
+- GANCIO "Michael Jackson" (Manuel 17/12: farlo vedere davvero, come Smooth Criminal): NIENTE clip/foto vere di MJ
+  (copyright + Instagram ha appena segnalato un trial come non originale). Manuel gira 2-3 s di se stesso che fa
+  l'inclinazione in avanti di Smooth Criminal (di lato, stessa luce della palestra, se c'e' un cappello nero meglio):
+  split di 1 s "lui che fa MJ | lui nello squat che si inclina", poi linea arancio inclinata uguale sui due. Se il
+  video non arriva: sagoma disegnata come prima.
+
 ## Frasi (tempi grezzi in IMG_9945), LAYOUT e grafiche - tagliare tutte le pause, atempo 1,1, -14 LUFS
 | # | Frase | Tempi | Layout / grafica |
 |---|---|---|---|
