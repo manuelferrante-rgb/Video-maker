@@ -648,3 +648,7 @@ Curva V2: -60% entro 2 s. Cause: primo fotogramma = selfie fermo allo specchio c
 movimento, niente numero, faccia coperta); gancio vago ("questo risultato") e tema estetica per un pubblico che segue
 la forza; nessun problema concreto; piu' lungo = peggio. Regola: l'estetica non apre mai un reel; l'addome si vende come
 strumento per i kg (squat/stacco pesanti). Rimontaggio V3 in `projects/brief_editor_addome.md`.
+Aggiornamento 17/12 ~14:50: ADDOME V3 CORTA (apre su squat 200 KG, copertina C, ~6 s) dopo ~2 ore: 255 views, 175 persone,
+salti 44,2% (V1 vecchia 63,1%), media 4 s, al netto di Manuel 2 like, 0 commenti, 0 salvataggi, 0 follow; 97,6% non
+follower; 82,4% tab Reels, 16% Esplora; 18-24 29%, 25-34 47,5%, 35-44 13%, 45-54 9,2%. Curva: ~45% arriva alla fine,
+nessun crollo iniziale. Aprire sull'alzata con il numero ha tolto ~19 punti di salti; ancora sopra il 35%. Lunga alle ~21.
