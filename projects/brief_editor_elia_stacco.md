@@ -51,9 +51,9 @@ Copertina (stile 10/12, testi entro y 1550): meta' alta = fermo del setup del 18
 Elia, con la linea arancio dalla spalla che cade davanti al bilanciere; meta' bassa pannello scuro. Riquadro nero
 "180 KG DI STACCO" + riquadro arancio "NON SONO SALITI: ECCO PERCHE'". Niente sfocature, faccia nitida.
 Caption:
-  Hai la forza per alzarlo, ma il bilanciere resta incollato a terra?
+  A questo servono le gare: metterti in gioco con carichi massimali e scoprire dove sono i tuoi limiti.
 
-  Spesso non e' la forza. Nel 180 di @elia__teot le spalle partono troppo avanti e il bilanciere e' lontano dalla tibia:
+  Nel 180 di @elia__teot il limite non era la forza. Le spalle partono troppo avanti e il bilanciere e' lontano dalla tibia:
   quando tira, la spinta va in avanti invece che verso l'alto.
 
   Ora lavoriamo con i fermi in incastro e lo stacco da rialzo con l'elastico: se non resta in spinta, l'elastico lo
