@@ -99,3 +99,6 @@ Commento fissato: "Commenta ADDOME e ti mando la routine che uso io: 2 sedute, e
 La corta V3 e' archiviata (44% salti dopo 2 ore). Si tiene l'apertura (squat 200 + "200 KG" + "L'ADDOME CHE REGGE 200
 KG"), che ha tolto ~19 punti di salti. Cambia la voce: 1,15x, tolti tutti i silenzi oltre ~0,08 s, i respiri e gli
 attacchi lenti; obiettivo ~10-11 s. Il resto come la lunga V3 (messaggio in chat del 17/12).
+Aggiunte V4 (dalle lezioni dei reel migliori): CTA a schermo "SCRIVI ADDOME NEI COMMENTI" (voce "Scrivimi ADDOME" +
+caption "Commenta ADDOME"); primo secondo solo "200 KG", la scritta "L'ADDOME CHE REGGE 200 KG" entra dopo ~1 s;
+TORSIONI/FLESSIONI/ISOMETRIA si accumulano (y 300-560) e restano fino alla fine (struttura da salvare).
