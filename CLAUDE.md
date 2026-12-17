@@ -52,7 +52,7 @@ HuggingFace è bloccato: i modelli arrivano da GitHub (già fatto dall'hook).
 ## Regole del reel (approvate da Manuel)
 
 - **Nessun punto morto.** Voce senza pause, **velocità 1,1x** (atempo), loudnorm -14 LUFS. B-roll muti.
-  (Eccezione solo per il reel ADDOME del 16/12: voce 1,0-1,05x, tagliando tutte le pause e i respiri.)
+  (Il reel ADDOME del 16/12 era a 1,0-1,05x: dal 17/12 Manuel lo vuole piu' veloce, 1,15x, con pause e respiri tagliati.)
 - Durata: quella che serve senza buchi (reel parlati 15-19 s; reel virali/POV 7-9 s).
 - **Hook forte** nei primi 1-2 s, Manuel grande o un'animazione (es. riquadro che parte dal dito e si apre a tutto
   schermo seguendo la mano, `card.mov` in `piede_esterno.py`).
@@ -652,3 +652,4 @@ Aggiornamento 17/12 ~14:50: ADDOME V3 CORTA (apre su squat 200 KG, copertina C, 
 salti 44,2% (V1 vecchia 63,1%), media 4 s, al netto di Manuel 2 like, 0 commenti, 0 salvataggi, 0 follow; 97,6% non
 follower; 82,4% tab Reels, 16% Esplora; 18-24 29%, 25-34 47,5%, 35-44 13%, 45-54 9,2%. Curva: ~45% arriva alla fine,
 nessun crollo iniziale. Aprire sull'alzata con il numero ha tolto ~19 punti di salti; ancora sopra il 35%. Lunga alle ~21.
+Decisione 17/12: CORTA V3 archiviata da Manuel. Si tiene l'apertura sullo squat 200; la LUNGA viene rimontata con voce piu' veloce (1,15x) e tagli stretti su pause/respiri (brief: sezione V4).
