@@ -84,3 +84,13 @@ Z = zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709 ... ,zscale=t=bt709:
 8 Z tonemap=reinhard:param=0.6:desat=0 | 9 Z npl=203 hable + eq=gamma=1.15:contrast=1.05 |
 10 M,eq=contrast=1.1:brightness=0.02:saturation=0.95,colortemperature=temperature=6000
 SCELTA DI MANUEL (17/12): opzione 6 = zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p
+
+## Pubblicazione V3 (17/12)
+Copertina C (squat 200 | addome, "NON SOLO ESTETICA" + "LA ROUTINE ADDOME CHE USO"). Corta pubblicata per prima il
+17/12; lunga qualche ora dopo (~21). Caption corretta da Manuel:
+"Quasi tutti allenano l'addome per vederlo allo specchio. Ma va allenato prima di tutto per quello che deve reggere. /
+Quando hai un carico sulla schiena, il busto deve restare un blocco unico: e' l'addome che tiene ferma la colonna e porta
+la spinta delle gambe fino al bilanciere. Per questo lo lavoro in tutte le direzioni: flessione, estensione, rotazione e
+isometria, con il carico che sale ogni settimana. / L'estetica arriva lo stesso. In piu' ti ritrovi un core che lavora
+davvero. / Commenta ADDOME e ti mando la routine che uso 💪"
+Commento fissato: "Commenta ADDOME e ti mando la routine che uso io: 2 sedute, esercizi e progressioni settimana per settimana 👇"
