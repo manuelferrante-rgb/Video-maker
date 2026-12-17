@@ -1,7 +1,7 @@
 # Reel post gara Elia e Nico (gara sabato 19/12/2026) - idee (17/12)
 
 Fonte: linee guida gara mandate da Manuel agli atleti (orari, pesa, alimentazione, riscaldamento, ramping e chiamate
-MU 20/23,75/27 - chin up 57,5/62,5/67,5 - dip 87,5/95/100 - squat 165/175/185). Da confermare di chi sono i numeri.
+MU 20/23,75/27 - chin up 57,5/62,5/67,5 - dip 87,5/95/100 - squat 165/175/185). I numeri e le linee guida sono di NICO (streetlifting). Elia = stacco PL, reel a parte (brief_editor_elia_stacco.md).
 
 Regole che valgono (dai dati): primo fotogramma = alzata vera di gara con UN numero; niente scheda scura nei primi 3 s;
 la cosa da salvare a schermo entro l'8 s; 13-15 s; animazioni a linee bianche + arancio dopo il gancio; CTA che offre.
@@ -39,3 +39,25 @@ Piano: Idea 1 come primo reel (lun 21/12), Idea 2 come secondo (stesso girato). 
 
 ## Da sapere da Manuel dopo la gara
 Di chi sono le chiamate scritte; risultati (alzate valide/nulle, totale, piazzamento); username di Elia e Nico (collab).
+
+## DECISIONE 17/12 (Manuel): serie "GARA" su Nico
+Reel principale = come prepararti alla gara a 360 gradi; poi reel separati sui singoli punti. Struttura:
+### Reel 1 "La giornata di gara di Nico" (~15 s, voce di Manuel registrata dopo la gara)
+| # | Voce (bozza, da adattare ai risultati) | Video / grafica |
+|---|---|---|
+| 1 GANCIO | "Nico ha chiuso [KG] di [alzata] in gara. Questa e' tutta la sua giornata." | 3a valida a schermo intero gia' in movimento, "[KG]" unico numero |
+| 2 | "Alle 7 la pesa: entrate dichiarate, attrezzatura controllata il giorno prima." | bilancia / borsa pronta. Linea del tempo in alto (y 300-560) parte: 7:00 PESA |
+| 3 | "Subito riso, olio, sale e affettati. Poca acqua prima del muscle up." | vaschetta, borraccia. + 7:30 RICARICA |
+| 4 | "Poi il ramping: piu' sale il peso, meno ripetizioni." | elastici, serie con peso visibile; scala animata 5-5-4-3-2-1. + 8:30 RISCALDAMENTO |
+| 5 | "Tra un'alzata e l'altra zuccheri veloci. Dopo le trazioni, piu' acqua e sale." | caramella in mano, maltodestrine. + 9:30 GARA |
+| 6 FINE | "Cosi' arrivi all'ultima alzata ancora carico." | squat finale -> loop sul gancio. Linea del tempo completa ferma 1,5 s |
+CTA fissa dal 7 s (y ~1420-1480): "SCRIVI GARA: TI MANDO LA CHECKLIST" (= linee guida di Manuel in PDF brandizzato,
+da preparare). Collab con Nico.
+### Separati (uno a settimana, stesso girato + parlato di Manuel)
+- 2 Cosa mangiare in gara (timeline cibo/acqua/sale/zuccheri/caffeina).
+- 3 Il ramping e le 3 chiamate (come scegli 1a sicura, 2a, 3a; dati veri di Nico).
+- 4 Pesa e attrezzatura: cosa controllare il giorno prima (certificato, cintura, gomitiere, ginocchiere).
+- 5 La settimana prima (sonno, scarico): serve il dato reale da Manuel.
+Shot list in piu': venerdi' sera Nico filma la borsa pronta (cintura, ginocchiere, gomitiere, certificato, cibo).
+Calendario proposto: lun 21 Reel 1 GARA, mar 22 ADDOME V4 di nuovo come trial (copertina nuova), poi Elia e squat
+"Michael Jackson" appena arrivano i file, gio/sab i separati.
