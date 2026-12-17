@@ -654,3 +654,8 @@ follower; 82,4% tab Reels, 16% Esplora; 18-24 29%, 25-34 47,5%, 35-44 13%, 45-54
 nessun crollo iniziale. Aprire sull'alzata con il numero ha tolto ~19 punti di salti; ancora sopra il 35%. Lunga alle ~21.
 Decisione 17/12: CORTA V3 archiviata da Manuel. Si tiene l'apertura sullo squat 200; la LUNGA viene rimontata (V4) con voce 1,15x e tagli stretti su pause/respiri, poi pubblicata come trial.
 Musica 17/12 (ADDOME V4): scelta finale "Sport Power" (infractionnocopyrightmusic, 139K reel), volume 6, strumentale, parte bassa: l'hook si sente (~0,5 s), poi base strumentale. Brano senza copyright: usabile anche nelle sponsorizzate (con GTA/Nickelback no). Da confrontare nei salti.
+Avviso Instagram 17/12 sera sulla V4: "Your trial reel won't get much reach because it looks like something you've
+shared before" (stessa apertura squat 200 e stessa copertina C della corta V3 archiviata lo stesso giorno). Un contenuto
+ARCHIVIATO conta ancora come gia' pubblicato. Regola: un rimontaggio deve cambiare primo fotogramma (altra clip/altra
+ripetizione), copertina e audio rispetto alle versioni gia' uscite, e non uscire lo stesso giorno. Trial V4: dati non
+validi per giudicare il reel; ADDOME in pausa, si riprende piu' avanti con girato nuovo.
