@@ -69,6 +69,8 @@ Caption:
   Ora lavoriamo con i fermi in incastro e lo stacco da rialzo con l'elastico: se non resta in spinta, l'elastico lo
   tira avanti e se ne accorge subito 💪
 
+  Salvalo: ti servira' al prossimo stacco.
+
   Se anche a te il bilanciere scappa in avanti, commenta STACCO: ti mando in DM le due varianti che stiamo usando
   e come applicarle al tuo caso 👇
 Commento fissato: "Commenta STACCO e ti mando in DM le due varianti che stiamo usando con Elia (fermo in incastro e stacco con l'elastico) e come applicarle al tuo caso 👇"
