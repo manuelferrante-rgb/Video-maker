@@ -658,4 +658,4 @@ Avviso Instagram 17/12 sera sulla V4: "Your trial reel won't get much reach beca
 shared before" (stessa apertura squat 200 e stessa copertina C della corta V3 archiviata lo stesso giorno). Un contenuto
 ARCHIVIATO conta ancora come gia' pubblicato. Regola: un rimontaggio deve cambiare primo fotogramma (altra clip/altra
 ripetizione), copertina e audio rispetto alle versioni gia' uscite, e non uscire lo stesso giorno. Trial V4: dati non
-validi per giudicare il reel; ADDOME in pausa, si riprende piu' avanti con girato nuovo.
+validi per giudicare il reel. Manuel tiene la V4 (gli piace): si riprova come trial tra qualche giorno.

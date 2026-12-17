@@ -12,7 +12,7 @@ ADDOME (in corso)
   "NON SOLO ESTETICA" + "LA ROUTINE ADDOME CHE USO". Caption e commento fissato (CTA "Scrivi ADDOME nei commenti") nel
   brief. A chi commenta: prima una domanda ("Tu adesso come lo alleni l'addome?"), poi il link della base
   (`projects/protocolli.md`); Manuel dice "vai" per l'invio. La completa e' a pagamento: link e prezzo quando sara' sul sito.
-- 17/12 sera: Instagram ha segnalato la V4 come "simile a un contenuto gia' condiviso" (reach limitata): dati non validi, ADDOME in pausa. (Prima: DA CHIEDERE salti della V4 dopo ~24 ore (e se finisce sotto il 35% -> feed). Proposta ancora aperta: storia di
+- 17/12 sera: Instagram ha segnalato la V4 come "simile a un contenuto gia' condiviso" (reach limitata): dati non validi. Manuel tiene la V4 (gli piace): la si ripubblica come trial tra qualche giorno. (Prima: DA CHIEDERE salti della V4 dopo ~24 ore (e se finisce sotto il 35% -> feed). Proposta ancora aperta: storia di
   supporto il giorno dopo (slider/sondaggio "ESTETICA o FORZA?" + reel).
 PANCA (leg drive) e TRAZIONI (ti allontani dalla sbarra)
 - Pubblicati; storie fatte (`stories_panca_16dic.py`, `stories_trazioni_15dic.py`). Date a Manuel le risposte in DM per
