@@ -179,3 +179,5 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 | addome.mov (Live, specchio) | 0,15-2,0 | addome v1/v2 (gancio + ponte) |
 | IMG_9956 russian twist landmine / IMG_9790 leg raises / IMG_9865 sit-up GHD / IMG_9867 pallof / IMG_9473 landmine twist / IMG_5524 plank / IMG_9958 side hyper / IMG_9469 GHD | 1,0 / 13,5 / 29,5 / 10,3 / 16,6 / 4,0 / 6,5 / 6,6 (+~0,5-1,5 s) | addome v1/v2 |
 | IMG_9787 Jefferson curl | 7,8-8,4 | addome v2 ("360 gradi") |
+| IMG_6947 squat 200 kg (luci rosa, HLG) | 18,55-21,2 (3a ripetizione) | addome corta/lunga V3 (apertura + ponte) |
+| IMG_9454 good morning / IMG_9462 side bend | 1,8 / 10,75 (+0,6 s) | addome lunga V3 ("360 gradi") |

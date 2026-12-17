@@ -74,3 +74,10 @@ Due trial: V1 5,6 s (addome -> 6 esercizi -> CTA dal 3 s), V2 9,5 s (addome -> 3
 ISOMETRIA -> CTA). Voce a 1,03x con tutte le pause tagliate: con le frasi registrate le durate escono piu' corte del
 brief (7/13 s). La chiusura della V2 e' presa dalla V1 (nella take V2 si sente "Scrimi"). Addome zoom 3,0->3,1 su
 (605,1140): piu' largo si vede il bordo dello specchio. Sottotitoli del gancio a y 470 (sopra l'addome), poi 1310.
+
+## Addome V3 (17/12, `projects/addome_v3.py corta|lunga`)
+Dopo V1 63% / V2 73% di salti: apre sullo squat 200 kg (IMG_6947, Drive cartella addome, 3a ripetizione da 18,7) con
+colore scelto da Manuel (tonemap hable, filtro esatto in HABLE) e ritaglio fisso 1860x3307 da x 200 y 0 (pre-render
+`src_addome/sq200_cut.mp4`), "200 KG" + "L'ADDOME CHE REGGE 200 KG" fissi; addome zoom 3,8 senza telefono; CTA
+"COMMENTA ADDOME: TE LA MANDO" (39 px: piu' grande esce da x 120-900). Corta 5,8 s, lunga 9,8 s (voce 1,0x senza pause:
+piu' lunghe di cosi' non vengono). Lunga: CTA sul pallof (sul side hyper copriva la faccia).
