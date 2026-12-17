@@ -265,11 +265,11 @@ def top_layer():
     lab_tib = [k.label_img("LONTANO", k.BLACK, size=44, padx=22), k.label_img("DALLA TIBIA", k.ORANGE, size=44, padx=22)]
     lab_sp = k.label_img("SPALLA AVANTI", k.BLACK, size=48, padx=24)
     lab_com = k.label_img("BARICENTRO", k.ORANGE, size=46, padx=24)
-    lab_fermo = k.label_img("FERMO IN INCASTRO", k.ORANGE, size=48, padx=24)
-    lab_ri = k.label_img("STACCO DA RIALZO", k.BLACK, size=52, padx=26)
-    lab_el = k.label_img("+ ELASTICO", k.ORANGE, size=52, padx=26)
-    lab_sn = [k.label_img("SE NON SPINGI,", k.BLACK, size=52, padx=26),
-              k.label_img("TI BUTTA AVANTI", k.ORANGE, size=52, padx=26)]
+    lab_fermo = k.label_img("FERMO IN INCASTRO", k.ORANGE, size=36, padx=20)
+    lab_ri = k.label_img("STACCO DA RIALZO", k.BLACK, size=32, padx=18)
+    lab_el = k.label_img("+ ELASTICO", k.ORANGE, size=32, padx=18)
+    lab_sn = [k.label_img("SE NON SPINGI,", k.BLACK, size=32, padx=18),
+              k.label_img("TI BUTTA AVANTI", k.ORANGE, size=32, padx=18)]
 
     def fn(im, t):
         if t < T[2]:                                       # 1-2) gara a tutto schermo (180 nullo, tempo reale)
@@ -334,27 +334,27 @@ def top_layer():
             u = t - T[6]
             up = k.ease((u - 0.35) / 0.4)
             pose = pose_mix("good", "lift", up)
-            draw_fig(im, (430, 790), 0.8, pose)
+            draw_fig(im, (380, 830), 0.55, pose)   # sotto il titolo SALVALO (300-470)
             tu = (u - 0.75) / 1.4                          # il timer si riempie (2 s di fermo, accelerati)
             if u > 0.6:
                 def ft(d, P_, ss):
-                    ring(d, P_, ss, (840, 560), 88, tu, k.ORANGE, 12)
-                k.aa(im, (730, 450, 950, 670), ft)
+                    ring(d, P_, ss, (790, 610), 66, tu, k.ORANGE, 10)
+                k.aa(im, (710, 530, 870, 690), ft)
                 f = k.font(k.F_BI, 64)
                 tx = Image.new("RGBA", (200, 90), (0, 0, 0, 0))
                 ImageDraw.Draw(tx).text((100, 45), "2 s", font=f, fill=WH + (255,), anchor="mm")
-                k.put(im, tx, 840, 562, k.pop((u - 0.6) / 0.28))
-            k.put(im, lab_fermo, 540, 292, k.pop((u - 0.1) / 0.28))
+                k.put(im, tx, 790, 612, k.pop((u - 0.6) / 0.28))
+            k.put(im, lab_fermo, 790, 740, k.pop((u - 0.1) / 0.28))
         elif t < T_BR:                                     # 8-9) rialzo + elastico a tutto schermo
-            o, s = (470, 1190), 1.12
+            o, s = (560, 1190), 1.12
             if t < T[8]:
                 u = t - T[7]
                 pose = POSES["good"]
                 eb = k.ease((u - 1.25) / 0.4)              # "con l'elastico": l'elastico si aggancia
                 draw_fig(im, o, s, pose, block=34, band=(48, eb) if eb > 0 else None)
-                k.put(im, lab_ri, 540, 320, k.pop((u - 0.1) / 0.28))
+                k.put(im, lab_ri, 240, 700, k.pop((u - 0.1) / 0.28))
                 if u > 1.25:
-                    k.put(im, lab_el, 540, 405, k.pop((u - 1.25) / 0.28))
+                    k.put(im, lab_el, 240, 756, k.pop((u - 1.25) / 0.28))
             else:
                 u = t - T[8]
                 up = k.ease((u - 0.2) / 0.5)
@@ -370,11 +370,11 @@ def top_layer():
                                 width=13, head=40, accent=k.ORANGE)
                     k.aa(im, (a2[0] - 160, a2[1] - 60, a2[0] + 160, a2[1] + 60), fa)
                     s2 = k.pop((u - 1.35) / 0.28)
-                    k.put(im, lab_sn[0], 540, 320, s2)
-                    k.put(im, lab_sn[1], 540, 405, s2)
+                    k.put(im, lab_sn[0], 240, 700, s2)
+                    k.put(im, lab_sn[1], 240, 756, s2)
                 else:
-                    k.put(im, lab_ri, 540, 320, 1)
-                    k.put(im, lab_el, 540, 405, 1)
+                    k.put(im, lab_ri, 240, 700, 1)
+                    k.put(im, lab_el, 240, 756, 1)
         else:                                              # ponte: la gara subito prima del primo fotogramma
             fr = TOP.frame("bridge", G28, HOOK_SS - BR, T_BR)
             im.paste(k.zoom(fr, HZ0, HC), (0, 0))
@@ -384,9 +384,55 @@ def top_layer():
     return fn
 
 
+def save_title():
+    """Dal fermo alla fine (non nel ponte): riquadro arancio x 90-990, y 300-470, 2 righe + segnalibro che si
+    riempie con un tap (Manuel 17/12)."""
+    f = k.font(k.F_BI, 54)
+    box = Image.new("RGBA", (900, 170), k.ORANGE + (255,))
+    d = ImageDraw.Draw(box)
+    for i, ln in enumerate(("SALVALO: TI SERVIRÀ", "AL PROSSIMO STACCO")):
+        d.text((540, 54 + i * 64), ln, font=f, fill=WH + (255,), anchor="mm")
+    taps = [T[6] + 0.4, T_END - 1.5]
+    BM = (125, 85)                                      # centro del segnalibro dentro il riquadro
+
+    def mark(filled, sc):
+        def fn(d2, P_, ss):
+            w, h = 30 * sc, 44 * sc
+            cx, cy = BM
+            pts = [(cx - w, cy - h), (cx + w, cy - h), (cx + w, cy + h), (cx, cy + h - 22 * sc), (cx - w, cy + h)]
+            if filled:
+                d2.polygon([P_(*p) for p in pts], fill=WH + (255,))
+            d2.line([P_(*p) for p in pts + [pts[0]]], fill=WH + (255,), width=int(8 * sc) * ss, joint="curve")
+        return fn
+
+    def fn(im, t):
+        if not (T[6] <= t < T_BR):
+            return
+        lay = box.copy()
+        filled = t >= taps[0]
+        sc = 1.0
+        for tp in taps:
+            v = t - tp
+            if 0 <= v < 0.35:
+                sc = 1 + 0.18 * math.sin(math.pi * v / 0.35)          # rimbalzo
+        k.aa(lay, (BM[0] - 70, BM[1] - 80, BM[0] + 70, BM[1] + 80), mark(filled, sc))
+        for tp in taps:                                            # cerchio del tap che si allarga e sparisce
+            v = t - tp
+            if 0 <= v < 0.45:
+                r = 20 + 70 * k.ease_out(v / 0.45)
+                al = int(230 * (1 - v / 0.45))
+
+                def fc(d2, P_, ss, r=r, al=al):
+                    d2.ellipse([P_(BM[0] - r, BM[1] - r), P_(BM[0] + r, BM[1] + r)], outline=WH + (al,),
+                               width=6 * ss)
+                k.aa(lay, (BM[0] - 95, BM[1] - 95, BM[0] + 95, BM[1] + 95), fc)
+        k.put(im, lay, 540, 385, k.pop((t - T[6]) / 0.28))
+    return fn, taps
+
+
 def cta_img():
-    f = k.font(k.F_BI, 32)      # Manuel 17/12: "COMMENTA STACCO: TI MANDO I 2 ESERCIZI"
-    parts = [("COMMENTA STACCO: ", k.ORANGE), ("TI MANDO I 2 ESERCIZI", WH)]
+    f = k.font(k.F_BI, 30)      # Manuel 17/12: "COMMENTA STACCO: TI MANDO LE 2 VARIANTI"
+    parts = [("COMMENTA STACCO: ", k.ORANGE), ("TI MANDO LE 2 VARIANTI", WH)]
     w = sum(f.getlength(p) for p, _ in parts)
     im = Image.new("RGBA", (int(w + 44), 64), k.BLACK + (255,))
     d = ImageDraw.Draw(im)
@@ -428,11 +474,13 @@ def build():
     last = [p for p in pages if p[0][0] == "se"][0]
     fix = iter([17.07, 17.24, 17.40, 17.62, 17.72, 18.27, 18.36, 18.66, 18.75])
     last[:] = [(w, next(fix) if tt is not None else None) for w, tt in last]
-    L = [top_layer(), cta(), vo.kara_layer(pages, y=sub_y, size=70, end=T_END, maxw=980, first_from=0.0)]
+    st, taps = save_title()
+    L = [top_layer(), cta(), st, vo.kara_layer(pages, y=sub_y, size=70, end=T_END, maxw=980, first_from=0.0)]
     sw = 0.06
     sfx = [(T[2] - 0.05, "swoosh", sw), (T[3], "comparsa", 0.10), (T[3] + 0.55, "disegno", 0.07),
            (T[3] + 1.5, "pop", 0.12), (T[4] - 0.05, "swoosh", sw), (T[4] + 0.6, "pop", 0.10),
-           (T[5] + 0.1, "trascina", 0.08), (T5B_ANIM - 0.05, "swoosh", sw), (T[6] - 0.05, "swoosh", sw), (T[6] + 0.1, "pop", 0.10),
+           (T[5] + 0.1, "trascina", 0.08), (T5B_ANIM - 0.05, "swoosh", sw), (T[6] - 0.05, "swoosh", sw), (T[6] + 0.05, "pop", 0.12),
+           (taps[0], "pop", 0.05), (taps[1], "pop", 0.05),
            (T[6] + 0.75, "tick", 0.06), (T[7] - 0.05, "swoosh", sw), (T[7] + 0.1, "pop", 0.10),
            (T[7] + 1.3, "pop", 0.10), (T[8] + 1.35, "trascina", 0.09), (T_CTA, "pop", 0.14),
            (T_BR - 0.05, "swoosh", sw)]
