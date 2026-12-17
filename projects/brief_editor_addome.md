@@ -83,3 +83,4 @@ Z = zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709 ... ,zscale=t=bt709:
 4 M,curves=preset=medium_contrast | 5 4 + eq=saturation=1.12 | 6 Z tonemap=hable:desat=0 | 7 Z tonemap=mobius:desat=0 |
 8 Z tonemap=reinhard:param=0.6:desat=0 | 9 Z npl=203 hable + eq=gamma=1.15:contrast=1.05 |
 10 M,eq=contrast=1.1:brightness=0.02:saturation=0.95,colortemperature=temperature=6000
+SCELTA DI MANUEL (17/12): opzione 6 = zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p
