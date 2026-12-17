@@ -26,15 +26,15 @@ SQ_SS = 19.0 - 18.5
 BRIDGE = 0.15
 
 EX = {   # (file, inizio, centro zoom, zoom)
-    "goodmorning": (X(9454), 1.8, (420, 860), 1.2),     # testa sotto i titoli impilati
+    "ghd": (X(9469), 6.6, (480, 1150), 1.3),          # GHD con manubrio
     "jefferson": (X(9787), 7.8, (450, 1000), 1.3),
-    "sidebend": (X(9462), 10.75, (540, 900), 1.15),
+    "sidebend": (X(9462), 10.75, (540, 835), 1.15),   # testa sotto i titoli impilati
     "russian": (X(9956), 1.0, (540, 1100), 1.15),
     "landmine": (X(9473), 16.6, (540, 960), 1.0),
     "situp": (X(9865), 29.5, (520, 1100), 1.25),
     "legraise": (X(9790), 13.5, (540, 900), 1.35),
     "plank": (X(5524), 4.0, (420, 1050), 1.3),
-    "pallof": (X(9867), 10.3, (540, 1000), 1.1),
+    "pallof": (X(9867), 10.3, (491, 1000), 1.1),     # faccia a destra dei titoli impilati
     "sidehyper": (X(9958), 6.3, (540, 1060), 1.1),    # addome laterale alla GHD
 }
 
@@ -73,14 +73,16 @@ def cuts(names, t0, t1):
 def shots():
     out = [dict(t0=0.0, t1=T[1], src=SQ, ss=SQ_SS, sp=1.0, hdr=False),
            dict(t0=T[1], t1=T_ADD, src=ADD, ss=ADD_SS, sp=1.0, z0=ADD_Z[0], z1=ADD_Z[1], c=ADD_C),
-           ex_shot("pallof", T_ADD, T[2])]
-    # Manuel 17/12: sit-up GHD -> torsioni -> addome laterale alla GHD (side hyper) -> plank zavorrato -> good morning;
-    # niente Jefferson curl; un esercizio per frase, cosi' scorre senza intoppi
-    out += [ex_shot("situp", T[2], T[3]),          # "Lavoro a 360 gradi"
-            ex_shot("russian", T[3], T[4]),        # "torsioni"
+           ex_shot("russian", T_ADD, T[2])]           # "ma anche rinforzo"
+    # Manuel 17/12 (2): sit-up GHD -> GHD con manubrio -> torsioni col pallof -> side hyper -> plank -> side bend con
+    # manubrio + leg raises in chiusura; niente good morning ne' Jefferson curl
+    t_m = (T[2] + T[3]) / 2
+    out += [ex_shot("situp", T[2], t_m), ex_shot("ghd", t_m, T[3]),   # "Lavoro a 360 gradi"
+            ex_shot("pallof", T[3], T[4]),         # "torsioni" (anti-rotazione)
             ex_shot("sidehyper", T[4], T[5]),      # "flessioni" (flessione laterale)
-            ex_shot("plank", T[5], T[6]),          # "e isometria"
-            ex_shot("goodmorning", T[6], T_BR)]    # CTA
+            ex_shot("plank", T[5], T[6])]          # "e isometria"
+    t_c = (T[6] + T_BR) / 2
+    out += [ex_shot("sidebend", T[6], t_c), ex_shot("legraise", t_c, T_BR)]   # CTA
     out.append(dict(t0=T_BR, t1=T_END + 0.1, src=SQ, ss=SQ_SS - BRIDGE, sp=1.0, hdr=False))
     return out
 
@@ -109,7 +111,8 @@ def titles():
         shown = [(w, t0) for w, t0 in words if t >= t0]
         for i, (w, t0) in enumerate(shown):
             col = k.ORANGE if i == len(shown) - 1 else k.BLACK
-            k.put(im, imgs[(w, col)], 540, ys[i], k.pop((t - t0) / 0.15))
+            img = imgs[(w, col)]   # allineati a sinistra (x da 70): al centro coprivano la faccia sul pallof
+            k.put(im, img, 70 + img.width / 2, ys[i], k.pop((t - t0) / 0.15))
     return fn
 
 
@@ -144,11 +147,11 @@ def build():
             if 0 < p[i0][1] - gt < 0.4:
                 p[i0] = (p[i0][0], gt)
     # squat: sotto il mento; addome: sulla tuta; esercizi: sopra la CTA
-    kara = vo.kara_layer(pages, y=lambda t: 1440 if t < T[1] else (1470 if t < T_ADD or T[4] <= t < T[5] else 1310), size=72,
+    kara = vo.kara_layer(pages, y=lambda t: 1440 if t < T[1] else (1470 if t < T_ADD or T[4] <= t < T[5] else 1310), size=72, first_from=0.0,
                          end=T_BR, maxw=960)
 
     def subs(im, t):
-        if t >= T_SUB:                   # niente sottotitoli nel primo secondo, poi da inizio pagina
+        if True:                         # Manuel 17/12: sottotitoli dal primo fotogramma
             kara(im, t)
     L = [hook_layer(), titles(), cta(), subs]
     sh = shots()
