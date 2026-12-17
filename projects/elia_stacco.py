@@ -31,10 +31,11 @@ PIECES = [
     (P, 86.99, 89.84, "Guarda come il bilanciere | è lontano dalla tibia."),
     (P, 91.55, 93.35, "La spalla / è troppo avanti:"),
     (P, 93.99, 97.13, "appena si stacca / il bilanciere da terra, | slitta in avanti."),
-    (P, 103.85, 105.70, "Adesso sappiamo / come risolverlo."),
-    (P, 173.12, 175.80, "Inseriremo delle varianti | con il fermo in incastro"),
-    (P, 193.30, 196.36, "e uno stacco da rialzo / con l'elastico."),
-    (P, 204.56, 208.55, "E con l'elastico, | se non rimani in spinta, / ti butta in avanti."),
+    # Manuel 17/12: tolta "Adesso sappiamo come risolverlo"; "E con l'elastico" ripetuto tolto (frase unita);
+    # piu' veloci le frasi dove parla lento (fino a "slitta in avanti" resta 1,1x)
+    (P, 173.12, 175.80, "Inseriremo delle varianti | con il fermo in incastro", 1.2),
+    (P, 193.30, 196.36, "e uno stacco da rialzo / con l'elastico:", 1.25),
+    (P, 206.05, 208.55, "se non rimani in spinta, / ti butta in avanti.", 1.2),
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.14)
 G = vo.groups(VOICE)
@@ -48,7 +49,7 @@ HOOK_SS = HOOK_END_SRC - T[2]
 HZ0, HZ1, HC = 1.40, 1.50, (470, 1250)
 T5B_ANIM = T[6] - 1.0               # ultimo secondo della frase 5: animazione del baricentro
 
-SPLIT_I = (2, 6, 7)                 # frasi in split (Manuel sotto)
+SPLIT_I = (2, 6)                 # frasi in split (Manuel sotto)
 SPLIT = lambda t: any(T[i] <= t < T[i + 1] for i in SPLIT_I)
 
 # ------------------------------------------------------------------ Manuel nella meta' bassa (scala 1,0)
@@ -206,22 +207,16 @@ def draw_fig(im, o, s, pose, alpha=1.0, block=0, com=None, band=None, plate_col=
             x0, y0 = X((-120, block))
             x1, y1 = X((95, 0))
             d.rectangle([P_(x0, y0), P_(x1, y1)], outline=k.ORANGE + (al,), width=max(int(5 * s), 2) * ss)
-        if band:
+        if band:   # elastico agganciato sotto i piedi e passato SOPRA il bilanciere (Manuel 17/12)
             ax, ba = band
-            anc = X((ax, 0))
-            d.ellipse([P_(anc[0] - 10 * s, anc[1] - 10 * s), P_(anc[0] + 10 * s, anc[1] + 10 * s)],
-                      fill=k.ORANGE + (int(al * ba),))
-            n = 14
-            pts = []
-            for j in range(n + 1):
-                u = j / n
-                p = lerp_pt(bar, anc, u)
-                nx, ny = anc[1] - bar[1], -(anc[0] - bar[0])
-                L = math.hypot(nx, ny) or 1
-                w = 7 * s * math.sin(j * math.pi / 1.0) * (1 if j % 2 else -1) * (0 < j < n)
-                pts.append((p[0] + nx / L * w, p[1] + ny / L * w))
-            d.line([P_(*p) for p in pts], fill=k.ORANGE + (int(al * ba),), width=max(int(6 * s), 2) * ss,
-                   joint="curve")
+            anc = X((ax, block))
+            rb = 22 * s
+            ca = int(al * ba)
+            w_ = max(int(9 * s), 2) * ss
+            d.line([P_(*anc), P_(bar[0] - rb, bar[1])], fill=k.ORANGE + (ca,), width=w_)
+            d.line([P_(*anc), P_(bar[0] + rb, bar[1])], fill=k.ORANGE + (ca,), width=w_)
+            d.arc([P_(bar[0] - rb, bar[1] - rb), P_(bar[0] + rb, bar[1] + rb)], start=180, end=360,
+                  fill=k.ORANGE + (ca,), width=w_)
         # disco (dietro le gambe)
         pc = plate_col or WH
         d.ellipse([P_(bar[0] - R_PL * s, bar[1] - R_PL * s), P_(bar[0] + R_PL * s, bar[1] + R_PL * s)],
@@ -270,7 +265,6 @@ def top_layer():
     lab_tib = [k.label_img("LONTANO", k.BLACK, size=44, padx=22), k.label_img("DALLA TIBIA", k.ORANGE, size=44, padx=22)]
     lab_sp = k.label_img("SPALLA AVANTI", k.BLACK, size=48, padx=24)
     lab_com = k.label_img("BARICENTRO", k.ORANGE, size=46, padx=24)
-    lab_all = k.label_img("GIÀ IN ALLENAMENTO", k.BLACK, size=44, padx=22)
     lab_fermo = k.label_img("FERMO IN INCASTRO", k.ORANGE, size=48, padx=24)
     lab_ri = k.label_img("STACCO DA RIALZO", k.BLACK, size=52, padx=26)
     lab_el = k.label_img("+ ELASTICO", k.ORANGE, size=52, padx=26)
@@ -335,13 +329,9 @@ def top_layer():
                      dash=18, glow=False)
             c = g["X"]((lerp(10, 112, v), 300))
             k.put(im, lab_com, c[0] + 230, c[1] + 40, k.pop((u - 0.1) / 0.3))
-        elif t < T[7]:                                     # 6) split: lo stesso errore in allenamento
-            fr = TOP.frame("sr2", SR2, 7.1, T[6])
-            im.paste(fr.crop((0, 520, 1080, 1480)), (0, 0))
-            k.put(im, lab_all, 540, 330, k.pop((t - T[6] - 0.15) / 0.28))
-        elif t < T[8]:                                     # 7) split: fermo in incastro, timer 2 s
+        elif t < T[7]:                                     # 7) split: fermo in incastro, timer 2 s
             ImageDraw.Draw(im).rectangle([0, 0, 1080, 960], fill=DARKC)
-            u = t - T[7]
+            u = t - T[6]
             up = k.ease((u - 0.35) / 0.4)
             pose = pose_mix("good", "lift", up)
             draw_fig(im, (430, 790), 0.8, pose)
@@ -356,21 +346,21 @@ def top_layer():
                 k.put(im, tx, 840, 562, k.pop((u - 0.6) / 0.28))
             k.put(im, lab_fermo, 540, 292, k.pop((u - 0.1) / 0.28))
         elif t < T_BR:                                     # 8-9) rialzo + elastico a tutto schermo
-            o, s = (470, 1160), 1.25
-            if t < T[9]:
-                u = t - T[8]
+            o, s = (470, 1190), 1.12
+            if t < T[8]:
+                u = t - T[7]
                 pose = POSES["good"]
-                eb = k.ease((u - 1.35) / 0.5)              # "con l'elastico": l'elastico si aggancia
-                draw_fig(im, o, s, pose, block=34, band=(400, eb) if eb > 0 else None)
+                eb = k.ease((u - 1.25) / 0.4)              # "con l'elastico": l'elastico si aggancia
+                draw_fig(im, o, s, pose, block=34, band=(48, eb) if eb > 0 else None)
                 k.put(im, lab_ri, 540, 320, k.pop((u - 0.1) / 0.28))
-                if u > 1.35:
-                    k.put(im, lab_el, 540, 405, k.pop((u - 1.35) / 0.28))
+                if u > 1.25:
+                    k.put(im, lab_el, 540, 405, k.pop((u - 1.25) / 0.28))
             else:
-                u = t - T[9]
+                u = t - T[8]
                 up = k.ease((u - 0.2) / 0.5)
-                fail = k.ease((u - 1.55) / 0.55)           # "ti butta in avanti"
+                fail = k.ease((u - 1.35) / 0.4)           # "ti butta in avanti"
                 pose = pose_mix("good", "lift", up) if fail <= 0 else pose_mix("lift", "slide", fail)
-                g = draw_fig(im, o, s, pose, block=34, band=(400, 1))
+                g = draw_fig(im, o, s, pose, block=34, band=(48, 1))
                 if fail > 0:
                     b = g["bar"]
                     a2 = (b[0] + 40, b[1] - 170)
@@ -379,7 +369,7 @@ def top_layer():
                         k.arrow(d, P_, ss, [(a2[0] - 120, a2[1]), (a2[0] + 90, a2[1])], pr, color=k.ORANGE,
                                 width=13, head=40, accent=k.ORANGE)
                     k.aa(im, (a2[0] - 160, a2[1] - 60, a2[0] + 160, a2[1] + 60), fa)
-                    s2 = k.pop((u - 1.55) / 0.28)
+                    s2 = k.pop((u - 1.35) / 0.28)
                     k.put(im, lab_sn[0], 540, 320, s2)
                     k.put(im, lab_sn[1], 540, 405, s2)
                 else:
@@ -434,14 +424,17 @@ def build():
             i0 = next(i for i, (w, tt) in enumerate(p) if tt is not None)
             if 0 < p[i0][1] - gt < 0.4:
                 p[i0] = (p[i0][0], gt)
+    # ultima frase: l'ASR non sente "in" di "in spinta" e sballa il karaoke -> tempi dalla ritrascrizione dell'uscita
+    last = [p for p in pages if p[0][0] == "se"][0]
+    fix = iter([17.07, 17.24, 17.40, 17.62, 17.72, 18.27, 18.36, 18.66, 18.75])
+    last[:] = [(w, next(fix) if tt is not None else None) for w, tt in last]
     L = [top_layer(), cta(), vo.kara_layer(pages, y=sub_y, size=70, end=T_END, maxw=980, first_from=0.0)]
     sw = 0.06
     sfx = [(T[2] - 0.05, "swoosh", sw), (T[3], "comparsa", 0.10), (T[3] + 0.55, "disegno", 0.07),
            (T[3] + 1.5, "pop", 0.12), (T[4] - 0.05, "swoosh", sw), (T[4] + 0.6, "pop", 0.10),
-           (T[5] + 0.1, "trascina", 0.08), (T5B_ANIM - 0.05, "swoosh", sw), (T[6] - 0.05, "swoosh", sw),
-           (T[6] + 0.15, "pop", 0.10), (T[7] - 0.05, "swoosh", sw), (T[7] + 0.1, "pop", 0.10),
-           (T[7] + 0.75, "tick", 0.06), (T[8] - 0.05, "swoosh", sw), (T[8] + 0.1, "pop", 0.10),
-           (T[8] + 1.35, "pop", 0.10), (T[9] + 1.55, "trascina", 0.09), (T_CTA, "pop", 0.14),
+           (T[5] + 0.1, "trascina", 0.08), (T5B_ANIM - 0.05, "swoosh", sw), (T[6] - 0.05, "swoosh", sw), (T[6] + 0.1, "pop", 0.10),
+           (T[6] + 0.75, "tick", 0.06), (T[7] - 0.05, "swoosh", sw), (T[7] + 0.1, "pop", 0.10),
+           (T[7] + 1.3, "pop", 0.10), (T[8] + 1.35, "trascina", 0.09), (T_CTA, "pop", 0.14),
            (T_BR - 0.05, "swoosh", sw)]
     print({f"T{i}": round(x, 2) for i, x in enumerate(T)}, "hook_ss", round(HOOK_SS, 2), "ponte", round(T_BR, 2))
     out = f"{OUT}/elia_stacco.mp4"
