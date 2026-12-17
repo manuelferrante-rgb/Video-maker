@@ -28,7 +28,7 @@ PIECES = [
     (P, 18.86, 22.40, "230 kg di squat | e mi sbilancio in avanti / come Michael Jackson."),
     (P, 29.51, 31.35, "No, non è un errore: / lo faccio apposta."),
     (P, 32.60, 36.15, "Se parti troppo verticale, | rimani con il peso / sul tallone."),
-    (P, 43.20, 46.86, "Dopo che prendi aria, | l'intenzione è avere il peso / distribuito su tutto il piede."),
+    (P, 43.08, 46.86, "Dopo che prendi aria, | l'intenzione è avere il peso / distribuito su tutto il piede.", "fix_a"),   # "Do" parte a 43,1
     (P, 57.98, 60.12, "Quello che sento / è una pressione omogenea."),
     (P, 79.65, 81.77, "Concentrati a sentire / il peso a terra"),
     (P, 89.75, 90.95, "e solo dopo parti."),
