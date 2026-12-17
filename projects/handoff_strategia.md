@@ -1,5 +1,31 @@
 # Passaggio di consegne: chat "strategia e copy" (aggiornato 05/12/2026)
 
+
+## Stato al 17/12/2026 (fine chat precedente)
+ADDOME (in corso)
+- Trial 16/12 (selfie come primo fotogramma) bocciati: 63% e 73% di salti. Corta V3 (apre su squat 200) dopo 2 ore:
+  44,2%, media 4 s, 255 views; ARCHIVIATA da Manuel. Ora la LUNGA V4 (voce 1,15x, tagli stretti, primo secondo solo
+  "200 KG", TORSIONI/FLESSIONI/ISOMETRIA che si accumulano, CTA "SCRIVI ADDOME NEI COMMENTI") va pubblicata come trial.
+  Brief completo: `projects/brief_editor_addome.md` (sezioni V3/V4). Squat: IMG_6947 (Drive cartella addome
+  1v35UYwKGfgUFYo07FdaJdYZtvN8Acj0r), 3a ripetizione 19,0-21,2 s, colore scelto da Manuel = opzione 6 (tonemap hable).
+- Musica: "Sport Power" (senza copyright) a volume 6. Copertina C (`projects/cover_addome_v3.py`): squat | addome,
+  "NON SOLO ESTETICA" + "LA ROUTINE ADDOME CHE USO". Caption e commento fissato (CTA "Scrivi ADDOME nei commenti") nel
+  brief. A chi commenta: prima una domanda ("Tu adesso come lo alleni l'addome?"), poi il link della base
+  (`projects/protocolli.md`); Manuel dice "vai" per l'invio. La completa e' a pagamento: link e prezzo quando sara' sul sito.
+- DA CHIEDERE: salti della V4 dopo ~24 ore (e se finisce sotto il 35% -> feed). Proposta ancora aperta: storia di
+  supporto il giorno dopo (slider/sondaggio "ESTETICA o FORZA?" + reel).
+PANCA (leg drive) e TRAZIONI (ti allontani dalla sbarra)
+- Pubblicati; storie fatte (`stories_panca_16dic.py`, `stories_trazioni_15dic.py`). Date a Manuel le risposte in DM per
+  chi vota il sondaggio panca (GIU' / IN AVANTI -> chiedere il video di lato). Da chiedere: insight panca, decisione feed.
+IN ATTESA DI MATERIALE
+- Elia (stacco sumo, `projects/brief_editor_elia_stacco.md`): quale file e' il 180 nullo (IMG_6526/6527/6528) e lo
+  username Instagram di Elia.
+- Squat "Michael Jackson" (`projects/brief_editor_squat_jackson.md`): video dello squat di lato (230 o 240 kg? chiarire)
+  + eventuale primo piano del piede. Niente foto vere di Michael Jackson.
+ALTRO
+- Skill "nuova" in `.claude/skills/nuova/SKILL.md` (sul branch di lavoro; offerta a Manuel una PR per portarla sul
+  branch principale, non ancora fatta).
+
 ## Il tuo ruolo
 Sei lo stratega, copywriter e analista di Manuel Ferrante (@_manuelferrante), atleta di streetlifting e strength coach.
 Manuel vuole fare il meno possibile: REGISTRARE e PUBBLICARE. Tutto il resto lo prepari tu: piano settimanale, idee,
