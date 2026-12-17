@@ -66,3 +66,11 @@ Stessa voce della V1, ~6-7 s, una sola versione. Cambia il primo fotogramma e il
 - CTA: "COMMENTA ADDOME: TE LA MANDO" (y ~1420-1480, ADDOME in arancio): i commenti alzano la distribuzione e
   le parole chiave le prende il tracker.
 - Mai il selfie con il telefono sulla faccia; nessuna clip ripetuta; niente pause; -14 LUFS.
+
+## V3 definitiva (17/12): due versioni, squat 200 kg in apertura
+Squat 200: IMG_6947.MOV (Drive cartella addome, id 1p1D7AtRoqiec146wQA2l4MWNw1v2L_AX), 4K HLG, ruotato -90.
+Ripetizioni (buca): 10,3 / 15,0 / 19,7 / 24,0 / 28,6 / 33,6. Scelta la 3a: 19,0-21,2 (parte gia' in discesa, viso
+libero, espressione forte in risalita a 20,6). Il montante del rack passa davanti alle anche in tutte: inevitabile.
+Colore: HLG letto come SDR (scale=in_color_matrix=bt2020:out_color_matrix=bt709), niente tonemap zscale; ritaglio
+~1800x3200 che segue il corpo (la camera si muove), schiena e bilanciere interi, scala lanczos.
+Corta = voce V1; lunga = voce V2 senza clip ripetute (sit-up GHD solo su FLESSIONI).
