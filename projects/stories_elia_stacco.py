@@ -51,7 +51,7 @@ for yy in range(H):  # scuro in alto (testi + sticker), trasparente su Elia, scu
     d.line([(0, yy), (W, yy)], fill=S.NAVY_D + (int(255 * min(a, 0.85)),))
 y = S.label(ov, "180 KG DI STACCO", 270, 88)
 y = S.label(ov, "FALLITI", y + 6, 88, box=S.ORANGE)
-S.text_block(ov, ["Indovina il perché"], y + 24, 56, font=S.FX, color=S.IVORY)
+S.text_block(ov, ["Cosa ha bloccato il bilanciere?"], y + 24, 56, font=S.FX, color=S.IVORY)
 S.sticker_zone(ov, 700, 1150, "SCEGLI LA RISPOSTA")
 ov.save(f"{OUT}/_ov1.png")
 # due prospettive del 180: da davanti (sr3 = registrazione schermo, 3 dischi rossi + 2,5) e in diagonale (IMG_6528)
