@@ -58,8 +58,8 @@ T_SQ = T_KG - 0.12
 T_P26 = T[3] + 0.25          # lo squat sfora un attimo su "Ma tutto": stacco sulla panca
 T_PLK = rt(125.30)           # "e non ricercare": dal sit-up al plank
 T_RIPAG = rt(180.80)         # "ripagato"
-HOLD = 0.30                  # coda dopo la voce: il dip arriva in chiusura
-BR = 0.55                    # ponte: discesa della panca 130 che rientra sul primo fotogramma
+HOLD = 0.05                  # coda dopo la voce (il dip e' gia' in chiusura su "ripagato")
+BR = 0.35                    # ponte: ultimi gradi della discesa della panca 130, rientra sul primo fotogramma
 T_BR = T_VEND + HOLD
 TOTAL = T_BR + BR
 T_SAVE = T[7]
@@ -221,14 +221,15 @@ MONTHS = "GFMAMGLASOND"
 PHASES = [("FASE 1", "VOLUME", 0, 6, WH), ("FASE 2", "INTENSITÀ", 6, 10, k.ORANGE), ("", "TEST", 10, 12, k.ORANGE)]
 
 
-def year_bar(im, t, x0=80, x1=1000, y=1000):
+def year_bar(im, t, x0=80, x1=1000, y=1000, head=True):
     """Animazione principale: la barra dell'anno si disegna e si divide in VOLUME / INTENSITA' / TEST
     (etichette grandi dentro i blocchi)."""
     lw = (x1 - x0) / 12
     draw_u = k.ease(t / 0.4)
     ph_t = [0.42, 0.80, 1.18]
     BH = 120
-    k.put(im, txt("IL TUO ANNO", 66), 540, y - BH - 150, k.pop(t / 0.25))
+    if head:
+        k.put(im, txt("IL TUO ANNO", 66), 540, y - BH - 150, k.pop(t / 0.25))
     lay = Image.new("RGBA", (k.W, k.H), (0, 0, 0, 0))
 
     def fn(d, P_, ss):

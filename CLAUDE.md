@@ -864,3 +864,12 @@ illeggibile (apac): rimuxare con la traccia AAC. 17,1 s.
 - Voce a velocita' per frase (1,1-1,3x) in base alle sillabe/s: ritmo uniforme, niente parti lente.
 - CTA "salvalo": riquadro arancio con segnalibro disegnato che si riempie con un tap (cerchio + rimbalzo + pop leggero).
 - Niente fasce vuote: se il soggetto va alzato, ricostruire il pavimento con la sua texture. Etichette grandi (~55-60 px).
+
+## Reel "Dividi l'anno" (18/12/2026, `projects/dividi_anno.py`, copertina `projects/cover_dividi_anno.py`)
+Brief `projects/brief_editor_programmazione_anno.md` (sez. AGGIORNAMENTO). 17,3 s a 1,15x, parlato IMG_0042 (src_anno/).
+Gancio panca 130 + "130 KG"; split con contatori SERIE/RIPETIZIONI/KG su trazioni IMG_7976 | dip IMG_6841 | squat IMG_7178
+(IMG_9703/9705 del brief sono parlati); barra FATICA su IMG_9326; barra dell'anno sulla panca 130 sfocata; grafico
+VOLUME/CARICO su GHD + plank (split) e invertito sulle trazioni +75; blocchi BASE sul dip IMG_7834; RIPAGATO sul dip +100;
+SALVALO con segnalibro dalla frase 7; loop sulla discesa della panca 130. Video cestinati in Drive: si scaricano lo stesso.
+Clip HLG (Manuel 18/12: "o non li usi o li sistemi come quello precedente con i colori"): hable npl=100 + colorbalance
++ eq (k.TONEMAP sovrascritto in dividi_anno.py), mai mobius. Copertina squat 230: "230 KG" abbassato a y 560 (Manuel).
