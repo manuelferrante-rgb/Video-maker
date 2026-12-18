@@ -41,3 +41,22 @@ Scartato il "Salva il video" a voce (dopo la risposta rompe il loop e fa uscire)
 
 ## Regole fisse e controllo in un solo passaggio: come in projects/brief_editor_elia_stacco.md (layout per frase, video
 che riempie il riquadro, Manuel piu' in basso nello split, loop esatto, safe zone, ~18 s, -14 LUFS, contact sheet).
+
+## Revisione 18/12 sul montaggio consegnato (15,2 s, -13,9 LUFS) - allineare al reel di Elia (31,5% salti, 10 s di media)
+Cosa va bene: apertura sul 230 in gara con "230 KG", split con Manuel (bocca visibile), frecce PESO A TERRA sullo squat
+di lato, loop sul 230, durata, loudness.
+Cosa cambiare:
+1. 4,5-12,4 s = 8 s di schede scure con il piede disegnato (3,5 s a schermo intero senza persone). E' proprio la
+   fascia della media visione (8-10 s). Nel reel di Elia il punto forte erano le LINEE SUL VIDEO VERO. Quindi: niente
+   schede scure. Frasi 3-4 ("troppo verticale... peso sul tallone" / "l'intenzione e' avere il peso su tutto il piede"):
+   squat di lato IMG_7646 (setup 1-5 s, rallentato o fermo immagine) con le linee SOPRA: linea del busto + pallino
+   grigio sul tallone (TROPPO VERTICALE), poi il pallino va avanti e si allarga in mappa arancio su tutto il piede
+   (PESO SU TUTTO IL PIEDE), zoom lento sui piedi. Frase 5 ("pressione omogenea"): stesso video zoomato sui piedi con
+   la mappa arancio; le due piante dei piedi disegnate solo come riquadro piccolo in un angolo, se servono.
+2. Gancio: nel primo secondo solo "230 KG" (togliere il sottotitolo "230 kg di squat": due testi insieme = troppo da
+   leggere). Sottotitoli dal secondo pezzo di frase.
+3. Sagoma Michael Jackson: piu' riconoscibile (cappello a tesa, corpo dritto inclinato ~45 gradi in avanti, piedi
+   uniti a terra, braccia lungo i fianchi) e STESSO angolo della linea arancio sul busto di Manuel, alla stessa altezza.
+4. CTA come Elia: in basso fissa dal 7 s "COMMENTA SQUAT: TI MANDO [regalo]" (riquadro nero, y ~1420-1480); in alto,
+   dall'ultima frase tecnica alla fine, riquadro arancio con icona segnalibro che si riempie con il tap: "SALVALO: TI
+   SERVIRA' AL PROSSIMO SQUAT" (al posto del badge piccolo attuale in mezzo).
