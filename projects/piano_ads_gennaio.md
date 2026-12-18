@@ -42,3 +42,19 @@ TOTALE: ~290 EUR in 4 settimane (7/1 - 3/2). Partire dopo l'Epifania: CPM bassi 
 - Hook rate (views 3 s / impression) > 30%; costo per conversazione < 3 EUR (buono < 2).
 - Dopo ~10 EUR spesi, una creativita' con costo per conversazione > 2x la media si spegne; i soldi vanno alle migliori.
 - Obiettivo realistico: 80-120 conversazioni, 1-3 clienti coaching. Pareggio = 1 cliente.
+
+## Versione migliorata (18/12, Manuel: "modificala per farla meglio")
+1. OFFERTA a due gradini invece di sola ANALISI (che chiede uno sforzo: girare e mandare un video). Ogni ads ha la sua
+   parola: TRAZIONI (protocollo 50/60/70 kg, l'unico lead magnet che ha gia' portato DM con le ads), PANCA, SQUAT,
+   STACCO (le 2 varianti di Elia). In DM: regalo subito -> domanda personale -> "mandami il video di lato" -> analisi ->
+   coaching. Il regalo abbassa la soglia, l'analisi resta il passo verso il cliente.
+2. CREATIVITA' adattate, non i reel cosi' come sono: stessi primi 8 s (quelli che trattengono), musica libera, e ultimi
+   2 s con una scheda offerta uguale per tutti (alzata ferma + "SCRIVIMI [PAROLA] / ti mando il protocollo"). Cosi' il
+   finale non e' la domanda organica ("tu lo sapevi?") che non porta azioni.
+3. GARA DI NICO (19/12) dentro le ads: il reel "La giornata di gara" va nel CALDO (prova del metodo, coaching dal vivo).
+   Il video "alzata forte" alla Lucian: Manuel o Nico in gara, il numero piu' alto, 6-8 s, apre il FREDDO.
+4. CALDO con prove vere: Inizia qui + Elia + una testimonianza video di un cliente (quelle del sito) + giornata di gara.
+5. TEST DEL GANCIO in settimana 1: 2 primi fotogrammi per il reel migliore (panca leve): alzata vs Manuel in camera.
+   Dal 14/1 si tiene il vincente.
+6. POSTI LIMITATI solo se veri: "a gennaio prendo N analisi" (N lo decide Manuel in base al tempo). Crea urgenza onesta.
+Budget invariato (~290 EUR). Se alla verifica del 21/1 il costo per conversazione e' sotto 2 EUR -> +50% sul freddo.
