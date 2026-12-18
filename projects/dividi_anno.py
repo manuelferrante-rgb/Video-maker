@@ -40,7 +40,10 @@ PIECES = [
     (P, 23.85, 28.50, "Vuoi diventare / più forte? | E stai programmando / un accumulo di fatica.", 1.3),
     (P, 37.37, 39.70, "Quindi aumenti serie, / ripetizioni e chili.", "fix_a", 1.2),
     (P, 78.66, 81.48, "La strada è giusta, | ma tutto questo / ti farà essere | più affaticato.", "fix_a"),
-    (P, 98.45, 100.90, "Suddividi l'anno | in una bella / programmazione.", "fix_b", 1.2),
+    # "programmazione" della presa a 98,5 ha il -ne quasi muto (attacca "ripeto"): Manuel sentiva "programmazio".
+    # "...in una bella" da quella presa (taglio prima della "p", 100,15) + "programmazione." intera da quella a 101,4.
+    (P, 98.45, 100.15, "Suddividi l'anno | in una bella / programmazione.", "fix_b", 1.2),
+    (P, 102.71, 103.52, None, "fix_a", "fix_b", 1.2),
     (P, 110.02, 113.05, "In questa fase / migliora | il gesto specifico", 1.3),
     (P, 125.30, 127.10, "e non ricercare / troppo il carico.", 1.15),
     (P, 133.10, 138.30, "La fatica / continuerà a crescere. | Ma questo ti farà / costruire | una base solida.", 1.2),
