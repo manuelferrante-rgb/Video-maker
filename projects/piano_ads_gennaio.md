@@ -58,3 +58,14 @@ TOTALE: ~290 EUR in 4 settimane (7/1 - 3/2). Partire dopo l'Epifania: CPM bassi 
    Dal 14/1 si tiene il vincente.
 6. POSTI LIMITATI solo se veri: "a gennaio prendo N analisi" (N lo decide Manuel in base al tempo). Crea urgenza onesta.
 Budget invariato (~290 EUR). Se alla verifica del 21/1 il costo per conversazione e' sotto 2 EUR -> +50% sul freddo.
+
+## Immagini nelle ads (18/12, domanda di Manuel)
+Si', ma solo nella campagna CALDO (chi conosce gia' Manuel): li' servono prove e offerta, non il gancio.
+Nel FREDDO restano i video (80% delle views arriva dalla tab Reels, dove un'immagine ferma lo scroll meno di un'alzata).
+Da preparare (Claude, stile copertine/storie, logo sempre):
+1. Carosello "Risultati dei miei atleti": una slide per atleta con foto dell'alzata + numero (Jasmin squat 200,
+   Nicolo' trazioni 70 / muscle up +30, Vincenzo stacco 160 a 16 anni, Elia, Lorenzo record italiano muscle up) +
+   ultima slide "Scrivimi ANALISI".
+2. Immagine offerta: Manuel che guarda/corregge un'alzata + "Ti guardo l'alzata gratis. Scrivimi ANALISI".
+3. Testimonianza: frase vera di un cliente (screenshot o citazione con il permesso), con il risultato in kg.
+Nel CALDO: 2 video (Inizia qui, Elia) + queste 3 immagini; Meta sposta il budget sulle migliori. Budget invariato.
