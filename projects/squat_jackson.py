@@ -42,7 +42,7 @@ HOOK_SS = 30.25                       # gara: inizio della discesa (il reel part
 GZ, GC = 2.2, (840, 1460)             # ritaglio stretto su Manuel, dalla testa ai piedi
 MJ_DUR = 0.85                         # split sagoma | squat di lato su "Michael Jackson"
 
-SPLIT_I = (1, 2, 4, 5)
+SPLIT_I = (1, 5)                     # revisione 18/12: frasi 3-5 sullo squat di lato a tutto schermo
 SPLIT = lambda t: any(T[i] <= t < T[i + 1] for i in SPLIT_I)
 
 # Manuel nella meta' bassa: IMG_9945 occhi ~1000, bocca ~1240 -> da y 860 fronte intera, CTA sulla barba
@@ -74,13 +74,22 @@ class Top:
     def __init__(self):
         self.cur = None
 
-    def frame(self, key, src, ss, t0):
+    def frame(self, key, src, ss, t0, sp=1.0):
         if self.cur is None or self.cur[0] != key:
             if self.cur:
                 self.cur[1].close()
             n = round((T_END - t0) * k.FPS) + 3
-            self.cur = (key, k.Clip(src, ss, n))
+            self.cur = (key, k.Clip(src, ss, n, sp))
         return self.cur[1].read()
+
+    def still(self, src, ss):
+        if not hasattr(self, "frz"):
+            self.frz = {}
+        if (src, ss) not in self.frz:
+            c = k.Clip(src, ss, 1)
+            self.frz[(src, ss)] = c.read().copy()
+            c.close()
+        return self.frz[(src, ss)]
 
 
 TOP = Top()
@@ -120,110 +129,103 @@ def arrow(im, a, b, prog, width=12, head=36, color=k.ORANGE):
 
 
 # ------------------------------------------------------------------ sagoma (silhouette con cappello, Smooth Criminal)
-MJ_ANG = 20          # gradi di inclinazione in avanti (la stessa della linea arancio su Manuel nello split)
+MJ_ANG = 45          # Revisione 18/12: corpo dritto inclinato ~45 gradi, come il busto di Manuel in buca (IMG_7646 6,4 s)
 
 
 def mj_silhouette(w=540, h=1920):
-    """Sagoma nera su fondo chiaro con luce a cono: corpo dritto che si inclina in avanti dai piedi (a destra)."""
+    """Sagoma nera su fondo chiaro: piedi uniti a terra, corpo dritto inclinato in avanti (a destra) dai piedi, braccia
+    lungo i fianchi, cappello a tesa. Ritorna (sfondo, punto dell'anca, punto della cima del cappello)."""
     bg = Image.new("RGB", (w, h), (226, 222, 214))
     g = Image.new("L", (w, h), 0)
-    ImageDraw.Draw(g).ellipse([w * 0.5 - 330, 300, w * 0.5 + 330, 1700], fill=255)
+    ImageDraw.Draw(g).ellipse([w * 0.5 - 330, 600, w * 0.5 + 330, 1900], fill=255)
     g = g.filter(ImageFilter.GaussianBlur(120))
     bg = Image.composite(Image.new("RGB", (w, h), (246, 243, 236)), bg, g)
     d = ImageDraw.Draw(bg)
-    fy = 1640
+    fy = 1560
     d.line([(0, fy + 4), (w, fy + 4)], fill=(150, 146, 138), width=3)
-    px, py = 150, fy                    # perno: punta dei piedi
+    px, py = 35, fy                     # perno: punta dei piedi
     a = math.radians(MJ_ANG)
+    s = 0.6
 
     def R(x, y):                         # coordinate locali (x avanti, y in su dal perno) -> ruotate in avanti
+        x, y = x * s, y * s
         return (px + x * math.cos(a) + y * math.sin(a), py - (y * math.cos(a) - x * math.sin(a)))
-    s = 0.8
     BK = (10, 10, 12)
-    poly = lambda pts, c=BK: d.polygon([R(x * s, y * s) for x, y in pts], fill=c)
+    poly = lambda pts, c=BK: d.polygon([R(x, y) for x, y in pts], fill=c)
 
     def disc(x, y, r, c=BK):
-        cc = R(x * s, y * s)
+        cc = R(x, y)
         d.ellipse([cc[0] - r * s, cc[1] - r * s, cc[0] + r * s, cc[1] + r * s], fill=c)
-    poly([(-118, 0), (40, 0), (46, 14), (30, 30), (-118, 34)])                  # scarpe
-    poly([(-104, 30), (-22, 30), (-22, 62), (-104, 62)], (245, 245, 245))      # calze bianche
-    poly([(-112, 60), (-14, 60), (-4, 500), (-124, 506)])                       # pantaloni
-    poly([(-132, 470), (8, 470), (26, 800), (-150, 808)])                       # giacca
-    disc(-62, 800, 88)                                                          # spalle arrotondate
-    poly([(-50, 830), (-4, 830), (-2, 880), (-48, 880)])                        # collo
-    disc(-22, 930, 62)                                                          # testa
-    poly([(-150, 972), (120, 960), (124, 984), (-146, 996)])                    # tesa del cappello
-    poly([(-92, 984), (60, 978), (52, 1080), (-84, 1086)])                      # cupola
-    poly([(-58, 600), (-2, 600), (6, 790), (-50, 800)], (30, 30, 34))          # braccio lungo il fianco
-    poly([(-50, 560), (2, 560), (0, 610), (-48, 612)], (30, 30, 34))           # mano
-    top = R(-40 * s, 1060 * s)
-    return bg, (px - 40, py), top
-
-
-# ------------------------------------------------------------------ piede di lato (animazioni)
-FOOT = [(-170, 0), (205, 0), (232, -16), (215, -48), (120, -62), (35, -92), (-45, -170), (-120, -172),
-        (-168, -110), (-182, -40)]
-
-
-def draw_foot(im, o, s, dot, spread=0.0, body_ang=0.0, dot_col=GREY, alpha=1.0):
-    """Piede di lato (punte a destra) con la gamba che sale dalla caviglia; dot = x locale del pallino del peso;
-    spread 0..1 = il pallino si allarga in una mappa di pressione su tutta la pianta."""
-    X = lambda p: (o[0] + p[0] * s, o[1] + p[1] * s)
-    al = int(255 * alpha)
-    ankle = (-80, -160)
-    L = 760
-    top = (ankle[0] + L * math.sin(math.radians(body_ang)), ankle[1] - L * math.cos(math.radians(body_ang)))
-    box = (o[0] - 260 * s, o[1] - 980 * s, o[0] + 320 * s, o[1] + 80 * s)
-
-    def fn(d, P_, ss):
-        d.line([P_(*X((-330, 2))), P_(*X((380, 2)))], fill=WH + (int(al * 0.45),), width=4 * ss)
-        if spread > 0:      # mappa di pressione: macchie arancio lungo la pianta
-            for x, r in ((-120, 52), (-40, 46), (40, 46), (120, 50), (190, 36)):
-                rr = r * s * (0.4 + 0.6 * spread)
-                cx, cy = X((lerp(dot, x, spread), -14))
-                for f, a2 in ((1.0, 70), (0.7, 140), (0.42, 230)):
-                    d.ellipse([P_(cx - rr * f * 1.5, cy - rr * f * 0.55), P_(cx + rr * f * 1.5, cy + rr * f * 0.55)],
-                              fill=k.ORANGE + (int(a2 * spread * alpha),))
-        d.polygon([P_(*X(p)) for p in FOOT], outline=WH + (al,), width=6 * ss)
-        d.line([P_(*X(ankle)), P_(*X(top))], fill=WH + (al,), width=int(14 * s) * ss)
-        if spread < 1:
-            cx, cy = X((dot, -14))
-            r = 24 * s
-            a2 = int(al * (1 - spread))
-            d.ellipse([P_(cx - r - 5, cy - r - 5), P_(cx + r + 5, cy + r + 5)], fill=WH + (a2,))
-            d.ellipse([P_(cx - r, cy - r), P_(cx + r, cy + r)], fill=dot_col + (a2,))
-    k.aa(im, box, fn)
-
-
-def footprint(im, c, s, fill_u):
-    """Pianta del piede vista da sotto (due impronte) che si riempie di arancio in modo uniforme."""
-    def fn(d, P_, ss):
-        for sx in (-1, 1):
-            cx = c[0] + sx * 120 * s
-            pts = []
-            for j in range(40):
-                th = 2 * math.pi * j / 40
-                rx = 68 * s * (1.0 if math.sin(th) < 0 else 0.82)
-                ry = 190 * s
-                x = math.cos(th) * rx * (1 + 0.12 * math.sin(th)) * (-sx if False else 1)
-                y = -math.sin(th) * ry
-                pts.append((cx + x - sx * 0.12 * (y), c[1] + y))
-            if fill_u > 0:
-                d.polygon([P_(*p) for p in pts], fill=k.ORANGE + (int(200 * fill_u),))
-            d.polygon([P_(*p) for p in pts], outline=WH + (255,), width=5 * ss)
-            for t_ in range(5):     # dita
-                tx = cx + sx * (-46 + t_ * 23) * s * 1.0
-                ty = c[1] - 222 * s + abs(t_ - 1.5) * 9 * s
-                r = (17 - t_ * 2) * s
-                if fill_u > 0:
-                    d.ellipse([P_(tx - r, ty - r), P_(tx + r, ty + r)], fill=k.ORANGE + (int(200 * fill_u),))
-                d.ellipse([P_(tx - r, ty - r), P_(tx + r, ty + r)], outline=WH + (255,), width=4 * ss)
-    k.aa(im, (c[0] - 260 * s, c[1] - 260 * s, c[0] + 260 * s, c[1] + 220 * s), fn)
+    poly([(-92, 0), (40, 0), (46, 14), (30, 30), (-92, 34)])                    # scarpe (piedi uniti)
+    poly([(-80, 30), (-14, 30), (-14, 64), (-80, 64)], (245, 245, 245))        # calze bianche
+    poly([(-88, 60), (-6, 60), (-2, 500), (-100, 506)])                         # pantaloni
+    poly([(-112, 470), (10, 470), (26, 800), (-128, 808)])                      # giacca
+    disc(-52, 800, 80)                                                          # spalle
+    poly([(-44, 830), (-4, 830), (-2, 880), (-42, 880)])                        # collo
+    disc(-20, 930, 60)                                                          # testa
+    poly([(-160, 975), (128, 962), (132, 988), (-156, 1000)])                   # tesa larga del cappello
+    poly([(-92, 986), (60, 980), (52, 1086), (-84, 1092)])                      # cupola
+    poly([(-6, 520), (26, 520), (30, 790), (-2, 800)], (32, 32, 36))           # braccio lungo il fianco
+    poly([(-6, 470), (26, 470), (28, 524), (-4, 524)], (32, 32, 36))           # mano
+    return bg, R(-40, 480), R(-20, 1092)
 
 
 # ------------------------------------------------------------------ squat di lato (IMG_7646, 1080x1920)
-# a ~4 s: piede (meta') 540,1780, bilanciere 665,905 -> la linea arancio dal piede al bilanciere
-LATO_FOOT, LATO_BAR = (540, 1782), (665, 905)
+HEEL, MIDF, TOE = (505, 1793), (552, 1802), (606, 1806)      # piede davanti, fermo per tutto il video
+F_SRC, F_SCR = (552, 1800), (540, 1330)                      # il piede va a y 1330 (sopra l'interfaccia di Instagram)
+TORSO = [(0.3, (330, 1205), (375, 800)), (3.5, (332, 1205), (380, 800)), (4.8, (350, 1185), (425, 790)),
+         (5.6, (300, 1300), (470, 900)), (6.0, (270, 1410), (450, 1070))]   # (s, anca, spalla)
+MJ_HIP, MJ_SH = (175, 1445), (420, 1215)                     # busto in buca a 6,3 s (~45 gradi)
+L34_SS, L34_SP = 0.3, 0.75                                   # setup rallentato sotto le frasi 3-4
+
+
+def torso_at(st):
+    if st <= TORSO[0][0]:
+        return TORSO[0][1:]
+    for (t0, a0, b0), (t1, a1, b1) in zip(TORSO[:-1], TORSO[1:]):
+        if st <= t1:
+            u = (st - t0) / (t1 - t0)
+            return lerp_pt(a0, a1, u), lerp_pt(b0, b1, u)
+    return TORSO[-1][1:]
+
+
+def lato_view(fr, z):
+    """Inquadratura sui piedi con il piede a F_SCR: sotto il fotogramma il pavimento continua (riflesso sfocato e
+    scurito: e' la zona coperta dall'interfaccia). Ritorna immagine e funzione sorgente -> schermo."""
+    a = np.asarray(fr)
+    ext = np.asarray(Image.fromarray(np.ascontiguousarray(a[-700:][::-1])).filter(ImageFilter.GaussianBlur(40)))
+    fade = np.linspace(0.45, 0.2, 700)[:, None, None]
+    ext = (ext.astype(np.float32) * fade).astype(np.uint8)
+    big = Image.fromarray(np.vstack([a, ext]))
+    w, h = 1080 / z, 1920 / z
+    x0 = min(max(F_SRC[0] - F_SCR[0] / z, 0), 1080 - w)
+    y0 = min(max(F_SRC[1] - F_SCR[1] / z, 0), 2620 - h)
+    img = big.resize((1080, 1920), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
+    return img, (lambda p: ((p[0] - x0) * z, (p[1] - y0) * z))
+
+
+def heel_dot(im, c, r, col, a=255):
+    def fn(d, P_, ss):
+        d.ellipse([P_(c[0] - r - 6, c[1] - r - 6), P_(c[0] + r + 6, c[1] + r + 6)], fill=WH + (a,))
+        d.ellipse([P_(c[0] - r, c[1] - r), P_(c[0] + r, c[1] + r)], fill=col + (a,))
+    k.aa(im, (c[0] - r - 10, c[1] - r - 10, c[0] + r + 10, c[1] + r + 10), fn)
+
+
+def pressure_map(im, M, z, spread, dot_x):
+    """Mappa di pressione arancio lungo la pianta (dal tallone alle punte), sul piede vero."""
+    if spread <= 0:
+        return
+    pts = [(lerp(dot_x, x, spread), 1797) for x in (500, 527, 553, 580, 604)]
+
+    def fn(d, P_, ss):
+        for x, y in pts:
+            cx, cy = M((x, y))
+            rr = 19 * z * (0.5 + 0.5 * spread)
+            for f, a2 in ((1.0, 70), (0.7, 140), (0.42, 235)):
+                d.ellipse([P_(cx - rr * f * 1.5, cy - rr * f * 0.6), P_(cx + rr * f * 1.5, cy + rr * f * 0.6)],
+                          fill=k.ORANGE + (int(a2 * spread),))
+    c = M(MIDF)
+    k.aa(im, (c[0] - 150 * z, c[1] - 60 * z, c[0] + 150 * z, c[1] + 60 * z), fn)
 
 
 def title_230():
@@ -233,127 +235,158 @@ def title_230():
     return im
 
 
-def top_layer():
+def top_layer(KW):
     t230 = title_230()
-    mj_bg, mj_foot, mj_top = mj_silhouette()
-    lab_vert = k.label_img("TROPPO VERTICALE", k.BLACK, size=48, padx=24)
-    lab_tutto = [k.label_img("PESO SU", k.BLACK, size=56, padx=26), k.label_img("TUTTO IL PIEDE", k.ORANGE, size=56,
-                                                                                padx=26)]
-    lab_om = k.label_img("PRESSIONE OMOGENEA", k.ORANGE, size=48, padx=24)
-    lab_terra = k.label_img("PESO A TERRA", k.BLACK, size=48, padx=24)
+    mj_bg, mj_hip, mj_top = mj_silhouette()
+    lab_vert = k.label_img("TROPPO VERTICALE", k.BLACK, size=40, padx=20)
+    lab_tutto = [k.label_img("PESO SU", k.BLACK, size=40, padx=20), k.label_img("TUTTO IL PIEDE", k.ORANGE, size=40,
+                                                                                padx=20)]
+    lab_om = k.label_img("PRESSIONE OMOGENEA", k.ORANGE, size=40, padx=20)
+    lab_terra = k.label_img("PESO A TERRA", k.BLACK, size=40, padx=20)
     MJ_T = T[1] - MJ_DUR
+    L5_SS = L34_SS + (T[4] - T[2]) * L34_SP
 
     def fn(im, t):
         if t < MJ_T:                                       # 1) gara a tutto schermo, gia' in discesa
             fr = TOP.frame("gara", GARA, HOOK_SS, 0.0)
             im.paste(k.zoom(fr, GZ, GC), (0, 0))
             k.put(im, t230, 540, 330, 1)
-        elif t < T[1]:                                     # 1b) "Michael Jackson": sagoma | squat di lato
+        elif t < T[1]:                                     # 1b) "Michael Jackson": sagoma | busto in buca a 45 gradi
             u = t - MJ_T
             im.paste(mj_bg, (0, 0))
-            fr = TOP.frame("lato_mj", LATO, 3.9, MJ_T)
-            x0 = 300
+            fr = TOP.still(LATO, 6.3)
+            x0 = 60
             im.paste(fr.crop((x0, 0, x0 + 540, 1920)), (540, 0))
             ImageDraw.Draw(im).rectangle([537, 0, 542, 1920], fill=k.ORANGE)
-            pr = k.ease((u - 0.15) / 0.4)
-            pen_line(im, mj_foot, mj_top, pr, k.ORANGE, 10)
-            # su Manuel la stessa linea arancio: dal piede al bilanciere (la sua inclinazione vera, ~8 gradi)
-            pen_line(im, (LATO_FOOT[0] - x0 + 540, LATO_FOOT[1]), (LATO_BAR[0] - x0 + 540, LATO_BAR[1] - 120), pr,
-                     k.ORANGE, 10)
+            pr = k.ease((u - 0.12) / 0.4)
+            a = math.radians(MJ_ANG)
+            L = 455                                        # stessa lunghezza e stessa altezza sui due
+            h0 = (mj_top[0] - L * math.sin(a), mj_top[1] + L * math.cos(a))
+            pen_line(im, h0, mj_top, pr, k.ORANGE, 10)
+            m0 = (MJ_HIP[0] - x0 + 540, MJ_HIP[1])
+            pen_line(im, m0, (m0[0] + L * math.sin(a), m0[1] - L * math.cos(a)), pr, k.ORANGE, 10)
         elif t < T[2]:                                     # 2) split: squat di lato che si sbilancia
             fr = TOP.frame("lato2", LATO, 3.4, T[1])
             im.paste(fr.crop((0, 560, 1080, 1520)), (0, 0))
             u = t - T[1]
             arrow(im, (560, 470), (720, 470), k.ease((u - 0.35) / 0.4))
-        elif t < T[3]:                                     # 3) split: troppo verticale, peso sul tallone
-            ImageDraw.Draw(im).rectangle([0, 0, 1080, 960], fill=DARKC)
-            u = t - T[2]
-            draw_foot(im, (470, 820), 0.72, dot=-125, body_ang=-1.5, dot_col=GREY)
-            if u > 0.6:     # il pallino "pesa" sul tallone
-                pass
-            k.put(im, lab_vert, 770, 420, k.pop((u - 0.1) / 0.28))
-        elif t < T[4]:                                     # 4) piede a tutto schermo: peso su tutto il piede
-            u = t - T[3]
-            mv = k.ease((u - 0.9) / 0.8)                   # "l'intenzione": il pallino va avanti
-            sp = k.ease((u - 2.1) / 0.8)                   # "distribuito su tutto il piede": si allarga
-            draw_foot(im, (420, 1150), 1.0, dot=lerp(-125, 30, mv), spread=sp, body_ang=lerp(-1.5, 6, mv),
-                      dot_col=GREY if mv < 0.5 else k.ORANGE)
-            if sp > 0.3:
-                s2 = k.pop((u - 2.2) / 0.28)
-                k.put(im, lab_tutto[0], 790, 560, s2)
-                k.put(im, lab_tutto[1], 790, 646, s2)
-        elif t < T[5]:                                     # 5) split: pianta del piede, pressione omogenea
-            ImageDraw.Draw(im).rectangle([0, 0, 1080, 960], fill=DARKC)
-            u = t - T[4]
-            footprint(im, (540, 560), 1.05, k.ease((u - 0.15) / 0.6))
-            k.put(im, lab_om, 540, 270, k.pop((u - 0.6) / 0.28))
-        elif t < T[6]:                                     # 6) split: squat di lato, frecce verso terra
-            fr = TOP.frame("lato6", LATO, 4.0, T[5])
+        elif t < T[4]:                                     # 3-4) squat di lato (setup rallentato) con le linee
+            fr = TOP.frame("lato34", LATO, L34_SS, T[2], L34_SP)
+            st = L34_SS + (t - T[2]) * L34_SP
+            if t < T[3]:
+                z = lerp(1.0, 1.05, (t - T[2]) / (T[3] - T[2]))
+            else:
+                z = lerp(1.05, 1.45, k.ease((t - T[3]) / (T[4] - T[3])))
+            img, M = lato_view(fr, z)
+            im.paste(img, (0, 0))
+            hip, sh = torso_at(st)
+            hs, ss_ = M(hip), M(sh)
+            ext = lerp_pt(hs, ss_, 1.18)
+            if t < T[3]:                                   # 3) TROPPO VERTICALE: busto + pallino grigio sul tallone
+                u = t - T[2]
+                pen_line(im, hs, ext, k.ease((u - 0.1) / 0.45), WH, 9)
+                if u > 0.45:
+                    heel_dot(im, M(HEEL), 20 * k.pop((u - 0.45) / 0.3), GREY)
+                    k.put(im, lab_vert, 740, 1180, k.pop((u - 0.55) / 0.28))
+            else:                                          # 4) il pallino va avanti e si allarga su tutto il piede
+                pen_line(im, hs, ext, 1, WH, 9, glow=False)
+                mv = k.ease((t - KW["intenzione"]) / 0.6)
+                sp = k.ease((t - KW["distribuito"]) / 0.7)
+                dx = lerp(HEEL[0], MIDF[0], mv)
+                pressure_map(im, M, z, sp, dx)
+                if sp < 1:
+                    heel_dot(im, M((dx, HEEL[1])), 20 * z / 1.05, GREY if mv < 0.5 else k.ORANGE, int(255 * (1 - sp)))
+                if sp > 0.2:
+                    s2 = k.pop((t - KW["distribuito"] - 0.15) / 0.28)
+                    k.put(im, lab_tutto[0], 740, 1130, s2)
+                    k.put(im, lab_tutto[1], 740, 1190, s2)
+        elif t < T[5]:                                     # 5) stesso video, zoom sui piedi con la mappa
+            fr = TOP.frame("lato5", LATO, L5_SS, T[4])
+            z = lerp(1.45, 1.8, k.ease((t - T[4]) / (T[5] - T[4])))
+            img, M = lato_view(fr, z)
+            im.paste(img, (0, 0))
+            pressure_map(im, M, z, 1, MIDF[0])
+            k.put(im, lab_om, 740, 1170, k.pop((t - KW["sento"]) / 0.28))
+        elif t < T[6]:                                     # 6) split: la risalita, frecce verso terra
+            fr = TOP.frame("lato6", LATO, L5_SS + (T[5] - T[4]), T[5])
             im.paste(fr.crop((0, 760, 1080, 1720)), (0, 0))
             u = t - T[5]
             for j, x in enumerate((470, 650)):
-                arrow(im, (x, 560), (x, 840), k.ease((u - 0.25 - j * 0.12) / 0.45), width=14, head=42)
-            k.put(im, lab_terra, 540, 300, k.pop((u - 0.2) / 0.28))
+                arrow(im, (x, 620), (x, 840), k.ease((u - 0.25 - j * 0.12) / 0.45), width=14, head=42)
+            k.put(im, lab_terra, 540, 548, k.pop((u - 0.2) / 0.28))
         else:                                              # 7) gara: parte la discesa (rientra il 1o fotogramma)
             fr = TOP.frame("loop", GARA, HOOK_SS - (T_END - T[6]), T[6])
             im.paste(k.zoom(fr, GZ, GC), (0, 0))
-            k.put(im, t230, 540, 330, 1)
         if SPLIT(t):
             ImageDraw.Draw(im).rectangle([0, 957, k.W, 962], fill=k.ORANGE)
     return fn
 
 
-def cta():
-    """CTA dal 7 s (Manuel 17/12: dinamica come Elia): riquadro arancio a 2 righe con il segnalibro a sinistra; entra
-    con pop + suono, dopo 0,7 s un tap (cerchio che si allarga + rimbalzo) lo riempie di bianco, con suono."""
-    f = k.font(k.F_BI, 46)
-    lines = ("SALVALO PER IL", "PROSSIMO SQUAT")
-    tw = max(f.getlength(x) for x in lines)
-    bw, bh = int(tw + 150), 116
-    box = Image.new("RGBA", (bw, bh), k.ORANGE + (255,))
+T_SAVE = None        # inizio del titolo SALVALO = ultima frase tecnica (frase 6)
+
+
+def save_title():
+    """Dall'ultima frase tecnica alla fine: riquadro arancio x 90-990, y 300-470, 2 righe + segnalibro che entra vuoto
+    e si riempie con un tap (come Elia); il tap si ripete 1,5 s prima della fine."""
+    t0 = T[5]
+    f = k.font(k.F_BI, 54)
+    box = Image.new("RGBA", (900, 170), k.ORANGE + (255,))
     d = ImageDraw.Draw(box)
-    for i, ln in enumerate(lines):
-        d.text((118 + tw / 2, 33 + i * 50), ln, font=f, fill=WH + (255,), anchor="mm")
-    BM = (62, 58)
+    for i, ln in enumerate(("SALVALO: TI SERVIRÀ", "AL PROSSIMO SQUAT")):
+        d.text((540, 54 + i * 64), ln, font=f, fill=WH + (255,), anchor="mm")
+    taps = [t0 + 0.4, T_END - 1.5]
+    BM = (125, 85)
 
     def mark(filled, sc):
         def fn(d2, P_, ss):
-            w, h = 22 * sc, 33 * sc
+            w, h = 30 * sc, 44 * sc
             cx, cy = BM
-            pts = [(cx - w, cy - h), (cx + w, cy - h), (cx + w, cy + h), (cx, cy + h - 16 * sc), (cx - w, cy + h)]
+            pts = [(cx - w, cy - h), (cx + w, cy - h), (cx + w, cy + h), (cx, cy + h - 22 * sc), (cx - w, cy + h)]
             if filled:
                 d2.polygon([P_(*p) for p in pts], fill=WH + (255,))
-            d2.line([P_(*p) for p in pts + [pts[0]]], fill=WH + (255,), width=int(7 * sc) * ss, joint="curve")
+            d2.line([P_(*p) for p in pts + [pts[0]]], fill=WH + (255,), width=int(8 * sc) * ss, joint="curve")
         return fn
 
     def fn(im, t):
-        if not (T_CTA <= t < T[6]):
+        if not (t0 <= t):
             return
         lay = box.copy()
-        v = t - TAP
-        sc = 1 + 0.2 * math.sin(math.pi * v / 0.35) if 0 <= v < 0.35 else 1.0
-        k.aa(lay, (BM[0] - 50, BM[1] - 56, BM[0] + 50, BM[1] + 56), mark(t >= TAP, sc))
-        if 0 <= v < 0.45:
-            r = 16 + 52 * k.ease_out(v / 0.45)
-            al = int(230 * (1 - v / 0.45))
+        sc = 1.0
+        for tp in taps:
+            v = t - tp
+            if 0 <= v < 0.35:
+                sc = 1 + 0.18 * math.sin(math.pi * v / 0.35)
+        k.aa(lay, (BM[0] - 70, BM[1] - 80, BM[0] + 70, BM[1] + 80), mark(t >= taps[0], sc))
+        for tp in taps:
+            v = t - tp
+            if 0 <= v < 0.45:
+                r = 20 + 70 * k.ease_out(v / 0.45)
+                al = int(230 * (1 - v / 0.45))
 
-            def fc(d2, P_, ss):
-                d2.ellipse([P_(BM[0] - r, BM[1] - r), P_(BM[0] + r, BM[1] + r)], outline=WH + (al,), width=5 * ss)
-            k.aa(lay, (0, 0, 130, bh), fc)
-        k.put(im, lay, 510, 1441, k.pop((t - T_CTA) / 0.28))
-    assert bw <= 780, bw
-    return fn
-
-
-TAP = T_CTA + 0.7
+                def fc(d2, P_, ss, r=r, al=al):
+                    d2.ellipse([P_(BM[0] - r, BM[1] - r), P_(BM[0] + r, BM[1] + r)], outline=WH + (al,),
+                               width=6 * ss)
+                k.aa(lay, (BM[0] - 95, BM[1] - 95, BM[0] + 95, BM[1] + 95), fc)
+        k.put(im, lay, 540, 385, k.pop((t - t0) / 0.28))
+    return fn, taps
 
 
 def sub_y(t):
+    if T[1] - MJ_DUR <= t < T[1]:
+        return 430                    # split sagoma | Manuel: le figure stanno in basso
     if SPLIT(t):
         return 870
-    if t < T[1] or t >= T[6]:
-        return 1450 if t < T_CTA else 1270
-    return 1270
+    if T[2] <= t < T[5]:
+        return 1000                   # squat di lato: piede e mappa a ~1330, sottotitoli sulle ginocchia
+    return 1450
+
+
+def word_t(pages, w0):
+    for p in pages:
+        for w, tt in p:
+            if tt is not None and vo.norm(w).startswith(w0):
+                return tt
+    raise KeyError(w0)
 
 
 def build():
@@ -363,15 +396,20 @@ def build():
             i0 = next(i for i, (w, tt) in enumerate(p) if tt is not None)
             if 0 < p[i0][1] - gt < 0.4:
                 p[i0] = (p[i0][0], gt)
-    L = [top_layer(), cta(), vo.kara_layer(pages, y=sub_y, size=70, end=T_END, maxw=980, first_from=0.0)]
+    KW = {"intenzione": word_t(pages, "lintenz"), "distribuito": word_t(pages, "distrib"),
+          "sento": word_t(pages, "sento")}
+    pages[0] = [("", tt) for w, tt in pages[0]]      # primo secondo: solo "230 KG" (niente "230 kg di squat")
+    st, taps = save_title()
+    L = [top_layer(KW), st, vo.kara_layer(pages, y=sub_y, size=70, end=T_END, maxw=980, first_from=0.0)]
     sw = 0.06
     MJ_T = T[1] - MJ_DUR
-    sfx = [(MJ_T - 0.05, "whoosh", 0.08), (MJ_T + 0.15, "disegno", 0.07), (T[1] - 0.05, "swoosh", sw),
-           (T[2] - 0.05, "swoosh", sw), (T[2] + 0.1, "pop", 0.10), (T[3] - 0.05, "swoosh", sw),
-           (T[3] + 1.8, "comparsa", 0.09), (T[4] - 0.05, "swoosh", sw), (T[4] + 0.6, "pop", 0.10),
-           (T[5] - 0.05, "swoosh", sw), (T[5] + 0.25, "trascina", 0.07), (T_CTA, "pop", 0.14), (TAP, "click", 0.10), (TAP + 0.02, "pop", 0.07),
+    sfx = [(MJ_T - 0.05, "whoosh", 0.08), (MJ_T + 0.12, "disegno", 0.07), (T[1] - 0.05, "swoosh", sw),
+           (T[2] - 0.05, "swoosh", sw), (T[2] + 0.1, "disegno", 0.06), (T[2] + 0.5, "pop", 0.08),
+           (KW["distribuito"], "comparsa", 0.09), (T[4] - 0.05, "swoosh", sw), (KW["sento"], "pop", 0.08),
+           (T[5] - 0.05, "swoosh", sw), (T[5] + 0.02, "pop", 0.12), (taps[0], "pop", 0.05),
+           (taps[0] + 0.01, "click", 0.06), (taps[1], "pop", 0.05), (T[5] + 0.25, "trascina", 0.06),
            (T[6] - 0.05, "swoosh", sw)]
-    print({f"T{i}": round(x, 2) for i, x in enumerate(T)}, "MJ", round(MJ_T, 2))
+    print({f"T{i}": round(x, 2) for i, x in enumerate(T)}, "MJ", round(MJ_T, 2), KW)
     out = f"{OUT}/squat_jackson.mp4"
     k.build(out, round(TOTAL, 3), shots(), L, sfx, [x[:4] + (vo.spd(x[1], x[2]),) for x in VOICE], cut_swoosh=0)
     k.sheet(out, f"{OUT}/sheet.jpg", n=40, cols=10)
