@@ -14,7 +14,7 @@ import math
 import numpy as np
 import tl_kit as k
 import vo
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
 
 S = "/home/user/Video-maker/src_squat"
 P = f"{S}/IMG_9945.MOV"
@@ -40,7 +40,7 @@ T_END = TOTAL
 T_CTA = 7.0
 HOOK_SS = 30.25                       # gara: inizio della discesa (il reel parte gia' in movimento)
 GZ, GC = 2.2, (840, 1460)             # ritaglio stretto su Manuel, dalla testa ai piedi
-MJ_DUR = 0.85                         # split sagoma | squat di lato su "Michael Jackson"
+MJ_DUR = 1.05                         # split sagoma | squat di lato su "Michael Jackson"
 
 SPLIT_I = (1, 5)                     # revisione 18/12: frasi 3-5 sullo squat di lato a tutto schermo
 SPLIT = lambda t: any(T[i] <= t < T[i + 1] for i in SPLIT_I)
@@ -93,6 +93,7 @@ class Top:
 
 
 TOP = Top()
+MJ_CACHE = {}
 
 
 def lerp(a, b, u):
@@ -132,7 +133,7 @@ def arrow(im, a, b, prog, width=12, head=36, color=k.ORANGE):
 MJ_ANG = 45          # Revisione 18/12: corpo dritto inclinato ~45 gradi, come il busto di Manuel in buca (IMG_7646 6,4 s)
 
 
-def mj_silhouette(w=540, h=1920):
+def mj_silhouette(w=540, h=1920, ang=MJ_ANG):
     """Sagoma nera su fondo chiaro: piedi uniti a terra, corpo dritto inclinato in avanti (a destra) dai piedi, braccia
     lungo i fianchi, cappello a tesa. Ritorna (sfondo, punto dell'anca, punto della cima del cappello)."""
     bg = Image.new("RGB", (w, h), (226, 222, 214))
@@ -141,11 +142,11 @@ def mj_silhouette(w=540, h=1920):
     g = g.filter(ImageFilter.GaussianBlur(120))
     bg = Image.composite(Image.new("RGB", (w, h), (246, 243, 236)), bg, g)
     d = ImageDraw.Draw(bg)
-    fy = 1560
+    fy = 1510
     d.line([(0, fy + 4), (w, fy + 4)], fill=(150, 146, 138), width=3)
-    px, py = 35, fy                     # perno: punta dei piedi
-    a = math.radians(MJ_ANG)
-    s = 0.6
+    px, py = 95, fy                     # perno: punta dei piedi
+    a = math.radians(ang)
+    s = 0.5
 
     def R(x, y):                         # coordinate locali (x avanti, y in su dal perno) -> ruotate in avanti
         x, y = x * s, y * s
@@ -189,14 +190,36 @@ def torso_at(st):
     return TORSO[-1][1:]
 
 
+def floor_ext(a, n=700):
+    """Il pavimento continua sotto il fotogramma (Manuel 18/12: niente vuoto): gomma del pavimento vero (zona libera a
+    destra dei piedi) ripetuta, portata alla luminosita' delle ultime righe e raccordata senza riga."""
+    patch = a[1835:1915, 660:1080].astype(np.float32)               # 80 x 420 di gomma
+    row = np.concatenate([patch, patch[:, ::-1], patch, patch[:, ::-1]], axis=1)[:, :1080]
+    tile = np.concatenate([row, row[::-1]] * ((n // 160) + 1), axis=0)[:n]
+    last = a[-24:].astype(np.float32).mean(axis=0)                  # ultime righe (1080 x 3)
+    lb = np.asarray(Image.fromarray(np.repeat(last[None], 8, 0).astype(np.uint8)).filter(
+        ImageFilter.GaussianBlur(30))).astype(np.float32)[4]        # luminosita' per colonna, morbida
+    tm = np.asarray(Image.fromarray(tile.mean(axis=0)[None].repeat(8, 0).astype(np.uint8)).filter(
+        ImageFilter.GaussianBlur(30))).astype(np.float32)[4]
+    gain = np.clip(lb / np.maximum(tm, 1), 0.6, 1.6)
+    yy = np.arange(n)[:, None, None]
+    g = 1 + (gain[None] - 1) * np.clip(1 - yy / 400.0, 0, 1)           # colori uguali all'attacco, poi la gomma
+    ext = tile * g
+    w = np.clip(yy / 22.0, 0, 1)                                      # i primi px sfumano dall'ultima riga
+    ext = ext * w + np.repeat(a[-1:].astype(np.float32), n, 0) * (1 - w)
+    ext = np.asarray(Image.fromarray(ext.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2)))
+    return ext
+
+
 def lato_view(fr, z):
     """Inquadratura sui piedi con il piede a F_SCR: sotto il fotogramma il pavimento continua (riflesso sfocato e
     scurito: e' la zona coperta dall'interfaccia). Ritorna immagine e funzione sorgente -> schermo."""
     a = np.asarray(fr)
-    ext = np.asarray(Image.fromarray(np.ascontiguousarray(a[-700:][::-1])).filter(ImageFilter.GaussianBlur(40)))
-    fade = np.linspace(0.45, 0.2, 700)[:, None, None]
-    ext = (ext.astype(np.float32) * fade).astype(np.uint8)
+    ext = floor_ext(a)
     big = Image.fromarray(np.vstack([a, ext]))
+    band = big.crop((0, 1880, 1080, 2000)).filter(ImageFilter.GaussianBlur(9))   # giunzione invisibile
+    msk = Image.fromarray((np.sin(np.linspace(0, np.pi, 120))[:, None].repeat(1080, 1) * 255).astype(np.uint8))
+    big.paste(band, (0, 1880), msk)
     w, h = 1080 / z, 1920 / z
     x0 = min(max(F_SRC[0] - F_SCR[0] / z, 0), 1080 - w)
     y0 = min(max(F_SRC[1] - F_SCR[1] / z, 0), 2620 - h)
@@ -251,14 +274,19 @@ def top_layer(KW):
             fr = TOP.frame("gara", GARA, HOOK_SS, 0.0)
             im.paste(k.zoom(fr, GZ, GC), (0, 0))
             k.put(im, t230, 540, 330, 1)
-        elif t < T[1]:                                     # 1b) "Michael Jackson": sagoma | busto in buca a 45 gradi
+        elif t < T[1]:                                     # 1b) "Michael Jackson": la sagoma da dritta si sbilancia
             u = t - MJ_T
-            im.paste(mj_bg, (0, 0))
+            ang = MJ_ANG * k.ease((u - 0.05) / 0.4)
+            key = round(ang, 1)
+            if key not in MJ_CACHE:
+                MJ_CACHE[key] = mj_silhouette(ang=key)
+            bg_, _, _ = MJ_CACHE[key]
+            im.paste(bg_, (0, 0))
             fr = TOP.still(LATO, 6.3)
-            x0 = 60
-            im.paste(fr.crop((x0, 0, x0 + 540, 1920)), (540, 0))
+            x0 = 165                                       # Manuel intero: anca, busto e testa (a destra del montante)
+            im.paste(ImageEnhance.Brightness(fr.crop((x0, 0, x0 + 540, 1920))).enhance(1.1), (540, 0))
             ImageDraw.Draw(im).rectangle([537, 0, 542, 1920], fill=k.ORANGE)
-            pr = k.ease((u - 0.12) / 0.4)
+            pr = k.ease((u - 0.5) / 0.35)
             a = math.radians(MJ_ANG)
             L = 455                                        # stessa lunghezza e stessa altezza sui due
             h0 = (mj_top[0] - L * math.sin(a), mj_top[1] + L * math.cos(a))
