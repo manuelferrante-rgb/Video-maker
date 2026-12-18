@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Copertina reel SQUAT "230 kg e mi sbilancio in avanti come Michael Jackson" (17/12/2026), titoli entro y 1550.
 Lo stesso split del gancio: SAGOMA disegnata con cappello (niente immagini vere di MJ) | Manuel nello squat di lato
-(nuovo squat IMG_7178 6,7 s, busto a ~45 gradi) con la linea arancio inclinata su tutti e due; alzato di 300 px, "230 KG" in alto sulla sagoma,
+(nuovo squat IMG_7178 6,7 s, busto a ~45 gradi) con la linea arancio inclinata su tutti e due; alzato di 300 px, "230 KG" sopra la sagoma, abbassato a y 560 (Manuel 18/12),
 titolo nero/arancio sotto i piedi. Anteprima del ritaglio 3:4 della griglia."""
 import sys
 sys.path.insert(0, "/home/user/Video-maker/projects")
@@ -49,7 +49,7 @@ im = Image.new("RGBA", (W, H), DARK + (255,))
 im.paste(full.crop((0, UP, W, H)), (0, 0))
 ImageDraw.Draw(im).rectangle([537, 0, 542, H - UP], fill=k.ORANGE)
 ImageDraw.Draw(im).rectangle([0, 1395, W, H], fill=DARK + (255,))
-box(im, "230 KG", 270, 250, 92, k.ORANGE, pad=(30, 18))
+box(im, "230 KG", 270, 560, 92, k.ORANGE, pad=(30, 18))
 y = box(im, "MI SBILANCIO IN AVANTI", W / 2, 1400, 66, (0, 0, 0))
 box(im, "COME MICHAEL JACKSON", W / 2, y, 66, k.ORANGE)
 im = im.convert("RGB")
