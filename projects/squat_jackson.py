@@ -19,6 +19,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
 S = "/home/user/Video-maker/src_squat"
 P = f"{S}/IMG_9945.MOV"
 GARA, LATO = f"{S}/IMG_4930.MOV", f"{S}/IMG_7646.MOV"
+PIEDE = f"{S}/IMG_7178.MOV"   # squat di lato con il piede ben visibile (Drive "nuova" id 1eTUvxQ8f5vcClfToD3nTrgak-Uhn-6ta)
 OUT = "/home/user/Video-maker/out/squat_jackson"
 TRJ = {P: f"{OUT}/tr_parlato.json"}
 DARKC = (14, 16, 20)
@@ -172,12 +173,11 @@ def mj_silhouette(w=540, h=1920, ang=MJ_ANG):
 
 
 # ------------------------------------------------------------------ squat di lato (IMG_7646, 1080x1920)
-HEEL, MIDF, TOE = (505, 1793), (552, 1802), (606, 1806)      # piede davanti, fermo per tutto il video
-F_SRC, F_SCR = (552, 1800), (540, 1330)                      # il piede va a y 1330 (sopra l'interfaccia di Instagram)
-TORSO = [(0.3, (330, 1205), (375, 800)), (3.5, (332, 1205), (380, 800)), (4.8, (350, 1185), (425, 790)),
-         (5.6, (300, 1300), (470, 900)), (6.0, (270, 1410), (450, 1070))]   # (s, anca, spalla)
+HEEL, MIDF, TOE = (552, 1690), (620, 1705), (695, 1712)      # IMG_7178      # piede davanti, fermo per tutto il video
+F_SRC, F_SCR = (620, 1705), (540, 1330)                      # il piede va a y 1330 (sopra l'interfaccia di Instagram)
+TORSO = [(0.3, (540, 1100), (560, 660)), (4.5, (520, 1080), (562, 640)), (5.3, (515, 1085), (575, 650))]   # IMG_7178
 MJ_HIP, MJ_SH = (175, 1445), (420, 1215)                     # busto in buca a 6,3 s (~45 gradi)
-L34_SS, L34_SP = 0.3, 0.75                                   # setup rallentato sotto le frasi 3-4
+L34_SS, L34_SP = 0.3, 0.8                                   # setup rallentato sotto le frasi 3-4
 
 
 def torso_at(st):
@@ -238,12 +238,13 @@ def pressure_map(im, M, z, spread, dot_x):
     """Mappa di pressione arancio lungo la pianta (dal tallone alle punte), sul piede vero."""
     if spread <= 0:
         return
-    pts = [(lerp(dot_x, x, spread), 1797) for x in (500, 527, 553, 580, 604)]
+    pts = [(lerp(dot_x, x, spread), lerp(HEEL[1], TOE[1], (x - HEEL[0]) / (TOE[0] - HEEL[0])))
+           for x in (HEEL[0] - 4, 588, MIDF[0], 655, TOE[0] - 6)]
 
     def fn(d, P_, ss):
         for x, y in pts:
             cx, cy = M((x, y))
-            rr = 19 * z * (0.5 + 0.5 * spread)
+            rr = 22 * z * (0.5 + 0.5 * spread)
             for f, a2 in ((1.0, 70), (0.7, 140), (0.42, 235)):
                 d.ellipse([P_(cx - rr * f * 1.5, cy - rr * f * 0.6), P_(cx + rr * f * 1.5, cy + rr * f * 0.6)],
                           fill=k.ORANGE + (int(a2 * spread),))
@@ -276,7 +277,7 @@ def top_layer(KW):
             k.put(im, t230, 540, 330, 1)
         elif t < T[1]:                                     # 1b) "Michael Jackson": la sagoma da dritta si sbilancia
             u = t - MJ_T
-            ang = MJ_ANG * k.ease((u - 0.05) / 0.4)
+            ang = MJ_ANG * k.ease((u - 0.05) / 0.6)              # piu' lenta (Manuel 18/12)
             key = round(ang, 1)
             if key not in MJ_CACHE:
                 MJ_CACHE[key] = mj_silhouette(ang=key)
@@ -286,7 +287,7 @@ def top_layer(KW):
             x0 = 165                                       # Manuel intero: anca, busto e testa (a destra del montante)
             im.paste(ImageEnhance.Brightness(fr.crop((x0, 0, x0 + 540, 1920))).enhance(1.1), (540, 0))
             ImageDraw.Draw(im).rectangle([537, 0, 542, 1920], fill=k.ORANGE)
-            pr = k.ease((u - 0.5) / 0.35)
+            pr = k.ease((u - 0.68) / 0.3)
             a = math.radians(MJ_ANG)
             L = 455                                        # stessa lunghezza e stessa altezza sui due
             h0 = (mj_top[0] - L * math.sin(a), mj_top[1] + L * math.cos(a))
@@ -299,7 +300,7 @@ def top_layer(KW):
             u = t - T[1]
             arrow(im, (560, 470), (720, 470), k.ease((u - 0.35) / 0.4))
         elif t < T[4]:                                     # 3-4) squat di lato (setup rallentato) con le linee
-            fr = TOP.frame("lato34", LATO, L34_SS, T[2], L34_SP)
+            fr = TOP.frame("lato34", PIEDE, L34_SS, T[2], L34_SP)
             st = L34_SS + (t - T[2]) * L34_SP
             if t < T[3]:
                 z = lerp(1.0, 1.05, (t - T[2]) / (T[3] - T[2]))
@@ -314,7 +315,16 @@ def top_layer(KW):
                 u = t - T[2]
                 pen_line(im, hs, ext, k.ease((u - 0.1) / 0.45), WH, 9)
                 if u > 0.45:
-                    heel_dot(im, M(HEEL), 20 * k.pop((u - 0.45) / 0.3), GREY)
+                    c_ = M(HEEL)
+                    ph = ((u - 0.75) % 0.7) / 0.7 if u > 0.75 else -1      # anello che pulsa: il peso "schiaccia" il tallone
+                    if ph >= 0:
+                        rr, al = 26 + 34 * k.ease_out(ph), int(220 * (1 - ph))
+
+                        def fr_(d, P_, ss, rr=rr, al=al):
+                            d.ellipse([P_(c_[0] - rr, c_[1] - rr), P_(c_[0] + rr, c_[1] + rr)], outline=WH + (al,),
+                                      width=5 * ss)
+                        k.aa(im, (c_[0] - 70, c_[1] - 70, c_[0] + 70, c_[1] + 70), fr_)
+                    heel_dot(im, c_, 24 * k.pop((u - 0.45) / 0.3), GREY)
                     k.put(im, lab_vert, 740, 1180, k.pop((u - 0.55) / 0.28))
             else:                                          # 4) il pallino va avanti e si allarga su tutto il piede
                 pen_line(im, hs, ext, 1, WH, 9, glow=False)
@@ -323,20 +333,20 @@ def top_layer(KW):
                 dx = lerp(HEEL[0], MIDF[0], mv)
                 pressure_map(im, M, z, sp, dx)
                 if sp < 1:
-                    heel_dot(im, M((dx, HEEL[1])), 20 * z / 1.05, GREY if mv < 0.5 else k.ORANGE, int(255 * (1 - sp)))
+                    heel_dot(im, M((dx, lerp(HEEL[1], MIDF[1], mv))), 24 * z / 1.05, GREY if mv < 0.5 else k.ORANGE, int(255 * (1 - sp)))
                 if sp > 0.2:
                     s2 = k.pop((t - KW["distribuito"] - 0.15) / 0.28)
                     k.put(im, lab_tutto[0], 740, 1130, s2)
                     k.put(im, lab_tutto[1], 740, 1190, s2)
         elif t < T[5]:                                     # 5) stesso video, zoom sui piedi con la mappa
-            fr = TOP.frame("lato5", LATO, L5_SS, T[4])
+            fr = TOP.frame("lato5", PIEDE, L5_SS, T[4])
             z = lerp(1.45, 1.8, k.ease((t - T[4]) / (T[5] - T[4])))
             img, M = lato_view(fr, z)
             im.paste(img, (0, 0))
             pressure_map(im, M, z, 1, MIDF[0])
             k.put(im, lab_om, 740, 1170, k.pop((t - KW["sento"]) / 0.28))
         elif t < T[6]:                                     # 6) split: la risalita, frecce verso terra
-            fr = TOP.frame("lato6", LATO, L5_SS + (T[5] - T[4]), T[5])
+            fr = TOP.frame("lato6", PIEDE, L5_SS + (T[5] - T[4]), T[5])
             im.paste(fr.crop((0, 760, 1080, 1720)), (0, 0))
             u = t - T[5]
             for j, x in enumerate((470, 650)):
