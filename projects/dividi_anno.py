@@ -52,6 +52,10 @@ PIECES = [
     (P, 211.95, 214.40, "Salva questo post | e usalo nei tuoi / prossimi allenamenti.", "fix_b"),
 ]
 PAUSA = 0.25                  # piccola pausa dopo il gancio (Manuel 18/12)
+VER = __import__("os").environ.get("VER", "A")   # A = giunzione "in una bella programmazione"; B = presa intera
+if VER == "B":   # "Suddividi l'anno facendo una programmazione." (presa unica 101,42-103,52)
+    _i = next(j for j, pc in enumerate(PIECES) if pc[1] == 98.45)
+    PIECES[_i:_i + 2] = [(P, 101.42, 103.52, "Suddividi l'anno | facendo una / programmazione.", "fix_a", "fix_b", 1.2)]
 MIN_GAP = 0.20                # pause tolte sopra 0,2 s: frasi fluide, niente jump cut sulla faccia
 _v1, _t1 = vo.layout(PIECES[:1], sp=SPEED, min_gap=MIN_GAP)
 _v2, T_VEND = vo.layout(PIECES[1:], t0=_t1 + PAUSA, sp=SPEED, min_gap=MIN_GAP)
@@ -478,9 +482,9 @@ def build(preview=None):
            (T[9] - 0.05, "swoosh", sw), (T_SARA, "hit", 0.05),
            (T_L - 0.05, "swoosh", sw), (T_L, "pop", 0.07), (taps[0], "pop", 0.05), (T_BR - 0.05, "swoosh", sw)]
     print({f"T{i}": round(x, 2) for i, x in enumerate(T)}, "TOTAL", round(TOTAL, 2))
-    out = f"{OUT}/dividi_anno.mp4"
+    out = f"{OUT}/dividi_anno.mp4" if VER == "A" else f"{OUT}/dividi_anno_B.mp4"
     k.build(out, round(TOTAL, 3), shots(), L, sfx, [x[:4] + (vo.spd(x[1], x[2], SPEED),) for x in VOICE], cut_swoosh=0)
-    k.sheet(out, f"{OUT}/sheet.jpg", n=48, cols=12)
+    k.sheet(out, out.replace(".mp4", "_sheet.jpg"), n=48, cols=12)
 
 
 def still(ts):
