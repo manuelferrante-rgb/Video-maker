@@ -659,3 +659,12 @@ shared before" (stessa apertura squat 200 e stessa copertina C della corta V3 ar
 ARCHIVIATO conta ancora come gia' pubblicato. Regola: un rimontaggio deve cambiare primo fotogramma (altra clip/altra
 ripetizione), copertina e audio rispetto alle versioni gia' uscite, e non uscire lo stesso giorno. Trial V4: dati non
 validi per giudicare il reel. Manuel tiene la V4 (gli piace): si riprova come trial tra qualche giorno.
+
+## Insight 18/12: Elia "180 kg di stacco, perche' non sono saliti" (18 s, trial 17/12 sera) - dopo ~15 ore
+3.293 views, 2.618 persone, salti 31,5% (lower), media 10 s su 18, al netto di Manuel 12 like, 2 commenti, 0-1 repost,
+6 salvataggi, 0 condivisioni, 12 visite profilo, 3 follow; 99,8% non follower; 79,3% tab Reels, 14,4% Esplora, 6,1% feed;
+25-34 43,5%, 18-24 20,8%, 35-44 18,7%, 45-54 10,8%, 13-17 0,5%; uomini 95%. Curva: ~50% a ~6 s, poi discesa lenta
+fino a ~25% alla fine, nessun crollo; like concentrati nei primi 2 s e un po' a ~15 s.
+Lettura: miglior caso studio su un atleta per portata e follow (Vincenzo 1.300-1.400 views, 0 follow). Funziona la
+struttura gancio -> attesa -> rehook -> risposta con linee sul video vero, e l'alzata FALLITA come gancio (curiosita').
+Pubblico adulto (35+ ~35%). Decisione: FEED (sotto il 35% con salvataggi, visite e follow).
