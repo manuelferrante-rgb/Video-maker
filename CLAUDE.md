@@ -676,3 +676,9 @@ e non arrivera' mai ai kg di Manuel ("non faro' mai 200 kg di squat, pero' quest
 forte di Manuel resta nel gancio (ferma lo scroll, dati), ma entro ~4 s il reel si gira su chi guarda: la stessa
 regola applicata a carichi normali (es. "funziona uguale se il tuo massimo e' 60"), esempi con numeri da palestra
 comune, consigli che si usano da domani. Collegato alla visione "espandere la nicchia" del 02/12.
+
+## Priorita' strategica (Manuel 18/12/2026) - DA TENERE SEMPRE A MENTE
+Le ads di gennaio si AGGIUNGONO all'organico, non lo sostituiscono: si continua a consolidare l'organico con lo stesso
+ritmo e gli stessi format che funzionano. Obiettivo di fondo: parlare alle persone (anche la persona media italiana),
+portarle nel mondo di Manuel (forza, allenamento fatto bene, i suoi atleti) e costruire un personal brand forte e
+riconoscibile. Ogni contenuto, caption e risposta va letto anche con questa domanda: "rafforza Manuel come riferimento?"
