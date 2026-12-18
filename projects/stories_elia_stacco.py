@@ -1,5 +1,5 @@
 """Storie prima del reel di Elia (stacco 180 nullo), 18/12/2026.
-1) video: il 180 che non sale + "180 KG DI STACCO FALLITI" / "Indovina il perché" + zona per lo sticker quiz
+1) video: il 180 che non sale + "180 KG DI STACCO FALLITI" / "Cosa ha bloccato il bilanciere?" + zona per lo sticker quiz
 2) immagine: 175 chiusi | 180 fallito + zona per il box domande "Cosa miglioreresti per il 180?"
 Poi Manuel ricondivide il reel.
 """
@@ -54,11 +54,11 @@ for yy in range(VY):
 for x0 in range(-VY, W + 120, 120):  # righe diagonali leggere come nelle altre storie
     d.polygon([(x0, 0), (x0 + 46, 0), (x0 + 46 + VY * 0.45, VY), (x0 + VY * 0.45, VY)], fill=S.NAVY + (60,))
 d.rectangle([0, VY - 8, W, VY], fill=S.ORANGE + (255,))
-y = S.label(ov, "180 KG DI STACCO", 262, 70)
+y = S.label(ov, "180 KG DI STACCO", 290, 70)
 y = S.label(ov, "FALLITI", y + 6, 70, box=S.ORANGE)
 S.text_block(ov, ["Cosa ha bloccato il bilanciere?"], y + 22, 52, font=S.FX, color=S.IVORY)
-S.sticker_zone(ov, 600, VY - 20, "SCEGLI LA RISPOSTA")
-S.logo(ov, w=110, x=W - 40 - 110, y=255)  # logo sempre, piccolo in alto a destra (Manuel)
+S.sticker_zone(ov, 630, VY - 20, "SCEGLI LA RISPOSTA")
+S.logo(ov, w=200, x=56, y=140)  # logo in alto a sinistra, sopra il titolo (versione A scelta da Manuel)
 ov.save(f"{OUT}/_ov1.png")
 # due prospettive del 180: da davanti (sr3 = registrazione schermo, 3 dischi rossi + 2,5) e in diagonale (IMG_6528)
 subprocess.run([
