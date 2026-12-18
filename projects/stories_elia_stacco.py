@@ -39,7 +39,7 @@ def handle(im):
     d = ImageDraw.Draw(im)
     ft = S.f(S.FX, 30)
     txt = "@_manuelferrante"
-    d.text(((W - ft.getlength(txt)) / 2, 1528), txt, font=ft, fill=S.IVORY + (170,))
+    d.text(((W - ft.getlength(txt)) / 2, 1600), txt, font=ft, fill=S.IVORY + (170,))
 
 
 # ---------- STORIA 1: video del 180 ----------
@@ -49,11 +49,10 @@ for yy in range(H):  # scuro in alto (testi + sticker), trasparente su Elia, scu
     t = yy / H
     a = 0.85 * max(0, (0.62 - t)) / 0.62 + 0.55 * max(0, (t - 0.80)) / 0.20
     d.line([(0, yy), (W, yy)], fill=S.NAVY_D + (int(255 * min(a, 0.85)),))
-y = S.label(ov, "180 KG DI STACCO", 430, 92)
-y = S.label(ov, "FALLITI", y + 6, 92, box=S.ORANGE)
-S.text_block(ov, ["Indovina il perché"], y + 30, 58, font=S.FX, color=S.IVORY)
-S.sticker_zone(ov, 860, 1250, "SCEGLI LA RISPOSTA")
-S.logo(ov)
+y = S.label(ov, "180 KG DI STACCO", 270, 88)
+y = S.label(ov, "FALLITI", y + 6, 88, box=S.ORANGE)
+S.text_block(ov, ["Indovina il perché"], y + 24, 56, font=S.FX, color=S.IVORY)
+S.sticker_zone(ov, 700, 1150, "SCEGLI LA RISPOSTA")
 ov.save(f"{OUT}/_ov1.png")
 subprocess.run([
     "ffmpeg", "-v", "error", "-y", "-ss", "13.9", "-t", "3.8", "-i", f"{SRC}/IMG_6528.MOV",
@@ -69,11 +68,11 @@ f175 = frame("IMG_6527.MOV", 11.5, f"{OUT}/_f175.png")
 f180 = frame("IMG_6528.MOV", 16.0, f"{OUT}/_f180.png")
 bg = S.background(f180, crop_y=0.6, dark=0.72, blur=18)
 y = S.label(bg, "175 CHIUSI. 180 NO.", 430, 84)
-cw, ch, cy = 456, 640, y + 40
+cw, ch, cy = 456, 560, y + 36
 # ritagli sorgente (2160x3840): Elia nel 175 a destra del giudice, nel 180 a sinistra
 S.photo_card(bg, f175, (700, 1700, 1700, 3100), 60, cy, cw, ch, label_txt="175 KG", label_box=(0, 0, 0))
 S.photo_card(bg, f180, (0, 1800, 1300, 3620), W - 60 - cw, cy, cw, ch, label_txt="180 KG", label_box=S.ORANGE)
-S.sticker_zone(bg, cy + ch + 150, 1480, "COSA MIGLIORERESTI PER IL 180?")
+S.sticker_zone(bg, cy + ch + 110, 1480, "COSA MIGLIORERESTI PER IL 180?")
 handle(bg)
 S.save(bg, "storia2_175_180")
 print("ok", OUT)
