@@ -61,8 +61,7 @@ subprocess.run([
     "-ss", "13.9", "-t", "3.8", "-i", f"{SRC}/IMG_6528.MOV",
     "-loop", "1", "-i", f"{OUT}/_ov1.png",
     "-filter_complex",
-    f"[0:v]split[s0][s1];[s0]scale=-2:{H},crop={W}:{H},boxblur=30:2,eq=brightness=-0.12[bgv];"
-    f"[s1]scale=-2:1300[fg];[bgv][fg]overlay=(W-w)/2:{H}-1300,setsar=1,fps=30,format=yuv420p[a];"
+    f"[0:v]scale=-2:{H},crop={W}:{H},setsar=1,fps=30,format=yuv420p[a];"
     f"[1:v]{TM},scale={int(W*1.22)}:-2,crop={W}:{H}:0:0,setsar=1,fps=30[b];"
     "[a][b]concat=n=2:v=1:a=0[v];[v][2:v]overlay=0:0:shortest=1,format=yuv420p[o]",
     "-map", "[o]", "-an", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-movflags", "+faststart",
@@ -79,7 +78,7 @@ cw, ch, cy = 456, 560, y + 36
 # ritagli sorgente (2160x3840): Elia nel 175 a destra del giudice, nel 180 a sinistra
 S.photo_card(bg, f175, (0, 0, 1044, 1282), 60, cy, cw, ch, label_txt="175 KG", label_box=(0, 0, 0))
 S.photo_card(bg, f180, (0, 200, 970, 1391), W - 60 - cw, cy, cw, ch, label_txt="180 KG", label_box=S.ORANGE)
-S.sticker_zone(bg, cy + ch + 110, 1480, "COSA MIGLIORERESTI PER IL 180?")
+S.sticker_zone(bg, cy + ch + 110, 1480, "COSA MIGLIORERESTI PER I 180?")
 handle(bg)
 S.save(bg, "storia2_175_180")
 print("ok", OUT)
