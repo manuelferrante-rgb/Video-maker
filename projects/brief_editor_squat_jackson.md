@@ -63,3 +63,8 @@ Cosa cambiare:
 DECISO 18/12 (punto 4): a schermo SOLO il salvataggio (in alto con l'icona segnalibro, dall'ultima frase tecnica alla
 fine). Niente CTA COMMENTA in basso. L'analisi va in caption e nel commento fissato: "Commenta SQUAT e mandami un video
 di lato: ti dico se parti troppo verticale".
+Controllo V2 (18/12): schede scure tolte, linee sul video vero, salvataggio in alto: OK. Da correggere: sottotitolo nel
+primo secondo ancora presente; sagoma MJ piccola, pannello sinistro vuoto, ruota sul centro e i piedi si staccano da
+terra, accanto c'e' Manuel in buca (lo sbilanciamento e' nel setup); pallino grigio non sul tallone; etichette
+(TROPPO VERTICALE, PESO SU TUTTO IL PIEDE, PRESSIONE OMOGENEA, PESO A TERRA) troppo piccole; zoom a ~12 s troppo spinto
+(testa tagliata, immagine morbida).
