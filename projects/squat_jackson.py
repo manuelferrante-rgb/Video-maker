@@ -131,10 +131,10 @@ def arrow(im, a, b, prog, width=12, head=36, color=k.ORANGE):
 
 
 # ------------------------------------------------------------------ sagoma (silhouette con cappello, Smooth Criminal)
-MJ_ANG = 45          # Revisione 18/12: corpo dritto inclinato ~45 gradi, come il busto di Manuel in buca (IMG_7646 6,4 s)
+MJ_ANG = 37          # Revisione 18/12: corpo dritto inclinato ~45 gradi, come il busto di Manuel in buca (IMG_7646 6,4 s)
 
 
-def mj_silhouette(w=540, h=1920, ang=MJ_ANG):
+def mj_silhouette(w=540, h=1920, ang=MJ_ANG, big=False):
     """Sagoma nera su fondo chiaro: piedi uniti a terra, corpo dritto inclinato in avanti (a destra) dai piedi, braccia
     lungo i fianchi, cappello a tesa. Ritorna (sfondo, punto dell'anca, punto della cima del cappello)."""
     bg = Image.new("RGB", (w, h), (226, 222, 214))
@@ -143,11 +143,11 @@ def mj_silhouette(w=540, h=1920, ang=MJ_ANG):
     g = g.filter(ImageFilter.GaussianBlur(120))
     bg = Image.composite(Image.new("RGB", (w, h), (246, 243, 236)), bg, g)
     d = ImageDraw.Draw(bg)
-    fy = 1510
+    fy = 1500 if big else 1510
     d.line([(0, fy + 4), (w, fy + 4)], fill=(150, 146, 138), width=3)
-    px, py = 95, fy                     # perno: punta dei piedi
+    px, py = (120, fy) if big else (95, fy)   # perno: punta dei piedi (restano ferme sulla linea del pavimento)
     a = math.radians(ang)
-    s = 0.5
+    s = 0.66 if big else 0.5
 
     def R(x, y):                         # coordinate locali (x avanti, y in su dal perno) -> ruotate in avanti
         x, y = x * s, y * s
@@ -169,14 +169,16 @@ def mj_silhouette(w=540, h=1920, ang=MJ_ANG):
     poly([(-92, 986), (60, 980), (52, 1086), (-84, 1092)])                      # cupola
     poly([(-6, 520), (26, 520), (30, 790), (-2, 800)], (32, 32, 36))           # braccio lungo il fianco
     poly([(-6, 470), (26, 470), (28, 524), (-4, 524)], (32, 32, 36))           # mano
-    return bg, R(-40, 480), R(-20, 1092)
+    return bg, R(-30, 40), R(-20, 1092)
 
 
 # ------------------------------------------------------------------ squat di lato (IMG_7646, 1080x1920)
-HEEL, MIDF, TOE = (552, 1690), (620, 1705), (695, 1712)      # IMG_7178      # piede davanti, fermo per tutto il video
+HEEL, MIDF, TOE = (556, 1690), (620, 1705), (695, 1712)      # IMG_7178 (tallone = dietro, Manuel guarda a destra)      # piede davanti, fermo per tutto il video
 F_SRC, F_SCR = (620, 1705), (540, 1330)                      # il piede va a y 1330 (sopra l'interfaccia di Instagram)
 TORSO = [(0.3, (540, 1100), (560, 660)), (4.5, (520, 1080), (562, 640)), (5.3, (515, 1085), (575, 650))]   # IMG_7178
-MJ_HIP, MJ_SH = (175, 1445), (420, 1215)                     # busto in buca a 6,3 s (~45 gradi)
+MJ_HIP, MJ_SH = (175, 1445), (420, 1215)                     # (vecchio: busto in buca IMG_7646 6,3 s)
+LW, RX0 = 620, 400                                           # split: sagoma 620 px | setup IMG_7178 460 px
+SET_FOOT, SET_BAR = (620, 1680), (750, 770)                  # IMG_7178 5,2 s: meta' piede e bilanciere (~8 gradi)
 L34_SS, L34_SP = 0.3, 0.8                                   # setup rallentato sotto le frasi 3-4
 
 
@@ -262,11 +264,11 @@ def title_230():
 def top_layer(KW):
     t230 = title_230()
     mj_bg, mj_hip, mj_top = mj_silhouette()
-    lab_vert = k.label_img("TROPPO VERTICALE", k.BLACK, size=40, padx=20)
-    lab_tutto = [k.label_img("PESO SU", k.BLACK, size=40, padx=20), k.label_img("TUTTO IL PIEDE", k.ORANGE, size=40,
-                                                                                padx=20)]
-    lab_om = k.label_img("PRESSIONE OMOGENEA", k.ORANGE, size=40, padx=20)
-    lab_terra = k.label_img("PESO A TERRA", k.BLACK, size=40, padx=20)
+    lab_vert = [k.label_img("TROPPO", k.BLACK, size=70, padx=24), k.label_img("VERTICALE", k.BLACK, size=70, padx=24)]
+    lab_tutto = [k.label_img("PESO SU", k.BLACK, size=70, padx=24), k.label_img("TUTTO", k.ORANGE, size=70, padx=24),
+                 k.label_img("IL PIEDE", k.ORANGE, size=70, padx=24)]
+    lab_om = k.label_img("PRESSIONE OMOGENEA", k.ORANGE, size=70, padx=24)
+    lab_terra = k.label_img("PESO A TERRA", k.BLACK, size=76, padx=26)
     MJ_T = T[1] - MJ_DUR
     L5_SS = L34_SS + (T[4] - T[2]) * L34_SP
 
@@ -275,25 +277,22 @@ def top_layer(KW):
             fr = TOP.frame("gara", GARA, HOOK_SS, 0.0)
             im.paste(k.zoom(fr, GZ, GC), (0, 0))
             k.put(im, t230, 540, 330, 1)
-        elif t < T[1]:                                     # 1b) "Michael Jackson": la sagoma da dritta si sbilancia
+        elif t < T[1]:                                     # 1b) "Michael Jackson": la sagoma ruota sui piedi
             u = t - MJ_T
-            ang = MJ_ANG * k.ease((u - 0.05) / 0.6)              # piu' lenta (Manuel 18/12)
+            ang = MJ_ANG * k.ease((u - 0.05) / 0.6)
             key = round(ang, 1)
             if key not in MJ_CACHE:
-                MJ_CACHE[key] = mj_silhouette(ang=key)
-            bg_, _, _ = MJ_CACHE[key]
+                MJ_CACHE[key] = mj_silhouette(w=LW, ang=key, big=True)
+            bg_, mj_f, mj_t = MJ_CACHE[key]
             im.paste(bg_, (0, 0))
-            fr = TOP.still(LATO, 6.3)
-            x0 = 165                                       # Manuel intero: anca, busto e testa (a destra del montante)
-            im.paste(ImageEnhance.Brightness(fr.crop((x0, 0, x0 + 540, 1920))).enhance(1.1), (540, 0))
-            ImageDraw.Draw(im).rectangle([537, 0, 542, 1920], fill=k.ORANGE)
+            fr = TOP.still(PIEDE, 5.2)                     # il setup: in piedi, poco prima della discesa
+            im.paste(fr.crop((RX0, 0, RX0 + 1080 - LW, 1920)), (LW, 0))
+            ImageDraw.Draw(im).rectangle([LW - 3, 0, LW + 2, 1920], fill=k.ORANGE)
             pr = k.ease((u - 0.68) / 0.3)
-            a = math.radians(MJ_ANG)
-            L = 455                                        # stessa lunghezza e stessa altezza sui due
-            h0 = (mj_top[0] - L * math.sin(a), mj_top[1] + L * math.cos(a))
-            pen_line(im, h0, mj_top, pr, k.ORANGE, 10)
-            m0 = (MJ_HIP[0] - x0 + 540, MJ_HIP[1])
-            pen_line(im, m0, (m0[0] + L * math.sin(a), m0[1] - L * math.cos(a)), pr, k.ORANGE, 10)
+            if pr > 0:
+                pen_line(im, mj_f, mj_t, pr, k.ORANGE, 10)            # lungo il corpo della sagoma
+                f2, b2 = (SET_FOOT[0] - RX0 + LW, SET_FOOT[1]), (SET_BAR[0] - RX0 + LW, SET_BAR[1])
+                pen_line(im, f2, lerp_pt(f2, b2, 1.12), pr, k.ORANGE, 10)   # dal piede al bilanciere (la sua)
         elif t < T[2]:                                     # 2) split: squat di lato che si sbilancia
             fr = TOP.frame("lato2", LATO, 3.4, T[1])
             im.paste(fr.crop((0, 560, 1080, 1520)), (0, 0))
@@ -305,7 +304,7 @@ def top_layer(KW):
             if t < T[3]:
                 z = lerp(1.0, 1.05, (t - T[2]) / (T[3] - T[2]))
             else:
-                z = lerp(1.05, 1.45, k.ease((t - T[3]) / (T[4] - T[3])))
+                z = lerp(1.05, 1.15, k.ease((t - T[3]) / (T[4] - T[3])))
             img, M = lato_view(fr, z)
             im.paste(img, (0, 0))
             hip, sh = torso_at(st)
@@ -325,7 +324,9 @@ def top_layer(KW):
                                       width=5 * ss)
                         k.aa(im, (c_[0] - 70, c_[1] - 70, c_[0] + 70, c_[1] + 70), fr_)
                     heel_dot(im, c_, 24 * k.pop((u - 0.45) / 0.3), GREY)
-                    k.put(im, lab_vert, 740, 1180, k.pop((u - 0.55) / 0.28))
+                    sv = k.pop((u - 0.55) / 0.28)
+                    k.put(im, lab_vert[0], 740, 830, sv)
+                    k.put(im, lab_vert[1], 740, 934, sv)
             else:                                          # 4) il pallino va avanti e si allarga su tutto il piede
                 pen_line(im, hs, ext, 1, WH, 9, glow=False)
                 mv = k.ease((t - KW["intenzione"]) / 0.6)
@@ -336,15 +337,15 @@ def top_layer(KW):
                     heel_dot(im, M((dx, lerp(HEEL[1], MIDF[1], mv))), 24 * z / 1.05, GREY if mv < 0.5 else k.ORANGE, int(255 * (1 - sp)))
                 if sp > 0.2:
                     s2 = k.pop((t - KW["distribuito"] - 0.15) / 0.28)
-                    k.put(im, lab_tutto[0], 740, 1130, s2)
-                    k.put(im, lab_tutto[1], 740, 1190, s2)
+                    for j_, lb in enumerate(lab_tutto):
+                        k.put(im, lb, 740, 760 + j_ * 100, s2)
         elif t < T[5]:                                     # 5) stesso video, zoom sui piedi con la mappa
             fr = TOP.frame("lato5", PIEDE, L5_SS, T[4])
-            z = lerp(1.45, 1.8, k.ease((t - T[4]) / (T[5] - T[4])))
+            z = lerp(1.15, 1.0, k.ease((t - T[4]) / (T[5] - T[4])))   # zoom leggero: testa nel quadro, nitido
             img, M = lato_view(fr, z)
             im.paste(img, (0, 0))
             pressure_map(im, M, z, 1, MIDF[0])
-            k.put(im, lab_om, 740, 1170, k.pop((t - KW["sento"]) / 0.28))
+            k.put(im, lab_om, 540, 305, k.pop((t - KW["sento"]) / 0.28))
         elif t < T[6]:                                     # 6) split: la risalita, frecce verso terra
             fr = TOP.frame("lato6", PIEDE, L5_SS + (T[5] - T[4]), T[5])
             im.paste(fr.crop((0, 760, 1080, 1720)), (0, 0))
@@ -411,11 +412,11 @@ def save_title():
 
 def sub_y(t):
     if T[1] - MJ_DUR <= t < T[1]:
-        return 430                    # split sagoma | Manuel: le figure stanno in basso
+        return 345                    # split sagoma | setup: sopra la testa di Manuel
     if SPLIT(t):
         return 870
     if T[2] <= t < T[5]:
-        return 1000                   # squat di lato: piede e mappa a ~1330, sottotitoli sulle ginocchia
+        return 1160                   # squat di lato: piede e mappa a ~1330, etichette piu' in alto a destra
     return 1450
 
 
