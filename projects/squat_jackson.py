@@ -436,7 +436,7 @@ def build():
                 p[i0] = (p[i0][0], gt)
     KW = {"intenzione": word_t(pages, "lintenz"), "distribuito": word_t(pages, "distrib"),
           "sento": word_t(pages, "sento")}
-    pages[0] = [("", tt) for w, tt in pages[0]]      # primo secondo: solo "230 KG" (niente "230 kg di squat")
+    # Manuel 18/12: sottotitoli dal primo fotogramma anche qui ("230 kg di squat" resta, insieme a 230 KG)
     st, taps = save_title()
     L = [top_layer(KW), st, vo.kara_layer(pages, y=sub_y, size=70, end=T_END, maxw=980, first_from=0.0)]
     sw = 0.06
