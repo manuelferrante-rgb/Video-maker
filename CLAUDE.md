@@ -420,6 +420,7 @@ Format col cronometro bocciato come trial (si puo' usare solo per feed/storie).
 Punti di rottura: 0-2 s (primo fotogramma), 2,5-5 s (stacco su Manuel fermo prima che il concetto sia chiaro),
 8 s (media visione), fine (la domanda finale non la sente nessuno).
 Gancio sempre = chi + kg + azione sopra l'alzata; risposta entro 5 s; domanda che divide davvero, a schermo entro l'8° s.
+Sottotitoli SEMPRE dal primo secondo, anche sotto il titolo con il numero (Manuel 18/12: chi guarda senza audio).
 
 ## Insight 27/11: reel "Strava mentre squat" (ironico, trial poi feed)
 Netti: 1.921 views, salti 47,5%, media 5 s, 41 like (like rate sopra la media), 0 commenti, 4 repost, 1 salvataggio,
