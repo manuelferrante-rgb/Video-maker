@@ -669,3 +669,10 @@ fino a ~25% alla fine, nessun crollo; like concentrati nei primi 2 s e un po' a 
 Lettura: miglior caso studio su un atleta per portata e follow (Vincenzo 1.300-1.400 views, 0 follow). Funziona la
 struttura gancio -> attesa -> rehook -> risposta con linee sul video vero, e l'alzata FALLITA come gancio (curiosita').
 Pubblico adulto (35+ ~35%). Decisione: FEED (sotto il 35% con salvataggi, visite e follow).
+
+## Direzione contenuti: la persona media italiana (Manuel 18/12) - DA TENERE SEMPRE A MENTE
+Portare sempre piu' persone a fare sport: ogni reel deve dare qualcosa anche a chi non fa streetlifting/powerlifting
+e non arrivera' mai ai kg di Manuel ("non faro' mai 200 kg di squat, pero' questa cosa la posso fare"). Il numero
+forte di Manuel resta nel gancio (ferma lo scroll, dati), ma entro ~4 s il reel si gira su chi guarda: la stessa
+regola applicata a carichi normali (es. "funziona uguale se il tuo massimo e' 60"), esempi con numeri da palestra
+comune, consigli che si usano da domani. Collegato alla visione "espandere la nicchia" del 02/12.
