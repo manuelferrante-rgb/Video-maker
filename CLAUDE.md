@@ -858,3 +858,9 @@ cade sulla barba, sotto la bocca. Taglio "facendo" a 157,03: per trovare dove pa
 l'ASR DA vari punti di inizio verso la fine (l'ASR che finisce sul taglio "inventa" la parola successiva). Finale
 sostituito con IMG_9902 (ripresa nuova mandata in chat: la frase finisce pulita); prima traccia audio dei .mov nuovi
 illeggibile (apac): rimuxare con la traccia AAC. 17,1 s.
+
+## Regole 18/12/2026 (reel Elia e squat Michael Jackson, dettagli in `projects/stato_18dic.md`)
+- Sottotitoli sempre dal primo fotogramma, anche se un brief dice il contrario.
+- Voce a velocita' per frase (1,1-1,3x) in base alle sillabe/s: ritmo uniforme, niente parti lente.
+- CTA "salvalo": riquadro arancio con segnalibro disegnato che si riempie con un tap (cerchio + rimbalzo + pop leggero).
+- Niente fasce vuote: se il soggetto va alzato, ricostruire il pavimento con la sua texture. Etichette grandi (~55-60 px).
