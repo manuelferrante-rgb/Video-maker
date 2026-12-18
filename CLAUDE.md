@@ -873,3 +873,10 @@ VOLUME/CARICO su GHD + plank (split) e invertito sulle trazioni +75; blocchi BAS
 SALVALO con segnalibro dalla frase 7; loop sulla discesa della panca 130. Video cestinati in Drive: si scaricano lo stesso.
 Clip HLG (Manuel 18/12: "o non li usi o li sistemi come quello precedente con i colori"): hable npl=100 + colorbalance
 + eq (k.TONEMAP sovrascritto in dividi_anno.py), mai mobius. Copertina squat 230: "230 KG" abbassato a y 560 (Manuel).
+V3 (18/12 sera, script dettato da Manuel, 27,6 s): gancio intero "guarda fino alla fine questo video" + pausa 0,25 s;
+tutte le frasi tranne "aumenta il volume" e "suddividi... facendo"; "Quindi aumenti" (tra quindi e aumenti non c'e' pausa:
+il taglio dava "menti"); velocita' 1,1x e 1,15-1,3x sulle frasi lente (sillabe/s, regola Manuel); pause tolte solo
+sopra 0,2 s (frasi senza tagli interni = niente scatti sulla faccia). Barra dell'anno ACCUMULO / INTENSITA' / TEST
+(Manuel: non BASE). FATICA che cresce in 3 tappe (accumulo 35%, affaticato 75%, continua a crescere 95%); FASE 1 =
+GESTO TECNICO + CARICO MODERATO (squat 7178 + GHD); KG sul plank zavorrato; "FASE 2" staccato da VOLUME (Manuel: lo
+copriva); RIPAGATO da "sara'" (~0,9 s); finale split con SALVALO + barra dell'anno su dip +100 sfocato.
