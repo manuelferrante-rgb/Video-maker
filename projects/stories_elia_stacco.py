@@ -43,16 +43,21 @@ def handle(im):
 
 
 # ---------- STORIA 1: video del 180 ----------
+# layout a fasce: titolo in alto, fascia LIBERA per il quiz, video sotto (il quiz non copre Elia)
+VY = 960                      # inizio del video
+VH = H - VY                   # 960 px di video, larghezza piena
 ov = Image.new("RGBA", (W, H))
 d = ImageDraw.Draw(ov)
-for yy in range(H):  # scuro in alto (testi + sticker), trasparente su Elia, scuro sotto
-    t = yy / H
-    a = 0.85 * max(0, (0.62 - t)) / 0.62 + 0.55 * max(0, (t - 0.80)) / 0.20
-    d.line([(0, yy), (W, yy)], fill=S.NAVY_D + (int(255 * min(a, 0.85)),))
-y = S.label(ov, "180 KG DI STACCO", 270, 88)
-y = S.label(ov, "FALLITI", y + 6, 88, box=S.ORANGE)
-S.text_block(ov, ["Cosa ha bloccato il bilanciere?"], y + 24, 56, font=S.FX, color=S.IVORY)
-S.sticker_zone(ov, 700, 1150, "SCEGLI LA RISPOSTA")
+for yy in range(VY):
+    t = yy / VY
+    d.line([(0, yy), (W, yy)], fill=(int(10 + 10 * t), int(26 + 16 * t), int(44 + 22 * t), 255))
+for x0 in range(-VY, W + 120, 120):  # righe diagonali leggere come nelle altre storie
+    d.polygon([(x0, 0), (x0 + 46, 0), (x0 + 46 + VY * 0.45, VY), (x0 + VY * 0.45, VY)], fill=S.NAVY + (60,))
+d.rectangle([0, VY - 8, W, VY], fill=S.ORANGE + (255,))
+y = S.label(ov, "180 KG DI STACCO", 190, 80)
+y = S.label(ov, "FALLITI", y + 6, 80, box=S.ORANGE)
+S.text_block(ov, ["Cosa ha bloccato il bilanciere?"], y + 22, 52, font=S.FX, color=S.IVORY)
+S.sticker_zone(ov, 560, VY - 20, "SCEGLI LA RISPOSTA")
 ov.save(f"{OUT}/_ov1.png")
 # due prospettive del 180: da davanti (sr3 = registrazione schermo, 3 dischi rossi + 2,5) e in diagonale (IMG_6528)
 subprocess.run([
@@ -61,9 +66,9 @@ subprocess.run([
     "-ss", "13.9", "-t", "3.8", "-i", f"{SRC}/IMG_6528.MOV",
     "-loop", "1", "-i", f"{OUT}/_ov1.png",
     "-filter_complex",
-    f"[0:v]scale=-2:{H},crop={W}:{H},setsar=1,fps=30,format=yuv420p[a];"
-    f"[1:v]{TM},scale={int(W*1.22)}:-2,crop={W}:{H}:0:0,setsar=1,fps=30[b];"
-    "[a][b]concat=n=2:v=1:a=0[v];[v][2:v]overlay=0:0:shortest=1,format=yuv420p[o]",
+    f"[0:v]crop=970:862:0:360,scale={W}:{VH},setsar=1,fps=30,format=yuv420p[a];"
+    f"[1:v]{TM},crop=1500:1333:0:1720,scale={W}:{VH},setsar=1,fps=30[b];"
+    f"[a][b]concat=n=2:v=1:a=0,pad={W}:{H}:0:{VY}[v];[v][2:v]overlay=0:0:shortest=1,format=yuv420p[o]",
     "-map", "[o]", "-an", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-movflags", "+faststart",
     f"{OUT}/storia1_180_fallito.mp4"], check=True)
 
