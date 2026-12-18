@@ -22,6 +22,10 @@ IN ATTESA DI MATERIALE
   username Instagram di Elia.
 - Squat "Michael Jackson" (`projects/brief_editor_squat_jackson.md`): video dello squat di lato (230 o 240 kg? chiarire)
   + eventuale primo piano del piede. Niente foto vere di Michael Jackson.
+ADS GENNAIO
+- Piano approvato da Manuel il 18/12: `projects/piano_ads_gennaio.md` (versione migliorata, ~290 EUR, 7/1-3/2).
+  Promemoria programmato per lun 21/12 10:07 in questa sessione: si parte con la preparazione. Da chiedere: quante
+  analisi riesce a fare a gennaio.
 ALTRO
 - Skill "nuova" in `.claude/skills/nuova/SKILL.md` (sul branch di lavoro; offerta a Manuel una PR per portarla sul
   branch principale, non ancora fatta).
