@@ -7,7 +7,7 @@ import sys, re, datetime
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 import ig_api as A
 
-KEYS = ["RINFORZO", "SCHIENA", "TRAZIONI", "SCHEDA", "ANALISI", "GARA", "STREET", "PANCA", "GOMITO", "ADDOME"]
+KEYS = ["RINFORZO", "SCHIENA", "TRAZIONI", "SCHEDA", "ANALISI", "GARA", "STREET", "PANCA", "GOMITO", "ADDOME", "STACCO", "SQUAT"]
 ME = "_manuelferrante"
 PAGE = "1266592886533986"
 kw = lambda t: next((k for k in KEYS if re.search(rf"\b{k}\b", (t or "").upper())), None)

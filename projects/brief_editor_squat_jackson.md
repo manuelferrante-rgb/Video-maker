@@ -70,3 +70,5 @@ terra, accanto c'e' Manuel in buca (lo sbilanciamento e' nel setup); pallino gri
 (testa tagliata, immagine morbida).
 Manuel 18/12: il sottotitolo nel primo secondo RESTA (obbligatorio per chi guarda senza audio). Vale per tutti i reel:
 "230 KG" in alto + sottotitolo della frase sono ok.
+Controllo V3 (18/12): sagoma grande che ruota sui piedi, setup a destra, pallino sul tallone, etichette grandi,
+sottotitoli dal primo secondo, -13,9 LUFS. APPROVATO per la pubblicazione.
