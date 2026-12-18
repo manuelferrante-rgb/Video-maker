@@ -31,20 +31,24 @@ RED2 = (226, 52, 40)
 k.TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,"
              "zscale=t=bt709:m=bt709:r=tv,format=yuv420p,colorbalance=rs=-0.06:rm=-0.06:rh=-0.04:bm=0.03,"
              "eq=contrast=1.10:saturation=0.88:gamma=1.05")
-SPEED = 1.15
+SPEED = 1.10                  # Manuel 18/12: "leggermente meno veloce" (era 1,15)
 
 PIECES = [
-    (P, 4.90, 6.60, "Se mentre ti alleni / ti senti stanco,"),
+    (P, 4.90, 7.95, "Se mentre ti alleni / ti senti stanco, | guarda fino alla fine / questo video."),
     (P, 30.15, 31.45, "vuoi diventare / più forte"),
     (P, 37.15, 39.75, "e quindi aumenti serie, | ripetizioni e chili."),
     (P, 79.47, 81.50, "Ma tutto questo / ti farà essere | più affaticato."),
-    (P, 101.45, 103.55, "Suddividi l'anno / facendo una programmazione."),
+    (P, 101.42, 102.28, "Suddividi l'anno.", "fix_a", "fix_b"),   # Manuel: senza "facendo una programmazione"
     (P, 122.55, 127.15, "Aumenta il volume / con serie o ripetizioni | e non ricercare / troppo il carico."),
     (P, 136.21, 138.35, "Questo ti farà costruire / una base solida."),
     (P, 160.85, 162.45, "Ricercando / più intensità,"),
     (P, 178.70, 181.35, "vedrai che tutta / questa fatica | e questo lavoro | sarà ripagato."),
 ]
-VOICE, T_VEND = vo.layout(PIECES, sp=SPEED, min_gap=0.12)
+PAUSA = 0.25                  # Manuel 18/12: piccola pausa dopo il gancio, prima di "vuoi diventare piu' forte"
+MIN_GAP = 0.20                # pause tolte solo sopra 0,2 s: meno jump cut, parlato piu' fluido
+_v1, _t1 = vo.layout(PIECES[:1], sp=SPEED, min_gap=MIN_GAP)
+_v2, T_VEND = vo.layout(PIECES[1:], t0=_t1 + PAUSA, sp=SPEED, min_gap=MIN_GAP)
+VOICE = _v1 + _v2
 G = vo.groups(VOICE)
 T = [g[0] for g in G] + [T_VEND]
 rt = lambda s: vo.src_to_reel(VOICE, P, s, SPEED)
@@ -57,6 +61,7 @@ T_DIP1 = T_RIPE - 0.05       # stacchi bam bam
 T_SQ = T_KG - 0.12
 T_P26 = T[3] + 0.25          # lo squat sfora un attimo su "Ma tutto": stacco sulla panca
 T_PLK = rt(125.30)           # "e non ricercare": dal sit-up al plank
+T_GHD = rt(123.62)           # dopo "Aumenta il volume": la barra dell'anno lascia lo split con il sit-up GHD
 T_RIPAG = rt(180.80)         # "ripagato"
 HOLD = 0.05                  # coda dopo la voce (il dip e' gia' in chiusura su "ripagato")
 BR = 0.35                    # ponte: ultimi gradi della discesa della panca 130, rientra sul primo fotogramma
@@ -65,7 +70,7 @@ TOTAL = T_BR + BR
 T_SAVE = T[7]
 
 PANCA_SS, PANCA_Z, PANCA_C = 6.50, 1.25, (650, 1010)
-SPLIT = lambda t: (T[1] <= t < T_P26) or (T[5] <= t < T[6])
+SPLIT = lambda t: (T[1] <= t < T_P26) or (T_GHD <= t < T[6])
 MT = 560                      # IMG_0042: ricci da y ~600, occhi ~1000, bocca ~1260 -> nella meta' bassa da y 1000
 
 
@@ -111,8 +116,8 @@ TOPS = [
     ("dip1", T_DIP1, T_SQ, DIP1, 3.55, 1.0, 1.03, (480, 960), 380),
     ("sq", T_SQ, T_P26, SQ, 6.40, 1.0, 1.03, (560, 960), 420),
     ("p26", T_P26, T[4], P26, 15.90, 1.15, 1.20, (560, 900), None),
-    ("anno", T[4], T[5], PANCA, 2.0, 1.15, 1.15, (560, 1000), None),
-    ("ghd", T[5], T_PLK, GHD, 5.90, 1.0, 1.03, (540, 900), 400),
+    ("anno", T[4], T_GHD, PANCA, 2.0, 1.15, 1.15, (560, 1000), None),
+    ("ghd", T_GHD, T_PLK, GHD, 6.00, 1.0, 1.03, (540, 900), 400),
     ("plk", T_PLK, T[6], PLK, 2.00, 1.05, 1.12, (480, 860), 380),
     ("dip2", T[6], T[7], DIP2, 15.85, 1.12, 1.16, (430, 980), None),
     ("tgara", T[7], T[8], TGARA, 12.55 + 0.0, 2.1, 2.1, (790, 850), None),
@@ -399,8 +404,8 @@ def main_layer():
             fatigue(im, (t - T_P26) / max(T[4] - T_P26 - 0.1, 0.3), k.pop((t - T_P26) / 0.25))
         if key == "anno":
             year_bar(im, t - T[4])
-        if T[5] <= t < T[6]:
-            graph(im, (600, 380, 1010, 700), 0, (t - T[5]) / 0.6, "FASE 1", WH)
+        if T_GHD <= t < T[6]:
+            graph(im, (600, 380, 1010, 700), 0, (t - T_GHD) / 0.6, "FASE 1", WH)
         if key == "dip2":
             blocks(im, u)
         if key == "tgara":
@@ -432,8 +437,8 @@ def build(preview=None):
     sfx = [(T[1] - 0.05, "swoosh", sw), (T_SERIE - 0.05, "punto_1", 0.10), (T_DIP1, "punto_2", 0.10),
            (T_SQ + 0.05, "punto_3", 0.10), (T_P26 - 0.05, "swoosh", sw), (T_P26 + 0.1, "trascina", 0.07),
            (T[4] - 0.05, "swoosh", sw), (T[4] + 0.05, "disegno", 0.08), (T[4] + 0.5, "pop", 0.08),
-           (T[4] + 0.9, "pop", 0.08), (T[4] + 1.28, "pop", 0.10), (T[5] - 0.05, "swoosh", sw),
-           (T[5] + 0.1, "disegno", 0.06), (T_PLK - 0.05, "swoosh", sw * 0.7), (T[6] - 0.05, "swoosh", sw),
+           (T[4] + 0.9, "pop", 0.08), (T[4] + 1.28, "pop", 0.10), (T_GHD - 0.05, "swoosh", sw),
+           (T_GHD + 0.1, "disegno", 0.06), (T_PLK - 0.05, "swoosh", sw * 0.7), (T[6] - 0.05, "swoosh", sw),
            (T[6] + 0.15, "pop", 0.07), (T[6] + 0.47, "pop", 0.07), (T[6] + 0.79, "pop", 0.07),
            (T[7] - 0.05, "swoosh", sw), (T[7], "pop", 0.10), (taps[0], "pop", 0.05), (T[7] + 0.4, "trascina", 0.06),
            (T[8] - 0.05, "swoosh", sw), (T_RIPAG, "hit", 0.05), (taps[1], "pop", 0.05), (T_BR - 0.05, "swoosh", sw)]
