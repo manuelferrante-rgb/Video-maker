@@ -35,3 +35,19 @@ INTENSITA' / TEST). Riquadro nero "SEMPRE STANCO?" + riquadro arancio "DIVIDI CO
 ## Controllo prima di consegnare
 Contact sheet 2 fps + fotogrammi a piena risoluzione: prese giuste e fluide (nessuna sillaba doppia), nessuna pausa,
 etichette leggibili, nessun flash tra gli stacchi, loop pulito, -14 LUFS, durata ~19-20 s.
+
+## AGGIORNAMENTO 18/12 (Manuel: "usiamo sempre tutti i video e piu' esercizi") - sostituisce i video della tabella
+Un esercizio diverso per frase, solo Manuel, nessun video ripetuto (nomi dei file in Drive: "Broll IG" = cartella
+"nuova", "Parlato IG" = parlati, cartella addome 1v35UYwKGfgUFYo07FdaJdYZtvN8Acj0r):
+1 GANCIO -> PANCA 130 (nuova, file piu' recente), "130 KG".
+2 "aumenti serie, ripetizioni e chili" -> tre stacchi veloci (bam bam), uno per parola, ciascuno con il suo contatore:
+  SERIE = trazioni IMG_9703 (Parlato IG) / RIPETIZIONI = dip IMG_9705 / KG = squat di lato IMG_7178.
+3 "piu' affaticato" -> panca IMG_9326, ripetizioni lente + barra FATICA.
+4 "suddividi l'anno" -> animazione dell'anno sopra la panca 130 sfocata.
+5 "aumenta il volume... non ricercare troppo il carico" -> ADDOME: sit-up GHD con rotazione IMG_9865 poi plank
+  zavorrato IMG_5524 (lavoro di volume), grafico VOLUME alto / CARICO basso.
+6 "base solida" -> dip IMG_9705 (altre ripetizioni, non le stesse della frase 2) con i blocchi BASE.
+7 "ricercando piu' intensita'" -> trazioni in gara +75 ("Trazioni 75 kg gara.MOV" / IMG_7976), "+75 KG", linee che
+  si invertono.
+8 "ripagato" -> dip in gara +100 (IMG_9693) fino alla chiusura valida, "RIPAGATO"; poi loop sulla panca 130.
+Lo squat 230 in gara (IMG_4930) NON si usa (gia' nel reel Michael Jackson). Lo squat 200 (IMG_6947) neanche (apre ADDOME V4).
