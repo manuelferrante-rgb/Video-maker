@@ -60,3 +60,6 @@ Cosa cambiare:
 4. CTA come Elia: in basso fissa dal 7 s "COMMENTA SQUAT: TI MANDO [regalo]" (riquadro nero, y ~1420-1480); in alto,
    dall'ultima frase tecnica alla fine, riquadro arancio con icona segnalibro che si riempie con il tap: "SALVALO: TI
    SERVIRA' AL PROSSIMO SQUAT" (al posto del badge piccolo attuale in mezzo).
+DECISO 18/12 (punto 4): a schermo SOLO il salvataggio (in alto con l'icona segnalibro, dall'ultima frase tecnica alla
+fine). Niente CTA COMMENTA in basso. L'analisi va in caption e nel commento fissato: "Commenta SQUAT e mandami un video
+di lato: ti dico se parti troppo verticale".
