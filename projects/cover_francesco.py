@@ -135,9 +135,17 @@ DIP = grab("f3", 7.6)            # dip in chiusura, palestra chiara
 
 # ---------------------------------------------------------------- A: due foto affiancate
 im = Image.new("RGBA", (W, H), DARK + (255,))
-im.paste(region(PULL, 540, 820, 480, 1130, 537, 1260), (0, 0))
-im.paste(region(DIP, 470, 1000, 560, 1310, 537, 1260), (543, 0))
-ImageDraw.Draw(im).rectangle([537, 0, 542, 1260], fill=k.ORANGE)
+# Manuel 21/12: nell'anteprima della griglia (y 240-1680) le facce erano tagliate -> foto piu' in basso (da y 220),
+# trazione presa piu' in alto (testa ~ y 460, dip ~ y 510)
+TOPY = 220
+im.paste(region(PULL, 540, 680, 480, 1130, 537, 1260), (0, TOPY))
+im.paste(region(DIP, 470, 1000, 560, 1310, 537, 1260), (543, TOPY))
+top = Image.new("RGBA", (W, 120), (0, 0, 0, 0))                   # attacco morbido col fondo scuro in alto
+td = ImageDraw.Draw(top)
+for i in range(120):
+    td.line([(0, i), (W, i)], fill=DARK + (int(255 * (1 - i / 119) ** 1.5),))
+im.alpha_composite(top, (0, TOPY))
+ImageDraw.Draw(im).rectangle([537, TOPY, 542, 1260], fill=k.ORANGE)
 dark_fade(im, 880, 1260)
 y = title(im, 1030)
 basi(im, W / 2, y + 30, width=700, rows=2)
