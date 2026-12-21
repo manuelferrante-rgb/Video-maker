@@ -30,7 +30,7 @@ PIECES = [
     (P, 0.90, 4.40, "Quando Francesco / è arrivato da me | ha detto che vuole diventare / un atleta di calisthenics."),
     (P, 16.55, 19.35, "Ho subito notato / che era molto portato.", 1.25),
     (P, 40.72, 42.55, "Non partiamo / subito a mille.", "fix_a", "fix_b", 1.2),
-    (P, 60.85, 65.55, "Non deve essere / un fuoco di paglia, | ma l'importante adesso / è costruire | delle fondamenta.", 1.2),
+    (P, 62.68, 65.55, "Ma l'importante adesso / è costruire | delle fondamenta.", "fix_a", 1.2),   # Manuel: via "fuoco di paglia"
     (P, 85.25, 88.30, "Ci siamo presi 4 mesi | per costruire / delle basi solide.", 1.2),
     (P, 101.55, 104.25, "Il mio compito adesso / è preservare | questa *passione.*", 1.15),
     (P, 115.05, 118.55, "I carichi arriveranno, | ne vedremo delle belle.", "fix_a", "nosplit", 1.2),
@@ -41,7 +41,6 @@ T = [g[0] for g in G] + [T_VEND]
 rt = lambda s: vo.src_to_reel(VOICE, P, s, SPEED)
 
 # ------------------------------------------------------------------ tempi chiave
-T_FUOCO = rt(61.75)          # "fuoco di paglia": la fiamma divampa e si spegne
 T_FOND = rt(64.25)           # "fondamenta": i mattoncini si posano
 T_BASI = rt(87.35)           # "basi solide"
 HOLD = 0.12
@@ -311,7 +310,6 @@ def main_layer():
             k.put(im, tag1, 70 + tag1.width / 2, 570, 1)
             k.put(im, tag2, 70 + tag2.width / 2, 665, 1)
         if key == "f4":
-            flame(im, (t - T_FUOCO + 0.1) / 1.3, 230, 1000, 1.0)
             if t >= T_FOND - 0.1:
                 bricks(im, t - (T_FOND - 0.1))
         if key == "f3":
@@ -351,7 +349,7 @@ def build():
     L = [main_layer(), st, vo.kara_layer(pages, y=sub_y, size=70, end=T_BR, maxw=980, first_from=0.0)]
     sw = 0.05
     sfx = [(T[1] - 0.05, "swoosh", sw), (T[2] - 0.05, "swoosh", sw), (T[3] - 0.05, "swoosh", sw),
-           (T_FUOCO - 0.1, "whoosh", 0.05), (T_FUOCO + 0.6, "swoosh", 0.04)]
+           ]
     sfx += [(T_FOND - 0.1 + n * 0.22 + 0.25, "pop", 0.05) for n in range(5)]
     sfx += [(T[4] - 0.05, "swoosh", sw), (T_CTA + 0.05, "pop", 0.08)]
     step = max(min((T[5] - T[4]) * 0.62, 2.0) / 4, 0.3)
@@ -398,7 +396,7 @@ if __name__ == "__main__":
         for v in VOICE:
             print(round(v[0], 2), round(v[2], 2), round(v[3], 2), vo.spd(v[1], v[2], SPEED), v[4])
         print("TOTAL", round(TOTAL, 2), {f"T{i}": round(x, 2) for i, x in enumerate(T)},
-              dict(fuoco=round(T_FUOCO, 2), fond=round(T_FOND, 2), basi=round(T_BASI, 2), end_ss=round(END_SS, 2)))
+              dict(fond=round(T_FOND, 2), basi=round(T_BASI, 2), end_ss=round(END_SS, 2)))
     elif sys.argv[1:2] == ["still"]:
         still([float(x) for x in sys.argv[2:]])
     else:
