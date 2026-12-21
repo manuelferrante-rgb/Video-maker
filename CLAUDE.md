@@ -880,3 +880,12 @@ sopra 0,2 s (frasi senza tagli interni = niente scatti sulla faccia). Barra dell
 (Manuel: non BASE). FATICA che cresce in 3 tappe (accumulo 35%, affaticato 75%, continua a crescere 95%); FASE 1 =
 GESTO TECNICO + CARICO MODERATO (squat 7178 + GHD); KG sul plank zavorrato; "FASE 2" staccato da VOLUME (Manuel: lo
 copriva); RIPAGATO da "sara'" (~0,9 s); finale split con SALVALO + barra dell'anno su dip +100 sfocato.
+
+## Reel "Il percorso di Francesco" (21/12/2026, `projects/francesco.py`, copertine `projects/cover_francesco.py`)
+Brief `projects/brief_editor_francesco.md`. 18,9 s, tono NATURALE: dissolvenze 0,25 s tra i video (classe `Base`), due
+animazioni lente (fiamma a goccia che si spegne in fumo su "fuoco di paglia", mattoncini sotto i piedi su "fondamenta";
+barra MESE 1-4 TRAZIONI/DIP/TECNICA/FORZA + BASI SOLIDE sul dip). Parlato IMG_0110 girato a mano dal basso (faccia nella
+meta' alta): split con MT 200; frase 6 a tutto schermo con zoom lento. Voce 1,1x, 1,15-1,25 sulle frasi lente, pause
+sopra 0,2 s tolte. CTA in basso "COMMENTA BASI / TI MANDO I MIEI PRIMI 4 MESI" (y 1500-1620, sottotitoli a 1405 sopra);
+SALVALO a sinistra a y 600 e "I CARICHI ARRIVERANNO" a destra (in alto c'erano sbarra, mani e testa). f5 a 34,3 ha un
+disco alla cintura (non e' corpo libero). Copertine: 1 senza Manuel, 2 con Manuel scontornato (116,3), barra dei mesi sotto.
