@@ -288,8 +288,8 @@ def save_title():
 
 
 def cta_img():
-    f1, f2 = k.font(k.F_BI, 40), k.font(k.F_BI, 36)
-    l2 = "TI MANDO I MIEI PRIMI 4 MESI"
+    f1, f2 = k.font(k.F_BI, 40), k.font(k.F_BI, 34)
+    l2 = "TI MANDO IL PROGRAMMA PER INIZIARE"   # Manuel 21/12
     w = int(max(f1.getlength("COMMENTA BASI"), f2.getlength(l2)) + 60)
     im = Image.new("RGBA", (w, 120), k.BLACK + (255,))
     d = ImageDraw.Draw(im)
