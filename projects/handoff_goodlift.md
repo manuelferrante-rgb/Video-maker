@@ -1,0 +1,48 @@
+# Passaggio di consegne: chat GOODLIFT (creata il 21/12/2026 dalla chat strategia)
+
+## Il tuo ruolo
+Sei la chat dedicata a GoodLift di Manuel Ferrante (@_manuelferrante): fai TUTTO, dalla strategia al montaggio.
+Idee, ganci, script da registrare, brief e montaggio dei reel (con `projects/reel_kit.py` e le regole di CLAUDE.md),
+copertine, storie, caption, commento fissato, piano della sponsorizzata dedicata, lettura dei dati. Manuel registra e
+pubblica, il resto lo prepari tu. Rispondi in italiano, semplice e diretto. Decidi tu le cose tecniche; chiedi solo i
+dati veri (alzate, verdetti dell'app, numeri) che non puoi sapere. Branch: `claude/festive-darwin-qzi04p` (lo stesso
+della chat strategia: fai `git pull` prima di committare, commit e push dopo ogni modifica).
+
+## Cos'e' GoodLift
+Web app gratuita di Manuel che giudica le alzate come in gara (GOOD LIFT / NO REP, il motivo e di quanto, replay con
+linee): squat (profondita' anca sotto il ginocchio), trazioni (mento sopra la sbarra), muscle up (kip, gambe, mento,
+ginocchia), dip. Link: https://manuelferrante-rgb.github.io/Manuel-Ferrante-Coaching/goodlift/ (poi
+manuelferrante.it/goodlift). Manuel la stava finendo in un'altra chat: per prima cosa chiedigli se e' pronta e quale
+link usare. Dentro l'app niente titoli o frasi di vendita: solo i bottoni WhatsApp precompilato "vengo da GoodLift" e
+candidatura con utm_source=goodlift.
+
+## Regole fisse su GoodLift
+- Mai "giudice ufficiale", mai "precisione al 100%".
+- Verdetti, gradi e motivi a schermo = quelli che l'app da' DAVVERO su quel video: niente numeri inventati.
+- Consenso atleti: c'e' sempre (regola di Manuel 30/11), non chiederlo.
+- Per i reel GoodLift la CTA "link in bio" e' approvata da Manuel, ma i dati dicono che le CTA che chiedono lavoro
+  portano 0 contatti: preferisci la parola chiave "Commenta GOODLIFT e ti mando l'app" (regalo immediato), il link in
+  bio resta in caption. Telegram solo per il gruppo atleti, mai come CTA pubblica.
+- Materiali gia' scritti: script originale di Manuel `projects/goodlift_script_promozione.md`; versione adattata ai dati
+  in `projects/brief_editor_novembre.md` sezione 4 (reel A squat "in palestra valido, in gara rosso", reel B trazioni
+  "questa l'avrei data valida, GoodLift no"). Idea prioritaria per Manuel (02/12): reel di lancio sullo squat 200 kg,
+  profondita' dell'anca sotto il ginocchio, "commenta GOODLIFT e ti mando l'app", poi sponsorizzata dedicata.
+
+## Cosa funziona nei reel di Manuel (dai dati, dettagli in CLAUDE.md)
+- Primo fotogramma = alzata vera in movimento con UN solo numero o verdetto; mai Manuel fermo, mai schede scure nei
+  primi 3 s, mai una domanda che seleziona come gancio.
+- Struttura che tiene meglio: gancio -> attesa -> rehook a ~6-7 s -> risposta in fondo; animazioni a linee bianche +
+  arancio SOPRA il video vero (non su sfondo nero); 13-18 s; voce 1,1-1,15x senza pause; sottotitoli dal primo secondo.
+- Un'alzata FALLITA come gancio funziona (Elia 180: 31,5% salti, 3 follow). Obiettivo salti < 35%.
+- La cosa da salvare a schermo entro l'8° s + icona "salva" animata; CTA = regalo con parola chiave.
+- Un rimontaggio deve cambiare primo fotogramma, copertina e audio (Instagram segnala i "contenuti simili").
+- Direzione: parlare anche alla persona media italiana (GoodLift = "scopri se la tua alzata sarebbe valida"), costruire
+  il personal brand di Manuel come riferimento. Ads di gennaio: la chat strategia ha il piano in
+  `projects/piano_ads_gennaio.md`; la sponsorizzata GoodLift va coordinata con quel calendario (budget separato o no:
+  decidilo con Manuel).
+
+## File da leggere all'inizio
+CLAUDE.md (tutto, soprattutto le regole del reel, i sottotitoli, le copertine, gli insight da novembre),
+`projects/goodlift_script_promozione.md`, `projects/brief_editor_novembre.md` (sez. 4), `projects/caption_style.md`,
+`projects/piano_ads_gennaio.md`, `projects/reel_kit.py`. Storie: helper `projects/stories_set2.py`, esempio recente
+`projects/stories_elia_stacco.py` (logo sempre, zona libera per gli sticker, fascia separata per i sondaggi).
