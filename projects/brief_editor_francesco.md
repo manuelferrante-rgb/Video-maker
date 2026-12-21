@@ -57,3 +57,4 @@ V2 (~12-13 s, stesso parlato, ordine nuovo):
 Tolte: "Quando Francesco e' arrivato..." e "Ho subito notato che era molto portato" (vanno in caption). CTA e
 "SALVALO SE STAI INIZIANDO" invariati, piu' grandi. Copertina NUOVA (non quella della V1) e, se possibile, un'altra
 parte della musica: Instagram segnala i rimontaggi troppo simili (ADDOME V4, 17/12).
+Decisione Manuel 21/12: V2 pubblicata stasera con stessa musica, caption e commento; V1 non archiviata (con ADDOME 4 versioni lo stesso giorno, l'avviso e' arrivato solo sulla V4 con apertura e copertina identiche).
