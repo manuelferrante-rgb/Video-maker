@@ -895,3 +895,8 @@ tagliare anche il "Ma" lascia un pezzo di vocale); pause tolte sopra 0,12 s e co
 rilevatore a soffio: verificare con l'ASR prima di tagliare. Copertine rifatte (Manuel: "brutte"): 3 opzioni A/B/C con
 foto schiarite (trazione f5 18,7 al posto del muscle up che non c'e', dip f3 7,6), titolo "IL PERCORSO DI / FRANCESCO /
 COME GESTIRE / UN RAGAZZO GIOVANE", disegno BASI (mattoncini + base arancio); C con Manuel che sorride (parlato 56,5).
+V2 (21/12, brief "Insight V1 e V2"): `projects/francesco_v2.py` + copertina NUOVA `projects/cover_francesco_v2.py` (f5 34,6 mento
+sopra la sbarra, "IL PERCORSO DI FRANCESCO" / "4 MESI" / "DI BASI" + mattoncini). 10,5 s a 1,1x: f5 stretto (zoom 1,5) con
+"4 MESI / DI BASI" fisso sui fianchi -> elastico f4 27,55 -> fiamma grande che si spegne + mattoncini grandi su f1 scurito
+-> Manuel stretto sul viso (zoom 1,3 c 540,936, tagli netti, dal 5,5 s) -> f5 fino al mento sopra la sbarra -> ponte -> loop.
+Tolte le code con respiro dopo "arriveranno" (116,30) e "belle" (117,84). CTA e SALVALO piu' grandi (CTA 3 righe y 1432-1628).
