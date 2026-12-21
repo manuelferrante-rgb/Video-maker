@@ -889,3 +889,9 @@ meta' alta): split con MT 200; frase 6 a tutto schermo con zoom lento. Voce 1,1x
 sopra 0,2 s tolte. CTA in basso "COMMENTA BASI / TI MANDO I MIEI PRIMI 4 MESI" (y 1500-1620, sottotitoli a 1405 sopra);
 SALVALO a sinistra a y 600 e "I CARICHI ARRIVERANNO" a destra (in alto c'erano sbarra, mani e testa). f5 a 34,3 ha un
 disco alla cintura (non e' corpo libero). Copertine: 1 senza Manuel, 2 con Manuel scontornato (116,3), barra dei mesi sotto.
+Correzioni 21/12: tolta "Non deve essere un fuoco di paglia" (e la fiamma): la frase parte da "Ma l'importante..." (62,68,
+tagliare anche il "Ma" lascia un pezzo di vocale); pause tolte sopra 0,12 s e code con respiro accorciate (18,92 / 65,12 /
+88,02 / 104,10 / 118,10): 15,9 s. ATTENZIONE: le sibilanti ("pa-SSione") e le code delle parole sembrano respiri al
+rilevatore a soffio: verificare con l'ASR prima di tagliare. Copertine rifatte (Manuel: "brutte"): 3 opzioni A/B/C con
+foto schiarite (trazione f5 18,7 al posto del muscle up che non c'e', dip f3 7,6), titolo "IL PERCORSO DI / FRANCESCO /
+COME GESTIRE / UN RAGAZZO GIOVANE", disegno BASI (mattoncini + base arancio); C con Manuel che sorride (parlato 56,5).

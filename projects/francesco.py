@@ -27,15 +27,15 @@ DARKC = (14, 16, 20)
 SPEED = 1.10
 
 PIECES = [
-    (P, 0.90, 4.40, "Quando Francesco / è arrivato da me | ha detto che vuole diventare / un atleta di calisthenics."),
-    (P, 16.55, 19.35, "Ho subito notato / che era molto portato.", 1.25),
+    (P, 0.90, 4.30, "Quando Francesco / è arrivato da me | ha detto che vuole diventare / un atleta di calisthenics.", "fix_b"),
+    (P, 16.55, 18.92, "Ho subito notato / che era molto portato.", "fix_b", 1.25),   # dopo 18,92 c'e' un respiro
     (P, 40.72, 42.55, "Non partiamo / subito a mille.", "fix_a", "fix_b", 1.2),
-    (P, 62.68, 65.55, "Ma l'importante adesso / è costruire | delle fondamenta.", "fix_a", 1.2),   # Manuel: via "fuoco di paglia"
-    (P, 85.25, 88.30, "Ci siamo presi 4 mesi | per costruire / delle basi solide.", 1.2),
-    (P, 101.55, 104.25, "Il mio compito adesso / è preservare | questa *passione.*", 1.15),
-    (P, 115.05, 118.55, "I carichi arriveranno, | ne vedremo delle belle.", "fix_a", "nosplit", 1.2),
+    (P, 62.68, 65.12, "Ma l'importante adesso / è costruire | delle fondamenta.", "fix_a", "fix_b", 1.2),   # Manuel: via "fuoco di paglia"
+    (P, 85.25, 88.02, "Ci siamo presi 4 mesi | per costruire / delle basi solide.", "fix_b", 1.2),
+    (P, 101.55, 104.10, "Il mio compito adesso / è preservare | questa *passione.*", "fix_b", 1.15),
+    (P, 115.05, 118.10, "I carichi arriveranno, | ne vedremo delle belle.", "fix_a", "fix_b", 1.2),   # dopo 118,1 solo respiro
 ]
-VOICE, T_VEND = vo.layout(PIECES, sp=SPEED, min_gap=0.20)
+VOICE, T_VEND = vo.layout(PIECES, sp=SPEED, min_gap=0.12)   # Manuel 21/12: via anche pause brevi e respiri
 G = vo.groups(VOICE)
 T = [g[0] for g in G] + [T_VEND]
 rt = lambda s: vo.src_to_reel(VOICE, P, s, SPEED)
@@ -43,8 +43,8 @@ rt = lambda s: vo.src_to_reel(VOICE, P, s, SPEED)
 # ------------------------------------------------------------------ tempi chiave
 T_FOND = rt(64.25)           # "fondamenta": i mattoncini si posano
 T_BASI = rt(87.35)           # "basi solide"
-HOLD = 0.12
-BR = 0.40                    # ponte: Francesco appeso subito prima della tirata del gancio (loop)
+HOLD = 0.05
+BR = 0.30                    # ponte: Francesco appeso subito prima della tirata del gancio (loop)
 T_BR = T_VEND + HOLD
 TOTAL = T_BR + BR
 T_CTA = T[4]                 # CTA in basso dalla frase 5
