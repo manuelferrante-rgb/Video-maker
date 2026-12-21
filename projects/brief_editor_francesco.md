@@ -40,3 +40,20 @@ FRANCESCO" + arancio "4 MESI DI FONDAMENTA". Testi entro y 1550.
 ## Controllo
 Contact sheet 2 fps + piena risoluzione: prese giuste e fluide, nessuna pausa, nessun fotogramma con la mano/telefono
 di Francesco, animazioni lente ma leggibili, safe zone, loop pulito, -14 LUFS, durata ~19 s.
+
+## Insight V1 (trial 21/12, dopo poche ore) e V2
+V1 15,6 s: 272 views, 223 persone, salti 47,8% (higher), media 6 s, 0 follow, interazioni solo di Manuel; meta' persi
+entro ~3 s; 18-24 41%, 25-34 39%, 13-17 8%. Cause: primo fotogramma = Francesco lontano e appeso fermo, titolo
+"FRANCESCO 4 MESI" che a uno sconosciuto non dice niente; gancio-racconto ("Quando Francesco e' arrivato da me") senza
+posta in gioco; a 3 s stacco su Manuel ripreso dal basso (selfie storto, dissolvenza confusa); animazioni piccole.
+V2 (~12-13 s, stesso parlato, ordine nuovo):
+1 "Ci siamo presi 4 mesi per costruire delle basi solide." (85.28-88.29) su f5, la trazione piena piu' pulita, STRETTA
+  su Francesco (non da lontano), titolo fermo "4 MESI DI BASI"; sottotitoli dal primo secondo.
+2 "Non partiamo subito a mille:" (~41.0-42.7) su f2 elastico, stretto.
+3 "non deve essere un fuoco di paglia." (61.0-62.7) fiamma che si spegne GRANDE al centro, poi mattoncini grandi.
+4 "Il mio compito adesso e' preservare questa passione." (101.60-104.22) Manuel a schermo intero ma ritagliato stretto
+  sul viso all'altezza degli occhi (meno effetto dal basso), niente dissolvenze sul volto.
+5 "I carichi arriveranno, ne vedremo delle belle." (114.88-118.5) f5 chiusura sopra la sbarra -> loop sulla frase 1.
+Tolte: "Quando Francesco e' arrivato..." e "Ho subito notato che era molto portato" (vanno in caption). CTA e
+"SALVALO SE STAI INIZIANDO" invariati, piu' grandi. Copertina NUOVA (non quella della V1) e, se possibile, un'altra
+parte della musica: Instagram segnala i rimontaggi troppo simili (ADDOME V4, 17/12).
