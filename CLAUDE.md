@@ -682,3 +682,13 @@ Le ads di gennaio si AGGIUNGONO all'organico, non lo sostituiscono: si continua 
 ritmo e gli stessi format che funzionano. Obiettivo di fondo: parlare alle persone (anche la persona media italiana),
 portarle nel mondo di Manuel (forza, allenamento fatto bene, i suoi atleti) e costruire un personal brand forte e
 riconoscibile. Ogni contenuto, caption e risposta va letto anche con questa domanda: "rafforza Manuel come riferimento?"
+
+## Insight 21/12: squat "230 kg, mi sbilancio in avanti come Michael Jackson" (15 s, trial 18/12) - dopo ~3 giorni
+5.539 views, 4.016 persone, salti 30,5% (lower), media 10 s su 15, al netto di Manuel 46 like (like rate 1,1%
+"higher", il piu' alto dei tecnici), 0 commenti, 0-1 repost, 10 salvataggi, 6 condivisioni (share rate "higher":
+l'app non le mostra nella pagina, l'API si'), 9 visite, 4 follow; 99,9% non follower; 80,2% tab Reels, 12,1% Esplora,
+7,3% feed; 25-34 40,6%, 18-24 23,5%, 35-44 16%, 13-17 5%; uomini 96,1%. Curva: ~50% a ~5 s poi quasi piatta (~35-40%)
+fino a ~14 s, calo solo alla fine; like sul primo secondo e sul loop.
+Lettura: il paragone visivo che si ricorda (la sagoma di MJ) + numero + linee sul video vero = like e condivisioni
+alti (si manda a un amico). CTA "mandami un video di lato" in caption = 0 commenti, conferma il report del 21/12.
+Decisione: FEED. Prossimi tecnici: dare un NOME/immagine da ricordare alla regola (come "Michael Jackson", "la scala").
