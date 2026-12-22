@@ -928,7 +928,7 @@ Registrazioni dello schermo della diretta: 60 fps con dentro 25 fps -> scatti; i
 + fps=30 = cadenza regolare. TOTALE 360 letto dal banner dello squat (350 -> 360).
 Correzioni Manuel 22/12 (muscle up): su "L'avevamo messo in conto... concentrare" SPLIT (sopra la prova nulla in gara,
 sotto Manuel a labiale), poi dip SOLO su "piu' sul dip" e squat SOLO su "e sullo squat" (mai dip-squat-dip a caso); su
-"abbassando la frequenza, mantenendo un gesto da gara completo" il muscle up completo da dietro (mu_all1 1,0, intero) e POI tutta la trazione modalita' MU (mu_all2 4,2): niente alternanza; finale riordinato: "Nel prossimo
+"abbassando la frequenza, mantenendo un gesto da gara completo" il muscle up completo da dietro (mu_all1 1,0, intero) e POI la trazione modalita' MU dalla tirata al tocco della sbarra (mu_all2 1,9: tira a 2,0, petto alla sbarra ~2,85; la rep a 4-5 s e' lui che scende): niente alternanza; finale riordinato: "Nel prossimo
 reel spieghero'..." a 1,2x con zoom sull'errore + cerchio rosso tratteggiato + NULLO / PERCHE'?, poi la domanda (Manuel
 a tutto schermo) e su "Scrivilo nei commenti" la gara vecchia che arriva al primo fotogramma (28 KG rientra con pop,
 CTA sfuma): loop. Regola generale: ogni alzata nominata deve comparire esattamente sulla sua parola.

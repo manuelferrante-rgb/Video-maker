@@ -190,4 +190,4 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 
 ## Nico muscle up "la scelta" (22/12/2026, `nico_mu.py`)
 - mu_old28 (gara vecchia): 32,9-34,5 | v_nullo_a: 3,4-5,2 | v_nullo_b: 12,75-15,7 | v_mu20: 6,4-9,3
-- dip_0134: 15,15-15,9 | v_squat (squat 180): 5,2-5,7 e 4,6-7,8 | mu_all2: 1,3-2,6 e 3,95-5,1 | mu_all1: 1,9-3,5 | mu_old28 finale 32,1-32,9
+- dip_0134: 15,15-15,9 | v_squat (squat 180): 5,2-5,7 e 4,6-7,8 | mu_all2: 1,9-3,05 (tirata + tocco) | mu_all1: 1,9-3,5 | mu_old28 finale 32,1-32,9
