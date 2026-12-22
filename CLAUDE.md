@@ -692,3 +692,15 @@ fino a ~14 s, calo solo alla fine; like sul primo secondo e sul loop.
 Lettura: il paragone visivo che si ricorda (la sagoma di MJ) + numero + linee sul video vero = like e condivisioni
 alti (si manda a un amico). CTA "mandami un video di lato" in caption = 0 commenti, conferma il report del 21/12.
 Decisione: FEED. Prossimi tecnici: dare un NOME/immagine da ricordare alla regola (come "Michael Jackson", "la scala").
+
+## Insight 22/12: "Il percorso di Francesco" (caso studio naturale, principiante, 2 trial del 21/12) - TEMA CHIUSO come trial
+V1 15,6 s (apre sul racconto "Quando Francesco e' arrivato da me ha detto che vuole diventare un atleta di
+calisthenics", titolo FRANCESCO / 4 MESI): dopo ~1 giorno 348 views, 259 persone, salti 41,6% (typical), media 7 s,
+2 like netti, 0 follow. V2 ~11 s (rimontata: apre su "Ci siamo presi 4 mesi per costruire delle basi solide", titolo
+4 MESI DI BASI, trazione stretta): dopo ~14 ore 334 views, 280 persone, salti 64,3% (higher), media 4 s, 3 like netti,
+0 follow; pubblico piu' adulto (25-34 42,5%, 35-44 17%, 13-17 0,3%).
+Lezioni: 1) un concetto astratto in apertura ("4 mesi di basi", metodo) va PEGGIO del racconto con una persona e un
+desiderio: il racconto incuriosisce, la promessa di metodo no (come Elisabetta e "scheda nuova"). 2) Il principiante
+senza un traguardo visibile non ferma il pubblico freddo, anche con un buon montaggio. 3) Il tono naturale va bene,
+ma serve comunque una posta in gioco nei primi 2 s. Decisione: nessuna delle due nel feed; Francesco si riprende quando
+c'e' un traguardo da mostrare (prima trazione zavorrata, primo muscle up) con il prima/dopo.
