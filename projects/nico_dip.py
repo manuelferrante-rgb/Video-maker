@@ -52,8 +52,9 @@ T_CTA = T4                      # "COMMENTA DIP" fisso in basso dal ~7° s
 # ------------------------------------------------------------------ inquadrature
 HOOK_Z, HOOK_C = 1.6, (337, 760)    # stretta su Nico (testa a destra, il numero a sinistra)
 HOOK_SS = 14.75                     # gia' in discesa
-T_SG = T3 + 1.0                     # sgranato -> dip vecchio che si vede bene
-OB_SS = 4.85 - (T_APERTO - T_SG)    # buca (gomiti aperti) su "aperto"
+T_LAV = rt(25.84 + W_)              # "lavorando": dalla maglia viola al dip con la felpa nera
+SG_SS = 4.08 - (T_APERTO - T3)      # maglia viola: buca (gomiti aperti 3,9-4,75) su "aperto"
+OB_SS = 4.85 - (T_TEC - T_LAV)      # felpa nera: buca su "tecnica"
 FE_SS = 8.65                        # buca 8,9-9,5 e 11,0-11,75 (su "inserito fermi")
 LO_SS = 10.3 - (T_CHIUS - T6)       # chiusura con l'elastico teso su "chiusura"
 P95_C, P95_Z = (300, 950), 1.45
@@ -64,8 +65,8 @@ def shots():
     return [
         dict(t0=0, t1=T2, src=G97, ss=HOOK_SS, z0=HOOK_Z, z1=HOOK_Z + 0.12, c=HOOK_C),
         dict(t0=T2, t1=T3, src=G97, ss=14.95, z0=1.25, z1=1.3, c=(420, 860)),
-        dict(t0=T3, t1=T_SG, src=SGR, ss=1.2, z0=1.15, z1=1.15, c=(560, 1000)),
-        dict(t0=T_SG, t1=T5, src=OLDB, ss=OB_SS),
+        dict(t0=T3, t1=T_LAV, src=SGR, ss=SG_SS),
+        dict(t0=T_LAV, t1=T5, src=OLDB, ss=OB_SS),
         dict(t0=T5, t1=T6, src=FERMO, ss=FE_SS),
         dict(t0=T6, t1=T7, src=LOOP, ss=LO_SS),
         dict(t0=T7, t1=T8a, src=FERMO, ss=12.5, z0=1.0, z1=1.05, c=(540, 900)),
@@ -108,42 +109,61 @@ def line_seg(d, P_, ss, a, b, prog, color=WH, width=8):
     d.line([P_(*a), P_(*e)], fill=color + (255,), width=width * ss)
 
 
+def track(keys, s):
+    """Interpolazione lineare di punti misurati (secondo del file -> (x, y))."""
+    if s <= keys[0][0]:
+        return keys[0][1]
+    for (t0, p0), (t1, p1) in zip(keys[:-1], keys[1:]):
+        if t0 <= s <= t1:
+            u = (s - t0) / (t1 - t0)
+            return (p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u)
+    return keys[-1][1]
+
+
+# maglia viola (dip_old_sgranato, di lato, guarda a destra): in buca 3,9-4,7 spalla 750,795 / gomito 615,800 (esce
+# indietro) / mano 680,1005; poi risale: spalla 690,740 a 4,9, 665,680 a 5,2
+SHO = [(4.5, (750, 795)), (4.9, (690, 740)), (5.2, (665, 680)), (5.6, (680, 720))]
+
+
 def gomiti():
-    """Dip vecchio (dip_old_bene): in buca il gomito destro esce di lato (spalla 715,790 -> gomito 860,815).
-    Linea bianca sul braccio + freccia arancio verso l'esterno; poi segni di oscillazione sulla spalla."""
+    """Maglia viola: su "aperto" linea bianca spalla-gomito-mano e freccia arancio sul gomito che esce indietro;
+    su "instabile" archi arancio che oscillano sulla spalla e la seguono mentre risale."""
     lab1 = chip("GOMITI APERTI", OR, 54)
     lab2 = chip("SPALLE INSTABILI", k.BLACK, 54)
+    S_, E_, H_ = (750, 795), (615, 800), (680, 1005)
 
     def fn(im, t):
-        if T_SG <= t < T4:
-            s = OB_SS + (t - T_SG)          # secondo nel file
-            if 4.55 <= s < 5.25:
-                u = k.ease((s - 4.55) / 0.25)
-                a = 1 - k.ease((s - 5.1) / 0.15)
+        if not (T3 <= t < T4):
+            return
+        s = SG_SS + (t - T3)            # secondo nel file
+        if T_APERTO - 0.15 <= t and s < 4.75:
+            u = k.ease((t - T_APERTO + 0.15) / 0.3)
+            a = 1 - k.ease((s - 4.6) / 0.15)
 
-                def draw(d, P_, ss):
-                    line_seg(d, P_, ss, (715, 790), (858, 815), u)
-                    line_seg(d, P_, ss, (858, 815), (805, 1000), u)
-                    if u >= 1:
-                        k.arrow(d, P_, ss, [(870, 812), (950, 800)], 1, color=OR, width=10, head=30)
-                lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
-                k.aa(lay, (660, 740, 1000, 1040), draw)
-                if a < 1:
-                    lay.putalpha(lay.split()[3].point(lambda v: int(v * a)))
-                im.alpha_composite(lay)
-            if t >= T_APERTO - 0.1:
-                k.put(im, lab1, 560, 500, k.pop((t - T_APERTO + 0.1) / 0.25))
-            if t >= T_INST - 0.05:
-                k.put(im, lab2, 560, 600, k.pop((t - T_INST + 0.05) / 0.25))
-                # oscillazione della spalla: due archi che si muovono avanti e indietro
-                sh = (700, 760) if s < 5.4 else (690, 720)
-                wob = 14 * math.sin((t - T_INST) * 18)
+            def draw(d, P_, ss):
+                line_seg(d, P_, ss, S_, E_, min(u * 2, 1))
+                if u > 0.5:
+                    line_seg(d, P_, ss, E_, H_, (u - 0.5) * 2)
+                if u >= 1:
+                    k.arrow(d, P_, ss, [(600, 800), (470, 785)], 1, color=OR, width=11, head=32)
+                    d.ellipse([P_(E_[0] - 16, E_[1] - 16), P_(E_[0] + 16, E_[1] + 16)], fill=OR + (255,))
+            lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
+            k.aa(lay, (420, 740, 800, 1050), draw)
+            if a < 1:
+                lay.putalpha(lay.split()[3].point(lambda v: int(v * a)))
+            im.alpha_composite(lay)
+        if t >= T_APERTO - 0.15:
+            k.put(im, lab1, 360, 560, k.pop((t - T_APERTO + 0.15) / 0.25))
+        if t >= T_INST - 0.05:
+            k.put(im, lab2, 360, 660, k.pop((t - T_INST + 0.05) / 0.25))
+            sh = track(SHO, s)
+            wob = 16 * math.sin((t - T_INST) * 18)
 
-                def dw(d, P_, ss):
-                    for r in (60, 88):
-                        box = [P_(sh[0] - r + wob, sh[1] - r), P_(sh[0] + r + wob, sh[1] + r)]
-                        d.arc(box, 200, 340, fill=OR + (255,), width=7 * ss)
-                k.aa(im, (sh[0] - 120, sh[1] - 120, sh[0] + 120, sh[1] + 40), dw)
+            def dw(d, P_, ss):
+                for r in (58, 86):
+                    box = [P_(sh[0] - r + wob, sh[1] - r), P_(sh[0] + r + wob, sh[1] + r)]
+                    d.arc(box, 200, 340, fill=OR + (255,), width=7 * ss)
+            k.aa(im, (sh[0] - 120, sh[1] - 120, sh[0] + 120, sh[1] + 40), dw)
     return fn
 
 
@@ -153,7 +173,7 @@ def anno():
 
 def tecnica():
     a, b = chip("CARICHI LEGGERI", k.BLACK), chip("TECNICA", OR)
-    return [show(a, T_CAR - 0.05, T5, 560, 360), show(b, T_TEC - 0.05, T5, 560, 460)]
+    return [show(a, T_CAR - 0.05, T5, 540, 360), show(b, T_TEC - 0.05, T5, 540, 460)]
 
 
 def fermi():
@@ -330,9 +350,14 @@ def sub_y(t):
 
 def build():
     pages = vo.kara_pages(VOICE, TRJ, SPEED)
+    for pg in pages:     # la prima pagina di ogni frase parte esattamente con la frase (niente frase vecchia sullo stacco)
+        i0 = next(i for i, (w, tt) in enumerate(pg) if tt is not None)
+        for g0 in T[:-1]:
+            if -0.05 <= pg[i0][1] - g0 <= 0.4:
+                pg[i0] = (pg[i0][0], g0)
     L = [hook_label(), anno(), gomiti(), *tecnica(), fermi(), elastico(), settimana(), transfer(), scala(), cta(),
          vo.kara_layer(pages, y=sub_y, size=74, end=T_END, maxw=900, first_from=0.0)]
-    sfx = [(0.02, "pop", 0.12), (T3, "whoosh", 0.10), (T_APERTO - 0.1, "disegno", 0.16), (T_INST, "pop", 0.16),
+    sfx = [(0.02, "pop", 0.12), (T3, "whoosh", 0.10), (T_APERTO - 0.15, "disegno", 0.16), (T_INST, "pop", 0.16),
            (T_CAR, "pop", 0.16), (T_TEC, "pop", 0.16), (T_CTA, "pop", 0.18), (T5 + 0.25, "disegno", 0.14),
            (T_CHIUS - 0.25, "pop", 0.16), (T7 + 0.05, "trascina", 0.12), (T_LEG, "pop", 0.14),
            (T_TERZO, "pop", 0.14), (T_PES, "pop", 0.16), (T_ARR + 0.2, "swoosh", 0.12), (T_ARR + 0.55, "pop", 0.16),
@@ -340,7 +365,7 @@ def build():
     print({n: round(x, 2) for n, x in zip(["1", "2", "3", "4", "5", "6", "7", "8a", "8b", "9", "end"], T)})
     print("aperto", round(T_APERTO, 2), "inst", round(T_INST, 2), "car", round(T_CAR, 2), "tec", round(T_TEC, 2),
           "fermi", round(T_FERMI, 2), "chius", round(T_CHIUS, 2), "leg", round(T_LEG, 2), "terzo", round(T_TERZO, 2),
-          "pes", round(T_PES, 2), "arr", round(T_ARR, 2), "OB_SS", round(OB_SS, 2), "LO_SS", round(LO_SS, 2),
+          "pes", round(T_PES, 2), "arr", round(T_ARR, 2), "SG_SS", round(SG_SS, 2), "lav", round(T_LAV, 2), "OB_SS", round(OB_SS, 2), "LO_SS", round(LO_SS, 2),
           "END_SS", round(END_SS, 2))
     out = f"{OUT}/nico_dip.mp4"
     k.build(out, round(TOTAL, 3), shots(), L, sfx, [x[:4] + (vo.spd(x[1], x[2], SPEED),) for x in VOICE], cut_swoosh=0)

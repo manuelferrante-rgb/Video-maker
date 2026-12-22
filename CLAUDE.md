@@ -906,3 +906,7 @@ Brief `projects/brief_editor_gara_nico_elia.md` sez. 1, tagli di Manuel. 25 s a 
 i tagli indicati non si scende sotto ~24 s (Manuel parla gia' veloce). Video in `src_nico/` (id nel brief). Il video della
 prova a 87 non c'e': nel finale solo la colonna 87 -> 95 -> 97,5 sopra la prova a 97,5. CTA chiusa a 78,16 ("per" parte a
 ~78,12; l'ASR sul taglio inventa "per aggiungere": decodificare DA piu' punti per trovare il confine).
+Correzione Manuel 22/12: il dip con la felpa nera (dip_old_bene) e' gia' pesante, non e' quello iniziale: la maglia viola
+(dip_old_sgranato) resta da "Un anno e mezzo fa" fino a "carichi leggeri", con linea spalla-gomito-mano + freccia sul
+gomito (GOMITI APERTI) e archi sulla spalla (SPALLE INSTABILI); la felpa nera solo su "lavorando sulla tecnica".
+Manuel: le animazioni cosi' "tengono molto incollato"; usare sempre tutti i video che manda.
