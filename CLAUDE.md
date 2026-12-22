@@ -704,3 +704,10 @@ desiderio: il racconto incuriosisce, la promessa di metodo no (come Elisabetta e
 senza un traguardo visibile non ferma il pubblico freddo, anche con un buon montaggio. 3) Il tono naturale va bene,
 ma serve comunque una posta in gioco nei primi 2 s. Decisione: nessuna delle due nel feed; Francesco si riprende quando
 c'e' un traguardo da mostrare (prima trazione zavorrata, primo muscle up) con il prima/dopo.
+
+## Autenticita' (Manuel 22/12) - DA RICORDARE SEMPRE
+Scartati gli script "La scala" e "Ripartenza": descrivevano cose che Manuel non fa ("non e' cosi' quello che faccio").
+Prima si PROPONGONO idee (brainstorming), poi lo script si scrive su quello che Manuel fa davvero. Mai inventare
+il suo metodo, le sue percentuali o le sue abitudini: chiedere. 230 kg e' il suo massimale di gara, non il carico di
+ogni allenamento: non scrivere "prima dei miei 230 faccio sempre...". Il ramping (riscaldamento) puo' andare, ma
+con i suoi numeri veri.
