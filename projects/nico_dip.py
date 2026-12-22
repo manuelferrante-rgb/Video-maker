@@ -46,7 +46,8 @@ T_FERMI = rt(38.13 + W_)
 T_CHIUS = rt(48.44 + W_)
 T_LEG, T_RAR, T_TERZO = rt(57.84 + W_), rt(58.48 + W_), rt(59.28 + W_)
 T_PES = rt(68.47 + W_)
-T_ARR = rt(69.03 + 0.2)
+T_ARR = rt(69.03 + 0.2) + 0.5    # panca 0,5 s piu' lunga (Manuel)
+T_PB = T8a + 1.42                  # secondo pezzo: ultima ripetizione dal tocco fino alla chiusura
 T_CTA = rt(25.84 + W_)          # "COMMENTA DIP" fisso in basso da "lavorando" (~8,8 s): nello split andrebbe sugli occhi
 
 # ------------------------------------------------------------------ inquadrature
@@ -105,7 +106,9 @@ def shots():
         dict(t0=T6, t1=T7, src=LOOP, ss=LO_SS),
         dict(t0=T7, t1=T_RAR, src=FERMO, ss=12.5, z0=1.0, z1=1.03, c=(540, 900)),
         *cam(T_RAR, T8a),
-        dict(t0=T8a, t1=T_ARR, src=PANCA, ss=2.0, z0=1.0, z1=1.06, c=(540, 900)),
+        # panca: niente braccia tese ferme, solo tocco sulla board e ripartenza (tocco a 10,4; ultima rep tocca a 26,4 e chiude a ~27,8)
+        dict(t0=T8a, t1=T_PB, src=PANCA, ss=10.4 - 0.55, z0=1.0, z1=1.03, c=(540, 900)),
+        dict(t0=T_PB, t1=T_ARR, src=PANCA, ss=26.3, z0=1.03, z1=1.06, c=(540, 900)),   # ultima rep: concentrica faticata con lo spotter
         dict(t0=T_ARR, t1=T9, src=G95, ss=4.75, z0=P95_Z, z1=P95_Z + 0.08, c=P95_C),
         *cam(T9, T_MAN),
         dict(t0=T_MAN, t1=T_END, src=G97, ss=END_SS, z0=HOOK_Z, z1=HOOK_Z, c=HOOK_C),

@@ -916,3 +916,4 @@ inarca quando si apre a livello addome (`SPINE`); su "fermi" fermo immagine 0,5 
 fluido); su "raramente un terzo" Manuel a tutto schermo con la settimana che sale sopra la testa PRIMA dello stacco
 (etichette in riga, mai sopra le caselle o il viso); su "Commenta DIP" Manuel a tutto schermo ~1,3 s, poi 97,5 e loop.
 Manuel chiede sempre un check di fluidita' audio e video: differenze fotogramma per fotogramma (flash, scatti) + ASR.
+Panca (Manuel 22/12): 0,5 s in piu', mai braccia tese ferme: tocco sulla board (10,4) e ripartenza, poi l'ultima rep faticata con lo spotter (26,3 -> chiusura ~27,8).
