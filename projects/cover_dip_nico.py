@@ -12,6 +12,7 @@ FB = "/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf"
 ANTON = f"{R}/models/Anton-Regular.ttf"
 SERIF_I = f"{R}/assets/fonts/InstrumentSerif-Italic.ttf"
 GARA = Image.open(f"{D}/g_15.3.png").convert("RGB")      # in buca, dischi in vista
+BUCA = Image.open(f"{D}/b_15.1.png").convert("RGB")      # 97,5 in buca, il piu' nitido della discesa
 NITIDA = Image.open(f"{D}/k_16.0.png").convert("RGB")    # 97,5 in chiusura, fotogramma piu' nitido (IMG_0134 16.0 s)
 LOCK = Image.open(f"{D}/g_11.8.png").convert("RGB")      # in chiusura
 OLD = Image.open(f"{D}/o_4.8.png").convert("RGB")        # dip vecchio, aperto
@@ -24,6 +25,15 @@ def zoom(src, cx, cy, z, w, h):
     y0 = min(max(cy - ch / 2, 0), src.height - ch)
     out = src.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((w, h), Image.LANCZOS)
     return out.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+
+
+def enhance(img, gain=1.12, gamma=0.88):
+    """piu' chiara e pulita: leggera riduzione del rumore, luminosita', contrasto locale."""
+    img = img.filter(ImageFilter.MedianFilter(3))
+    a = np.asarray(img).astype(np.float32) / 255
+    a = np.clip((a ** gamma) * gain, 0, 1)
+    img = Image.fromarray((a * 255).astype(np.uint8))
+    return img.filter(ImageFilter.UnsharpMask(radius=2.5, percent=90, threshold=3))
 
 
 def fade(img, start, end, col=DARK, top=False):
@@ -82,6 +92,52 @@ d.text((830, 1300), "COME", font=ft, fill=WHITE, anchor="mm")
 d.text((830, 1390), "CI SIAMO", font=ft, fill=WHITE, anchor="mm")
 d.text((830, 1480), "ARRIVATI", font=ft, fill=ORANGE, anchor="mm")
 save(im, "A_prima_oggi")
+
+# A) foto gara sopra + pannello scuro con il dip vecchio (versione scelta da Manuel, 22/12)
+SPLIT = 1060
+top = fade(enhance(zoom(BUCA, 500, 700, 1.1, W, SPLIT)), 0.66, 0.99)
+im = Image.new("RGBA", (W, H), DARK + (255,)); im.paste(top, (0, 0))
+d = ImageDraw.Draw(im)
+fa = ImageFont.truetype(ANTON, 250)
+d.text((W / 2, 1010), "97,5 KG", font=fa, fill=ORANGE, anchor="ms")
+box(im, "DI DIP A 70 KG DI PESO", W / 2, 1040, 64, (0, 0, 0))
+crop = VIOLA.crop((0, 95, 256, 445)).resize((330, 450), Image.LANCZOS)
+crop = crop.filter(ImageFilter.GaussianBlur(0.6))
+cd = ImageDraw.Draw(crop, "RGBA")
+cd.rectangle([0, 0, 330, 70], fill=(0, 0, 0, 170))
+cd.text((165, 50), "1 anno e mezzo fa", font=ImageFont.truetype(SERIF_I, 46), fill=WHITE, anchor="ms")
+old = card(crop, 330, 450)
+im.alpha_composite(old, (80, 1170))
+ft = ImageFont.truetype(FB, 70)
+d.line([(470, 1390), (570, 1390)], fill=ORANGE + (255,), width=10)
+d.polygon([(570, 1360), (620, 1390), (570, 1420)], fill=ORANGE + (255,))
+d.text((830, 1300), "COME", font=ft, fill=WHITE, anchor="mm")
+d.text((830, 1390), "CI SIAMO", font=ft, fill=WHITE, anchor="mm")
+d.text((830, 1480), "ARRIVATI", font=ft, fill=ORANGE, anchor="mm")
+save(im, "A1_buca_chiara")
+
+# A) foto gara sopra + pannello scuro con il dip vecchio (versione scelta da Manuel, 22/12)
+SPLIT = 1060
+top = fade(enhance(zoom(NITIDA, 540, 640, 1.1, W, SPLIT)), 0.66, 0.99)
+im = Image.new("RGBA", (W, H), DARK + (255,)); im.paste(top, (0, 0))
+d = ImageDraw.Draw(im)
+fa = ImageFont.truetype(ANTON, 250)
+d.text((W / 2, 1010), "97,5 KG", font=fa, fill=ORANGE, anchor="ms")
+box(im, "DI DIP A 70 KG DI PESO", W / 2, 1040, 64, (0, 0, 0))
+crop = VIOLA.crop((0, 95, 256, 445)).resize((330, 450), Image.LANCZOS)
+crop = crop.filter(ImageFilter.GaussianBlur(0.6))
+cd = ImageDraw.Draw(crop, "RGBA")
+cd.rectangle([0, 0, 330, 70], fill=(0, 0, 0, 170))
+cd.text((165, 50), "1 anno e mezzo fa", font=ImageFont.truetype(SERIF_I, 46), fill=WHITE, anchor="ms")
+old = card(crop, 330, 450)
+im.alpha_composite(old, (80, 1170))
+ft = ImageFont.truetype(FB, 70)
+d.line([(470, 1390), (570, 1390)], fill=ORANGE + (255,), width=10)
+d.polygon([(570, 1360), (620, 1390), (570, 1420)], fill=ORANGE + (255,))
+d.text((830, 1300), "COME", font=ft, fill=WHITE, anchor="mm")
+d.text((830, 1390), "CI SIAMO", font=ft, fill=WHITE, anchor="mm")
+d.text((830, 1480), "ARRIVATI", font=ft, fill=ORANGE, anchor="mm")
+save(im, "A2_chiusura_chiara")
 
 # B) numero gigante sulla foto in chiusura
 im = Image.new("RGBA", (W, H)); im.paste(fade(zoom(LOCK, 470, 1050, 1.25, W, H), 0.5, 0.82), (0, 0))
