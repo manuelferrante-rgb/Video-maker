@@ -14,6 +14,7 @@ SERIF_I = f"{R}/assets/fonts/InstrumentSerif-Italic.ttf"
 GARA = Image.open(f"{D}/g_15.3.png").convert("RGB")      # in buca, dischi in vista
 LOCK = Image.open(f"{D}/g_11.8.png").convert("RGB")      # in chiusura
 OLD = Image.open(f"{D}/o_4.8.png").convert("RGB")        # dip vecchio, aperto
+VIOLA = Image.open(f"{D}/v_2.5.png").convert("RGB")      # dip vecchio luce viola (256x480), in buca
 
 
 def zoom(src, cx, cy, z, w, h):
@@ -58,22 +59,27 @@ def save(im, name):
     g = Image.new("RGB", (540, 720 + 0), DARK); g.paste(p, (0, 0)); g.save(f"{D}/{name}_griglia.png")
 
 
-# A) foto gara sopra + pannello scuro con il dip vecchio
+# A) foto gara sopra + pannello scuro con il dip vecchio (versione scelta da Manuel, 22/12)
 SPLIT = 1060
-top = fade(zoom(GARA, 470, 984, 1.25, W, SPLIT), 0.66, 0.99)
+top = fade(zoom(GARA, 470, 840, 1.25, W, SPLIT), 0.62, 0.99)
 im = Image.new("RGBA", (W, H), DARK + (255,)); im.paste(top, (0, 0))
 d = ImageDraw.Draw(im)
-y = box(im, "97,5 KG DI DIP", W / 2, 880, 96, (0, 0, 0))
-box(im, "A 70 KG DI PESO", W / 2, y, 96, ORANGE)
-old = card(zoom(OLD, 560, 860, 1.3, 360, 430), 360, 430)
-im.alpha_composite(old, (80, 1110))
-d.text((80 + old.width / 2, 1600), "1 anno e mezzo fa", font=ImageFont.truetype(SERIF_I, 58), fill=WHITE, anchor="ms")
+fa = ImageFont.truetype(ANTON, 250)
+d.text((W / 2, 1010), "97,5 KG", font=fa, fill=ORANGE, anchor="ms")
+box(im, "DI DIP A 70 KG DI PESO", W / 2, 1040, 64, (0, 0, 0))
+crop = VIOLA.crop((0, 95, 256, 445)).resize((330, 450), Image.LANCZOS)
+crop = crop.filter(ImageFilter.GaussianBlur(0.6))
+cd = ImageDraw.Draw(crop, "RGBA")
+cd.rectangle([0, 0, 330, 70], fill=(0, 0, 0, 170))
+cd.text((165, 50), "1 anno e mezzo fa", font=ImageFont.truetype(SERIF_I, 46), fill=WHITE, anchor="ms")
+old = card(crop, 330, 450)
+im.alpha_composite(old, (80, 1170))
 ft = ImageFont.truetype(FB, 70)
-d.line([(490, 1330), (590, 1330)], fill=ORANGE + (255,), width=10)
-d.polygon([(590, 1300), (640, 1330), (590, 1360)], fill=ORANGE + (255,))
-d.text((830, 1240), "COME", font=ft, fill=WHITE, anchor="mm")
-d.text((830, 1330), "CI SIAMO", font=ft, fill=WHITE, anchor="mm")
-d.text((830, 1420), "ARRIVATI", font=ft, fill=ORANGE, anchor="mm")
+d.line([(470, 1390), (570, 1390)], fill=ORANGE + (255,), width=10)
+d.polygon([(570, 1360), (620, 1390), (570, 1420)], fill=ORANGE + (255,))
+d.text((830, 1300), "COME", font=ft, fill=WHITE, anchor="mm")
+d.text((830, 1390), "CI SIAMO", font=ft, fill=WHITE, anchor="mm")
+d.text((830, 1480), "ARRIVATI", font=ft, fill=ORANGE, anchor="mm")
 save(im, "A_prima_oggi")
 
 # B) numero gigante sulla foto in chiusura
