@@ -12,6 +12,7 @@ FB = "/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf"
 ANTON = f"{R}/models/Anton-Regular.ttf"
 SERIF_I = f"{R}/assets/fonts/InstrumentSerif-Italic.ttf"
 GARA = Image.open(f"{D}/g_15.3.png").convert("RGB")      # in buca, dischi in vista
+NITIDA = Image.open(f"{D}/k_16.0.png").convert("RGB")    # 97,5 in chiusura, fotogramma piu' nitido (IMG_0134 16.0 s)
 LOCK = Image.open(f"{D}/g_11.8.png").convert("RGB")      # in chiusura
 OLD = Image.open(f"{D}/o_4.8.png").convert("RGB")        # dip vecchio, aperto
 VIOLA = Image.open(f"{D}/v_2.5.png").convert("RGB")      # dip vecchio luce viola (256x480), in buca
@@ -61,7 +62,7 @@ def save(im, name):
 
 # A) foto gara sopra + pannello scuro con il dip vecchio (versione scelta da Manuel, 22/12)
 SPLIT = 1060
-top = fade(zoom(GARA, 470, 840, 1.25, W, SPLIT), 0.62, 0.99)
+top = fade(zoom(NITIDA, 540, 640, 1.1, W, SPLIT), 0.66, 0.99)
 im = Image.new("RGBA", (W, H), DARK + (255,)); im.paste(top, (0, 0))
 d = ImageDraw.Draw(im)
 fa = ImageFont.truetype(ANTON, 250)
