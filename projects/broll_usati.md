@@ -187,3 +187,7 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 - dip_0135 (gara 95): 4,75-7,8 su "arrivando in gara" (TRANSFER)
 - dip_old_sgranato: 2,4-6,8 | dip_old_bene: 4,2-5,1 | dip_fermo: 8,65-11,8 e 12,5-15,2
 - dip_loop (elastico): 8,33-10,5 | panca: 9,85-11,3 e 26,3-27,9 (ultima rep)
+
+## Nico muscle up "la scelta" (22/12/2026, `nico_mu.py`)
+- mu_old28 (gara vecchia): 32,9-34,5 | v_nullo_a: 3,4-5,2 | v_nullo_b: 12,75-15,7 | v_mu20: 6,4-9,3
+- dip_0134: 14,6-16,2 | dip_0135: 4,95-6,4 | v_squat (squat 180): 3,0-4,6 e 4,6-7,8 | mu_all2: 1,3-5,3

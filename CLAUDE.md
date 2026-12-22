@@ -918,3 +918,11 @@ fluido); su "raramente un terzo" Manuel a tutto schermo con la settimana che sal
 Manuel chiede sempre un check di fluidita' audio e video: differenze fotogramma per fotogramma (flash, scatti) + ASR.
 Panca (Manuel 22/12): 0,5 s in piu', mai braccia tese ferme: tocco sulla board (10,4) e ripartenza, poi l'ultima rep faticata con lo spotter (26,3 -> chiusura ~27,8).
 Loop (Manuel 22/12): la CTA finisce con "che abbiamo usato per raggiungere" (fino a 79,02) e il reel riparte su "97 kg di dip" (il brief diceva di toglierlo: era il ponte). Nel finale il 97,5 della colonna si trasforma nel "+97,5 KG" dell'apertura, la CTA sfuma, sottotitoli a y 1270 anche nel gancio: loop senza salti.
+
+## Reel "Nico muscle up: la scelta" (22/12/2026, `projects/nico_mu.py`, copertina `projects/cover_nico_mu.py`)
+Brief sez. 2, 23,5 s. Apre su 28 KG (gara vecchia, tirata), 25 KG + NULLO rosso, stacchi DIP/SQUAT, PUNTO FORTE sul muscle up
+a 20, FREQUENZA (3 barre -> 1) + riquadri GESTO DA GARA COMPLETO + TRAZIONE MODALITA' MU sul muscle up dal box, TOTALE che
+sale a 360 KG + RECORD sullo squat 180, Manuel a tutto schermo sulla domanda, "TUTTO o SCEGLIERE?" fisso da ~8 s, finale
+sulla prova nulla. False partenze tolte: "ripeto" (frase 1 da 8,48) e "Tu avessi s... ripeto" (domanda da 73,71).
+Registrazioni dello schermo della diretta: 60 fps con dentro 25 fps -> scatti; in `prepare()` mpdecimate (tiene i tempi)
++ fps=30 = cadenza regolare. TOTALE 360 letto dal banner dello squat (350 -> 360).
