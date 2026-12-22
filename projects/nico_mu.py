@@ -46,13 +46,13 @@ PIECES = [
                       "modalità muscle up."),
     (P, 49.27, 51.20, "E infatti questa strategia / ha ripagato:"),
     (P, 55.83, 57.45, "abbiamo fatto / record sul totale."),
+    (P, 102.33, 105.55, "Nel prossimo reel spiegherò | perché ha sbagliato / tecnicamente l'alzata.", 1.2),
     (P, 73.71, 77.40, "Tu avresti spinto tutto? | Avresti scelto? / Scrivilo nei commenti.", 1.25),
-    (P, 102.33, 105.55, "Nel prossimo reel spiegherò | perché ha sbagliato / tecnicamente l'alzata."),
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.12)
 G = vo.groups(VOICE)
 T = [g[0] for g in G] + [TOTAL]
-T1, T2, T3, T4, T5, T6a, T6b, T7, T8, T_END = T
+T1, T2, T3, T4, T5, T6a, T6b, T7, T8, T_END = T     # T7 = "Nel prossimo reel", T8 = domanda finale
 rt = lambda s: vo.src_to_reel(VOICE, P, s, SPEED)
 W_ = 0.3                                     # tempi parola di parakeet in anticipo ~0,3 s
 T_DIP, T_SQW = rt(25.26 + W_), rt(25.98 + W_)
@@ -61,15 +61,20 @@ T_FREQ = rt(36.71 + W_)
 T_GESTO = rt(37.75 + W_)
 T_TRAZ = rt(39.51 + W_)
 T_RECORD = rt(56.44 + W_)
+T_PIU, T_E = rt(24.86 + W_), rt(25.66 + W_)        # "piu' sul dip" -> dip, "e sullo squat" -> squat
+T_MANT, T_E2 = rt(37.19 + W_), rt(39.43 + W_)      # "mantenendo" -> muscle up completo, "e una trazione" -> mu_all2
+T_SCR = rt(76.10 + W_)                               # "Scrivilo nei commenti" -> ultimi fotogrammi prima dell'inizio
 T_CTA = T4                                   # "TUTTO o SCEGLIERE?" fisso in basso da ~8 s
 
 # ------------------------------------------------------------------ inquadrature
 OLD_Z, OLD_C, OLD_SS = 1.3, (790, 640), 32.9      # gara vecchia: tirata e passaggio sopra la sbarra
 NUA_SS = 3.4                                        # nullo: tirata 3,5 -> sopra 4,0-4,5 -> scivola giu' 5,0
 NUA_FAIL = 4.85
-NUB_SS, NUB_FAIL = 12.75, 15.1
-T_3B = T3 + 1.6                                     # dip 97,5 -> squat
-T_3C = T_3B + 1.6                                   # squat -> dip 95
+NUB_SS, NUB_FAIL = 12.4, 15.1                       # nello split: oscillazione, tentativo, cade prima di "piu'"
+ALL1 = f"{S}/mu_all1.mp4"                           # muscle up completo da dietro (stacco 2,0, chiusura 3,0-4,0)
+SG_Y0, CAM_Y0 = 250, 300                            # split: meta' alta = gara da y 250, bassa = Manuel da y 300
+NUP_SS, NUP_FAIL, NUP_C = 3.1, 4.85, (590, 650)     # "Nel prossimo reel": stessa prova nulla, zoom sull'errore
+END_SS = OLD_SS - (T_END - T_SCR)                   # finale: arriva sul primo fotogramma del gancio
 
 
 def cam(t0, t1):
@@ -85,18 +90,45 @@ def cam(t0, t1):
     return out
 
 
+def split_pre(path, ss, dur):
+    st = {}
+
+    def pre(fr, t):
+        if "c" not in st:
+            st["c"] = k.Clip(path, ss, round(dur * k.FPS) + 4)
+        top = st["c"].read()
+        im = Image.new("RGB", (k.W, k.H))
+        im.paste(top.crop((0, SG_Y0, k.W, SG_Y0 + 960)), (0, 0))
+        im.paste(fr.crop((0, CAM_Y0, k.W, CAM_Y0 + 960)), (0, 960))
+        ImageDraw.Draw(im).rectangle([0, 957, k.W, 962], fill=k.ORANGE)
+        return im
+    return pre
+
+
+def split_shots():
+    """"L'avevamo messo in conto... concentrare": sopra la prova nulla in gara, sotto Manuel a labiale."""
+    pre = split_pre(NUB, NUB_SS, T_PIU - T3)
+    out = cam(T3, T_PIU)
+    for x in out:
+        x["pre"] = pre
+    return out
+
+
 def shots():
     return [
         dict(t0=0, t1=T2, src=OLD28, ss=OLD_SS, z0=OLD_Z, z1=OLD_Z + 0.06, c=OLD_C),
         dict(t0=T2, t1=T3, src=NUA, ss=NUA_SS),
-        dict(t0=T3, t1=T_3B, src=D134, ss=14.6, z0=1.45, z1=1.5, c=(420, 820)),
-        dict(t0=T_3B, t1=T_3C, src=SQ, ss=3.0),
-        dict(t0=T_3C, t1=T4, src=D135, ss=4.95, z0=1.45, z1=1.5, c=(300, 950)),
+        *split_shots(),
+        dict(t0=T_PIU, t1=T_E, src=D134, ss=15.15, z0=1.45, z1=1.5, c=(420, 820)),     # "piu' sul dip": risale
+        dict(t0=T_E, t1=T4, src=SQ, ss=5.2),                                            # "e sullo squat": risale
         dict(t0=T4, t1=T5, src=MU20, ss=6.4),
-        dict(t0=T5, t1=T6a, src=ALL2, ss=1.3),
+        dict(t0=T5, t1=T_MANT, src=ALL2, ss=1.3),
+        dict(t0=T_MANT, t1=T_E2, src=ALL1, ss=1.9),                                     # gesto da gara completo
+        dict(t0=T_E2, t1=T6a, src=ALL2, ss=3.95),                                       # trazione modalita' MU
         dict(t0=T6a, t1=T7, src=SQ, ss=4.6),
-        *cam(T7, T8),
-        dict(t0=T8, t1=T_END, src=NUB, ss=NUB_SS),
+        dict(t0=T7, t1=T8, src=NUA, ss=NUP_SS, z0=1.0, z1=1.3, c=NUP_C, ez=True),        # piu' animato
+        *cam(T8, T_SCR),
+        dict(t0=T_SCR, t1=T_END, src=OLD28, ss=END_SS, z0=OLD_Z, z1=OLD_Z, c=OLD_C),
     ]
 
 
@@ -122,12 +154,13 @@ def show(img, t0, t1, cx, cy):
 
 
 def kg_labels():
-    """28 KG sulla gara vecchia (dal primo fotogramma), 25 KG + NULLO rosso sulla prova sbagliata (anche nel finale)."""
+    """28 KG sulla gara vecchia (dal primo fotogramma; nel finale rientra con un pop sugli ultimi fotogrammi prima
+    dell'inizio, cosi' il loop non salta), 25 KG + NULLO rosso sulla prova sbagliata."""
     k28 = k.label_img("28 KG", OR, size=100, padx=32)
     k25 = k.label_img("25 KG", OR, size=100, padx=32)
     nul = k.label_img("NULLO", RED, size=78, padx=28)
     t_f2 = T2 + (NUA_FAIL - NUA_SS)
-    t_f8 = T8 + (NUB_FAIL - NUB_SS)
+    t_28 = T_END - 0.45
 
     def fn(im, t):
         if t < T2:
@@ -136,24 +169,54 @@ def kg_labels():
             k.put(im, k25, 540, 340, k.pop((t - T2) / 0.25))
             if t >= t_f2:
                 k.put(im, nul, 540, 480, k.pop((t - t_f2) / 0.25))
-        elif t >= T8:
-            if t >= t_f8:
-                k.put(im, nul, 540, 340, k.pop((t - t_f8) / 0.25))
+        elif t >= t_28:
+            k.put(im, k28, 290, 360, k.pop((t - t_28) / 0.25))
+    return fn
+
+
+def errore():
+    """"Nel prossimo reel spiegherò perche' ha sbagliato": zoom sulla prova nulla, cerchio rosso tratteggiato che si
+    disegna attorno a busto e spalle nel momento dell'errore, NULLO e PERCHE'? con pop."""
+    nul = k.label_img("NULLO", RED, size=78, padx=28)
+    why = k.label_img("PERCHÉ?", OR, size=84, padx=30)
+    t_f = T7 + (NUP_FAIL - NUP_SS)
+    P0, R0 = (600, 640), 210                   # centro del cerchio nel fotogramma (busto/spalle sopra la sbarra)
+
+    def fn(im, t):
+        if not (T7 <= t < T8):
+            return
+        u = min(max((t - T7) / (T8 - T7), 0), 1)
+        z = 1.0 + 0.3 * k.ease(u)
+        if t >= t_f - 0.35:
+            v = k.ease((t - (t_f - 0.35)) / 0.35)
+            c = k.map_pt(P0, z, NUP_C)
+            r = R0 * z * (1 + 0.04 * math.sin((t - t_f) * 14)) if v >= 1 else R0 * z
+
+            def draw(d, P_, ss):
+                n = 36
+                for j in range(int(n * v)):
+                    if j % 2:
+                        continue
+                    a0, a1 = 2 * math.pi * j / n - math.pi / 2, 2 * math.pi * (j + 1) / n - math.pi / 2
+                    d.line([P_(c[0] + r * math.cos(a0), c[1] + r * math.sin(a0)),
+                            P_(c[0] + r * math.cos(a1), c[1] + r * math.sin(a1))], fill=RED + (255,), width=12 * ss)
+            k.aa(im, (c[0] - r - 20, c[1] - r - 20, c[0] + r + 20, c[1] + r + 20), draw)
+        if t >= t_f:
+            k.put(im, nul, 540, 330, k.pop((t - t_f) / 0.22))
+        if t >= t_f + 0.3:
+            k.put(im, why, 540, 450, k.pop((t - t_f - 0.3) / 0.22))
     return fn
 
 
 def dip_squat():
-    """Stacchi veloci: DIP sul dip in gara, SQUAT sullo squat 180 (si accendono arancio sulla parola)."""
-    cd, cdo = chip("DIP", k.BLACK, 64), chip("DIP", OR, 64)
-    cs, cso = chip("SQUAT", k.BLACK, 64), chip("SQUAT", OR, 64)
+    """Su "piu' sul dip" il dip in gara, su "e sullo squat" lo squat 180: il riquadro compare con la clip."""
+    cd, cs = chip("DIP", OR, 70), chip("SQUAT", OR, 70)
 
     def fn(im, t):
-        if not (T3 <= t < T4):
-            return
-        if t < T_3B or t >= T_3C:
-            k.put(im, cdo if t >= T_DIP else cd, 540, 340, k.pop((t - (T3 if t < T_3B else T_3C)) / 0.25))
-        else:
-            k.put(im, cso if t >= T_SQW else cs, 540, 340, k.pop((t - T_3B) / 0.25))
+        if T_PIU <= t < T_E:
+            k.put(im, cd, 540, 340, k.pop((t - T_PIU) / 0.2))
+        elif T_E <= t < T4:
+            k.put(im, cs, 540, 340, k.pop((t - T_E) / 0.2))
     return fn
 
 
@@ -192,11 +255,11 @@ def programma():
         # riquadri a linee
         lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
         for i, (l1, l2, t0) in enumerate(boxes):
-            if t < T_GESTO - 0.6:
+            if t < T_MANT:
                 continue
             x = 130 + i * (bw + 60)
             lit = t >= t0
-            a = k.ease((t - (T_GESTO - 0.6)) / 0.3)
+            a = k.ease((t - T_MANT) / 0.3)
             p = k.pop((t - t0) / 0.25) if lit else 1.0
 
             def draw(d, P_, ss, x=x, lit=lit, a=a):
@@ -257,13 +320,15 @@ def domanda():
     img.alpha_composite(em, (w - 60, (a.height - 56) // 2))
 
     def fn(im, t):
-        if T_CTA <= t < T_END:
-            k.put(im, img, 540, 1440, k.pop((t - T_CTA) / 0.3))
+        if T_CTA <= t < T_END:      # sfuma negli ultimi 0,3 s: nel primo fotogramma del loop non c'e'
+            k.put(im, img, 540, 1440, k.pop((t - T_CTA) / 0.3), 1 - k.ease((t - (T_END - 0.3)) / 0.3))
     return fn
 
 
 def sub_y(t):
-    return 1300 if T7 <= t < T8 else 1270
+    if T3 <= t < T_PIU:                  # split: sul bordo basso della meta' alta
+        return 840
+    return 1300 if T8 <= t < T_SCR else 1270
 
 
 def build():
@@ -274,14 +339,16 @@ def build():
         for g0 in T[:-1]:
             if -0.05 <= pg[i0][1] - g0 <= 0.4:
                 pg[i0] = (pg[i0][0], g0)
-    L = [kg_labels(), dip_squat(), forte(), programma(), totale(), domanda(),
+    L = [kg_labels(), errore(), dip_squat(), forte(), programma(), totale(), domanda(),
          vo.kara_layer(pages, y=sub_y, size=74, end=T_END, maxw=900, first_from=0.0)]
-    sfx = [(T2 + (NUA_FAIL - NUA_SS), "hit", 0.08), (T3, "whoosh", 0.10), (T_3B, "swoosh", 0.08),
-           (T_3C, "swoosh", 0.08), (T_FORTE, "pop", 0.16), (T_CTA, "pop", 0.16), (T_FREQ, "pop", 0.14),
-           (T_GESTO, "punto_1", 0.14), (T_TRAZ, "punto_2", 0.14), (T6a + 0.3, "trascina", 0.10),
-           (T_RECORD, "pop", 0.18), (T8 + (NUB_FAIL - NUB_SS), "hit", 0.08)]
+    sfx = [(T2 + (NUA_FAIL - NUA_SS), "hit", 0.08), (T3, "whoosh", 0.08), (T_PIU, "swoosh", 0.10),
+           (T_E, "swoosh", 0.10), (T_FORTE, "pop", 0.16), (T_CTA, "pop", 0.16), (T_FREQ, "pop", 0.14),
+           (T_MANT, "whoosh", 0.07), (T_GESTO, "punto_1", 0.14), (T_TRAZ, "punto_2", 0.14),
+           (T6a + 0.3, "trascina", 0.10), (T_RECORD, "pop", 0.18), (T7, "whoosh", 0.08),
+           (T7 + (NUP_FAIL - NUP_SS) - 0.35, "disegno", 0.16), (T7 + (NUP_FAIL - NUP_SS), "hit", 0.08),
+           (T7 + (NUP_FAIL - NUP_SS) + 0.3, "pop", 0.18)]
     print({n: round(x, 2) for n, x in zip(["1", "2", "3", "4", "5", "6a", "6b", "7", "8", "end"], T)})
-    print("dip", round(T_DIP, 2), "squat", round(T_SQW, 2), "forte", round(T_FORTE, 2), "freq", round(T_FREQ, 2),
+    print("piu", round(T_PIU, 2), "e", round(T_E, 2), "mant", round(T_MANT, 2), "e2", round(T_E2, 2), "scr", round(T_SCR, 2), "end_ss", round(END_SS, 2), "forte", round(T_FORTE, 2), "freq", round(T_FREQ, 2),
           "gesto", round(T_GESTO, 2), "traz", round(T_TRAZ, 2), "record", round(T_RECORD, 2))
     out = f"{OUT}/nico_mu.mp4"
     k.build(out, round(TOTAL, 3), shots(), L, sfx, [x[:4] + (vo.spd(x[1], x[2], SPEED),) for x in VOICE], cut_swoosh=0)
