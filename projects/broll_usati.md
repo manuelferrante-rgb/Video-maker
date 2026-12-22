@@ -181,3 +181,9 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 | IMG_9787 Jefferson curl | 7,8-8,4 | addome v2 ("360 gradi") |
 | IMG_6947 squat 200 kg (luci rosa, HLG) | 18,55-21,2 (3a ripetizione) | addome corta/lunga V3 (apertura + ponte) |
 | IMG_9454 good morning / IMG_9462 side bend | 1,8 / 10,75 (+0,6 s) | addome lunga V3 ("360 gradi") |
+
+## Nico dip 97,5 (22/12/2026, `nico_dip.py`)
+- dip_0134 (gara 97,5): 14,75-17,6 gancio, 14,95-16,5 replay, 12,44-14,75 finale (loop)
+- dip_0135 (gara 95): 4,75-7,8 su "arrivando in gara" (TRANSFER)
+- dip_old_sgranato: 1,2-2,2 | dip_old_bene: 4,17-8,6 | dip_fermo: 8,65-11,8 e 12,5-15,2
+- dip_loop (elastico): 8,33-10,5 | panca: 2,0-4,8

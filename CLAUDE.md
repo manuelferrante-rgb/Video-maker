@@ -900,3 +900,9 @@ sopra la sbarra, "IL PERCORSO DI FRANCESCO" / "4 MESI" / "DI BASI" + mattoncini)
 "4 MESI / DI BASI" fisso sui fianchi -> elastico f4 27,55 -> fiamma grande che si spegne + mattoncini grandi su f1 scurito
 -> Manuel stretto sul viso (zoom 1,3 c 540,936, tagli netti, dal 5,5 s) -> f5 fino al mento sopra la sbarra -> ponte -> loop.
 Tolte le code con respiro dopo "arriveranno" (116,30) e "belle" (117,84). CTA e SALVALO piu' grandi (CTA 3 righe y 1432-1628).
+
+## Reel "97,5 kg di dip a 70 kg" (Nico, 22/12/2026, `projects/nico_dip.py`, copertina `projects/cover_nico_dip.py`)
+Brief `projects/brief_editor_gara_nico_elia.md` sez. 1, tagli di Manuel. 25 s a 1,1x (1,15-1,25 sulle frasi lente): con tutti
+i tagli indicati non si scende sotto ~24 s (Manuel parla gia' veloce). Video in `src_nico/` (id nel brief). Il video della
+prova a 87 non c'e': nel finale solo la colonna 87 -> 95 -> 97,5 sopra la prova a 97,5. CTA chiusa a 78,16 ("per" parte a
+~78,12; l'ASR sul taglio inventa "per aggiungere": decodificare DA piu' punti per trovare il confine).
