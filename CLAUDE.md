@@ -910,3 +910,9 @@ Correzione Manuel 22/12: il dip con la felpa nera (dip_old_bene) e' gia' pesante
 (dip_old_sgranato) resta da "Un anno e mezzo fa" fino a "carichi leggeri", con linea spalla-gomito-mano + freccia sul
 gomito (GOMITI APERTI) e archi sulla spalla (SPALLE INSTABILI); la felpa nera solo su "lavorando sulla tecnica".
 Manuel: le animazioni cosi' "tengono molto incollato"; usare sempre tutti i video che manda.
+Correzioni Manuel 22/12 (2a): maglia viola in SPLIT (Nico sopra, ritaglio da y 340 cosi' e' basso e si vede il dip; Manuel
+sotto a labiale, sottotitoli a y 840 sul bordo della meta' alta); linea sulla COLONNA che da verde diventa rossa e si
+inarca quando si apre a livello addome (`SPINE`); su "fermi" fermo immagine 0,5 s in buca (shot live=0 + zoom 1->1,04 =
+fluido); su "raramente un terzo" Manuel a tutto schermo con la settimana che sale sopra la testa PRIMA dello stacco
+(etichette in riga, mai sopra le caselle o il viso); su "Commenta DIP" Manuel a tutto schermo ~1,3 s, poi 97,5 e loop.
+Manuel chiede sempre un check di fluidita' audio e video: differenze fotogramma per fotogramma (flash, scatti) + ASR.

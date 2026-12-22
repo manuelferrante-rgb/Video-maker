@@ -44,10 +44,10 @@ T_APERTO, T_INST = rt(19.15 + W_), rt(19.63 + W_)
 T_CAR, T_TEC = rt(24.80 + W_), rt(26.56 + W_)
 T_FERMI = rt(38.13 + W_)
 T_CHIUS = rt(48.44 + W_)
-T_LEG, T_TERZO = rt(57.6), rt(58.75)
+T_LEG, T_RAR, T_TERZO = rt(57.84 + W_), rt(58.48 + W_), rt(59.28 + W_)
 T_PES = rt(68.47 + W_)
 T_ARR = rt(69.03 + 0.2)
-T_CTA = T4                      # "COMMENTA DIP" fisso in basso dal ~7° s
+T_CTA = rt(25.84 + W_)          # "COMMENTA DIP" fisso in basso da "lavorando" (~8,8 s): nello split andrebbe sugli occhi
 
 # ------------------------------------------------------------------ inquadrature
 HOOK_Z, HOOK_C = 1.6, (337, 760)    # stretta su Nico (testa a destra, il numero a sinistra)
@@ -55,25 +55,70 @@ HOOK_SS = 14.75                     # gia' in discesa
 T_LAV = rt(25.84 + W_)              # "lavorando": dalla maglia viola al dip con la felpa nera
 SG_SS = 4.08 - (T_APERTO - T3)      # maglia viola: buca (gomiti aperti 3,9-4,75) su "aperto"
 OB_SS = 4.85 - (T_TEC - T_LAV)      # felpa nera: buca su "tecnica"
-FE_SS = 8.65                        # buca 8,9-9,5 e 11,0-11,75 (su "inserito fermi")
+FE_BOT = 11.3                       # dip_fermo: buca della 2a ripetizione (11,0-11,75)
+T_FRZ = T6 - 0.5                    # su "fermi": fermo immagine di 0,5 s in buca, fino allo stacco
+FE_SS = FE_BOT - (T_FRZ - T5)       # (la 1a buca 8,9-9,5 cade su "compatto in buca")
 LO_SS = 10.3 - (T_CHIUS - T6)       # chiusura con l'elastico teso su "chiusura"
 P95_C, P95_Z = (300, 950), 1.45
-END_SS = HOOK_SS - (T_END - T9)     # il finale arriva esatto sul primo fotogramma
+T_MAN = rt(76.66 + W_)              # CTA: Manuel a tutto schermo su "Commenta DIP e ti", poi la prova a 97,5
+END_SS = HOOK_SS - (T_END - T_MAN)  # il finale arriva esatto sul primo fotogramma (loop)
+SG_Y0, CAM_Y0 = 340, 300            # split: meta' alta = maglia viola da y 500 (dip intero), bassa = Manuel da y 300
+
+
+def cam(t0, t1):
+    """Riprese in camera a labiale (stessi tagli della voce) tra t0 e t1 del reel."""
+    out = []
+    for tr, path, a, b, _ in VOICE:
+        q = vo.spd(path, a, SPEED)
+        e = tr + (b - a) / q
+        if e <= t0 or tr >= t1:
+            continue
+        x0 = max(t0, tr)
+        out.append(dict(t0=x0, t1=min(e, t1), src=P, ss=a + (x0 - tr) * q, sp=q))
+    out[-1]["t1"] = t1
+    return out
+
+
+def split_pre(path, ss, dur):
+    st = {}
+
+    def pre(fr, t):
+        if "c" not in st:
+            st["c"] = k.Clip(path, ss, round(dur * k.FPS) + 4)
+        top = st["c"].read()
+        im = Image.new("RGB", (k.W, k.H))
+        im.paste(top.crop((0, SG_Y0, k.W, SG_Y0 + 960)), (0, 0))
+        im.paste(fr.crop((0, CAM_Y0, k.W, CAM_Y0 + 960)), (0, 960))
+        ImageDraw.Draw(im).rectangle([0, 957, k.W, 962], fill=k.ORANGE)
+        return im
+    return pre
 
 
 def shots():
     return [
         dict(t0=0, t1=T2, src=G97, ss=HOOK_SS, z0=HOOK_Z, z1=HOOK_Z + 0.12, c=HOOK_C),
         dict(t0=T2, t1=T3, src=G97, ss=14.95, z0=1.25, z1=1.3, c=(420, 860)),
-        dict(t0=T3, t1=T_LAV, src=SGR, ss=SG_SS),
+        *split_shots(),
         dict(t0=T_LAV, t1=T5, src=OLDB, ss=OB_SS),
-        dict(t0=T5, t1=T6, src=FERMO, ss=FE_SS),
+        dict(t0=T5, t1=T_FRZ, src=FERMO, ss=FE_SS),
+        dict(t0=T_FRZ, t1=T6, src=FERMO, ss=FE_BOT, live=0, z0=1.0, z1=1.04, c=(330, 600)),
         dict(t0=T6, t1=T7, src=LOOP, ss=LO_SS),
-        dict(t0=T7, t1=T8a, src=FERMO, ss=12.5, z0=1.0, z1=1.05, c=(540, 900)),
+        dict(t0=T7, t1=T_RAR, src=FERMO, ss=12.5, z0=1.0, z1=1.03, c=(540, 900)),
+        *cam(T_RAR, T8a),
         dict(t0=T8a, t1=T_ARR, src=PANCA, ss=2.0, z0=1.0, z1=1.06, c=(540, 900)),
         dict(t0=T_ARR, t1=T9, src=G95, ss=4.75, z0=P95_Z, z1=P95_Z + 0.08, c=P95_C),
-        dict(t0=T9, t1=T_END, src=G97, ss=END_SS, z0=HOOK_Z, z1=HOOK_Z, c=HOOK_C),
+        *cam(T9, T_MAN),
+        dict(t0=T_MAN, t1=T_END, src=G97, ss=END_SS, z0=HOOK_Z, z1=HOOK_Z, c=HOOK_C),
     ]
+
+
+def split_shots():
+    """Maglia viola sopra (una sola lettura continua), Manuel sotto a labiale."""
+    pre = split_pre(SGR, SG_SS, T_LAV - T3)
+    out = cam(T3, T_LAV)
+    for x in out:
+        x["pre"] = pre
+    return out
 
 
 # ------------------------------------------------------------------ grafiche
@@ -121,16 +166,19 @@ def track(keys, s):
 
 
 # maglia viola (dip_old_sgranato, di lato, guarda a destra): in buca 3,9-4,7 spalla 750,795 / gomito 615,800 (esce
-# indietro) / mano 680,1005; poi risale: spalla 690,740 a 4,9, 665,680 a 5,2
+# indietro) / mano 680,1005; poi risale: spalla 690,740 a 4,9, 665,680 a 5,2. Nello split la meta' alta parte da
+# y SG_Y0 del fotogramma: le coordinate a schermo sono y - SG_Y0.
 SHO = [(4.5, (750, 795)), (4.9, (690, 740)), (5.2, (665, 680)), (5.6, (680, 720))]
+LX = 330                        # colonna delle etichette nello split (a sinistra, Nico e' a destra)
 
 
 def gomiti():
     """Maglia viola: su "aperto" linea bianca spalla-gomito-mano e freccia arancio sul gomito che esce indietro;
     su "instabile" archi arancio che oscillano sulla spalla e la seguono mentre risale."""
-    lab1 = chip("GOMITI APERTI", OR, 54)
-    lab2 = chip("SPALLE INSTABILI", k.BLACK, 54)
-    S_, E_, H_ = (750, 795), (615, 800), (680, 1005)
+    lab1 = chip("GOMITI APERTI", OR, 50)
+    lab2 = chip("SPALLE INSTABILI", k.BLACK, 50)
+    dy = -SG_Y0
+    S_, E_, H_ = (750, 795 + dy), (615, 800 + dy), (680, 1005 + dy)
 
     def fn(im, t):
         if not (T3 <= t < T4):
@@ -145,18 +193,19 @@ def gomiti():
                 if u > 0.5:
                     line_seg(d, P_, ss, E_, H_, (u - 0.5) * 2)
                 if u >= 1:
-                    k.arrow(d, P_, ss, [(600, 800), (470, 785)], 1, color=OR, width=11, head=32)
+                    k.arrow(d, P_, ss, [(600, 800 + dy), (470, 785 + dy)], 1, color=OR, width=11, head=32)
                     d.ellipse([P_(E_[0] - 16, E_[1] - 16), P_(E_[0] + 16, E_[1] + 16)], fill=OR + (255,))
             lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
-            k.aa(lay, (420, 740, 800, 1050), draw)
+            k.aa(lay, (420, 740 + dy, 800, 1050 + dy), draw)
             if a < 1:
                 lay.putalpha(lay.split()[3].point(lambda v: int(v * a)))
             im.alpha_composite(lay)
         if t >= T_APERTO - 0.15:
-            k.put(im, lab1, 360, 560, k.pop((t - T_APERTO + 0.15) / 0.25))
+            k.put(im, lab1, LX, 565, k.pop((t - T_APERTO + 0.15) / 0.25))
         if t >= T_INST - 0.05:
-            k.put(im, lab2, 360, 660, k.pop((t - T_INST + 0.05) / 0.25))
+            k.put(im, lab2, LX, 655, k.pop((t - T_INST + 0.05) / 0.25))
             sh = track(SHO, s)
+            sh = (sh[0], sh[1] + dy)
             wob = 16 * math.sin((t - T_INST) * 18)
 
             def dw(d, P_, ss):
@@ -167,41 +216,104 @@ def gomiti():
     return fn
 
 
+# colonna sulla maglia viola (alto schiena -> zona lombare/anca, coordinate del fotogramma) e quanto e' "aperto"
+# (0 = dritto/compatto, verde; 1 = aperto a livello addome in buca, rosso). Buche a ~4,1-4,5 e ~6,0.
+SPINE = [(3.0, (715, 760), (625, 1070), 0.0), (3.4, (705, 720), (620, 1075), 0.0), (3.8, (715, 750), (620, 1075), 0.1),
+         (4.1, (690, 780), (565, 1100), 1.0), (4.4, (680, 790), (565, 1110), 1.0), (4.7, (700, 770), (580, 1090), 0.7),
+         (5.0, (700, 720), (610, 1080), 0.0), (5.3, (690, 680), (605, 1060), 0.0), (5.6, (705, 750), (610, 1075), 0.2),
+         (6.0, (690, 790), (565, 1105), 1.0), (6.4, (700, 740), (600, 1080), 0.5), (6.8, (705, 720), (615, 1075), 0.0)]
+GREEN, RED = (60, 220, 90), (235, 45, 45)
+
+
+def spine_at(s):
+    if s <= SPINE[0][0]:
+        return SPINE[0][1:]
+    for (t0, a0, b0, c0), (t1, a1, b1, c1) in zip(SPINE[:-1], SPINE[1:]):
+        if t0 <= s <= t1:
+            u = (s - t0) / (t1 - t0)
+            L = lambda p, q: (p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u)
+            return L(a0, a1), L(b0, b1), c0 + (c1 - c0) * u
+    return SPINE[-1][1:]
+
+
+def colonna():
+    """Linea che segue la colonna di Nico (maglia viola, nello split): verde quando e' compatto, diventa rossa e si
+    inarca quando si apre a livello addome in buca. Entra con "era cosi'" e resta fino a fine split."""
+    t_in = T3 + 0.45
+
+    def fn(im, t):
+        if not (t_in <= t < T_LAV):
+            return
+        s = SG_SS + (t - T3)
+        top, bot, c = spine_at(s)
+        top, bot = (top[0] + 30, top[1] - SG_Y0), (bot[0] - 20, bot[1] - SG_Y0)
+        col = tuple(int(GREEN[i] + (RED[i] - GREEN[i]) * c) for i in range(3))
+        u = k.ease((t - t_in) / 0.35)
+        # curva: con l'apertura la zona lombare si inarca (centro spostato verso la pancia, a destra)
+        mx, my = (top[0] + bot[0]) / 2, (top[1] + bot[1]) / 2
+        dx, dy = bot[0] - top[0], bot[1] - top[1]
+        n = math.hypot(dx, dy)
+        bend = 34 * c
+        ctrl = (mx + dy / n * bend, my - dx / n * bend)
+        pts = []
+        N = 24
+        for i in range(int(N * u) + 1):
+            v = i / N
+            pts.append(((1 - v) ** 2 * top[0] + 2 * (1 - v) * v * ctrl[0] + v * v * bot[0],
+                        (1 - v) ** 2 * top[1] + 2 * (1 - v) * v * ctrl[1] + v * v * bot[1]))
+
+        def draw(d, P_, ss):
+            if len(pts) > 1:
+                d.line([P_(*p) for p in pts], fill=(0, 0, 0, 150), width=15 * ss, joint="curve")
+                d.line([P_(*p) for p in pts], fill=col + (255,), width=9 * ss, joint="curve")
+                for p in (pts[0], pts[-1]):
+                    d.ellipse([P_(p[0] - 10, p[1] - 10), P_(p[0] + 10, p[1] + 10)], fill=col + (255,))
+        xs = [p[0] for p in pts] + [ctrl[0]]; ys = [p[1] for p in pts] + [ctrl[1]]
+        k.aa(im, (min(xs) - 30, min(ys) - 30, max(xs) + 30, max(ys) + 30), draw)
+    return fn
+
+
 def anno():
-    return show(chip("1 ANNO E MEZZO FA", WH, 58, fg=k.BLACK), T3, T4, 540, 340)
+    return show(chip("1 ANNO E MEZZO FA", WH, 48, fg=k.BLACK), T3, T4, LX, 335)
 
 
 def tecnica():
     a, b = chip("CARICHI LEGGERI", k.BLACK), chip("TECNICA", OR)
-    return [show(a, T_CAR - 0.05, T5, 540, 360), show(b, T_TEC - 0.05, T5, 540, 460)]
+
+    def fn(im, t):
+        if T_CAR - 0.05 <= t < T5:
+            if t < T_LAV:   # nello split, a sinistra
+                k.put(im, a, LX, 565, k.pop((t - T_CAR + 0.05) / 0.25))
+            else:
+                k.put(im, a, 540, 360)
+        if T_TEC - 0.05 <= t < T5:
+            k.put(im, b, 540, 460, k.pop((t - T_TEC + 0.05) / 0.25))
+    return [fn]
 
 
 def fermi():
-    """dip_fermo: linea orizzontale all'altezza delle spalle in buca + FERMO + contatore 1-2 (secondi del file)."""
+    """dip_fermo: linea orizzontale tratteggiata all'altezza delle spalle in buca + FERMO; sulla 2a buca (su
+    "fermi") fermo immagine di 0,5 s con leggero zoom (shot live=0), cosi' si capisce che e' un fermo."""
     lab = chip("FERMO", OR, 60)
-    f = k.font(k.F_BI, 120)
     pauses = [(8.9, 9.5), (11.0, 11.75)]
 
     def fn(im, t):
         if not (T5 <= t < T6):
             return
-        s = FE_SS + (t - T5)
+        s = FE_SS + (t - T5) if t < T_FRZ else FE_BOT
+        z = 1.0 + 0.04 * (t - T_FRZ) / 0.5 if t >= T_FRZ else 1.0
         for p0, p1 in pauses:
             if p0 - 0.05 <= s < p1 + 0.1:
                 u = k.ease((s - p0 + 0.05) / 0.2)
+                a_ = k.map_pt((90, 475), z, (330, 600))
+                b_ = k.map_pt((90 + 640 * u, 475), z, (330, 600))
 
-                def draw(d, P_, ss):
-                    x0, x1, y = 90, 90 + 640 * u, 475
-                    x = x0
-                    while x < x1:
-                        d.line([P_(x, y), P_(min(x + 34, x1), y)], fill=WH + (255,), width=8 * ss)
+                def draw(d, P_, ss, a_=a_, b_=b_):
+                    x, y = a_
+                    while x < b_[0]:
+                        d.line([P_(x, y), P_(min(x + 34, b_[0]), y)], fill=WH + (255,), width=8 * ss)
                         x += 52
-                k.aa(im, (70, 450, 760, 500), draw)
-                n = 1 if s < p0 + (p1 - p0) / 2 else 2
-                num = Image.new("RGBA", (200, 160), (0, 0, 0, 0))
-                ImageDraw.Draw(num).text((100, 80), str(n), font=f, fill=WH + (255,), anchor="mm",
-                                         stroke_width=7, stroke_fill=(0, 0, 0, 255))
-                k.put(im, num, 820, 620, k.pop(((s - p0) % ((p1 - p0) / 2)) / 0.18))
+                k.aa(im, (40, a_[1] - 25, 800, a_[1] + 25), draw)
         if s >= 8.85:
             k.put(im, lab, 820, 470, k.pop((s - 8.85) / 0.25))
     return fn
@@ -228,18 +340,32 @@ def elastico():
 
 
 def settimana():
-    """Settimana a linee sopra il video: 7 giorni, DIP PESANTE (arancio) / DIP LEGGERO (bianco) / 3° tratteggiato."""
-    f = k.font(k.F_BI, 40)
+    """Settimana a linee sopra il video: 7 giorni, DIP PESANTE (arancio) / DIP LEGGERO (bianco) / 3° tratteggiato.
+    Sul dip (layout A) a meta' schermo; su "raramente un terzo" c'e' Manuel a tutto schermo: la settimana sale in alto
+    sopra la testa (layout B, etichette in riga), cosi' resta visibile senza coprire il viso."""
     days = "LMMGVSD"
-    bw, gap = 104, 14
-    x0 = 540 - (7 * bw + 6 * gap) / 2
-    y0, bh = 880, 110
+    A = dict(bw=104, gap=14, y0=880, bh=110, lp=(None, -60), ll=(60, 1), l3=(-60, -60), sc=1.0)
+    B = dict(bw=88, gap=12, y0=405, bh=78, sc=0.68)
     lp, ll = chip("DIP PESANTE", OR, 48), chip("DIP LEGGERO", WH, 48, fg=k.BLACK)
     l3 = chip("RARAMENTE UN 3°", k.BLACK, 44)
+
+    def geo(m):
+        L_ = lambda p, q: p + (q - p) * m
+        bw, gap, y0, bh = (L_(A[x], B[x]) for x in ("bw", "gap", "y0", "bh"))
+        x0 = 540 - (7 * bw + 6 * gap) / 2
+        cx = lambda i: x0 + i * (bw + gap) + bw / 2
+        pA = [(max(cx(0) + 40, 60 + lp.width / 2), A["y0"] - 60), (cx(3) + 60, A["y0"] + A["bh"] + 60),
+              (cx(5) - 60, A["y0"] - 60)]
+        pB = [(64 + lp.width * B["sc"] / 2, 335), (486, 335), (1012 - l3.width * B["sc"] / 2, 335)]
+        lab = pA if m < 0.5 else pB
+        return bw, gap, x0, y0, bh, lab, (1.0 if m < 0.5 else B["sc"])
 
     def fn(im, t):
         if not (T7 <= t < T8a):
             return
+        m = k.ease((t - (T_RAR - 0.32)) / 0.3) if t >= T_RAR - 0.32 else 0.0   # sale prima dello stacco su Manuel
+        bw, gap, x0, y0, bh, lab, sc = geo(m)
+        f = k.font(k.F_BI, int(40 * sc))
         lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
         for i, dch in enumerate(days):
             u = k.ease((t - T7 - 0.05 * i) / 0.25)
@@ -249,11 +375,11 @@ def settimana():
             y = y0 + (1 - u) * 40
             heavy = i == 0 and t >= T7 + 0.35
             light = i == 3 and t >= T_LEG - 0.1
-            third = i == 5 and t >= T_TERZO - 0.1
+            third = i == 5 and t >= T_RAR + 0.15
 
-            def draw(d, P_, ss, x=x, y=y, heavy=heavy, light=light, third=third, dch=dch, u=u):
+            def draw(d, P_, ss, x=x, y=y, heavy=heavy, light=light, third=third, u=u):
                 al = int(255 * u)
-                fill = OR + (al,) if heavy else (255, 255, 255, al) if light else (0, 0, 0, int(110 * u))
+                fill = OR + (al,) if heavy else (255, 255, 255, al) if light else (0, 0, 0, int(120 * u))
                 d.rounded_rectangle([P_(x, y), P_(x + bw, y + bh)], radius=14 * ss, fill=fill)
                 if third:   # bordo tratteggiato arancio
                     per = [(x, y), (x + bw, y), (x + bw, y + bh), (x, y + bh), (x, y)]
@@ -271,13 +397,14 @@ def settimana():
             col = (0, 0, 0, int(255 * u)) if light else (255, 255, 255, int(255 * u))
             dl.text((x + bw / 2, y + bh / 2), dch, font=f, fill=col, anchor="mm")
         im.alpha_composite(lay)
-        cx0 = x0 + bw / 2
+        sw = T_RAR - 0.17     # cambio di posto delle etichette (meta' della salita)
+        rp = (lambda t0: k.pop((t - max(t0, sw)) / 0.25)) if t >= sw else (lambda t0: k.pop((t - t0) / 0.25))
         if t >= T7 + 0.35:
-            k.put(im, lp, max(cx0 + 40, 60 + lp.width / 2), y0 - 60, k.pop((t - T7 - 0.35) / 0.25))
+            k.put(im, lp, *lab[0], sc * rp(T7 + 0.35))
         if t >= T_LEG - 0.1:
-            k.put(im, ll, x0 + 3 * (bw + gap) + bw / 2 + 60, y0 + bh + 60, k.pop((t - T_LEG + 0.1) / 0.25))
-        if t >= T_TERZO - 0.1:
-            k.put(im, l3, x0 + 5 * (bw + gap) + bw / 2 - 60, y0 - 60, k.pop((t - T_TERZO + 0.1) / 0.25))
+            k.put(im, ll, *lab[1], sc * rp(T_LEG - 0.1))
+        if t >= T_RAR + 0.1:
+            k.put(im, l3, *lab[2], sc * k.pop((t - T_RAR - 0.1) / 0.25))
     return fn
 
 
@@ -326,11 +453,11 @@ def cta():
 def scala():
     """Finale: 87 -> 95 -> 97,5 in colonna a sinistra (la testa di Nico e' a destra), uno alla volta."""
     labs = [chip("87 KG", WH, 56, fg=k.BLACK), chip("95 KG", WH, 56, fg=k.BLACK), chip("97,5 KG", OR, 64)]
-    ts = [T9 + 0.05, T9 + 0.6, T9 + 1.15]
+    ts = [T_MAN + 0.05, T_MAN + 0.4, T_MAN + 0.75]
     ys = [420, 560, 710]
 
     def fn(im, t):
-        if not (T9 <= t < T_END):
+        if not (T_MAN <= t < T_END):
             return
         for i, (lb, t0, y) in enumerate(zip(labs, ts, ys)):
             if t >= t0:
@@ -345,6 +472,10 @@ def scala():
 
 
 def sub_y(t):
+    if T3 <= t < T_LAV:                              # split: sul bordo basso della meta' alta (Nico)
+        return 840
+    if T_RAR <= t < T8a or T9 <= t < T_MAN:          # Manuel a tutto schermo: sotto il mento
+        return 1300
     return 1450 if t < T_CTA else 1270
 
 
@@ -355,13 +486,14 @@ def build():
         for g0 in T[:-1]:
             if -0.05 <= pg[i0][1] - g0 <= 0.4:
                 pg[i0] = (pg[i0][0], g0)
-    L = [hook_label(), anno(), gomiti(), *tecnica(), fermi(), elastico(), settimana(), transfer(), scala(), cta(),
+    L = [hook_label(), anno(), colonna(), gomiti(), *tecnica(), fermi(), elastico(), settimana(), transfer(), scala(), cta(),
          vo.kara_layer(pages, y=sub_y, size=74, end=T_END, maxw=900, first_from=0.0)]
     sfx = [(0.02, "pop", 0.12), (T3, "whoosh", 0.10), (T_APERTO - 0.15, "disegno", 0.16), (T_INST, "pop", 0.16),
            (T_CAR, "pop", 0.16), (T_TEC, "pop", 0.16), (T_CTA, "pop", 0.18), (T5 + 0.25, "disegno", 0.14),
            (T_CHIUS - 0.25, "pop", 0.16), (T7 + 0.05, "trascina", 0.12), (T_LEG, "pop", 0.14),
-           (T_TERZO, "pop", 0.14), (T_PES, "pop", 0.16), (T_ARR + 0.2, "swoosh", 0.12), (T_ARR + 0.55, "pop", 0.16),
-           (T9 + 0.05, "punto_1", 0.14), (T9 + 0.6, "punto_2", 0.14), (T9 + 1.15, "punto_3", 0.16)]
+           (T_RAR + 0.1, "pop", 0.14), (T_PES, "pop", 0.16), (T_ARR + 0.2, "swoosh", 0.12), (T_ARR + 0.55, "pop", 0.16),
+           (T_MAN + 0.05, "punto_1", 0.14), (T_MAN + 0.4, "punto_2", 0.14), (T_MAN + 0.75, "punto_3", 0.16),
+           (T_FRZ, "tick", 0.10)]
     print({n: round(x, 2) for n, x in zip(["1", "2", "3", "4", "5", "6", "7", "8a", "8b", "9", "end"], T)})
     print("aperto", round(T_APERTO, 2), "inst", round(T_INST, 2), "car", round(T_CAR, 2), "tec", round(T_TEC, 2),
           "fermi", round(T_FERMI, 2), "chius", round(T_CHIUS, 2), "leg", round(T_LEG, 2), "terzo", round(T_TERZO, 2),
