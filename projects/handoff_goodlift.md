@@ -46,3 +46,8 @@ CLAUDE.md (tutto, soprattutto le regole del reel, i sottotitoli, le copertine, g
 `projects/goodlift_script_promozione.md`, `projects/brief_editor_novembre.md` (sez. 4), `projects/caption_style.md`,
 `projects/piano_ads_gennaio.md`, `projects/reel_kit.py`. Storie: helper `projects/stories_set2.py`, esempio recente
 `projects/stories_elia_stacco.py` (logo sempre, zona libera per gli sticker, fascia separata per i sondaggi).
+
+## Aggiornamento 22/12 (brief di Manuel)
+Funzioni, obiettivo (farla usare: giudizio prima, poi RPE, replay, traiettoria), cosa NON si spinge (coaching,
+programmi, WhatsApp: nessuna ads), link (prova ora, dominio prima delle ads) e piano contenuti/girato:
+`projects/goodlift_piano_lancio.md`. Le frasi su gratis e privacy vanno tenute come le ha scritte Manuel.
