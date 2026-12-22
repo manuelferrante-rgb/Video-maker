@@ -122,9 +122,8 @@ def shots():
         dict(t0=T_PIU, t1=T_E, src=D134, ss=15.15, z0=1.45, z1=1.5, c=(420, 820)),     # "piu' sul dip": risale
         dict(t0=T_E, t1=T4, src=SQ, ss=5.2),                                            # "e sullo squat": risale
         dict(t0=T4, t1=T5, src=MU20, ss=6.4),
-        dict(t0=T5, t1=T_MANT, src=ALL2, ss=1.3),
-        dict(t0=T_MANT, t1=T_E2, src=ALL1, ss=1.9),                                     # gesto da gara completo
-        dict(t0=T_E2, t1=T6a, src=ALL2, ss=3.95),                                       # trazione modalita' MU
+        dict(t0=T5, t1=T_E2, src=ALL1, ss=1.0),                                         # gesto da gara completo (intero)
+        dict(t0=T_E2, t1=T6a, src=ALL2, ss=4.2),                                        # poi tutta la trazione modalita' MU
         dict(t0=T6a, t1=T7, src=SQ, ss=4.6),
         dict(t0=T7, t1=T8, src=NUA, ss=NUP_SS, z0=1.0, z1=1.3, c=NUP_C, ez=True),        # piu' animato
         *cam(T8, T_SCR),
