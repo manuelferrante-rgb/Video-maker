@@ -2,7 +2,7 @@
 Script di riferimento: `projects/script_gara_nico_elia.md`. Parlati in Drive, cartella parlati
 (1QHzJwYsUyXiTqqHcIZhj9Rsb44N-_rtc). B-roll in "Gara street Nicolo'" (18ZPTmnzVYOlNjhJ0GBJWDBiezK0b5yvV): gara di Nico
 (screen recording con le alzate) + in arrivo da Manuel: dip vecchio (2 video, uno sgranato), panca di Nico, muscle up
-(anche vecchi, es. 28,75), trazioni modalita' muscle up con elastico (reel 3).
+(anche vecchi, es. 28,75), trazioni modalita' muscle up con elastico (reel 3), dip con loop in overloading (trovato).
 Ordine di uscita: 1 Dip -> 2 Muscle up la scelta -> 3 Muscle up l'errore -> 4 Elia -> 5 Road to 200 (dal 27/12; questa
 settimana escono Dividi l'anno e ADDOME V4).
 
@@ -21,7 +21,7 @@ Tempi = secondi del file originale (blocchi di voce, controllare a orecchio iniz
 | 3 | 17.60-20.34 | "Un anno e mezzo fa era cosi': aperto, instabile." | dip vecchio, linee su gomiti aperti/spalle che si muovono, etichetta "1 ANNO E MEZZO FA" |
 | 4 | 23.97-27.10 | "Siamo partiti a carichi leggeri lavorando sulla tecnica." | dip leggero (se c'e'), altrimenti dip vecchio "che si vede bene" |
 | 5 | 35.30-38.78 | "Faceva fatica a stare compatto in buca, quindi abbiamo inserito fermi." | dip con fermo in buca, linea orizzontale + "FERMO" con contatore 1-2 |
-| 6 | 46.57-48.95 | "E il loop in overloading, per migliorare la chiusura." | ANIMAZIONE a linee (non video AI): sagoma del dip con elastico sopra le spalle tenuto dalle mani, l'elastico si tende in chiusura (freccia arancio verso il basso) |
+| 6 | 46.57-48.95 | "E il loop in overloading, per migliorare la chiusura." | VIDEO VERO del dip con loop in overloading (trovato da Manuel 22/12, nella cartella di Nico) + freccia arancio sull'elastico che si tende in chiusura |
 | 7 | 56.45-59.82 | "Un dip pesante e uno leggero, raramente un terzo." | scheda-settimana minima a linee sopra il video: DIP PESANTE / DIP LEGGERO / (3°) tratteggiato |
 | 8 | ~62.9-64.82 (seconda take) + 68.12-72.87 | "Ci siamo concentrati molto sulla panca, anche pesante; arrivando in gara abbiamo scaricato concentrandoci piu' sul dip." | panca di Nico (in arrivo) -> freccia "TRANSFER" -> dip |
 | 9 | 75.51-~78.4 (togliere "per aggiungere") | "Commenta DIP e ti mando le varianti che abbiamo usato." | CTA fissa "COMMENTA DIP" + le 3 prove 87 -> 95 -> 97,5 (ognuna migliore) |
