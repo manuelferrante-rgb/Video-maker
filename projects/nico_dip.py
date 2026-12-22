@@ -32,7 +32,7 @@ PIECES = [
     (P, 56.45, 59.78, "Un dip pesante / e uno leggero, | raramente un terzo.", 1.25),
     (P, 63.00, 64.75, "Ci siamo concentrati / molto sulla panca,"),
     (P, 68.10, 72.20, "anche pesante. | Arrivando in gara / abbiamo scaricato, | concentrandoci / più sul dip."),
-    (P, 75.50, 78.16, "Commenta DIP / e ti mando le varianti | che abbiamo usato.", 1.15, "fix_b"),
+    (P, 75.50, 79.02, "Commenta DIP / e ti mando le varianti | che abbiamo usato / per raggiungere", 1.15, "fix_b"),   # ponte del loop -> "97 kg di dip"
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.12)
 G = vo.groups(VOICE)
@@ -450,27 +450,46 @@ def cta():
     img.alpha_composite(a, (0, 0))
     img.alpha_composite(b, (a.width, 0))
     img.alpha_composite(em, (a.width + b.width + 16, (a.height - 60) // 2))
-    return show(img, T_CTA, T_END + 1, 540, 1440)
+    def fn(im, t):    # entra con pop, sfuma negli ultimi 0,3 s (nel primo fotogramma del loop non c'e')
+        if T_CTA <= t < T_END:
+            a = 1 - k.ease((t - (T_END - 0.3)) / 0.3)
+            k.put(im, img, 540, 1440, k.pop((t - T_CTA) / 0.25), a)
+    return fn
 
 
 def scala():
-    """Finale: 87 -> 95 -> 97,5 in colonna a sinistra (la testa di Nico e' a destra), uno alla volta."""
+    """Finale: 87 -> 95 -> 97,5 in colonna a sinistra (la testa di Nico e' a destra), uno alla volta. Negli ultimi
+    0,4 s 87 e 95 sfumano e il 97,5 sale e si ingrandisce fino a diventare il "+97,5 KG" del primo fotogramma:
+    il loop riparte senza salto."""
     labs = [chip("87 KG", WH, 56, fg=k.BLACK), chip("95 KG", WH, 56, fg=k.BLACK), chip("97,5 KG", OR, 64)]
+    big = k.label_img("+97,5 KG", OR, size=100, padx=32)       # identico a hook_label()
     ts = [T_MAN + 0.05, T_MAN + 0.4, T_MAN + 0.75]
     ys = [420, 560, 710]
+    T_MORPH = T_END - 0.4
 
     def fn(im, t):
         if not (T_MAN <= t < T_END):
             return
+        m = k.ease((t - T_MORPH) / (T_END - 1 / k.FPS - T_MORPH)) if t >= T_MORPH else 0.0
+        fade = 1 - m
         for i, (lb, t0, y) in enumerate(zip(labs, ts, ys)):
+            if i == 2 and m > 0:
+                continue
             if t >= t0:
-                k.put(im, lb, 230, y, k.pop((t - t0) / 0.25))
-            if i < 2 and t >= ts[i + 1] - 0.2:
+                k.put(im, lb, 230, y, k.pop((t - t0) / 0.25), fade)
+            if i < 2 and t >= ts[i + 1] - 0.2 and fade > 0.05:
                 v = (t - ts[i + 1] + 0.2) / 0.2
 
                 def draw(d, P_, ss, y=y):
                     k.arrow(d, P_, ss, [(230, y + 40), (230, ys[i + 1] - 40)], min(v, 1), color=WH, width=7, head=20)
-                k.aa(im, (200, y + 30, 260, ys[i + 1] - 30), draw)
+                lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                k.aa(lay, (200, y + 30, 260, ys[i + 1] - 30), draw)
+                if fade < 1:
+                    lay.putalpha(lay.split()[3].point(lambda q: int(q * fade)))
+                im.alpha_composite(lay)
+        if m > 0:   # il 97,5 diventa il "+97,5 KG" grande dell'apertura
+            s0 = labs[2].width / big.width
+            k.put(im, big, 230 + (540 - 230) * m, 710 + (335 - 710) * m, s0 + (1 - s0) * m)
     return fn
 
 
@@ -479,7 +498,7 @@ def sub_y(t):
         return 840
     if T_RAR <= t < T8a or T9 <= t < T_MAN:          # Manuel a tutto schermo: sotto il mento
         return 1300
-    return 1450 if t < T_CTA else 1270
+    return 1270      # anche nel gancio: stessa altezza della fine, il loop non salta
 
 
 def build():

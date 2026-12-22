@@ -917,3 +917,4 @@ fluido); su "raramente un terzo" Manuel a tutto schermo con la settimana che sal
 (etichette in riga, mai sopra le caselle o il viso); su "Commenta DIP" Manuel a tutto schermo ~1,3 s, poi 97,5 e loop.
 Manuel chiede sempre un check di fluidita' audio e video: differenze fotogramma per fotogramma (flash, scatti) + ASR.
 Panca (Manuel 22/12): 0,5 s in piu', mai braccia tese ferme: tocco sulla board (10,4) e ripartenza, poi l'ultima rep faticata con lo spotter (26,3 -> chiusura ~27,8).
+Loop (Manuel 22/12): la CTA finisce con "che abbiamo usato per raggiungere" (fino a 79,02) e il reel riparte su "97 kg di dip" (il brief diceva di toglierlo: era il ponte). Nel finale il 97,5 della colonna si trasforma nel "+97,5 KG" dell'apertura, la CTA sfuma, sottotitoli a y 1270 anche nel gancio: loop senza salti.
