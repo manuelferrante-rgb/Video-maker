@@ -78,3 +78,21 @@ Kg da confermare (Manuel: "mi pare 145").
 | 7 | 78.15-79.73 + 81.97-83.79 | "Ora curiamo la rack e l'aria in pancia prima di partire." | squat recente |
 | 8 | 93.57-96.51 | "Secondo te ci arriva ai 200? Commenta con si' o no." | scritta fissa "200: SI' o NO?" + ritorno al 180 (loop) |
 Il finale "i 200 sono sempre piu' vicini" NON c'e' (scelta di Manuel). Copertina e titolo fissi per la serie.
+
+## B-roll identificati (cartella "Gara street Nicolo'", 22/12) - Nico = Marzocchi Nicolo' (-73)
+Gara attuale (registrazioni schermo della diretta, orizzontali 2622x1206, banner punteggi in basso da tagliare):
+
+- PULL UP 65 nulla: 1Z10h3P71GYYwJF9sCu4F4mxIRQw1KZrP | PULL UP 57,5: 1G7IQOqjDqP4vhllEY-sGA8wtC8wUEjfG | PULL UP 62,5: 170kjrQV9OayV60-bx4m26Vo1mDKcUpCv
+- MUSCLE UP 23,75 nullo (x2): 1kB7g6GeQmCp0EovG-81GYu9XFz0GcT73, 1IqI2M70FdFvrr82oM4vV_fSSJKsQzFdH | MUSCLE UP 20: 1xDywRKVG7VklQOixzHbje-JVce98JKT4
+- SQUAT 180 (3a prova; 170 ok, 2a a 180 nulla): 10YIe0Mr9VCPG6e1bqyK2WEOs_YC-BstS
+- DIP in gara ripresi col telefono (verticali): IMG_0134 1gvHS8VdgGmFAJuPzVqP142959TPEGG0b (piu' dischi: probabile 97,5),
+  IMG_0135 14QGDCmifkw2zH0q011Iw-AIODurY5dfn (probabile 95). Panoramica gara IMG_0141 1JcUgYIRO8xW-3P7nl108XY-vDSv68_W4.
+Caricati 22/12 (verticali 1072x1920):
+- muscle up GARA VECCHIA (sfondo bianco, rack verde, "28"): 1v0xht3oVwL0M3WA8Iq5KpNKq3TNgJm8e (alzata ~22-37 s)
+- panca di Nico: 1PZr-ieZqhjaL8mfJVC1fnQXiIhKJxWfW
+- dip zavorrato in allenamento (catena): 12WzRONcQ23Hl5bO9CqnCr9ea-3tVnsDp
+- muscle up allenamento (salto dal box): 1UV7UvH2-zLHw6OMcBNjLQFGLcYbXCXY6, 1sLtf1CE43kD_AVd5Lh408Dgj-D92qRnK
+- DIP CON LOOP IN OVERLOADING (elastico verde): 1VTshTgLvs9UxBHgDHQrqYyTnyN1beFK5
+- trazioni modalita' muscle up con elastico (reel 3): 1MbCbqY1OBxW2XC5k7HYplSl1Uvf0BOOd
+- DIP VECCHIO che si vede bene (felpa nera, occhiali): 125EkjMbkJtfBMypphAo6YSJ_Uq5AJTvP
+- DIP VECCHIO sgranato (il piu' "brutto"): 1LbQf5YqHEfgJZZPmzy42OZCGYEI3SgKi
