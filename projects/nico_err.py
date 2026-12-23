@@ -17,6 +17,7 @@ TRJ = {P: "/home/user/Video-maker/out/nico_err/tr_0142.json"}
 NUA = f"{S}/v_nullo_a25.mp4"           # stesso ritaglio di v_nullo_a ma a 25 fps veri (rallenty e loop senza doppi)
 OLD = f"{S}/old.mp4"
 ELA = f"{S}/elastico.mp4"
+ALL2 = "/home/user/Video-maker/src_nico_mu/mu_all2.mp4"   # trazione modalita' MU dal box: tira 2,0 -> petto alla sbarra ~2,85
 OUT = "/home/user/Video-maker/out/nico_err"
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 SPEED = 1.1
@@ -53,7 +54,7 @@ HP = [(2.6, (760, 1400)), (2.7, (760, 1400)), (2.9, (760, 1420)), (3.1, (600, 15
       (3.5, (360, 1460)), (3.7, (300, 1380)), (3.9, (320, 1280)), (4.05, (460, 1220))]
 ELB = (400, 860)                             # gomito sinistro sul fermo (piega gia')
 BAR_X = 640                                  # verticale della sbarra (mani)
-END_SS = 6.55 - (T_END - T7) * 1.0            # finale: arriva appeso, come il primo fotogramma
+END_SS = NU_SS - (T_END - T7) * NU_SP          # finale: i fotogrammi PRIMA del primo, stesso rallenty (loop continuo)
 
 
 def track(tab, s):
@@ -116,10 +117,11 @@ def shots():
         dict(t0=T_FRZ, t1=T_FRZ + FRZ, src=NUA, ss=NU_PULL, live=0, z0=1.0, z1=1.04, c=ELB),
         dict(t0=T_FRZ + FRZ, t1=T3, src=NUA, ss=NU_PULL, sp=NU_SP, mi=True, z0=1.04, z1=1.04, c=ELB),
         dict(t0=T3, t1=T4, src=OLD, ss=33.0, z0=1.3, z1=1.34, c=(790, 640)),
-        dict(t0=T4, t1=T5, src=ELA, ss=14.9),
+        dict(t0=T4, t1=T4b, src=ALL2, ss=1.6),                                          # dalla tirata al petto
+        dict(t0=T4b, t1=T5, src=ELA, ss=15.4),                                          # loop in overloading
         dict(t0=T5, t1=T6, src=NUA, ss=SPL_NU[0], sp=SPL_NU[1], mi=True, pre=split_pre(T6 - T5)),
         *cam(T6, T7),
-        dict(t0=T7, t1=T_END, src=NUA, ss=END_SS, mi=True),
+        dict(t0=T7, t1=T_END, src=NUA, ss=END_SS, sp=NU_SP, mi=True),
     ]
 
 
@@ -220,11 +222,11 @@ def elastico():
     def fn(im, t):
         if not (T4 <= t < T5):
             return
-        if t < T_OVER:
+        if t < T4b:
             p = k.pop((t - T4) / 0.25)
-            k.put(im, a1, 800, 560, p)
-            k.put(im, a2, 800, 640, p)
-        else:
+            k.put(im, a1, 820, 1000, p)
+            k.put(im, a2, 820, 1080, p)
+        elif t >= T_OVER:
             u = t - T_OVER
             k.put(im, ov, 790, 600, k.pop(u / 0.25))
 
@@ -317,7 +319,7 @@ def nullo():
     """NULLO rosso dal primo fotogramma (fino a "Si e' slanciato") e di nuovo nel finale quando scivola giu': il loop
     riparte con la scritta gia' li'."""
     nul = k.label_img("NULLO", RED, size=80, padx=30)
-    t_fall = T7 + (5.15 - END_SS)
+    t_fall = T7 + 0.05
 
     def fn(im, t):
         if t < T2 + 0.15:
@@ -349,7 +351,7 @@ def build():
            (T3, "whoosh", 0.07), (T3 + 0.9, "pop", 0.16), (T4, "swoosh", 0.09), (T4, "pop", 0.14),
            (T_OVER, "pop", 0.16), (T_PIU, "pop", 0.12), (T5, "whoosh", 0.08), (T5 + 0.1, "punto_1", 0.12),
            (T5 + 0.25, "punto_2", 0.12), (T_SAVE + 0.45, "pop", 0.18), (T6, "swoosh", 0.07),
-           (t_fall, "hit", 0.07)]
+           (t_fall, "pop", 0.10)]
     print({n: round(x, 2) for n, x in zip(["1", "2", "3", "4", "4b", "5", "5b", "6", "7", "end"], T)})
     print("frz", round(T_FRZ, 2), "ant", round(T_ANT, 2), "over", round(T_OVER, 2), "piu", round(T_PIU, 2),
           "end_ss", round(END_SS, 2), "fall", round(t_fall, 2))

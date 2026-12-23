@@ -195,4 +195,5 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 ## Nico muscle up: l'errore (23/12/2026)
 - mu_nullo_a (v_nullo_a25): 2,6-4,15 rallentato (apertura), 3,0-4,6 rallentato (split), 4,94-6,55 (finale)
 - mu_old28 (gara vecchia): 33,0-34,8; 32,0-34,05 rallentato 0,65x (split)
-- elastico (1MbCbqY1OBxW2XC5k7HYplSl1Uvf0BOOd): 14,9-18,8
+- elastico (1MbCbqY1OBxW2XC5k7HYplSl1Uvf0BOOd): 15,4-17,9
+- mu_all2: 1,6-3,0 (trazione modalita MU); mu_nullo_a finale ora 1,88-2,6 rallentato

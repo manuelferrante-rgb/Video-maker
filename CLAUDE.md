@@ -942,3 +942,6 @@ cerchio sul gomito + verticale della sbarra; gara vecchia 33,0 "TIRATA GIUSTA"; 
 OVERLOADING -> TIRA DI PIU'; split sinistra|destra TROPPO PRESTO / AL MOMENTO GIUSTO + SALVALO col segnalibro; CTA fissa
 "COMMENTA MUSCLE UP 📩 / TI MANDO I 2 ESERCIZI" (y 1418) da "Se il tuo muscle up"; Manuel in camera su "Commenta"; finale
 sulla prova nulla che scivola giu' e resta appesa (6,55) con NULLO = primo fotogramma (loop).
+Correzioni Manuel 23/12: su "Trazioni modalita' muscle up" la trazione al petto di mu_all2 (1,6: salto, tirata, petto alla
+sbarra a fine frase), su "loop in overloading" l'elastico (15,4); il finale finisce SEMPRE sui fotogrammi subito prima del
+primo (END_SS = NU_SS - durata x 0,45, stesso rallenty): loop continuo, vale per tutti i reel di Nico.
