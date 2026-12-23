@@ -720,3 +720,20 @@ Cause: 27 s (il brief diceva 19-20); gancio condizionale "Se mentre ti alleni ti
 non un fatto; tema astratto (programmazione/metodo, come Elisabetta, scheda nuova, 4 mesi di basi) senza un caso vero.
 Lezione (quarta conferma): la programmazione non regge da sola come tema; funziona solo dentro un caso con numeri
 (es. Nico: "come abbiamo portato il dip a 97,5"). Decisione: resta trial, non va nel feed.
+
+## Regole dal carosello "Old Instagram vs New Instagram" (instacoachmike, mandato da Manuel 23/12)
+Opinione di un creator (413 commenti grazie a "commenta GROWY"), adattata ai dati di Manuel:
+1. Non solo reel: mix ~40% reel (scoperta, persone nuove), ~30% caroselli (spiegare e creare fiducia), ~20% storie
+   (relazione e conversione). Per Manuel: 4 reel + 2 caroselli a settimana + storie ogni giorno (prima: 6 reel, 0 caroselli).
+   Caroselli da fare: protocolli/percorsi dei suoi atleti (Nico dip 87->95->97,5, Giacomo muscle up/HSPU, Elia squat),
+   "Risultati dei miei atleti", schede pratiche da salvare. Stile del feed (foto vera + riquadri nero/arancio), 6-8 slide,
+   ultima slide con parola chiave.
+2. Contenuti che durano: temi evergreen + parole chiave cercabili in caption e nel testo a schermo (es. "dip zavorrato",
+   "muscle up", "squat", "trazioni zavorrate"): Instagram ora e' anche motore di ricerca.
+3. Le condivisioni contano piu' dei like (confermato: Michael Jackson 6 condivisioni = record). Ogni contenuto deve avere
+   un motivo per essere mandato a un amico (paragone, immagine, frase che si ricorda).
+4. Valore prima dell'estetica: quello che chi guarda impara e salva.
+5. Non crescere da soli: 1-4 collaborazioni al mese. Per Manuel: post COLLAB con gli atleti (Nico, Elia, Giacomo) cosi'
+   il contenuto arriva anche ai loro follower; a quanto risulta i trial reel non supportano i collaboratori, quindi collab
+   solo sui reel pubblicati direttamente nel feed o sui caroselli.
+6. Conferma la CTA a parola chiave come motore di commenti (GROWY -> 413).
