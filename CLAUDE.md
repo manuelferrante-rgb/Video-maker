@@ -711,3 +711,12 @@ Prima si PROPONGONO idee (brainstorming), poi lo script si scrive su quello che 
 il suo metodo, le sue percentuali o le sue abitudini: chiedere. 230 kg e' il suo massimale di gara, non il carico di
 ogni allenamento: non scrivere "prima dei miei 230 faccio sempre...". Il ramping (riscaldamento) puo' andare, ma
 con i suoi numeri veri.
+
+## Insight 23/12: "Dividi l'anno" (panca 130, programmazione volume -> intensita', 27 s, trial 22/12 sera) - dopo ~16 ore
+233 views, 201 persone, salti 47,8% (higher), media 7 s su 27, al netto di Manuel 0 like, 0 commenti, 0 repost,
+1 salvataggio, 0 follow; 98,7% non follower; 86,2% tab Reels, 10,7% Esplora; 13-17 15,6%, 18-24 36,6%, 25-34 33,5%;
+uomini 98%, Italia 97%. Curva: meta' persi entro ~3 s, poi discesa lenta.
+Cause: 27 s (il brief diceva 19-20); gancio condizionale "Se mentre ti alleni ti senti stanco" = domanda che seleziona,
+non un fatto; tema astratto (programmazione/metodo, come Elisabetta, scheda nuova, 4 mesi di basi) senza un caso vero.
+Lezione (quarta conferma): la programmazione non regge da sola come tema; funziona solo dentro un caso con numeri
+(es. Nico: "come abbiamo portato il dip a 97,5"). Decisione: resta trial, non va nel feed.
