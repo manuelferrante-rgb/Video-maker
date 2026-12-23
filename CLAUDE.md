@@ -743,3 +743,5 @@ Manuel puo' mandare link di post/reel di altri: `python3 projects/ig_link.py <us
 business_discovery) stampa testo, like, commenti e scarica le slide/copertina in `src_ref/<codice>/`. Serve lo
 username del profilo (Manuel lo scrive col link) e funziona solo con profili business/creator; per i privati o personali
 serve la registrazione schermo. Banca ganci adattati: `projects/ganci_2027.md`.
+Decisione Manuel 23/12: ADDOME V4 ripubblicata cosi' com'e' il 24/12 (stessa apertura, copertina e audio): il test
+dira' se Instagram la riconosce ancora. Se non va, nuovo script completamente diverso (non un rimontaggio).
