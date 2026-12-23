@@ -932,3 +932,13 @@ sotto Manuel a labiale), poi dip SOLO su "piu' sul dip" e squat SOLO su "e sullo
 reel spieghero'..." a 1,2x con zoom sull'errore + cerchio rosso tratteggiato + NULLO / PERCHE'?, poi la domanda (Manuel
 a tutto schermo) e su "Scrivilo nei commenti" la gara vecchia che arriva al primo fotogramma (28 KG rientra con pop,
 CTA sfuma): loop. Regola generale: ogni alzata nominata deve comparire esattamente sulla sua parola.
+
+## Reel "Nico muscle up: l'errore" (23/12/2026, `projects/nico_err.py`, copertina `projects/cover_nico_err.py`)
+Brief sez. 3, 16,4 s (1,15-1,2x: con tutti i tagli non si scende a 15). Prova nulla `src_nico_err/v_nullo_a25.mp4` (ritaglio di
+v_nullo_a a 25 fps VERI: il rallenty minterpolate sul file a 30 fps con doppi faceva scatti) al rallentatore 0,45x dal primo
+fotogramma con NULLO, cerchi arancio su spalle e bacino (tracce `SH`/`HP` misurate ogni 0,2 s), traccia rossa del bacino
+"OSCILLAZIONE TROPPO AMPIA", fermo 0,5 s sulla tirata (3,98: gomiti che piegano con le gambe avanti) su "anticipato" con
+cerchio sul gomito + verticale della sbarra; gara vecchia 33,0 "TIRATA GIUSTA"; elastico 14,9 TRAZIONE MODALITA' MU ->
+OVERLOADING -> TIRA DI PIU'; split sinistra|destra TROPPO PRESTO / AL MOMENTO GIUSTO + SALVALO col segnalibro; CTA fissa
+"COMMENTA MUSCLE UP 📩 / TI MANDO I 2 ESERCIZI" (y 1418) da "Se il tuo muscle up"; Manuel in camera su "Commenta"; finale
+sulla prova nulla che scivola giu' e resta appesa (6,55) con NULLO = primo fotogramma (loop).
