@@ -737,3 +737,9 @@ Opinione di un creator (413 commenti grazie a "commenta GROWY"), adattata ai dat
    il contenuto arriva anche ai loro follower; a quanto risulta i trial reel non supportano i collaboratori, quindi collab
    solo sui reel pubblicati direttamente nel feed o sui caroselli.
 6. Conferma la CTA a parola chiave come motore di commenti (GROWY -> 413).
+
+## Link Instagram di altri profili (23/12)
+Manuel puo' mandare link di post/reel di altri: `python3 projects/ig_link.py <username> <link>` (Graph API
+business_discovery) stampa testo, like, commenti e scarica le slide/copertina in `src_ref/<codice>/`. Serve lo
+username del profilo (Manuel lo scrive col link) e funziona solo con profili business/creator; per i privati o personali
+serve la registrazione schermo. Banca ganci adattati: `projects/ganci_2027.md`.
