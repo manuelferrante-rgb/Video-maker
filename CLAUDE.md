@@ -778,3 +778,10 @@ con le palestre; 3) fisioterapisti/osteopati/nutrizionisti che inviano persone; 
 grandi e pagine federazione; 6) Google (scheda + articoli). Priorita' consigliata: passaparola + clinic, poi email.
 Piano settimana 29/12-4/1 (Manuel 24/12): nuovi contenuti (piano_24dic.md), schede (quelle del coaching le fa lui),
 ads di gennaio, sito + GoodLift (anche campagna sponsorizzata per GoodLift), email da valutare.
+
+## Risposte automatiche ADDOME (24-25/12, richiesta di Manuel; ManyChat NO, non gli piace)
+`python3 projects/auto_parola_chiave.py ADDOME 2026-12-24`: a ogni nuovo commento con ADDOME sotto il reel del 24/12
+(pubblicato 17:35) risposta pubblica "controlla i direct, ti ho mandato la guida" (3 varianti) + risposta privata con
+la guida base. Controlli programmati: 24/12 18:30, 20:30, 23:00; 25/12 11:00, 13:00, 17:00 (+ riepilogo). Manuel NON
+deve rispondere dall'app a quei commenti (una sola risposta privata per commento). Recap insight la sera del 25/12.
+Trial: si lasciano nei trial (archiviare non evita il conflitto "contenuto simile").
