@@ -958,3 +958,5 @@ LOOP IN OVERLOADING); settimana = 3 blocchi grandi sopra il dip a 95; panca -> T
 SOLO nel riquadro in alto a sinistra (labiale, fotogrammi estratti a ogni t) sopra le prove con spunta verde (87 e 95
 sulla prova a 95: il video a 87 non c'e'), "COMMENTA DIP" dal 6° s, ultimi 0,35 s = lo split d'apertura (loop).
 Regola V2 di Manuel: un elemento nuovo ogni 4-5 s e Manuel MAI a tutto schermo. Il V1 resta `out/nico_dip/nico_dip.mp4`.
+Correzione Manuel 24/12: fermo SUBITO (solo la ripetizione col fermo: arriva in buca a T5+0,8 e si blocca 0,5 s), poi il
+loop in overloading prima e piu' lungo (6,6: buca 7,0, chiusura 8,0), e la scheda SALVALO sopra il loop che continua.

@@ -23,7 +23,14 @@ GREEN, RED = (60, 200, 90), (225, 40, 40)
 chip, emoji, show, track = V1.chip, V1.emoji, V1.show, V1.track
 
 T_APERTO, T_INST, T_CAR, T_TEC, T_LAV = V1.T_APERTO, V1.T_INST, V1.T_CAR, V1.T_TEC, V1.T_LAV
-T_FRZ, FE_SS, FE_BOT, LO_SS, T_CHIUS = V1.T_FRZ, V1.FE_SS, V1.FE_BOT, V1.LO_SS, V1.T_CHIUS
+FE_BOT, T_CHIUS = V1.FE_BOT, V1.T_CHIUS
+# Manuel 24/12: fermo subito (solo la ripetizione col fermo), poi il loop in overloading prima e piu' lungo, e la scheda
+# da salvare sopra il loop che continua.
+T_FRZ = T5 + 0.8                             # arriva in buca e si blocca
+T_LP = T_FRZ + 0.5                           # dopo 0,5 s di fermo parte il loop
+FE_SS = FE_BOT - (T_FRZ - T5)
+LO_SS = 6.6                                  # loop: buca 7,0 -> chiusura 8,0 prima della scheda, poi la rep dopo sotto
+V1.FE_SS, V1.T_FRZ, V1.T6 = FE_SS, T_FRZ, T_LP   # fermi() del V1 legge questi valori
 T_LEG, T_RAR = V1.T_LEG, V1.T_RAR
 T_PES, T_ARR, T_PB = V1.T_PES, V1.T_ARR, V1.T_PB
 T_SCAR = rt(70.39 + W_)                      # "scaricato"
@@ -65,8 +72,8 @@ def shots():
         dict(t0=T3, t1=T_LAV, src=SGR, ss=SG_SS, z0=SG_Z, z1=SG_Z, c=SG_C),
         dict(t0=T_LAV, t1=T5, src=OLDB, ss=V1.OB_SS),
         dict(t0=T5, t1=T_FRZ, src=FERMO, ss=FE_SS),
-        dict(t0=T_FRZ, t1=T6, src=FERMO, ss=FE_BOT, live=0, z0=1.0, z1=1.04, c=(330, 600)),
-        dict(t0=T6, t1=T7, src=LOOP, ss=LO_SS),
+        dict(t0=T_FRZ, t1=T_LP, src=FERMO, ss=FE_BOT, live=0, z0=1.0, z1=1.04, c=(330, 600)),
+        dict(t0=T_LP, t1=T7, src=LOOP, ss=LO_SS),
         dict(t0=T7, t1=T8a, src=G95, ss=3.6, z0=1.12, z1=1.18, c=(470, 1000)),
         dict(t0=T8a, t1=T_PB, src=PANCA, ss=10.4 - 0.55, z0=1.0, z1=1.03, c=(540, 900)),
         dict(t0=T_PB, t1=T_ARR, src=PANCA, ss=26.3, z0=1.03, z1=1.06, c=(540, 900)),
@@ -224,7 +231,7 @@ def salva_card():
     def fn(im, t):
         if not (t0 <= t < t1):
             return
-        dim = Image.new("RGBA", im.size, (0, 0, 0, int(95 * min((t - t0) / 0.2, 1))))
+        dim = Image.new("RGBA", im.size, (0, 0, 0, int(55 * min((t - t0) / 0.2, 1))))
         im.alpha_composite(dim)
         p = k.pop((t - t0) / 0.3)
         k.put(im, card, 540, 760, p)
@@ -415,7 +422,7 @@ def build():
          cta(), vo.kara_layer(pages, y=1270, size=74, end=T_END, maxw=900, first_from=0.0)]
     sfx = [(1.0, "tick", 0.06), (1.55, "tick", 0.06), (2.1, "pop", 0.12), (T2, "whoosh", 0.08), (T3, "whoosh", 0.08),
            (T_APERTO - 0.15, "disegno", 0.16), (T_INST, "pop", 0.16), (T_CTA, "pop", 0.16), (T_TEC, "pop", 0.16),
-           (T5 + 0.25, "disegno", 0.14), (T_FRZ, "tick", 0.10), (T6 + 0.05, "comparsa", 0.12),
+           (T5 + 0.25, "disegno", 0.14), (T_FRZ, "tick", 0.10), (T_LP, "swoosh", 0.08), (T6 + 0.05, "comparsa", 0.12),
            (T6 + 0.75, "pop", 0.18), (T7 + 0.2, "punto_1", 0.14), (T_LEG - 0.1, "punto_2", 0.14),
            (T_RAR + 0.1, "punto_3", 0.14), (T8a, "swoosh", 0.08), (T_PES, "pop", 0.14), (T_ARR + 0.12, "swoosh", 0.12),
            (T_ARR + 0.4, "pop", 0.14), (T_SCAR, "pop", 0.14), (T_SCAR + 0.35, "pop", 0.16),
