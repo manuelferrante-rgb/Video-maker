@@ -745,3 +745,20 @@ username del profilo (Manuel lo scrive col link) e funziona solo con profili bus
 serve la registrazione schermo. Banca ganci adattati: `projects/ganci_2027.md`.
 Decisione Manuel 23/12: ADDOME V4 ripubblicata cosi' com'e' il 24/12 (stessa apertura, copertina e audio): il test
 dira' se Instagram la riconosce ancora. Se non va, nuovo script completamente diverso (non un rimontaggio).
+
+## Insight 24/12: Nico dip "97,5 kg a 70 kg" (trial 23/12 sera, ~25 s) - dopo ~14 ore
+1.295 views, 1.117 persone, salti 38,2% (lower), media 10 s su 25, al netto di Manuel 16 like (like rate 1,5% higher),
+0 commenti DIP, 0 repost, 1 salvataggio, 4 visite, 0 follow; 99,8% non follower; 80,4% tab Reels, 16% Esplora;
+18-24 37%, 25-34 45%, 35-44 11%, 13-17 0,3%; uomini 98,8%. Curva regolare, like all'inizio e sul finale.
+Lettura: gancio buono (numero + peso corporeo) e piace (like alti), ma 25 s invece di 15-17: la CTA "Commenta DIP"
+arriva quando guarda meno di 1 su 4 -> 0 commenti. REGOLA per l'editor: tetto 17 s, CTA a schermo entro l'8° s.
+Decisione: resta trial.
+
+## Riferimento 24/12: @nogravity.workout "Dimmi il tuo massimale di trazioni" (115K follower)
+Reel 7,5 s, solo testo fisso in alto ("Dimmi il tuo massimale di trazioni. Se sei un vero uomo non mentirai.") sopra
+trazioni zavorrate in loop: 254 like e 242 COMMENTI (commenti ~ like). Funziona perche' tutto il reel e' la domanda,
+personale e facile (un numero), con un pizzico di sfida. Da noi "Quanto spingi di panca?" alla fine di un reel da 15 s
+= 0 commenti: la differenza e' che qui la domanda e' l'unico contenuto, dal primo fotogramma. Manuel: porta contatti.
+Uso: trial "Dimmi il tuo massimale di [trazioni/dip/squat]. Sii onesto." sopra una sua alzata pesante; rispondere a
+ogni commento con una domanda personale -> DM.
+Piano 24/12 (settimana + prossima): `projects/piano_24dic.md`.
