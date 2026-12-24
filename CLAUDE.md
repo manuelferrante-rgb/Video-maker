@@ -769,3 +769,12 @@ Dip pubblicato alle ~14: partenza lenta, cresce verso le 17, ancora bene alle 19
    ~6K). 2) La spinta iniziale conta: le prime ore devono cadere nella fascia serale in cui il pubblico e' attivo.
 REGOLA: pubblicare i trial tra le 17:00 e le 19:00 (18:00 di default); le 20-21 vanno bene solo per i reel molto forti;
 mai al primo pomeriggio. Il giudizio sui salti resta dopo ~24 ore.
+
+## Altri canali per i clienti (proposti 24/12, DA RIPRENDERE piu' avanti su richiesta di Manuel)
+Manuel: Instagram ora, YouTube piu' avanti, TikTok NO. Canali proposti: 1) passaparola dai clienti (regalo/sconto a chi
+porta un amico, chiederlo dopo un PR o una gara); 2) dal vivo: gare, clinic nelle palestre/box calisthenics, accordi
+con le palestre; 3) fisioterapisti/osteopati/nutrizionisti che inviano persone; 4) lista email o broadcast dal sito
+(Manuel in dubbio: forse toglie senso a GoodLift, ci sono gia' programma gratis e modulo); 5) collab con creator piu'
+grandi e pagine federazione; 6) Google (scheda + articoli). Priorita' consigliata: passaparola + clinic, poi email.
+Piano settimana 29/12-4/1 (Manuel 24/12): nuovi contenuti (piano_24dic.md), schede (quelle del coaching le fa lui),
+ads di gennaio, sito + GoodLift (anche campagna sponsorizzata per GoodLift), email da valutare.
