@@ -2,12 +2,12 @@
 ## Questa settimana (materiale gia' registrato)
 | Giorno | Reel | Stato |
 |---|---|---|
-| mer 24, 18:00 | ADDOME V4 (cosi' com'e') | pronto |
+| mer 24, 18:00 | ADDOME V5 (primo fotogramma nuovo, bottone CTA, copertina C) | pronto |
 | gio 25 | Natale: solo storie | - |
-| ven 26, 18:00 | Muscle up "la scelta" | montato |
-| sab 27, 18:00 | Muscle up "l'errore" | in montaggio (editor) |
-| dom 28, 18:00 | Elia squat 145 | da montare: servono i video squat di Elia (prima + gara) |
-| lun 29 | Road to 200 (FEED, collab Nico) | da montare: servono squat vecchio 130, good morning, box squat |
+| ven 26, 18:00 | Muscle up "la scelta" | pronto (ritoccato) |
+| sab 27, 18:00 | Muscle up "l'errore" | pronto (ritoccato) |
+| dom 28, 18:00 | Dip Nico V2 (trial nuovo, rimontato) | pronto |
+| lun 29 / mar 30 | Elia squat 145 + Road to 200 (FEED, collab Nico) | servono i video (squat Elia prima+gara; Nico 130, good morning, box squat) |
 Editor: tetto 17 s, CTA a schermo entro l'8° s (il dip era 25 s -> 0 commenti).
 
 ## Settimana 29/12-4/1 (regole nuove: 4 reel + 2 caroselli + storie ogni giorno)
