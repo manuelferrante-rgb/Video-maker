@@ -78,7 +78,7 @@ def nu_src(t):
 
 # ------------------------------------------------------------------ split finale "guarda quando parte la tirata"
 OLD_SS = 32.0                                # gara vecchia: appeso -> tirata -> sopra la sbarra (34,0)
-SPL_NU = (3.0, 0.5)                          # sinistra: prova nulla rallentata (oscillazione + tirata presto)
+SPL_NU = (3.4, 0.67)                         # sinistra: prova nulla rallentata (oscillazione + tirata presto)
 SPL_OLD_C, SPL_OLD_Z = (820, 700), 1.15
 SPL_OLD_SP = 0.65
 
