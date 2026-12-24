@@ -949,3 +949,12 @@ primo (END_SS = NU_SS - durata x 0,45, stesso rallenty): loop continuo, vale per
 Copertina V2 (Manuel: "falla meglio, con qualche dettaglio tecnico, che viene voglia"): fotogramma dell'errore (3,8) con
 l'analisi a linee (traccia rossa del bacino, verticale della sbarra, linea del corpo con angolo, cerchio sul bacino, ?,
 NULLO) e titolo in alto sul muro libero (y 345/470).
+
+## Reel "97,5 kg di dip" V2 (Nico, 24/12/2026, `projects/nico_dip_v2.py`, copertina `projects/cover_nico_dip_v2.py`)
+Stesso parlato/audio del V1 (importa `nico_dip.py`), montaggio nuovo: primo fotogramma = split PRIMA (maglia viola) |
++97,5 KG (gara) con contatore 87 -> 95 -> 97,5; maglia viola a TUTTO SCHERMO (zoom 1,18) con linee grandi su gomiti,
+spalle e colonna; fermi come V1; sul loop scheda SALVALO ferma 2 s (TI PIANTI IN BUCA? -> FERMO IN BUCA / NON CHIUDI? ->
+LOOP IN OVERLOADING); settimana = 3 blocchi grandi sopra il dip a 95; panca -> TRANSFER -> SCARICO -> GARA; CTA con Manuel
+SOLO nel riquadro in alto a sinistra (labiale, fotogrammi estratti a ogni t) sopra le prove con spunta verde (87 e 95
+sulla prova a 95: il video a 87 non c'e'), "COMMENTA DIP" dal 6° s, ultimi 0,35 s = lo split d'apertura (loop).
+Regola V2 di Manuel: un elemento nuovo ogni 4-5 s e Manuel MAI a tutto schermo. Il V1 resta `out/nico_dip/nico_dip.mp4`.
