@@ -9,6 +9,7 @@ import math, sys
 sys.path.insert(0, "/home/user/Video-maker/projects")
 import tl_kit as k
 import vo
+import pip
 from PIL import Image, ImageDraw, ImageFont
 
 S = "/home/user/Video-maker/src_nico_err"
@@ -119,8 +120,8 @@ def shots():
         dict(t0=T3, t1=T4, src=OLD, ss=33.0, z0=1.3, z1=1.34, c=(790, 640)),
         dict(t0=T4, t1=T4b, src=ALL2, ss=1.6),                                          # dalla tirata al petto
         dict(t0=T4b, t1=T5, src=ELA, ss=15.4),                                          # loop in overloading
-        dict(t0=T5, t1=T6, src=NUA, ss=SPL_NU[0], sp=SPL_NU[1], mi=True, pre=split_pre(T6 - T5)),
-        *cam(T6, T7),
+        # Manuel 24/12: niente Manuel a tutto schermo; lo split continua e lui e' nel riquadro piccolo al centro
+        dict(t0=T5, t1=T7, src=NUA, ss=SPL_NU[0], sp=SPL_NU[1], mi=True, pre=split_pre(T7 - T5)),
         dict(t0=T7, t1=T_END, src=NUA, ss=END_SS, sp=NU_SP, mi=True),
     ]
 
@@ -242,7 +243,7 @@ def split_labels():
     l1, l2 = chip("TROPPO PRESTO", RED, 46), chip("AL MOMENTO GIUSTO", OR, 40)
 
     def fn(im, t):
-        if T5 <= t < T6:
+        if T5 <= t < T7:
             k.put(im, l1, 270, 330, k.pop((t - T5) / 0.25))
             k.put(im, l2, 810 - 20, 330, k.pop((t - T5 - 0.15) / 0.25))
     return fn
@@ -332,8 +333,6 @@ def nullo():
 def sub_y(t):
     if t < T3:                           # apertura: sopra il bacino e la traccia dell'oscillazione
         return 1170
-    if T6 <= t < T7:                     # Manuel in camera: sotto la barba, sopra la CTA
-        return 1255
     return 1230 if T5 <= t < T_END else 1270
 
 
@@ -346,6 +345,7 @@ def build():
                 pg[i0] = (pg[i0][0], g0)
     nul_fn, t_fall = nullo()
     L = [apertura(), solito(), elastico(), split_labels(), salvalo(), cta(), nul_fn,
+         pip.layer(VOICE, SPEED, T6, T7, box=(370, 400, 710, 815)),
          vo.kara_layer(pages, y=sub_y, size=74, end=T_END, maxw=900, first_from=0.0)]
     sfx = [(0.05, "comparsa", 0.08), (T2 + 0.15, "disegno", 0.14), (T_FRZ, "hit", 0.08), (T_FRZ + 0.1, "pop", 0.16),
            (T3, "whoosh", 0.07), (T3 + 0.9, "pop", 0.16), (T4, "swoosh", 0.09), (T4, "pop", 0.14),

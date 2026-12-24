@@ -960,3 +960,10 @@ sulla prova a 95: il video a 87 non c'e'), "COMMENTA DIP" dal 6° s, ultimi 0,35
 Regola V2 di Manuel: un elemento nuovo ogni 4-5 s e Manuel MAI a tutto schermo. Il V1 resta `out/nico_dip/nico_dip.mp4`.
 Correzione Manuel 24/12: fermo SUBITO (solo la ripetizione col fermo: arriva in buca a T5+0,8 e si blocca 0,5 s), poi il
 loop in overloading prima e piu' lungo (6,6: buca 7,0, chiusura 8,0), e la scheda SALVALO sopra il loop che continua.
+Ritocchi Manuel 24/12 ai muscle up di Nico (regola: Manuel MAI a tutto schermo nei reel di Nico): `projects/pip.py` =
+riquadro piccolo con labiale a tempo (un fotogramma del parlato estratto per ogni t). nico_err: lo split TROPPO PRESTO /
+AL MOMENTO GIUSTO continua fino alla prova nulla finale e Manuel e' nel riquadro al centro (370-710, 400-815) su
+"Commenta MUSCLE UP". nico_mu: "L'avevamo messo in conto..." sulla prova nulla a tutto schermo (niente split); ordine
+finale invertito: domanda sopra lo squat 180 con TOTALE 360 RECORD (spostato a destra) e Manuel nel riquadro in alto a
+sinistra, poi "Nel prossimo reel..." sulla prova nulla con cerchio + NULLO / PERCHE'?, ultimi 0,45 s sulla gara vecchia
+che arriva al primo fotogramma (28 KG): loop.
