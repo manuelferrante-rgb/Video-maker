@@ -762,3 +762,10 @@ personale e facile (un numero), con un pizzico di sfida. Da noi "Quanto spingi d
 Uso: trial "Dimmi il tuo massimale di [trazioni/dip/squat]. Sii onesto." sopra una sua alzata pesante; rispondere a
 ogni commento con una domanda personale -> DM.
 Piano 24/12 (settimana + prossima): `projects/piano_24dic.md`.
+
+## Orario e durata della spinta dei trial (osservazione di Manuel 24/12, dip Nico)
+Dip pubblicato alle ~14: partenza lenta, cresce verso le 17, ancora bene alle 19, si ferma verso le 20-21.
+1) Un trial medio vive ~24 ore; quelli fatti bene continuano a crescere per giorni (panca leve ~10K, Michael Jackson
+   ~6K). 2) La spinta iniziale conta: le prime ore devono cadere nella fascia serale in cui il pubblico e' attivo.
+REGOLA: pubblicare i trial tra le 17:00 e le 19:00 (18:00 di default); le 20-21 vanno bene solo per i reel molto forti;
+mai al primo pomeriggio. Il giudizio sui salti resta dopo ~24 ore.
