@@ -29,7 +29,8 @@ for k, on in (("a", True), ("b", False)):
     bd.text((x0 + 35, y0 + 18), t1, font=fp, fill=WHITE)
     bd.text((x0 + 35 + bd.textlength(t1, font=fp), y0 + 18), t2, font=fp, fill=ORANGE)
     if on:
-        bd.polygon([(900, 1152), (945, 1179), (900, 1206)], fill=ORANGE + (255,))
+        cxp = (x0 + x1) / 2
+        bd.polygon([(cxp - 24, 1238), (cxp + 24, 1238), (cxp, 1268)], fill=ORANGE + (255,))
     b.save(f"{D}/btn_{k}.png")
 vf = ("[0:v]scale=iw*(1+0.15*max(0\\,1-t)):-2:eval=frame,crop=1080:1920,setsar=1[z];"
       "[z][2:v]overlay=0:0:enable='between(t,1.5,7.2)*lt(mod(t,0.8),0.5)'[z2];"
