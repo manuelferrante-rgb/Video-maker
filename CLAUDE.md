@@ -946,3 +946,6 @@ Correzioni Manuel 23/12: su "Trazioni modalita' muscle up" la trazione al petto 
 sbarra a fine frase), su "loop in overloading" l'elastico (15,4); nello split la prova nulla arriva fino al fallimento
 (3,4 a 0,67x: scivola giu' dalla sbarra prima dello stacco); il finale finisce SEMPRE sui fotogrammi subito prima del
 primo (END_SS = NU_SS - durata x 0,45, stesso rallenty): loop continuo, vale per tutti i reel di Nico.
+Copertina V2 (Manuel: "falla meglio, con qualche dettaglio tecnico, che viene voglia"): fotogramma dell'errore (3,8) con
+l'analisi a linee (traccia rossa del bacino, verticale della sbarra, linea del corpo con angolo, cerchio sul bacino, ?,
+NULLO) e titolo in alto sul muro libero (y 345/470).
