@@ -18,9 +18,25 @@ d.text((x, 1392), "COMMENTA ", font=f1, fill=WHITE); d.text((x + w1, 1392), "ADD
 d.text((540, 1475), "TI MANDO LA GUIDA", font=f2, fill=WHITE, anchor="mt")
 im.save(f"{D}/cta.png")
 
+# bottone dal 1,5 s: pillola "COMMENTA ADDOME" con freccia verso l'icona commenti (colonna destra, y ~1230)
+for k, on in (("a", True), ("b", False)):
+    b = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
+    fp = ImageFont.truetype(FB, 52)
+    t1, t2 = "COMMENTA ", "ADDOME"
+    w = bd.textlength(t1, font=fp) + bd.textlength(t2, font=fp)
+    x1 = 885; x0 = x1 - w - 70; y0, y1 = 1130, 1228
+    bd.rounded_rectangle([x0, y0, x1, y1], 45, fill=DARK + (235,), outline=ORANGE + (255,), width=4)
+    bd.text((x0 + 35, y0 + 18), t1, font=fp, fill=WHITE)
+    bd.text((x0 + 35 + bd.textlength(t1, font=fp), y0 + 18), t2, font=fp, fill=ORANGE)
+    if on:
+        bd.polygon([(900, 1152), (945, 1179), (900, 1206)], fill=ORANGE + (255,))
+    b.save(f"{D}/btn_{k}.png")
 vf = ("[0:v]scale=iw*(1+0.15*max(0\\,1-t)):-2:eval=frame,crop=1080:1920,setsar=1[z];"
-      "[z][1:v]overlay=0:0:enable='gte(t,7.2)'[v]")
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC, "-loop", "1", "-i", f"{D}/cta.png", "-filter_complex", vf,
+      "[z][2:v]overlay=0:0:enable='between(t,1.5,7.2)*lt(mod(t,0.8),0.5)'[z2];"
+      "[z2][3:v]overlay=0:0:enable='between(t,1.5,7.2)*gte(mod(t,0.8),0.5)'[z3];"
+      "[z3][1:v]overlay=0:0:enable='gte(t,7.2)'[v]")
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC, "-loop", "1", "-i", f"{D}/cta.png",
+                "-loop", "1", "-i", f"{D}/btn_a.png", "-loop", "1", "-i", f"{D}/btn_b.png", "-filter_complex", vf,
                 "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "17", "-preset", "slow", "-pix_fmt", "yuv420p",
                 "-c:a", "copy", "-shortest", "-movflags", "+faststart", f"{D}/addome_v5.mp4"], check=True)
 
