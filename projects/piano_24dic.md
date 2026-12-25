@@ -19,4 +19,18 @@ Reel
 Caroselli
 1. "Punti deboli" con Manuel come modello: 5 alzate, punto debole + 3 esercizi suoi -> servono i suoi esercizi e 4-5 foto.
 2. "Skill e zavorre: il percorso di Giacomo" (collab con Giacomo) -> stessi dati del reel 2.
+3. "La forza e' un conto in banca" (idea da un carosello di hill_3iner, 25/12; si prende l'idea, non la grafica).
+   Stile "post di testo": fondo avorio, foto profilo + nome in alto, titolo grande Anton nero, riga arancio, frase
+   sotto. Niente da registrare. Carosello e non reel: il solo testo con un consiglio astratto come reel e' stato
+   bocciato ("scheda nuova" 72,8%), il carosello invece e' il posto giusto per spiegare e farsi salvare.
+   Bozza (8 slide, solo fatti gia' confermati; manca 1 episodio vero per la slide 5):
+   1 PENSA ALLA FORZA COME A UN CONTO IN BANCA. / Quello che versi oggi lo ritrovi tra un anno.
+   2 OGNI SEDUTA FATTA BENE E' UN VERSAMENTO. / Piccolo. Oggi non lo vedi.
+   3 GLI INTERESSI ARRIVANO DOPO. / Nico: dip da 87 a 95, poi 97,5 kg pesandone 70.
+   4 ANCHE I PRELIEVI CONTANO. / Seduta saltata, notte corta, cedimento a ogni serie.
+   5 SE HAI VERSATO TANTO, UNO STOP NON TI SVUOTA. / [episodio vero: atleta o Manuel che riparte da un infortunio/pausa]
+   6 NON SERVE AVERE 200 KG SUL CONTO. / Se il tuo massimo e' 60, versare ogni settimana conta uguale.
+   7 IL CONTO TI PAGA ANCHE DOPO. / A 50 anni la forza e' salire le scale, portare la spesa, giocare coi figli.
+   8 QUANTO HAI VERSATO QUEST'ANNO? / Scrivimi il tuo kg di inizio e fine anno nei commenti.
+   Uscita consigliata: 31/12 o 1/1 (bilancio di fine anno, la slide 8 diventa la domanda che apre i commenti).
 Registrazione unica: parlato skill + parlato tecnico + foto per il carosello.
