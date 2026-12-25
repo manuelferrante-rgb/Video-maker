@@ -52,3 +52,9 @@ regge il bilanciere (200 kg di squat) -> resta nel posizionamento "prima i kg".
    "Scrivimi ADDOME e ti mando la routine".
 4. Risposte automatiche: stesso script (auto_parola_chiave.py) su carosello e reel.
 Ordine: carosello prima (non ha il problema "contenuto simile"), reel 3-4 giorni dopo l'ultimo ADDOME, alle 18.
+
+## Quando (deciso 25/12)
+Si prepara nella settimana 29/12-31/12 e si pubblica DOPO le feste: carosello venerdi' 2/1 alle 18, reel lunedi'
+5/1 alle 18, storie il giorno del carosello e il giorno dopo. Gennaio e' il picco dell'anno per allenamento e
+addome (buoni propositi, "dopo le feste"); tra 24/12 e 1/1 la gente e' in giro e l'ultimo ADDOME (24/12) e' troppo
+vicino. Se il carosello va bene (commenti ADDOME), e' il candidato per le ads di gennaio (parola chiave = contatti).
