@@ -34,3 +34,17 @@ Caroselli
    8 QUANTO HAI VERSATO QUEST'ANNO? / Scrivimi il tuo kg di inizio e fine anno nei commenti.
    Uscita consigliata: 31/12 o 1/1 (bilancio di fine anno, la slide 8 diventa la domanda che apre i commenti).
 Registrazione unica: parlato skill + parlato tecnico + foto per il carosello.
+
+## Idea in coda (25/12): serie "Biomeccanica" con le linee (riferimento myworkoutlogs.app, reel DhYKMFmhaKM)
+Il riferimento: clip virale di un'atleta (dip con 57,5 kg "che si muove appena") -> modello 3D che spiega perche' e'
+difficile: inclinazione del busto (64 gradi), leva tra spalle e bacino, momento (N·m) a spalle e gomiti, lavoro (J)
+a confronto con il dip verticale, curva della forza durante la ripetizione. Parte da un commento reale ("il peso non
+si e' mosso"). 22,5K follower, lungo 3 minuti: noi teniamo lo stile, non la durata.
+Versione Manuel (niente 3D: modello 2D a linee sottili bianche + accenti arancio SOPRA il video vero, come panca leve
+e Michael Jackson, i tecnici migliori per media visione e condivisioni):
+- Una alzata per puntata, 15-17 s, numeri CALCOLATI dal video (angoli, bracci di leva, momento stimato), mai inventati.
+- Temi gia' pronti: dip inclinato vs verticale (Lorenzo | Giacomo), squat col tacco vs senza (Jasmin | Nicolo': busto e
+  braccio di leva dell'anca), trazioni "tira giu' la sbarra" (traiettoria e angolo delle spalle), panca (leve, gia'
+  fatto: puntata 0), stacco di Vincenzo (3x peso corporeo: perche' la leva lo aiuta).
+- Anche come carosello (una slide per misura) per i salvataggi.
+- Serve da Manuel: video DI LATO con la camera perpendicolare e ferma, peso corporeo e carico di ogni atleta.
