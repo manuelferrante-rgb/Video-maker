@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Trial "Dimmi il tuo massimale di trazioni. Sii onesto." (25/12/2026), stile nogravity.workout: una sola scritta
 fissa in stile testo di Instagram sopra una trazione zavorrata in loop, ~6,7 s, muto (la musica la mette Manuel).
-Clip: Drive "Broll IG" "Traiettoria efficiente verticale" (1-6VZfCqcRCZjXnfoT_Oqrcx68ciRWKiu), 2 ripetizioni con
+Clip finale (25/12): IMG_9853 di Manuel (maglia azzurra, disco), ripetizioni 4,4-8,0 + 9,9-13,4 s montate in
+src_traz/IMG_9853_cut.mp4 (via le pause da appeso). Comando: python3 projects/massimale_trazioni.py src_traz/IMG_9853_cut.mp4 0 8
 cintura e disco, parte e finisce appeso = loop pulito. Scritta nel terzo basso: in alto c'e' la testa a fine tirata.
 Uscita: out/massimale_trazioni/massimale_trazioni.mp4 + cover.jpg"""
 import os, subprocess
@@ -13,6 +14,7 @@ import sys
 SRC = sys.argv[1] if len(sys.argv) > 1 else f"{ROOT}/src_traz/1-6VZfCqcRCZjXnfoT_Oqrcx68ciRWKiu.mov"
 SS = sys.argv[2] if len(sys.argv) > 2 else "0"
 DUR = sys.argv[3] if len(sys.argv) > 3 else "8"
+COVER_T = sys.argv[4] if len(sys.argv) > 4 else "1.0"  # mento sopra la sbarra
 OUT = f"{ROOT}/out/massimale_trazioni"
 os.makedirs(OUT, exist_ok=True)
 W, H = 1080, 1920
@@ -48,7 +50,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", SS, "-t", DUR, "-i", SRC, 
                 "-an", "-c:v", "libx264", "-crf", "17", "-preset", "slow", "-r", "30", "-movflags", "+faststart",
                 f"{OUT}/massimale_trazioni.mp4"], check=True)
 # copertina: punto piu' alto della prima ripetizione, stessa scritta (regola dei reel a scritta unica)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.5", "-i", f"{OUT}/massimale_trazioni.mp4", "-frames:v", "1",
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", COVER_T, "-i", f"{OUT}/massimale_trazioni.mp4", "-frames:v", "1",
                 "-q:v", "2", f"{OUT}/cover.jpg"], check=True)
 c = Image.open(f"{OUT}/cover.jpg")
 prev = c.copy(); d = ImageDraw.Draw(prev)
