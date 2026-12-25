@@ -8,11 +8,15 @@ import os, subprocess
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = "/home/user/Video-maker"
-SRC = f"{ROOT}/src_traz/1-6VZfCqcRCZjXnfoT_Oqrcx68ciRWKiu.mov"
+import sys
+# Manuel 25/12: serve un video SUO (non atleti). Uso: python3 projects/massimale_trazioni.py <video> [inizio] [durata]
+SRC = sys.argv[1] if len(sys.argv) > 1 else f"{ROOT}/src_traz/1-6VZfCqcRCZjXnfoT_Oqrcx68ciRWKiu.mov"
+SS = sys.argv[2] if len(sys.argv) > 2 else "0"
+DUR = sys.argv[3] if len(sys.argv) > 3 else "8"
 OUT = f"{ROOT}/out/massimale_trazioni"
 os.makedirs(OUT, exist_ok=True)
 W, H = 1080, 1920
-TESTO = ["Dimmi il tuo massimale", "di trazioni.", "", "Sii onesto."]
+TESTO = ["Dimmi il tuo massimale", "di trazioni. Sii onesto.", "", "Scrivi i kg nei commenti 👇"]  # CTA chiara (Manuel 25/12)
 Y0 = 1150  # nel feed 4:5 si vede y ~285-1635; sotto 1500 ci sono caption e nome
 
 f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 68)
@@ -22,14 +26,24 @@ dt, ds = ImageDraw.Draw(txt), ImageDraw.Draw(sh)
 y = Y0
 for riga in TESTO:
     if riga:
-        dt.text((W / 2, y), riga, font=f, fill="white", anchor="ma")
-        ds.text((W / 2 + 2, y + 3), riga, font=f, fill=(0, 0, 0, 230), anchor="ma")
+        emoji = riga.endswith("\U0001F447")
+        t = riga[:-1].rstrip() if emoji else riga
+        ew = 74 if emoji else 0
+        x = W / 2 - ew / 2 - (8 if emoji else 0)
+        dt.text((x, y), t, font=f, fill="white", anchor="ma")
+        ds.text((x + 2, y + 3), t, font=f, fill=(0, 0, 0, 230), anchor="ma")
+        if emoji:  # Noto Color Emoji esiste solo a 109 px: lo disegno a parte e lo rimpicciolisco
+            e = Image.new("RGBA", (136, 128), (0, 0, 0, 0))
+            ImageDraw.Draw(e).text((0, 0), "\U0001F447", font=ImageFont.truetype(
+                "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109), embedded_color=True)
+            e = e.resize((ew, int(ew * 128 / 136)), Image.LANCZOS)
+            txt.alpha_composite(e, (int(x + f.getlength(t) / 2 + 12), y + 2))
     y += 84 if riga else 40
 sh = sh.filter(ImageFilter.GaussianBlur(5))
 ov = Image.alpha_composite(sh, txt)
 ov.save(f"{OUT}/testo.png")
 
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC, "-i", f"{OUT}/testo.png", "-filter_complex",
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", SS, "-t", DUR, "-i", SRC, "-i", f"{OUT}/testo.png", "-filter_complex",
                 f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];[v][1]overlay=0:0,format=yuv420p",
                 "-an", "-c:v", "libx264", "-crf", "17", "-preset", "slow", "-r", "30", "-movflags", "+faststart",
                 f"{OUT}/massimale_trazioni.mp4"], check=True)
