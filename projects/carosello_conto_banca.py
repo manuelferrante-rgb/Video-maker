@@ -18,13 +18,18 @@ PP = f"{ROOT}/src_misc/pp.jpg"
 SLIDES = [
     ("PENSA ALLA FORZA\nCOME A UN CONTO\nIN BANCA.", "Quello che versi oggi\nlo ritrovi tra un anno."),
     ("OGNI SEDUTA FATTA BENE\nÈ UN VERSAMENTO.", "Piccolo.\nOggi non lo vedi sul bilanciere."),
-    ("GLI INTERESSI\nARRIVANO DOPO.", "Nico: dip da 87 a 95,\npoi 97,5 kg. Pesandone 70."),
-    ("ANCHE I PRELIEVI\nCONTANO.", "Sedute saltate, notti corte,\ncedimento a ogni serie."),
-    ("UNO STOP NON\nTI SVUOTA IL CONTO.", "Se hai versato tanto,\ndopo una pausa la forza torna\nmolto prima di quanto\nci hai messo a costruirla."),
-    ("NON SERVE AVERE\n200 KG SUL CONTO.", "Se il tuo massimo è 60,\nversare ogni settimana\nconta uguale."),
-    ("E TI PAGA\nANCHE DOPO.", "A 50 anni la forza è salire le scale,\nportare la spesa,\ngiocare con i tuoi figli."),
-    ("QUANTO HAI VERSATO\nQUEST'ANNO?", "Scrivimi nei commenti:\nkg a gennaio -> kg oggi.\nTi rispondo a tutti."),
+    ("GLI INTERESSI\nARRIVANO DOPO.", "Mesi di sedute normali.\nPoi un giorno il bilanciere\nsale come non mai."),
+    ("UNO STOP NON\nTI SVUOTA IL CONTO.", "Se hai versato tanto,\nla forza torna in fretta."),
+    ("NON SERVE\nVERSARE TANTO.", "Serve versare sempre.\nAnche una seduta corta conta."),
+    None,  # CTA finale, scelta da CTAS
 ]
+# CTA finale (25/12: Manuel vuole altre idee al posto di "ti rispondo a tutti"); la prima e' quella in uso
+CTAS = {
+    "obiettivo": ("IL TUO OBIETTIVO\nPER IL 2027?", "Scrivilo nei commenti.\nTra un anno vediamo\nquanto hai versato."),
+    "bilancio": ("QUANTO HAI VERSATO\nQUEST'ANNO?", "Scrivi nei commenti\nil tuo kg di gennaio\ne quello di oggi."),
+    "salvalo": ("SALVALO.", "Rileggilo la prossima volta\nche vuoi saltare una seduta."),
+    "mandalo": ("MANDALO A CHI\nSI ALLENA CON TE.", "E ditevi chi ha versato\ndi più quest'anno."),
+}
 
 
 def font(path, size):
@@ -86,9 +91,16 @@ def slide(i, title, sub):
     return im
 
 
+import sys
+scelta = sys.argv[1] if len(sys.argv) > 1 else "obiettivo"
+SLIDES[-1] = CTAS[scelta]
 ims = [slide(i + 1, t, s) for i, (t, s) in enumerate(SLIDES)]
-sheet = Image.new("RGB", (4 * 540 + 50, 2 * 675 + 30), (60, 60, 60))
+for k, v in CTAS.items():  # anteprime delle altre CTA
+    SLIDES[-1] = v
+    slide(len(SLIDES), *v).save(f"{OUT}/cta_{k}.png")
+os.replace(f"{OUT}/cta_{scelta}.png", f"{OUT}/slide_{len(SLIDES)}.png")
+sheet = Image.new("RGB", (3 * 540 + 40, 2 * 675 + 30), (60, 60, 60))
 for k, im in enumerate(ims):
-    sheet.paste(im.resize((540, 675)), (10 + (k % 4) * 550, 10 + (k // 4) * 685))
+    sheet.paste(im.resize((540, 675)), (10 + (k % 3) * 550, 10 + (k // 3) * 685))
 sheet.save(f"{OUT}/anteprima.png")
 print(OUT)
