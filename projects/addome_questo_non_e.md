@@ -46,3 +46,11 @@ Salvalo per il prossimo allenamento.
 
 Commento fissato: "Commenta ADDOME e te la mando in direct 📩 (se non la vedi, guarda nelle richieste)".
 Risposte automatiche: projects/auto_parola_chiave.py ADDOME <data> (stessi testi del 24/12).
+
+## Decisione 26/12 (Manuel): DUE versioni, poi si capisce cosa ha funzionato
+Eccezione alla regola "una sola versione", chiesta da Manuel. Per non far scattare "contenuto simile":
+- A corta (4 coppie, ~13 s): apre su sit-up a terra ❌ -> sit-up GHD; copertina = sit-up GHD; musica 1.
+- B lunga (6 coppie, ~17 s): apre su russian twist a mani vuote ❌ -> russian twist con bilanciere, poi l'ordine del
+  carosello; copertina = russian twist; musica 2 diversa.
+- Uscite a 2-3 giorni di distanza, ore 18, mai lo stesso giorno. Si confrontano salti, media e commenti ADDOME.
+Carosello (`projects/carosello_addome.py`, 8 slide) pronto il 26/12.
