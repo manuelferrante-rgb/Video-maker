@@ -36,3 +36,23 @@ Vedi `projects/registrazione_14dic.md`, sezione "Aggiunta 14/12 sera". In sintes
 (squat_university, e3rehab) e "come sono arrivato a X kg" (lucian) sono i temi sopra 3x; routine a N esercizi
 (thenx) porta salvataggi. Account non leggibili via API (non business o nome sbagliato): streetliftingitalia,
 projectinvictus, barbellmedicine, stefi_cohen, quaglia.liftz, final.rep.
+
+## Nuovo competitor (Manuel 26/12): edoardo_sw - il piu' vicino come FORMATO
+21.656 follower, 536 post. Bio: "Ti spiego il perche', non solo il come / Calisthenics e streetlifting / 300+ percorsi
+seguiti online / Candidati al coaching". Ultimi 25 post (fino al 23/12): ~3 a settimana, meta' reel meta' caroselli,
+mediana ~860 like, commenti 26-88.
+- Reel di biomeccanica con numeri stimati (modello a segmenti, bracci di leva, "circa 300 kg" sulle spalle in planche):
+  il migliore 6.577 like (30/11, ~7,6x la mediana), poi 2.643 (18/12), 3.008 (13/11). Apre sempre la caption con
+  "Premessa doverosa, non sono un fisico... se trovi un errore scrivimelo": onesta' che fa commentare e protegge.
+- Caroselli con metafore pop (Grinch, Luffy, Saetta McQueen, Shifu: 1.600-2.300 like): un personaggio famoso come
+  gancio per un concetto di allenamento.
+- Reel di riferimento "L'esercizio impostore" (DgPoYm0t71O, 27/11, 41 s, 865 like, 49 commenti): smonta un esercizio
+  "che replica il muscle up" con un principio (corrispondenza dinamica di Verkhoshansky), grafico a scalini, animazioni
+  2D a sagome (catena cinetica aperta/chiusa), barre che si riempiono, poi cosa fare davvero (trazioni esplosive,
+  zavorrate, push down, muscle up con la loop). Testo giallo/bianco a parole, sfondo azzurro polvere.
+- Caption sempre uguali: "Segui edoardo_sw poi LEGGI QUI 👇" + spiegazione lunga + "Mandalo a chi..." (condivisioni).
+Lettura per Manuel: e' gia' lui a presidiare in Italia la "biomeccanica spiegata" nel calisthenics. Manuel si
+distingue se resta su FORZA con kg veri: misure prese dai video VERI suoi e dei suoi atleti (non un corpo medio),
+alzate pesanti (squat, stacco, panca, dip e trazioni zavorrate), gare e risultati. Da prendere: la premessa onesta sui
+numeri, il "Mandalo a chi..." in chiusura, i principi con un nome (corrispondenza dinamica) spiegati semplici, la
+metafora pop nei caroselli. Da non fare: copiare grafiche, sagome o temi skill (planche, front lever).

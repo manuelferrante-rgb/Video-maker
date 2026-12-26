@@ -48,3 +48,7 @@ e Michael Jackson, i tecnici migliori per media visione e condivisioni):
   fatto: puntata 0), stacco di Vincenzo (3x peso corporeo: perche' la leva lo aiuta).
 - Anche come carosello (una slide per misura) per i salvataggi.
 - Serve da Manuel: video DI LATO con la camera perpendicolare e ferma, peso corporeo e carico di ogni atleta.
+- Attenzione: edoardo_sw (21,6K) fa gia' reel di biomeccanica nel calisthenics (vedi competitor.md): noi su FORZA, misure
+  dai video veri (non un corpo medio), premessa onesta sui numeri in caption, chiusura "Mandalo a chi...".
+- Altro spunto da lui: "l'esercizio impostore" (un esercizio che sembra uguale all'alzata ma non si trasferisce).
+  Versione Manuel: per lo squat/dip/trazioni, con i suoi esercizi veri.
