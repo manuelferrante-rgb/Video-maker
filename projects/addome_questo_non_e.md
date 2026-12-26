@@ -13,30 +13,30 @@ Sostituisce il reel "cilindro" del piano 4 lati: esce lunedi' 5/1 alle 18 (trial
   esercizio: "COMMENTA ADDOME / ti mando la mia routine" + piccolo "Salvalo per il prossimo allenamento".
 - Durata ~15 s. Copertina: il primo ❌ con la stessa scritta.
 
-## Sequenza (proposta, da confermare con Manuel mentre registra)
-| s | | Clip | Note |
-|---|---|---|---|
-| 0,0-1,9 | ❌ | crunch veloci a terra, a strappi | DA REGISTRARE |
-| 1,9-3,8 | ✅ | leg raises alla sbarra, lenti e senza dondolare | Drive (routine) |
-| 3,8-5,4 | ❌ | plank lungo con il telefono in mano, bacino che cede | DA REGISTRARE |
-| 5,4-7,0 | ✅ | plank zavorrato con il disco sulla schiena | Drive |
-| 7,0-8,4 | ❌ | russian twist veloce muovendo solo le braccia | DA REGISTRARE |
-| 8,4-9,8 | ✅ | landmine twist in piedi (o Pallof press + rotazione) | Drive |
-| 9,8-11,0 | ❌ | sit-up a slancio con le mani che tirano la testa | DA REGISTRARE |
-| 11,0-12,2 | ✅ | sit-up al GHD lenti con rotazione | Drive |
-| 12,2-13,6 | ✅ | "ANCHE QUESTO": side hyperextension (fianchi) + GHD (schiena), 0,7 s l'uno | Drive |
-| 13,6-15,5 | CTA | COMMENTA ADDOME, sopra l'ultimo esercizio che continua | |
-
-## Da registrare (Manuel, 5 minuti in palestra)
-I 4 esercizi ❌, fatti da Manuel "male apposta" (viene anche simpatico e resta tutto suo, niente stock):
-telefono in VERTICALE, appoggiato e fermo, Manuel intero nell'inquadratura, stessa luce dei video della routine
-se possibile, 5-6 s per esercizio, una take ciascuno.
+## Esercizi e coppie (decisi da Manuel 26/12; sostituiscono la prima proposta)
+| ❌ (da registrare, Manuel) | ✅ (Drive, video della routine) |
+|---|---|
+| sit-up normali a terra | sit-up al GHD lenti con rotazione (IMG_9865, 1iEjP6QJxZpFySp85bdpRS2iUuFR3iii3) |
+| crunch laterale da in piedi | Pallof press + rotazione (IMG_9867, 15wrIPouG50-6p7TVAUKUu6PBB18MD42z) |
+| crunch laterale da seduto | GHD laterale / side hyperextension (IMG_9958, 115nxRnizk_DpOqPMWVDMvTjIeAtTlkO_) |
+| plank libero | plank zavorrato (IMG_5524, 1YGznFzDZUHD-De1cx1JmXY4xkZBEeJhe) |
+| superman a terra | GHD con manubrio per i lombari (IMG_9469, 1U0mEyIx1SiIHXsn1PPW-uGcW1_3juIbP) |
+| russian twist normale | russian twist con bilanciere / landmine (IMG_9956, 1Z-RG91YBT_xfF7Z8MK77iIcgQ1bd2FJQ) |
+Ordine (giro del tronco + carico che sale, finale sul piu' spettacolare):
+- REEL (4 coppie, ~13 s): sit-up GHD -> Pallof -> plank zavorrato -> russian twist bilanciere (finale + CTA).
+- CAROSELLO del 2/1 (tutti e 6): sit-up GHD -> Pallof -> GHD laterale -> plank zavorrato -> GHD lombare -> russian
+  twist bilanciere (davanti, rotazione, fianchi, fermo, dietro, rotazione pesante).
+Una sola versione del reel (regola 28/11): due trial con gli stessi video verrebbero segnati come "contenuto simile"
+(successo il 17/12). I 2 esercizi in piu' vanno nel carosello.
+Ritmo: coppia 1 ~1,8 s per clip, poi 1,5, 1,3, finale 1,1 + CTA ferma ~2 s sopra il russian twist che continua.
+Testo sul plank libero: non e' sbagliato in assoluto; la caption lo dice ("se lo fai da anni sempre uguale non ti
+chiede piu' niente"). La scritta che provoca fa discutere nei commenti, e va bene cosi'.
 
 ## Caption (bozza)
 Fai addominali tutti i giorni ma il busto cede appena il carico sale?
 
-Il problema non e' quanto lo alleni, e' come. Il crunch veloce va di slancio, il plank infinito con il telefono in
-mano non ti chiede piu' niente, il russian twist muove le braccia e lascia fermo il busto.
+Il problema non e' quanto lo alleni, e' come. I sit-up a terra vanno di slancio, il plank sempre uguale da anni non ti chiede piu' niente,
+il russian twist a mani vuote muove le braccia e lascia fermo il busto.
 
 L'addome lavora quando controlli il movimento: lento, con un carico che puoi aumentare, e su tutti i lati. Davanti,
 ai fianchi, in rotazione e dietro. E' quello che mi tiene stabile sotto il bilanciere.
