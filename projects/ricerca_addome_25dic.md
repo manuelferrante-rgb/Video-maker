@@ -58,3 +58,13 @@ Si prepara nella settimana 29/12-31/12 e si pubblica DOPO le feste: carosello ve
 5/1 alle 18, storie il giorno del carosello e il giorno dopo. Gennaio e' il picco dell'anno per allenamento e
 addome (buoni propositi, "dopo le feste"); tra 24/12 e 1/1 la gente e' in giro e l'ultimo ADDOME (24/12) e' troppo
 vicino. Se il carosello va bene (commenti ADDOME), e' il candidato per le ads di gennaio (parola chiave = contatti).
+
+## Riferimento 26/12: ana_bendy_ "THIS ISN'T HIP MOBILITY" (DewdzRAyR7O, 20/10/2026)
+51,7K follower, 49.541 like e 419 commenti (un reel con quasi tanti like quanti follower = virale). Copertina:
+lei in squat profondo + scritta enorme "THIS ISN'T HIP MOBILITY" (ISN'T in rosa). Contenuto: flessibilita' passiva
+(arrivi in fondo con l'aiuto di gravita' o mani) vs attiva (ci arrivi e la controlli con i tuoi muscoli). Caption con
+"Comment FLEX" per il programma. (Video non scaricabile dall'API per la musica: visti copertina e caption.)
+Perche' funziona: ribalta una cosa che tutti credono di fare bene, con 2 concetti chiari e una parola chiave.
+Uso per ADDOME 4 lati: gancio "QUESTO NON E' ALLENARE L'ADDOME" sopra i crunch (o sit-up veloci a slancio), poi
+"il tuo addome ha 4 lati" e gli esercizi di Manuel. Vale anche come formula fissa: "QUESTA NON E' [cosa]" su squat
+(mobilita' della caviglia), trazioni (tirarsi su vs tirare giu'), panca.
