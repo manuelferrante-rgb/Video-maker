@@ -76,3 +76,9 @@ nell'API ufficiale. Passi: Graph API Explorer, app "MF analisi", permessi attual
 genera token -> Access Token Debugger "Estendi" -> GET me/accounts -> access_token della pagina Manuel Ferrante ->
 salvarlo con il modulo sicuro (request_credential, host graph.facebook.com), MAI in chat.
 Dopo: verificare se l'API pubblica i trial reel; la musica della libreria IG non si aggiunge via API; collaborators ok.
+Aggiunta 27/12 (Manuel): anche le ADS nei report. Serve ads_read, che il token della pagina non copre. Soluzione
+consigliata: UN token di UTENTE DI SISTEMA (business.facebook.com -> Impostazioni -> Utenti di sistema, ruolo admin,
+risorse assegnate: app MF analisi, pagina, account Instagram, account pubblicitario), scadenza "Mai", permessi:
+instagram_basic, instagram_manage_insights, instagram_manage_comments, instagram_manage_messages,
+instagram_content_publish, pages_show_list, pages_read_engagement, business_management, ads_read.
+Un solo token per graph.facebook.com (il proxy ne inietta uno per host) che copre IG, pubblicazione e ads, senza scadenza.
