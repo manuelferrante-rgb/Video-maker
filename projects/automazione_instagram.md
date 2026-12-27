@@ -69,3 +69,10 @@ total_interactions, ig_reels_avg_watch_time), follower_count giornaliero, conver
 NON per reel: profile_visits e follows (solo a livello account), salti e curva di visione (servono gli screenshot).
 Account pubblicitari: non leggibili col token della pagina (servirebbe il token utente con ads_read, scade in 60 gg).
 Script: `projects/ig_api.py` (ultimi reel in tabella; funzione competitor(username)).
+
+## Pubblicazione via API (27/12, DA FARE da Manuel dal computer)
+Verificato: il token attuale NON ha instagram_content_publish (errore #10). Like ai commenti e follow NON esistono
+nell'API ufficiale. Passi: Graph API Explorer, app "MF analisi", permessi attuali + instagram_content_publish ->
+genera token -> Access Token Debugger "Estendi" -> GET me/accounts -> access_token della pagina Manuel Ferrante ->
+salvarlo con il modulo sicuro (request_credential, host graph.facebook.com), MAI in chat.
+Dopo: verificare se l'API pubblica i trial reel; la musica della libreria IG non si aggiunge via API; collaborators ok.
