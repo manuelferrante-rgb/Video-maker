@@ -2,6 +2,8 @@
 """Trial "Dimmi il tuo massimale di trazioni. Sii onesto." (25/12/2026), stile nogravity.workout: una sola scritta
 fissa in stile testo di Instagram sopra una trazione zavorrata in loop, ~6,7 s, muto (la musica la mette Manuel).
 Clip finale (25/12): IMG_9853 di Manuel (maglia azzurra, disco), ripetizioni 4,4-8,0 + 9,9-13,4 s montate in
+Dip (28/12): IMG_0218 di Manuel (maglia fucsia), 3 ripetizioni COMPLETE (2,4-5,8 / 8,3-11,6 / 14,3-17,6 s) in src_dip/dip0218_cut.mp4,
+abbassato di 140 px (crop+pad+fillborders smear) e scritta in alto: Y0=290 python3 projects/massimale_trazioni.py src_dip/dip0218_cut2.mp4 0 12 1.4 dip
 src_traz/IMG_9853_cut.mp4 (via le pause da appeso). Comando: python3 projects/massimale_trazioni.py src_traz/IMG_9853_cut.mp4 0 8
 cintura e disco, parte e finisce appeso = loop pulito. Scritta nel terzo basso: in alto c'e' la testa a fine tirata.
 Uscita: out/massimale_trazioni/massimale_trazioni.mp4 + cover.jpg"""
