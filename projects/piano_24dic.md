@@ -52,3 +52,20 @@ e Michael Jackson, i tecnici migliori per media visione e condivisioni):
   dai video veri (non un corpo medio), premessa onesta sui numeri in caption, chiusura "Mandalo a chi...".
 - Altro spunto da lui: "l'esercizio impostore" (un esercizio che sembra uguale all'alzata ma non si trasferisce).
   Versione Manuel: per lo squat/dip/trazioni, con i suoi esercizi veri.
+
+## Registrazione di gennaio (28/12, da report + doc "Strategia e analisi" di Manuel)
+Una sessione in palestra (~40 min), telefono in verticale e fermo:
+1. "Quanti secondi resti appeso alla sbarra? Sii onesto." (doc: "Quanto tempo riesci a stare appeso", stesso formato
+   del massimale = 85 commenti). Girato: Manuel appeso 10-15 s, presa prona, di lato/frontale. Universale (persona media).
+2. "Perche' uso ancora l'elastico se faccio trazioni con +75?" (doc: contenuto di ragionamento, esempio della
+   stratega). Parlato ~14 s: domanda -> clip elastico -> volume/fatica/qualita' -> "Non e' una regressione, e' uno
+   strumento" (a cerchio). Girato: parlato + 2-3 ripetizioni con la loop (overload). CTA: "Elastico: si' o no?".
+3. "Sei storto nelle trazioni? E' normale." (doc: asimmetria + riferimento "Is asymmetric bad?"). Problema in cui si
+   riconoscono tutti -> perche' (arto piu' forte) -> cosa fa Manuel (monoarticolari, non avere paura). Girato:
+   parlato + una trazione in cui si vede l'asimmetria + 1-2 esercizi monoarticolari.
+4. "Tier list delle varianti di trazione" (doc). Manuel in camera, grafica tier list fatta da Claude, ogni variante
+   1 s di clip. CTA "Tu quale fai di piu'?" (scelta = commenti). Girato: parlato + 5-6 varianti brevi.
+5. I 6 video ❌ per i reel ADDOME A/B.
+6. Video DI LATO con camera ferma (squat, panca, dip, trazioni) per la serie Biomeccanica.
+Senza registrare: "Dimmi il tuo massimale di squat/panca" (stesso script, video gia' girati), dip venerdi' 1/1.
+Da chiedere a Manuel: caso Matte ("se ti fa male un esercizio, devi farlo", doc) con i dati veri.
