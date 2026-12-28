@@ -15,11 +15,12 @@ SRC = sys.argv[1] if len(sys.argv) > 1 else f"{ROOT}/src_traz/1-6VZfCqcRCZjXnfoT
 SS = sys.argv[2] if len(sys.argv) > 2 else "0"
 DUR = sys.argv[3] if len(sys.argv) > 3 else "8"
 COVER_T = sys.argv[4] if len(sys.argv) > 4 else "1.0"  # mento sopra la sbarra
-OUT = f"{ROOT}/out/massimale_trazioni"
+ES = sys.argv[5] if len(sys.argv) > 5 else "trazioni"  # 28/12: stesso formato anche per dip, squat...
+OUT = f"{ROOT}/out/massimale_trazioni" if ES == "trazioni" else f"{ROOT}/out/massimale_{ES}"
 os.makedirs(OUT, exist_ok=True)
 W, H = 1080, 1920
-TESTO = ["Dimmi il tuo massimale", "di trazioni. Sii onesto.", "", "Scrivi i kg nei commenti 👇"]  # CTA chiara (Manuel 25/12)
-Y0 = 1150  # nel feed 4:5 si vede y ~285-1635; sotto 1500 ci sono caption e nome
+TESTO = ["Dimmi il tuo massimale", f"di {ES}. Sii onesto.", "", "Scrivi i kg nei commenti 👇"]  # CTA chiara (Manuel 25/12)
+Y0 = int(os.environ.get("Y0", 1150))  # nel feed 4:5 si vede y ~285-1635; sotto 1500 ci sono caption e nome
 
 f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 68)
 txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -48,9 +49,9 @@ ov.save(f"{OUT}/testo.png")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", SS, "-t", DUR, "-i", SRC, "-i", f"{OUT}/testo.png", "-filter_complex",
                 f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];[v][1]overlay=0:0,format=yuv420p",
                 "-an", "-c:v", "libx264", "-crf", "17", "-preset", "slow", "-r", "30", "-movflags", "+faststart",
-                f"{OUT}/massimale_trazioni.mp4"], check=True)
+                f"{OUT}/massimale_{ES}.mp4"], check=True)
 # copertina: punto piu' alto della prima ripetizione, stessa scritta (regola dei reel a scritta unica)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", COVER_T, "-i", f"{OUT}/massimale_trazioni.mp4", "-frames:v", "1",
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", COVER_T, "-i", f"{OUT}/massimale_{ES}.mp4", "-frames:v", "1",
                 "-q:v", "2", f"{OUT}/cover.jpg"], check=True)
 c = Image.open(f"{OUT}/cover.jpg")
 prev = c.copy(); d = ImageDraw.Draw(prev)
