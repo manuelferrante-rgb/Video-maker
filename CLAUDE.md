@@ -802,3 +802,10 @@ I reel con musica della libreria IG NON si scaricano dall'API con la voce: le cr
 musica (Manuel li carica in Drive "montati"). Adattamento: reel fino al concetto chiave (~8-11 s), via domanda finale e
 loop, + scheda "SCRIVIMI <PAROLA>" (`projects/ads_scheda_finale.py`). Offerte solo con regali veri (TRAZIONI protocollo,
 STACCO varianti, RINFORZO guida; PANCA/SQUAT/ANALISI = analisi del video). Output in `out/ads/`.
+
+## Regole contenuti (29/12/2026, Manuel)
+- Focus del profilo: le 4 alzate dello streetlifting (trazioni, dip, muscle up, squat) + PANCA. Lo STACCO resta
+  un'alzata marginale: mai al centro del piano, anche se un reel sullo stacco e' andato bene.
+- Dead hang: MAI (ne' reel ne' feed).
+- Format nuovo "percentuale della popolazione": ripetizioni di Manuel + animazione basic con la % che scende a ogni
+  rep, CTA "A che percentuale appartieni?" nei commenti. Le percentuali sono stime con una fonte, mai inventate.
