@@ -165,7 +165,7 @@ def s1():
     d.text((64, 474), "Nico pesa 70 kg.", font=F(INTER.format("Bold"), 44), fill=INK)
     bx, by, bw, bh = 470, 540, 540, 660
     cornice(base, bx, by, bw, bh)
-    righe = ["Un anno e mezzo fa", "in buca non stava", "fermo."]
+    righe = ["Un anno e mezzo fa", "faceva fatica", "con 40 kg!"]
     fs = F(SERIF_I, 52)
     # "97,5 KG" con alone che si accende e si spegne
     big = Image.new("L", (W, 260), 0)
@@ -183,7 +183,12 @@ def s1():
         for r in righe:
             m = max(0, min(len(r), n)); n -= len(r)
             if m:
+                if r.startswith("con 40") and m == len(r):          # evidenziatore su "40 kg"
+                    x0 = 64 + d.textlength("con ", font=fs); x1 = 64 + d.textlength("con 40 kg", font=fs)
+                    d.rounded_rectangle((x0 - 6, y + 14, x1 + 6, y + 60), 8, fill=(250, 196, 160))
                 d.text((64, y), r[:m], font=fs, fill=(70, 74, 82))
+                if r.startswith("con 40") and m == len(r):
+                    d.text((64 + d.textlength("con ", font=fs), y), "40 kg", font=fs, fill=ARANCIO)
                 if 0 < m < len(r):                       # punta della matita
                     x = 64 + d.textlength(r[:m], font=fs)
                     d.line((x + 4, y + 50, x + 30, y + 8), fill=(70, 74, 82), width=6)
@@ -191,12 +196,13 @@ def s1():
             y += 62
         # bottone arancio che lampeggia leggermente + freccia
         if t > 1.5:
-            a = 0.82 + 0.18 * (0.5 + 0.5 * math.sin(t * 2 * math.pi / 0.9))
+            a = 0.92 + 0.08 * (0.5 + 0.5 * math.sin(t * 2 * math.pi / 1.4))
             col = tuple(int(CARTA[i] + (ARANCIO[i] - CARTA[i]) * a) for i in range(3))
             d.rounded_rectangle((60, 860, 430, 1010), 26, fill=col)
             d.multiline_text((245, 935), "Ti faccio vedere\ncosa abbiamo\ncambiato", font=F(INTER.format("Bold"), 31),
                              fill="white", anchor="mm", align="center", spacing=4)
-            freccia(d, (300, 1040), (bx - 20, 1110), 0.25, NAVY, 5, ease((t - 1.6) / 0.5))
+            ox_ = 14 * math.sin(t * 2 * math.pi / 1.0)
+            freccia(d, (300 + ox_, 1040), (bx - 20 + ox_, 1110), 0.25, NAVY, 5)
         dx = 12 * math.sin(t * 2 * math.pi / 1.2)
         d.text((bx + bw - 10 + dx, by + bh + 24), "scorri  →", font=F(ANTON, 52), fill=NAVY, anchor="ra")
     render(1, base, 4.8, draw)
@@ -223,10 +229,10 @@ def s2():
         if u > 0.5:
             r = ease((u - 0.5) / 0.45)
             sx, sy = bx + 450 - 10 * r, by + 300 - 85 * r          # spalla: da buca verso l'alto
-            d.ellipse((sx - 30, sy - 30, sx + 30, sy + 30), outline=ARANCIO, width=7)
-            for dyy in (0, 34):
-                d.line((sx + 50, sy + 14 + dyy, sx + 74, sy - 12 + dyy, sx + 98, sy + 14 + dyy), fill=ARANCIO, width=8)
-            hx, hy = bx + 430, by + 520                            # anca: angolo del busto che si apre
+            d.ellipse((sx - 11, sy - 11, sx + 11, sy + 11), fill=ARANCIO)
+            for dyy in (0, 26):
+                d.line((sx + 26, sy + 8 + dyy, sx + 42, sy - 8 + dyy, sx + 58, sy + 8 + dyy), fill=ARANCIO, width=6)
+            hx, hy = bx + 392, by + 480                            # schiena (lombare): angolo che si apre
             a0 = -90
             a1 = -90 - 10 - 30 * r
             tratteggio(d, (hx, hy), (hx, hy - 220), (255, 255, 255), 4, 12)
@@ -234,7 +240,7 @@ def s2():
             d.arc((hx - 95, hy - 95, hx + 95, hy + 95), a1, a0, fill=ARANCIO, width=8)
         nota(d, (790, 420), "le spalle\nsi alzano", 46)
         freccia(d, (820, 560), (bx + bw - 40, by + 300), 0.25, ARANCIO, 5, ease((t - 0.3) / 0.5))
-        nota(d, (790, 760), "il busto\nsi apre\nmentre sale", 46)
+        nota(d, (790, 760), "la schiena\nsi apre\nmentre sale", 46)
         freccia(d, (820, 930), (bx + bw - 60, by + 520), -0.25, NAVY, 5, ease((t - 1.1) / 0.5))
     render(2, base, 4.2, draw)
 
@@ -253,7 +259,7 @@ def s3():
     nota(d, (xs[0], by + bh + 90), "fermo, niente rimbalzo:\nla spalla sotto il gomito", 40, NAVY)
     nota(d, (xs[1], by + bh + 90), "migliora la parte\nfinale della chiusura", 40, NAVY)
     fr = frames("fermo", bw, bh)
-    BUCA, STOP = int(0.9 * FPS), int(1.3 * FPS)      # fotogramma della buca e durata del fermo (fatto in montaggio)
+    BUCA, STOP = int(1.2 * FPS), int(1.3 * FPS)      # fotogramma della buca e durata del fermo (fatto in montaggio)
     seq = list(range(BUCA)) + [BUCA] * STOP + list(range(BUCA, len(fr)))
     EY, SY = EYS
 
@@ -293,7 +299,7 @@ def s4():
     pts = [(ox + x, oy - yv(x)) for x in range(0, 801, 10)]
     gg = ["L", "M", "M", "G", "V", "S", "D"]
     gy = 990
-    tipi = {0: ("PESANTE", NAVY, 2.4), 3: ("LEGGERO", ARANCIO, 3.0), 5: ("A VOLTE", GRIGIO, 3.6)}
+    tipi = {0: ("PESANTE", NAVY, 0.3), 3: ("LEGGERO", ARANCIO, 0.9), 5: ("RARAMENTE", GRIGIO, 1.5)}   # partono con la linea
 
     def draw(im, d, t, k):
         f = ease(t / 2.0)
@@ -314,10 +320,10 @@ def s4():
                 d.rounded_rectangle((gx, gy, gx + 116, gy + 150), 18, outline=INK, width=3, fill=col)
             d.text((gx + 58, gy + 22), g, font=F(ANTON, 58), fill="white" if on and j != 5 else INK, anchor="ma")
             if on:
-                d.text((gx + 58, gy + 120), tipi[j][0], font=F(INTER.format("Bold"), 17),
+                d.text((gx + 58, gy + 120), tipi[j][0], font=F(INTER.format("Bold"), 15 if j == 5 else 17),
                        fill="white" if j != 5 else GRIGIO, anchor="mm")
-        if t >= 2.4:
-            nota(d, (70, gy + 172), "un dip pesante e uno leggero, a volte anche un terzo", 42, NAVY)
+        if t >= 0.3:
+            nota(d, (70, gy + 172), "un dip pesante e uno leggero, raramente un terzo", 42, NAVY)
     render(4, base, 6.0, draw)
 
 
@@ -326,7 +332,7 @@ def s5():
     base = carta(); d = ImageDraw.Draw(base)
     testata(d, 5, "IL TRANSFER")
     titolo(d, (60, 120), [("FOCUS SULLA PANCA.", NAVY)], 92)
-    d.text((64, 238), "Fino a 3 panche a settimana, anche con la board.", font=F(INTER.format("SemiBold"), 34), fill=INK)
+    d.text((64, 238), "Fino a 3 panche a settimana, evitando ulteriore stress.", font=F(INTER.format("SemiBold"), 34), fill=INK)
     bx, by, bw, bh = 70, 330, 520, 760
     cornice(base, bx, by, bw, bh)
     cx0, cy0 = 640, 1060
