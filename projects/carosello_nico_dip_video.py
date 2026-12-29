@@ -299,7 +299,7 @@ def s4():
     pts = [(ox + x, oy - yv(x)) for x in range(0, 801, 10)]
     gg = ["L", "M", "M", "G", "V", "S", "D"]
     gy = 990
-    tipi = {0: ("PESANTE", NAVY, 2.4), 3: ("LEGGERO", ARANCIO, 3.0), 5: ("RARAMENTE", GRIGIO, 3.6)}
+    tipi = {0: ("PESANTE", NAVY, 0.3), 3: ("LEGGERO", ARANCIO, 0.9), 5: ("RARAMENTE", GRIGIO, 1.5)}   # partono con la linea
 
     def draw(im, d, t, k):
         f = ease(t / 2.0)
@@ -322,7 +322,7 @@ def s4():
             if on:
                 d.text((gx + 58, gy + 120), tipi[j][0], font=F(INTER.format("Bold"), 15 if j == 5 else 17),
                        fill="white" if j != 5 else GRIGIO, anchor="mm")
-        if t >= 2.4:
+        if t >= 0.3:
             nota(d, (70, gy + 172), "un dip pesante e uno leggero, raramente un terzo", 42, NAVY)
     render(4, base, 6.0, draw)
 
