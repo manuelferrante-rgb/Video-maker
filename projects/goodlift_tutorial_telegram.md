@@ -26,4 +26,13 @@ telefono (una sola registrazione continua, 40-60 s, poi taglio io).
 ## Messaggio Telegram (da incollare con il video)
 Ragazzi, da oggi potete giudicare le vostre alzate con GoodLift: video di lato, tutto il corpo, e vi dice se e'
 valida e perche', con traiettoria e RPE. Apritela da Safari o Chrome. Mandatemi i risultati! 💪
-👉 https://manuelferrante.it/goodlift
+👉 https://manuelferrante.it/goodlift/?utm_source=telegram&utm_medium=gruppo
+
+## Fatto (29/12): `projects/goodlift_tutorial.py` -> out/goodlift_tutorial/goodlift_tutorial.mp4 (19,6 s, muto + sfx)
+Registrazione dello schermo fatta da Claude con `projects/goodlift_record.js` (Chromium headless, 1080x1920, cerchio
+del tocco) sullo squat di lato IMG_7646. Verdetto reale dell'app: GOOD LIFT 97/100, femore 9° sotto il parallelo,
+0,44 m/s, RPE 7,5. L'analisi nel video e' accelerata (in headless ci mette ~110 s, sul telefono molto meno).
+IMG_7178 (squat nel rack) -> "Non riesco a giudicare": il montante copre anca e ginocchio in buca. Da ricordare per i
+reel: scegliere riprese dove il rack non copre l'anca nel punto piu' basso.
+Il sito chiama un archivio su script.google.com (non consentito in questa sessione): i test di Claude non finiscono
+nell'archivio di Manuel.

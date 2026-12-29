@@ -61,3 +61,10 @@ programmi, WhatsApp: nessuna ads), link (prova ora, dominio prima delle ads) e p
   non partire: dire "apri in Safari o Chrome".
 - Calendario: subito tutorial Telegram 15-20 s (`projects/goodlift_tutorial_telegram.md`); campagna organica Instagram
   dal 7-10 gennaio; piu' avanti qualche piccola sponsorizzata (non la campagna da 105 EUR proposta il 22/12).
+- Link con tracciamento (Manuel 29/12, nell'archivio di GoodLift si vede la provenienza): usare SEMPRE quello del canale.
+  Bio: https://manuelferrante.it/goodlift/?utm_source=instagram&utm_medium=bio
+  Storie: https://manuelferrante.it/goodlift/?utm_source=instagram&utm_medium=storie
+  Telegram: https://manuelferrante.it/goodlift/?utm_source=telegram&utm_medium=gruppo
+  (La regola "niente UTM" del 29/11 vale per il sito del coaching, non per GoodLift.)
+- Idee di lancio confermate: "Valida o no?" (storie con sondaggio, poi verdetto), "Il giudice in tasca" (10 s),
+  "Quanto ne avevi ancora?" (RPE che sale rep dopo rep).
