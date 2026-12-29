@@ -18,7 +18,9 @@ OFFERTE = {  # 29/12 Manuel: solo i protocolli che ha gia' (cartella "Protocolli
     "TRAZIONI": ["e ti mando il mio protocollo", "trazioni: 12 settimane, gratis"],
     "PANCA": ["e ti mando il mio programma", "panca: 8 settimane, gratis"],
     "SQUAT": ["e ti mando il mio programma", "squat: 8 settimane, gratis"],
-    "STREET": ["e ti mando Street 4: il mio", "programma completo di 8 settimane"],
+    "STREET": ["e ti mando Street 4: muscle up,", "trazioni, dip e squat in 8 settimane"],
+    "DIP": ["e ti mando il mio protocollo", "dip: dippa il tuo peso corporeo"],
+    "MUSCLE UP": ["e ti mando il mio programma", "muscle up, gratis"],
     "ANALISI": ["e mandami un video della tua", "alzata: te la guardo io"],
 }
 ARANCIO, NERO, AVORIO = (232, 102, 44), (12, 12, 12), (242, 238, 227)

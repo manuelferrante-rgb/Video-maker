@@ -1,28 +1,30 @@
 # Piano ads gennaio 2027 - VERSIONE DEFINITIVA (29/12/2026, chat ads)
 
-## AGGIORNAMENTO 29/12 pomeriggio (Manuel): solo i protocolli che ci sono, meno cose
-Manuel: niente nuovi protocolli, stacco fuori (non e' il suo punto forte), niente RINFORZO; puntare su trazioni, panca,
-squat e soprattutto STREET 4 completo. Questa tabella SOSTITUISCE le creativita' e le offerte piu' sotto.
-| # | Reel (montato senza musica da caricare) | Parola | Regalo in DM (cartella "Protocolli MF") | Campagna |
+## AGGIORNAMENTO 29/12 sera (Manuel): focus trazioni, street/calisthenics, panca per il powerlifting
+Manuel: niente nuovi protocolli; stacco fuori; puntare su trazioni, streetlifting/calisthenics (dip, muscle up) e
+panca. Questa tabella SOSTITUISCE tutte le creativita' e offerte piu' sotto.
+| # | Creativita' | Parola | Regalo in DM (cartella "Protocolli MF", link del singolo PDF) | Campagna |
 |---|---|---|---|---|
-| 1 | Tira giu' la sbarra (27/11) | TRAZIONI | Protocollo TRAZIONI 12 settimane | FREDDO |
-| 2 | Panca "Il bilanciere non scende dritto" (02/12) | PANCA | Programma Panca accumulo 8 settimane | FREDDO |
-| 3 | Squat 230 "Michael Jackson" (18/12) | SQUAT | Programma Squat 8 settimane | FREDDO |
-| 4 | Dip "Spingi contro le parallele" +100 KG (09/12, 3,6K, 15 salvataggi) | STREET | Street 4 (8 settimane, muscle up/trazioni/dip/squat) | FREDDO |
-| 5 | Massimale squat "Scrivimelo in DM" (PRONTO, `out/ads/massimale_squat_dm/`) | il suo numero | domanda personale, poi Street 4 o Squat | FREDDO |
-| 6 | Inizia qui (10/12) | ANALISI | analisi del video -> coaching | CALDO |
-| 7 | Immagine ANALISI (PRONTA, `out/ads/immagini/`) | ANALISI | analisi del video | CALDO |
-Da caricare: 5 montati (1, 2, 3, 4, 6) cosi' come sono, senza musica. Taglio finale (via domanda/loop) e scheda li
-faccio io. Escono: Elia stacco (il reel del 17/12 "A questo servono le gare" E' quello di Elia, non una gara Nico/Elia: errore corretto 29/12), infortunio, aria in pancia, carosello risultati (si fa dopo, se serve).
-Budget e date invariati (~287 EUR, 7/1-3/2). Street 4 e' in vendita sul sito: regalarlo nelle ads e' una scelta di
-Manuel; in DM si manda il link del singolo PDF, MAI quello della cartella (dentro ci sono anche Street 3 e l'addome
-completo a pagamento).
-Testi nuovi: PANCA "...Scrivimi PANCA e ti mando gratis il mio programma panca di 8 settimane." / SQUAT "230 kg di
-squat e non parto mai dritto come un palo. Scrivimi SQUAT e ti mando gratis il mio programma squat di 8 settimane." /
-STREET "Muscle up, trazioni, dip e squat: il programma che uso con i miei atleti in gara. Scrivimi STREET e ti mando
-Street 4, 8 settimane, gratis." / Titoli: "Programma panca gratis", "Programma squat gratis", "Street 4 gratis".
-
-Sostituisce le proposte del 18/12 (in fondo, come storico). Le ads si AGGIUNGONO all'organico (priorita' 18/12).
+| 1 | Tira giu' la sbarra, trazioni 75 kg (27/11) | TRAZIONI | Protocollo TRAZIONI 12 settimane | FREDDO |
+| 2 | Dip "Spingi contro le parallele" +100 KG (09/12) | DIP | Protocollo Dip "dippa il tuo peso corporeo" | FREDDO |
+| 3 | Panca "Il bilanciere non scende dritto" (02/12) | PANCA | Programma Panca accumulo 8 settimane | FREDDO |
+| 4 | Squat 230 "Michael Jackson" (18/12, il reel con piu' condivisioni) | STREET | Street 4 (muscle up, trazioni, dip, squat) | FREDDO |
+| 5 | "Dimmi il tuo massimale di TRAZIONI. Sii onesto. Scrivimelo in DM" (rifatto per le ads dal video IMG_9853) | il suo numero | domanda personale -> protocollo trazioni o Street 4 | FREDDO |
+| 6 | Muscle up "la scelta" / "l'errore" (escono 30/12 e 3/1): entra quello che va meglio nell'organico | MUSCLE UP | Programma Muscle Up | FREDDO dal 14/1 |
+| 7 | Inizia qui (10/12) | ANALISI | analisi del video -> coaching | CALDO |
+| 8 | Immagine ANALISI (PRONTA, `out/ads/immagini/`) | ANALISI | analisi del video | CALDO |
+Da caricare (cartella Drive): montati senza musica di 1, 2, 3, 4, 7 + il video grezzo IMG_9853 (trazione maglia azzurra
+del massimale). Il massimale squat resta di riserva. Escono: Elia stacco (il reel del 17/12), infortunio, aria in pancia,
+programma squat. Budget e date invariati (~287 EUR, 7/1-3/2).
+Street 4 e' in vendita sul sito: regalarlo e' una scelta di Manuel; in DM mai il link della cartella.
+Testi: TRAZIONI "75 kg di zavorra alle trazioni. Non tiro me verso la sbarra: tiro giu' la sbarra. Scrivimi TRAZIONI e
+ti mando gratis il mio protocollo da 12 settimane." / DIP "+100 kg di dip in gara. La spinta non si perde in basso.
+Scrivimi DIP e ti mando il mio protocollo per dippare il tuo peso corporeo." / PANCA "Il bilanciere in panca non scende
+dritto, e non deve. Scrivimi PANCA e ti mando gratis il mio programma panca di 8 settimane." / STREET "230 kg di squat
+e non parto mai dritto come un palo. Muscle up, trazioni, dip e squat: scrivimi STREET e ti mando Street 4, il
+programma di 8 settimane che uso con i miei atleti." / MASSIMALE "Dimmi il tuo massimale di trazioni. Sii onesto.
+Scrivimelo in DM: ti rispondo io e ti dico da dove partirei." Titoli: "Protocollo trazioni gratis", "Protocollo dip
+gratis", "Programma panca gratis", "Street 4 gratis", "Quanto fai di trazioni?".
 
 ## In breve
 | | FREDDO (persone nuove) | CALDO (chi conosce gia' Manuel) |
