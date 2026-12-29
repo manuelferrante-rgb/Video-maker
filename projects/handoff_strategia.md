@@ -1,6 +1,35 @@
 # Passaggio di consegne: chat "strategia e copy" (aggiornato 05/12/2026)
 
 
+## Stato al 29/12/2026 (fine chat precedente)
+PUBBLICATO / DA PUBBLICARE
+- Trial "Dimmi il tuo massimale di trazioni" (26/12, 7 s, `projects/massimale_trazioni.py`, video Manuel IMG_9853):
+  8.498 views in 1 giorno, ~85 persone nei commenti (record), +18 follower; ora nel FEED e FISSATO. Commenti gestiti da
+  Claude con `projects/commenti_da_rispondere.py` + risposte via API (`POST /{comment_id}/replies`, stile di Manuel:
+  complimento + domanda personale). Manuel mette like e follow (l'API non lo permette).
+- Carosello "conto in banca" (26/12, feed): 790 views, 15 like. Dip Nico V2 (trial 28/12): 1.270 views, 0 commenti,
+  tema chiuso come trial. Muscle up "la scelta" pubblicato 29/12 (caption data in chat: TUTTO o SCELTA).
+- Venerdi' 1/1 ~18: trial "Dimmi il tuo massimale di dip" (`out/massimale_dip/`, video Manuel IMG_0218, 3 rep
+  complete, scritta in alto; comando nello script). Caption + commento fissato "Io: +100 kg in gara. Tu?".
+- Carosello FEED Nico dip 97,5 (collab con Nico, 6 slide VIDEO in loop, tavola da disegno):
+  `projects/carosello_nico_dip_video.py` -> `out/carosello_nico_dip_video/slide_1..6.mp4` (versione finale 29/12).
+  Caption per slide (Instagram "Multiple captions") data in chat. MANCA lo username di Nico per la collab.
+  Il primo fotogramma della slide 1 e' completo (anteprima del feed).
+- Carosello ADDOME (6 esercizi, `projects/carosello_addome.py`) pronto per il 2/1; reel ADDOME "Questo NON e' allenare
+  l'addome" A/B (`projects/addome_questo_non_e.md`): MANCANO i 6 video ❌ da Manuel. Ricerca: `projects/ricerca_addome_25dic.md`.
+ADS DI GENNAIO: chat separata "Ads gennaio 2027" (session_01HtfbgyKvLKdnnFKqSNd9iL), brief `projects/brief_ads_gennaio.md`,
+  piano `projects/piano_ads_gennaio.md`. Serve da Manuel: montati senza musica in Drive "montati".
+API: token da rifare come UTENTE DI SISTEMA con instagram_content_publish + ads_read + ads_management (passi in
+  `projects/automazione_instagram.md`); quando Manuel scrive "token pronto" -> request_credential per graph.facebook.com.
+  Note: voci dei DM via API = "non supportate" (serve lo screen); DM inviabili entro 24 h.
+DM gestiti (27-29/12): belikebiff chiuso (no coaching, protocollo trazioni mandato); Samuel (samuel_sebastiani_pt03,
+  autodidatta, 6-7 sedute, obiettivo fisico) -> CTA modulo manuelferrante.it mandata, ora tocca a lui.
+DA REGISTRARE (piano in `projects/piano_24dic.md`, sez. "Registrazione di gennaio"): dead hang "quanti secondi resti appeso",
+  "perche' uso ancora l'elastico", "sei storto nelle trazioni", tier list varianti, 6 video ❌ ADDOME, video di lato per
+  la serie Biomeccanica (idea + competitor edoardo_sw in `projects/competitor.md`).
+REPORT: report settimanale del 28/12 anticipato (`projects/report_settimanale_2026-12-28.md`); il trigger del lunedi' e'
+  riattivato (prossimo 4/1). Prossimi insight da chiedere: massimale dip a ~24 h (2/1), muscle up "la scelta".
+
 ## Stato al 17/12/2026 (fine chat precedente)
 ADDOME (in corso)
 - Trial 16/12 (selfie come primo fotogramma) bocciati: 63% e 73% di salti. Corta V3 (apre su squat 200) dopo 2 ore:
