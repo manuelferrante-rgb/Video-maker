@@ -174,6 +174,8 @@ def s1():
 
     def draw(im, d, t, k):
         im.paste(vid("gara", bw, bh, k), (bx, by))
+        if k == 0:
+            t = 3.0      # primo fotogramma = tutto scritto: e' quello che Instagram usa come anteprima nel feed
         g = 0.5 + 0.5 * math.sin(t * 2 * math.pi / 1.6)
         im.paste(Image.new("RGB", (W, 260), (255, 170, 110)), (0, 160), glow.point(lambda v: int(v * 0.85 * g)))
         d.text((60, 260), "97,5 KG", font=F(ANTON, 150), fill=tuple(int(c + (255 - c) * 0.18 * g) for c in ARANCIO), anchor="ls")
@@ -373,13 +375,14 @@ def s6():
     base = carta(); d = ImageDraw.Draw(base)
     testata(d, 6, "IN GARA")
     titolo(d, (60, 120), [("IN GARA.", NAVY)], 110)
+    d.text((60 + d.textlength("IN GARA. ", font=F(ANTON, 110)), 120), "97,5 KG", font=F(ANTON, 110), fill=ARANCIO)
     nota(d, (64, 262), "Salvalo e usalo per la tua\nprogrammazione.", 46, ARANCIO)
     bx, by, bw, bh = 300, 400, 480, 560
     cornice(base, bx, by, bw, bh)
 
     def draw(im, d, t, k):
         im.paste(vid("gara_cta", bw, bh, k), (bx, by))
-        segnalibro(d, 900, 268, ease((t % 2.4 - 0.4) / 0.8))
+        segnalibro(d, 900, 268, 1.0 if t >= 1.3 else 0.0)   # vuoto, dopo 1,3 s pieno di botto fino alla fine
         s = 1 + 0.03 * math.sin(t * 2 * math.pi / 1.2)
         bw2, bh2 = 760 * s, 110 * s
         cx, cy = W / 2, 1090
