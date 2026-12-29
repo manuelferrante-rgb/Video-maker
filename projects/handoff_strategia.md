@@ -2,6 +2,10 @@
 
 
 ## Stato al 29/12/2026 (fine chat precedente)
+AGGIORNAMENTO 29/12 (nuova chat): carosello collab Nico dip PUBBLICATO da Manuel. Muscle up "la scelta" uscito
+  oggi come TRIAL. Domani 30/12 trial muscle up "l'errore" (caption + commento fissato dati in chat, CTA MUSCLE UP ->
+  prima domanda, poi link protocollo Muscle Up di `projects/protocolli.md`). Trial massimale dip scaricato, esce 1/1.
+  ADDOME: Manuel registra i 6 video e li manda. Ricordati a Manuel i passi del token utente di sistema.
 PUBBLICATO / DA PUBBLICARE
 - Trial "Dimmi il tuo massimale di trazioni" (26/12, 7 s, `projects/massimale_trazioni.py`, video Manuel IMG_9853):
   8.498 views in 1 giorno, ~85 persone nei commenti (record), +18 follower; ora nel FEED e FISSATO. Commenti gestiti da
