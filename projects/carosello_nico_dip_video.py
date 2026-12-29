@@ -23,14 +23,14 @@ SERIF_I = f"{R}/assets/fonts/InstrumentSerif-Italic.ttf"
 INTER = "/usr/share/fonts/opentype/inter/Inter-{}.otf"
 BLACKI = INTER.format("BlackItalic")
 F = lambda p, s: ImageFont.truetype(p, s)
-N = 7
+N = 6
 ONLY = [int(x) for x in sys.argv[1:]]          # es. "python3 ... 2 6" rifa solo le slide 2 e 6
 
 CLIP = {  # nome: (file, inizio, durata, (cx, cy, zoom) sul fotogramma verticale 1080x1920)
     "gara": ("i0134.mov", 14.3, 2.4, (560, 960, 1.25)),
     "gara_cta": ("i0134.mov", 14.3, 2.4, (560, 900, 1.5)),
     "prima": ("n09.mp4", 1.6, 2.1, (600, 1000, 1.15)),
-    "fermo": ("n03.mp4", 25.5, 3.4, (600, 880, 1.25)),
+    "fermo": ("n03.mp4", 15.5, 2.1, (600, 880, 1.25)),      # rep centrale: buca ~16,4 s
     "loop": ("n05.mp4", 17.3, 2.0, (560, 980, 1.2)),
     "panca": ("n02.mp4", 4.8, 3.0, (560, 760, 1.15)),
 }
@@ -161,17 +161,43 @@ def vid(name, w, h, k):
 def s1():
     base = carta(); d = ImageDraw.Draw(base)
     testata(d, 1, "CASO STUDIO  ·  DIP ZAVORRATO")
-    y = titolo(d, (60, 120), [("97,5 KG", ARANCIO), ("DI DIP.", NAVY)], 150)
-    d.text((64, y + 40), "Nico pesa 70 kg.", font=F(INTER.format("Bold"), 44), fill=INK)
-    bx, by, bw, bh = 470, 470, 540, 720
+    d.text((60, 270), "DI DIP.", font=F(ANTON, 150), fill=NAVY)
+    d.text((64, 474), "Nico pesa 70 kg.", font=F(INTER.format("Bold"), 44), fill=INK)
+    bx, by, bw, bh = 470, 540, 540, 660
     cornice(base, bx, by, bw, bh)
-    nota(d, (64, 640), "Un anno e mezzo fa\nin buca non stava\nfermo.", 50, NAVY)
-    nota(d, (64, 880), "Ti faccio vedere\ncosa abbiamo\ncambiato.", 50, ARANCIO)
+    righe = ["Un anno e mezzo fa", "in buca non stava", "fermo."]
+    fs = F(SERIF_I, 52)
+    # "97,5 KG" con alone che si accende e si spegne
+    big = Image.new("L", (W, 260), 0)
+    ImageDraw.Draw(big).text((60, 100), "97,5 KG", font=F(ANTON, 150), fill=255, anchor="ls")
+    glow = big.filter(ImageFilter.GaussianBlur(22))
 
     def draw(im, d, t, k):
         im.paste(vid("gara", bw, bh, k), (bx, by))
-        freccia(d, (330, 1060), (450, 1000), -0.3, ARANCIO, 5, ease(t / 0.8))
-        dx = 12 * math.sin(t * 2 * math.pi / 1.2)       # "scorri" che pulsa verso destra
+        g = 0.5 + 0.5 * math.sin(t * 2 * math.pi / 1.6)
+        im.paste(Image.new("RGB", (W, 260), (255, 170, 110)), (0, 160), glow.point(lambda v: int(v * 0.85 * g)))
+        d.text((60, 260), "97,5 KG", font=F(ANTON, 150), fill=tuple(int(c + (255 - c) * 0.18 * g) for c in ARANCIO), anchor="ls")
+        # scritta a matita: si scrive lettera per lettera (veloce)
+        tot = sum(len(r) for r in righe); n = int(tot * ease(t / 1.4)) if t < 1.4 else tot
+        y = 620
+        for r in righe:
+            m = max(0, min(len(r), n)); n -= len(r)
+            if m:
+                d.text((64, y), r[:m], font=fs, fill=(70, 74, 82))
+                if 0 < m < len(r):                       # punta della matita
+                    x = 64 + d.textlength(r[:m], font=fs)
+                    d.line((x + 4, y + 50, x + 30, y + 8), fill=(70, 74, 82), width=6)
+                    d.polygon([(x, y + 56), (x + 8, y + 44), (x + 12, y + 52)], fill=(40, 40, 40))
+            y += 62
+        # bottone arancio che lampeggia leggermente + freccia
+        if t > 1.5:
+            a = 0.82 + 0.18 * (0.5 + 0.5 * math.sin(t * 2 * math.pi / 0.9))
+            col = tuple(int(CARTA[i] + (ARANCIO[i] - CARTA[i]) * a) for i in range(3))
+            d.rounded_rectangle((60, 860, 430, 1010), 26, fill=col)
+            d.multiline_text((245, 935), "Ti faccio vedere\ncosa abbiamo\ncambiato", font=F(INTER.format("Bold"), 31),
+                             fill="white", anchor="mm", align="center", spacing=4)
+            freccia(d, (300, 1040), (bx - 20, 1110), 0.25, NAVY, 5, ease((t - 1.6) / 0.5))
+        dx = 12 * math.sin(t * 2 * math.pi / 1.2)
         d.text((bx + bw - 10 + dx, by + bh + 24), "scorri  →", font=F(ANTON, 52), fill=NAVY, anchor="ra")
     render(1, base, 4.8, draw)
 
@@ -185,12 +211,27 @@ def s2():
     bx, by, bw, bh = 110, 330, 640, 900
     cornice(base, bx, by, bw, bh)
     labels = [("SPALLE CHE SALGONO", ARANCIO, 0.3), ("SI APRE IN RISALITA", "black", 1.1), ("CORE POCO STABILE", ARANCIO, 1.9)]
+    nf = len(frames("prima", bw, bh))
 
     def draw(im, d, t, k):
         im.paste(vid("prima", bw, bh, k), (bx, by))
         etichetta_reel(d, (bx + 24, by + 24), "1 ANNO E MEZZO FA", "black", 30)
         for j, (lab, col, t0) in enumerate(labels):
             etichetta_reel(d, (bx + 24, by + bh - 230 + j * 72), lab, col, 34, ease((t - t0) / 0.35))
+        # in risalita (2a meta' della ripetizione): spalla che sale + busto che si apre
+        u = (k % nf) / nf
+        if u > 0.5:
+            r = ease((u - 0.5) / 0.45)
+            sx, sy = bx + 450 - 10 * r, by + 300 - 85 * r          # spalla: da buca verso l'alto
+            d.ellipse((sx - 30, sy - 30, sx + 30, sy + 30), outline=ARANCIO, width=7)
+            for dyy in (0, 34):
+                d.line((sx + 50, sy + 14 + dyy, sx + 74, sy - 12 + dyy, sx + 98, sy + 14 + dyy), fill=ARANCIO, width=8)
+            hx, hy = bx + 430, by + 520                            # anca: angolo del busto che si apre
+            a0 = -90
+            a1 = -90 - 10 - 30 * r
+            tratteggio(d, (hx, hy), (hx, hy - 220), (255, 255, 255), 4, 12)
+            d.line((hx, hy, hx + 220 * math.cos(math.radians(a1)), hy + 220 * math.sin(math.radians(a1))), fill=ARANCIO, width=7)
+            d.arc((hx - 95, hy - 95, hx + 95, hy + 95), a1, a0, fill=ARANCIO, width=8)
         nota(d, (790, 420), "le spalle\nsi alzano", 46)
         freccia(d, (820, 560), (bx + bw - 40, by + 300), 0.25, ARANCIO, 5, ease((t - 0.3) / 0.5))
         nota(d, (790, 760), "il busto\nsi apre\nmentre sale", 46)
@@ -198,25 +239,37 @@ def s2():
     render(2, base, 4.2, draw)
 
 
-# ---------- 3. PRIMA / OGGI ----------
+# ---------- 3. VARIANTI ----------
 def s3():
     base = carta(); d = ImageDraw.Draw(base)
-    testata(d, 3, "STESSA BUCA")
-    titolo(d, (60, 120), [("ALTRO DIP.", NAVY)], 110)
-    bw, bh, by = 450, 760, 320
+    testata(d, 3, "LE VARIANTI")
+    titolo(d, (60, 110), [("ABBIAMO INSERITO VARIANTI", NAVY), ("DOVE FACEVA PIÙ FATICA.", ARANCIO)], 70)
+    bw, bh, by = 450, 720, 300
     xs = [70, 560]
     for x in xs:
         cornice(base, x, by, bw, bh)
-    for x, lab, col in [(xs[0], "PRIMA", GRIGIO), (xs[1], "OGGI", ARANCIO)]:
-        d.rectangle((x, by + bh + 22, x + 190, by + bh + 88), fill=col)
-        d.text((x + 95, by + bh + 55), lab, font=F(ANTON, 44), fill="white", anchor="mm")
-    nota(d, (xs[0], by + bh + 108), "aperto e instabile", 44, GRIGIO)
-    nota(d, (xs[1], by + bh + 108), "compatto, solidità\nscapolare", 44, NAVY)
+    for x, lab in [(xs[0], "FERMO IN BUCA"), (xs[1], "LOOP IN OVERLOADING")]:
+        d.text((x, by + bh + 26), lab, font=F(ANTON, 46), fill=NAVY)
+    nota(d, (xs[0], by + bh + 90), "fermo, niente rimbalzo:\nla spalla sotto il gomito", 40, NAVY)
+    nota(d, (xs[1], by + bh + 90), "migliora la parte\nfinale della chiusura", 40, NAVY)
+    fr = frames("fermo", bw, bh)
+    BUCA, STOP = int(0.9 * FPS), int(1.3 * FPS)      # fotogramma della buca e durata del fermo (fatto in montaggio)
+    seq = list(range(BUCA)) + [BUCA] * STOP + list(range(BUCA, len(fr)))
+    EY, SY = EYS
 
     def draw(im, d, t, k):
-        im.paste(vid("prima", bw, bh, k), (xs[0], by))
-        im.paste(vid("gara", bw, bh, k), (xs[1], by))
-    render(3, base, 4.8, draw)
+        j = seq[k % len(seq)]
+        im.paste(fr[j], (xs[0], by))
+        im.paste(vid("loop", bw, bh, k), (xs[1], by))
+        if j == BUCA:
+            y = by + bh * EY
+            tratteggio(d, (xs[0] + 10, y), (xs[0] + bw - 10, y), (255, 255, 255), 5)
+            d.text((xs[0] + bw - 16, y - 10), "gomito", font=F(INTER.format("Bold"), 24), fill="white", anchor="rb")
+            sx, sy = xs[0] + bw * SY[0], by + bh * SY[1]
+            d.ellipse((sx - 18, sy - 18, sx + 18, sy + 18), outline=ARANCIO, width=5)
+            d.text((sx, sy + 26), "spalla", font=F(INTER.format("Bold"), 24), fill=ARANCIO, anchor="ma")
+            etichetta_reel(d, (xs[0] + 16, by + 20), "FERMO", ARANCIO, 32)
+    render(3, base, len(seq) / FPS * 2, draw)
 
 
 # ---------- 4. PROGRAMMAZIONE ----------
@@ -224,16 +277,22 @@ def s4():
     base = carta(); d = ImageDraw.Draw(base)
     testata(d, 4, "LA PROGRAMMAZIONE")
     titolo(d, (60, 120), [("DAI CARICHI LEGGERI", NAVY), ("ALLA GARA.", ARANCIO)], 86)
-    ox, oy, gw, gh = 130, 760, 840, 380
+    ox, oy, gw, gh = 130, 790, 840, 420
     d.line((ox, oy, ox + gw, oy), fill=INK, width=4); d.line((ox, oy, ox, oy - gh), fill=INK, width=4)
     d.text((ox + gw, oy + 14), "mesi", font=F(INTER.format("SemiBold"), 28), fill=INK, anchor="ra")
     d.text((ox + 10, oy - gh - 40), "carico", font=F(INTER.format("SemiBold"), 28), fill=INK)
-    d.rectangle((ox + 4, oy - gh, ox + 250, oy - 2), fill=(232, 238, 245))
-    nota(d, (ox + 127, oy - 250), "carichi\nleggeri,\ntecnica", 38, NAVY, "ma")
-    pts = [(ox, oy - 70), (ox + 250, oy - 85)]
-    pts += [(ox + 250 + u * (gw - 290), oy - 85 - (u ** 1.5) * (gh - 120)) for u in [q / 40 for q in range(41)]]
+    fasi = [(0, 230, "tecnica,\ncarichi\nleggeri", (232, 238, 245)), (230, 520, "volume", (240, 233, 222)),
+            (520, 800, "intensità", (250, 226, 210))]
+    for a0, a1, lab, col in fasi:
+        d.rectangle((ox + 4 + a0, oy - gh, ox + a1, oy - 2), fill=col)
+        nota(d, (ox + (a0 + a1) / 2, oy - gh + 16), lab, 36, NAVY, "ma")
+    def yv(x):                     # curva: piatta, sale piano nel volume, ripida nell'intensita'
+        if x < 230: return 70 + x * 0.05
+        if x < 520: return 82 + (x - 230) * 0.32
+        return 175 + ((x - 520) / 280) ** 1.4 * 190
+    pts = [(ox + x, oy - yv(x)) for x in range(0, 801, 10)]
     gg = ["L", "M", "M", "G", "V", "S", "D"]
-    gy = 960
+    gy = 990
     tipi = {0: ("PESANTE", NAVY, 2.4), 3: ("LEGGERO", ARANCIO, 3.0), 5: ("A VOLTE", GRIGIO, 3.6)}
 
     def draw(im, d, t, k):
@@ -243,15 +302,14 @@ def s4():
         x, y = pts[m - 1]
         d.ellipse((x - 13, y - 13, x + 13, y + 13), fill=ARANCIO)
         if f >= 1:
-            d.rounded_rectangle((x - 300, y - 92, x - 20, y - 28), 12, fill=NAVY)
-            d.text((x - 160, y - 60), "STREET 4 · 97,5", font=F(ANTON, 40), fill="white", anchor="mm")
+            d.rounded_rectangle((x - 320, y + 30, x - 40, y + 94), 12, fill=NAVY)
+            d.text((x - 180, y + 62), "STREET 4 · 97,5", font=F(ANTON, 40), fill="white", anchor="mm")
         for j, g in enumerate(gg):
             gx = 70 + j * 136
             on = j in tipi and t >= tipi[j][2]
             col = tipi[j][1] if on else "white"
             if j == 5 and on:
                 d.rounded_rectangle((gx, gy, gx + 116, gy + 150), 18, outline=GRIGIO, width=4, fill=(236, 238, 242))
-                tratteggio(d, (gx + 10, gy + 6), (gx + 106, gy + 6), GRIGIO, 3, 8)
             else:
                 d.rounded_rectangle((gx, gy, gx + 116, gy + 150), 18, outline=INK, width=3, fill=col)
             d.text((gx + 58, gy + 22), g, font=F(ANTON, 58), fill="white" if on and j != 5 else INK, anchor="ma")
@@ -259,7 +317,7 @@ def s4():
                 d.text((gx + 58, gy + 120), tipi[j][0], font=F(INTER.format("Bold"), 17),
                        fill="white" if j != 5 else GRIGIO, anchor="mm")
         if t >= 2.4:
-            nota(d, (70, gy + 175), "un dip pesante e uno leggero, a volte anche un terzo", 42, NAVY)
+            nota(d, (70, gy + 172), "un dip pesante e uno leggero, a volte anche un terzo", 42, NAVY)
     render(4, base, 6.0, draw)
 
 
@@ -271,7 +329,7 @@ def s5():
     d.text((64, 238), "Fino a 3 panche a settimana, anche con la board.", font=F(INTER.format("SemiBold"), 34), fill=INK)
     bx, by, bw, bh = 70, 330, 520, 760
     cornice(base, bx, by, bw, bh)
-    cx0, cy0 = 640, 1060                      # mini grafico settimane
+    cx0, cy0 = 640, 1060
     d.line((cx0, cy0, cx0 + 380, cy0), fill=INK, width=3)
     nota(d, (cx0, 360), "progressione\nnelle settimane,", 44, NAVY)
     nota(d, (cx0, 470), "poi scarico\nvicino alla gara", 44, ARANCIO)
@@ -284,64 +342,53 @@ def s5():
             if f <= 0:
                 continue
             x = cx0 + 10 + j * 62
-            col = ARANCIO if j == 5 else NAVY
-            d.rectangle((x, cy0 - hh * f, x + 44, cy0), fill=col)
+            d.rectangle((x, cy0 - hh * f, x + 44, cy0), fill=ARANCIO if j == 5 else NAVY)
         if t > 2.6:
             d.text((cx0 + 10 + 5 * 62 + 22, cy0 + 14), "scarico", font=F(INTER.format("Bold"), 20), fill=ARANCIO, anchor="ma")
             nota(d, (cx0, 640), "per il transfer\nsul dip", 50, NAVY)
     render(5, base, 6.0, draw)
 
 
-# ---------- 6. VARIANTI ----------
+# ---------- 6. GARA + CTA ----------
+def segnalibro(d, x, y, fill):
+    """icona segnalibro: f=0 vuoto, 1 pieno (si riempie dal basso)"""
+    w, h = 54, 72
+    poly = [(x, y), (x + w, y), (x + w, y + h), (x + w / 2, y + h - 20), (x, y + h)]
+    if fill > 0:
+        top = y + h * (1 - fill)
+        m = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(m).polygon(poly, fill=255)
+        ImageDraw.Draw(m).rectangle((0, 0, W, top), fill=0)
+        d._image.paste(ARANCIO, (0, 0, W, H), m)
+    d.line(poly + [poly[0]], fill=NAVY, width=5, joint="curve")
+
+
 def s6():
     base = carta(); d = ImageDraw.Draw(base)
-    testata(d, 6, "LE VARIANTI")
-    titolo(d, (60, 120), [("DOVE FACEVA PIÙ FATICA.", NAVY)], 80)
-    bw, bh, by = 450, 720, 300
-    xs = [70, 560]
-    for x in xs:
-        cornice(base, x, by, bw, bh)
-    for x, lab in [(xs[0], "FERMO IN BUCA"), (xs[1], "LOOP IN OVERLOADING")]:
-        d.text((x, by + bh + 26), lab, font=F(ANTON, 46), fill=NAVY)
-    nota(d, (xs[0], by + bh + 90), "fermo, niente rimbalzo:\nla spalla sotto il gomito", 40, NAVY)
-    nota(d, (xs[1], by + bh + 90), "migliora la parte\nfinale della chiusura", 40, NAVY)
-    EY = 0.21      # altezza del gomito in buca nel riquadro del fermo (frazione), verificata sul fotogramma
-
-    def draw(im, d, t, k):
-        im.paste(vid("fermo", bw, bh, k), (xs[0], by))
-        im.paste(vid("loop", bw, bh, k), (xs[1], by))
-        tc = (k % len(frames("fermo", bw, bh))) / FPS
-        if 0.55 < tc < 3.0:                    # durante il fermo: linea tratteggiata all'altezza del gomito
-            y = by + bh * EY
-            tratteggio(d, (xs[0] + 10, y), (xs[0] + bw - 10, y), (255, 255, 255), 5)
-            etichetta_reel(d, (xs[0] + 16, by + 20), "FERMO", ARANCIO, 32)
-            d.text((xs[0] + bw - 16, y - 12), "gomito", font=F(INTER.format("Bold"), 24), fill="white", anchor="rb")
-    render(6, base, 6.8, draw)
-
-
-# ---------- 7. GARA + CTA ----------
-def s7():
-    base = carta(); d = ImageDraw.Draw(base)
-    testata(d, 7, "IN GARA")
+    testata(d, 6, "IN GARA")
     titolo(d, (60, 120), [("IN GARA.", NAVY)], 110)
-    nota(d, (64, 262), "Salvalo e usalo per la tua programmazione.", 46, ARANCIO)
-    bx, by, bw, bh = 300, 360, 480, 600
+    nota(d, (64, 262), "Salvalo e usalo per la tua\nprogrammazione.", 46, ARANCIO)
+    bx, by, bw, bh = 300, 400, 480, 560
     cornice(base, bx, by, bw, bh)
 
     def draw(im, d, t, k):
         im.paste(vid("gara_cta", bw, bh, k), (bx, by))
+        segnalibro(d, 900, 268, ease((t % 2.4 - 0.4) / 0.8))
         s = 1 + 0.03 * math.sin(t * 2 * math.pi / 1.2)
         bw2, bh2 = 760 * s, 110 * s
-        cx, cy = W / 2, 1105
+        cx, cy = W / 2, 1090
         d.rounded_rectangle((cx - bw2 / 2, cy - bh2 / 2, cx + bw2 / 2, cy + bh2 / 2), 26, fill=NAVY)
         d.text((cx, cy), "COMMENTA  DIP", font=F(ANTON, int(58 * s)), fill="white", anchor="mm")
         dy = 10 * math.sin(t * 2 * math.pi / 0.9)
-        freccia(d, (900, 1010 + dy - 40), (cx + bw2 / 2 - 20, cy - bh2 / 2 - 8 + dy / 2), 0.3)
-        nota(d, (cx, 1185), "e ti mando le varianti che abbiamo usato", 42, INK, "ma")
-    render(7, base, 4.8, draw)
+        freccia(d, (900, 1000 + dy - 40), (cx + bw2 / 2 - 20, cy - bh2 / 2 - 8 + dy / 2), 0.3)
+        d.text((cx, 1168), "e ti mando le varianti che abbiamo usato", font=F(INTER.format("Bold"), 38), fill=NAVY, anchor="ma")
+    render(6, base, 4.8, draw)
 
 
-for i, fn in enumerate([s1, s2, s3, s4, s5, s6, s7], 1):
+EYS = (0.21, (0.36, 0.27))   # fermo: altezza del gomito e posizione della spalla (frazioni del riquadro), verificate
+
+
+for i, fn in enumerate([s1, s2, s3, s4, s5, s6], 1):
     if not ONLY or i in ONLY:
         fn()
 ims = [Image.open(f"{OUT}/slide_{i}.png") for i in range(1, N + 1) if os.path.exists(f"{OUT}/slide_{i}.png")]
