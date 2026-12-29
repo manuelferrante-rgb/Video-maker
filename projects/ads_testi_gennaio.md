@@ -10,7 +10,9 @@ File in `out/ads/finali/` (consegnati in chat il 29/12). Tutti senza musica, voc
 | 5_massimale_trazioni_dm.mp4 (7,8 s, muto) | FREDDO | Dimmi il tuo massimale di trazioni. Sii onesto. Scrivimelo in DM: ti rispondo io e ti dico da dove partirei. | Quanto fai di trazioni? | Il mio massimale è... |
 | 6_muscleup_nico_err.mp4 (15,6 s) | FREDDO | Nico aveva gia' fatto 28 kg di muscle up in gara. Questa volta e' nullo: guarda la tirata. Scrivimi MUSCLE UP e ti mando gratis il mio programma muscle up. | Programma muscle up gratis | MUSCLE UP |
 | 7_caldo_inizia_qui.mp4 (21,6 s) | CALDO | Alleno 100+ atleti, da intermedi ad avanzati, fino alla gara. Mandami un video della tua alzata: ti dico cosa cambierei. Scrivimi ANALISI. | Scrivimi ANALISI | ANALISI |
-| 8_caldo_analisi_feed.jpg / _storie.jpg | CALDO | stesso testo di Inizia qui | Ti guardo l'alzata | ANALISI |
+| 8a_caldo_correzione_video (feed + storie) | CALDO | Mandami un video della tua alzata: la guardo io, ripetizione per ripetizione, e ti scrivo cosa cambiare dalla prossima serie. Scrivimi ANALISI. | Ti guardo l'alzata | ANALISI |
+| 8b_caldo_analisi_squat (feed + storie) | CALDO | Bilanciere, profondita', appoggio: e' quello che guardo quando mi mandi un video. Squat, panca, trazioni o dip: scrivimi ANALISI e mandami il tuo. | Ti guardo l'alzata gratis | ANALISI |
+| 8c_caldo_analisi_trazioni (feed + storie) | CALDO | Presa, gomiti, traiettoria: e' quello che guardo nelle tue trazioni. Mandami un video di lato: scrivimi ANALISI. | Ti guardo le trazioni gratis | ANALISI |
 Saluto del modello di messaggio (uguale per tutte): "Ciao! Sono Manuel 💪 Scrivimi la parola del video e ti rispondo io, di solito entro qualche ora."
 Bottone: "Invia messaggio". 
 ## Risposte in DM (link del SINGOLO PDF, mai della cartella)
@@ -22,3 +24,5 @@ Bottone: "Invia messaggio".
 - Massimale: "Bel numero 💪 Quanto pesi e da quanto ti alleni? Ti dico da dove partirei per alzarlo." -> poi TRAZIONI o STREET.
 - ANALISI: "Mandami un video di lato della tua alzata (anche una serie di allenamento): te lo guardo e ti dico cosa cambierei."
 Dopo il PDF, appena rispondono: "Se vuoi mandami un video di lato, ti dico cosa cambierei." -> analisi -> coaching.
+
+CALDO: 4 inserzioni nello stesso gruppo (Inizia qui + 8a + 8b + 8c). In ogni inserzione immagine carica la versione feed e quella storie (Meta usa quella giusta per posizionamento).

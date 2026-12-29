@@ -109,39 +109,69 @@ def prop_c():
 
 
 # D) Cosa guardo nella tua alzata: squat vero con i punti dell'analisi (stile GoodLift)
-def prop_d():
-    src = Image.open(f"{F}/sq_bot.png").convert("RGB")
-    oy = -650
+def analisi(file, cy, pts, linea, titolo, sotto, riga, lato="sx", fs=62):
+    """Foto vera con i punti numerati dell'analisi (stile GoodLift). pts in coordinate del fotogramma 1080x1920."""
+    src = Image.open(f"{F}/{file}").convert("RGB")
     img = Image.new("RGB", (W, H), NAVY)
-    img.paste(src.crop((0, 650, 1080, 1710)), (0, 0))  # 1060 di foto
+    img.paste(src.crop((0, cy, 1080, cy + 1060)), (0, 0))
     g = Image.linear_gradient("L").rotate(180).resize((W, 260))
     img.paste(Image.new("RGB", (W, 260), NAVY), (0, 0), g.point(lambda v: int(v * 0.8)))
     sfuma(img, 900, 160)
     d = ImageDraw.Draw(img, "RGBA")
-    pts = [((794, 994 + oy), "BILANCIERE"), ((660, 1330 + oy), "PROFONDITÀ"), ((625, 1600 + oy), "APPOGGIO")]
-    for y0 in range(994 + oy + 40, 1600 + oy - 30, 36):
-        d.line((794, y0, 794, y0 + 18), fill=(255, 255, 255, 230), width=5)
+    (lx0, ly0), (lx1, ly1) = linea  # tratteggio verticale (traiettoria)
+    for y0 in range(ly0 - cy, ly1 - cy, 36):
+        d.line((lx0, y0, lx1, y0 + 18), fill=(255, 255, 255, 230), width=5)
     for (px, py), lab in pts:
+        py -= cy
         d.ellipse((px - 34, py - 34, px + 34, py + 34), outline=ARANCIO, width=7)
         d.ellipse((px - 8, py - 8, px + 8, py + 8), fill=ARANCIO)
     for i, ((px, py), lab) in enumerate(pts, 1):
-        lx, ly = 40, py - 23
+        py -= cy
         f = font(FB, 32)
         tw = d.textlength(lab, font=f)
+        lx = 40 if lato == "sx" else int(W - 40 - 46 - tw - 28)
+        ly = py - 23
         d.rectangle((lx, ly, lx + 46, ly + 46), fill=ARANCIO)
         d.text((lx + 23, ly + 23), str(i), font=font(FB, 30), fill="white", anchor="mm")
         d.rectangle((lx + 46, ly, lx + 46 + tw + 28, ly + 46), fill=NERO)
         d.text((lx + 60, ly + 23), lab, font=f, fill="white", anchor="lm")
     logo(img, 36)
-    box(d, W / 2, 150, "COSA GUARDO NELLA TUA ALZATA", 54, NERO)
-    y = box(d, W / 2, 1040, "TI GUARDO L'ALZATA GRATIS", 62, ARANCIO)
-    d.text((W / 2, y + 20), "Mandami un video di lato: squat, panca, trazioni o dip", font=font(FS, 36),
-           fill=AVORIO, anchor="ma")
+    box(d, W / 2, 150, titolo, 54, NERO)
+    y = box(d, W / 2, 1040, sotto, fs, ARANCIO)
+    d.text((W / 2, y + 20), riga, font=font(FS, 36), fill=AVORIO, anchor="ma")
     cta(d, y + 84)
     return img
 
 
-for k, fn in zip("ABCD", [prop_a, prop_b, prop_c, prop_d]):
-    p = f"{OUT}/proposta_{k}.jpg"
-    fn().save(p, quality=93)
-    print(p)
+# D) squat 200: bilanciere, profondita', appoggio
+def prop_d():
+    return analisi("sq_bot.png", 650, [((794, 994), "BILANCIERE"), ((660, 1330), "PROFONDITÀ"), ((625, 1600), "APPOGGIO")],
+                   ((794, 1034), (794, 1570)), "COSA GUARDO NELLA TUA ALZATA", "TI GUARDO L'ALZATA GRATIS",
+                   "Mandami un video di lato: squat, panca, trazioni o dip")
+
+
+# E) trazioni (IMG_9853): presa, gomiti, traiettoria verticale (29/12, richiesta di Manuel)
+def prop_e():
+    return analisi("tzb_0.93.png", 300, [((630, 570), "PRESA"), ((365, 840), "GOMITI"), ((590, 1180), "TRAIETTORIA")],
+                   ((590, 640), (590, 1330)), "COSA GUARDO NELLE TUE TRAZIONI", "TI GUARDO LE TRAZIONI GRATIS",
+                   "Mandami un video di lato della tua trazione", lato="dx", fs=56)
+
+
+def verticale(img):
+    """9:16 per storie/reels: la 4:5 al centro (y 285-1635) su fondo sfocato della stessa immagine."""
+    bg = Image.new("RGB", (W, 1920), NAVY)  # fondo pieno: lo sfocato mostrava i riquadri arancio fantasma
+    top = img.crop((0, 0, W, 300)).resize((W, 300)).filter(ImageFilter.GaussianBlur(30))
+    bg.paste(ImageEnhance.Brightness(top).enhance(0.5), (0, 0))
+    g = Image.linear_gradient("L").resize((W, 300))
+    bg.paste(Image.new("RGB", (W, 300), NAVY), (0, 0), g)
+    bg.paste(img, (0, 285))
+    return bg
+
+
+if __name__ == "__main__":
+    scelte = {"A": prop_a, "B": prop_b, "C": prop_c, "D": prop_d, "E": prop_e}
+    for k in (sys.argv[2:] or scelte):
+        im = scelte[k]()
+        im.save(f"{OUT}/proposta_{k}.jpg", quality=93)
+        verticale(im).save(f"{OUT}/proposta_{k}_storie.jpg", quality=93)
+        print(f"{OUT}/proposta_{k}.jpg")

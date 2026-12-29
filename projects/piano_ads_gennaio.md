@@ -222,3 +222,5 @@ ads: tecnico, apre sull'alzata con NULLO, ha gia' la CTA "Commenta MUSCLE UP" da
 programma muscle up; taglio prima di "Commenta" (~12,7 s ASR). nico_mu (23 s, racconto della gara con "nel prossimo
 reel") e' troppo lungo e rimanda a un altro video: solo se l'organico va molto meglio.
 Punto 0 (accesso ai messaggi IG + account collegato) fatto da Manuel il 29/12.
+
+Immagini CALDO scelte da Manuel 29/12: A (correzione video al portatile), D (squat con i punti dell'analisi), E (stesso stile sulle trazioni, IMG_9853 a 0,93 s). `projects/ads_immagini_proposte.py <fotogrammi> A D E`. FREDDO: 6 video (aggiunto muscle up nico_err). Partenza programmata 7/1.
