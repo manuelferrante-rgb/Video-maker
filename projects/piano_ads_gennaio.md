@@ -8,12 +8,12 @@ squat e soprattutto STREET 4 completo. Questa tabella SOSTITUISCE le creativita'
 | 1 | Tira giu' la sbarra (27/11) | TRAZIONI | Protocollo TRAZIONI 12 settimane | FREDDO |
 | 2 | Panca "Il bilanciere non scende dritto" (02/12) | PANCA | Programma Panca accumulo 8 settimane | FREDDO |
 | 3 | Squat 230 "Michael Jackson" (18/12) | SQUAT | Programma Squat 8 settimane | FREDDO |
-| 4 | Gara Nico/Elia "A questo servono le gare" (17/12) | STREET | Street 4 (8 settimane, muscle up/trazioni/dip/squat) | FREDDO |
+| 4 | Dip "Spingi contro le parallele" +100 KG (09/12, 3,6K, 15 salvataggi) | STREET | Street 4 (8 settimane, muscle up/trazioni/dip/squat) | FREDDO |
 | 5 | Massimale squat "Scrivimelo in DM" (PRONTO, `out/ads/massimale_squat_dm/`) | il suo numero | domanda personale, poi Street 4 o Squat | FREDDO |
 | 6 | Inizia qui (10/12) | ANALISI | analisi del video -> coaching | CALDO |
 | 7 | Immagine ANALISI (PRONTA, `out/ads/immagini/`) | ANALISI | analisi del video | CALDO |
 Da caricare: 5 montati (1, 2, 3, 4, 6) cosi' come sono, senza musica. Taglio finale (via domanda/loop) e scheda li
-faccio io. Escono: Elia stacco, infortunio, aria in pancia, carosello risultati (si fa dopo, se serve).
+faccio io. Escono: Elia stacco (il reel del 17/12 "A questo servono le gare" E' quello di Elia, non una gara Nico/Elia: errore corretto 29/12), infortunio, aria in pancia, carosello risultati (si fa dopo, se serve).
 Budget e date invariati (~287 EUR, 7/1-3/2). Street 4 e' in vendita sul sito: regalarlo nelle ads e' una scelta di
 Manuel; in DM si manda il link del singolo PDF, MAI quello della cartella (dentro ci sono anche Street 3 e l'addome
 completo a pagamento).
