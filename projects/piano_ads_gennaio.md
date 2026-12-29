@@ -238,3 +238,4 @@ Colori squat (Manuel 29/12: "non mi piacciono, era HDR"): fotogramma IMG_6947 a 
  8. zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,colorbalance=rs=-0.05:gs=0.03:bs=-0.02:rm=-0.05:gm=0.04,eq=saturation=0.76:contrast=1.1:gamma=0.96:brightness=0.02
  9. zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:param=0.3:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,colorbalance=rm=-0.04:gm=0.04:bm=-0.02:rh=-0.02:gh=0.01,eq=saturation=0.72:contrast=1.08:gamma=0.97
 10. zscale=t=linear:npl=150,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,colorbalance=rs=-0.02:rm=-0.03:gm=0.02:bh=0.02,eq=saturation=0.9:contrast=1.1:gamma=0.95
+Scelta di Manuel: colore 5.
