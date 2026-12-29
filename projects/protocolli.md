@@ -60,3 +60,12 @@ Numeri (serie, %, settimane) PROPOSTI, da confermare da Manuel prima del primo i
    settimana, 4-6 settimane.
 4. DM 3: "Se vuoi mandami un video di lato del tuo stacco (anche una serie pesante di allenamento): te lo guardo e ti
    dico se anche tu perdi la spinta in avanti e dove."
+
+## Programmi caricati il 29/12 in "Protocolli MF" (ads gennaio: link del SINGOLO file, mai della cartella)
+- PANCA: Programma Panca accumulo 8 settimane https://drive.google.com/file/d/1scLE055omapRPlrwV0bFmCMIRER_wUkF/view
+- SQUAT: Programma Squat 8 settimane https://drive.google.com/file/d/1O838gwh-YvTY_jdiY6yBnttQxpHkjKve/view
+- STREET: Street 4 (8 settimane, 4 giorni) https://drive.google.com/file/d/1HIP6ZM7G5OUMMa6vIeyHAVTa16MM69tw/view
+- Altri (non usati nelle ads per ora): Street 3 1_3u54xVpSevWNFnlxPgC5LtIIko2UV9Q, Dip (dippa il tuo peso corporeo)
+  1xT5e6sRkuoWpzqClQcPRO2r-ak_EOifK, Muscle Up 1GCrbjvdQut7XwMK6f-sGNSVBVm0gXX-e.
+Messaggio tipo: "Ecco il programma che ti avevo promesso 💪 <link>. Quanto fai adesso di <alzata>? Cosi' ti dico da
+quale carico partirei."

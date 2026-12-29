@@ -14,14 +14,12 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance
 
 ROOT = "/home/user/video-maker"
 W, H, DUR, FPS = 1080, 1920, 2.5, 30
-OFFERTE = {
+OFFERTE = {  # 29/12 Manuel: solo i protocolli che ha gia' (cartella "Protocolli MF")
     "TRAZIONI": ["e ti mando il mio protocollo", "trazioni: 12 settimane, gratis"],
-    "STACCO": ["e ti mando le 2 varianti", "che uso con i miei atleti"],
-    "PANCA": ["e mandami un video di lato:", "ti dico cosa cambierei"],
-    "SQUAT": ["e mandami un video di lato:", "ti dico cosa cambierei"],
+    "PANCA": ["e ti mando il mio programma", "panca: 8 settimane, gratis"],
+    "SQUAT": ["e ti mando il mio programma", "squat: 8 settimane, gratis"],
+    "STREET": ["e ti mando Street 4: il mio", "programma completo di 8 settimane"],
     "ANALISI": ["e mandami un video della tua", "alzata: te la guardo io"],
-    "RINFORZO": ["e ti mando la guida con gli", "esercizi che ho usato io"],
-    "ADDOME": ["e ti mando la guida base", "che uso prima dei carichi pesanti"],
 }
 ARANCIO, NERO, AVORIO = (232, 102, 44), (12, 12, 12), (242, 238, 227)
 FB = "/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf"

@@ -1,4 +1,27 @@
 # Piano ads gennaio 2027 - VERSIONE DEFINITIVA (29/12/2026, chat ads)
+
+## AGGIORNAMENTO 29/12 pomeriggio (Manuel): solo i protocolli che ci sono, meno cose
+Manuel: niente nuovi protocolli, stacco fuori (non e' il suo punto forte), niente RINFORZO; puntare su trazioni, panca,
+squat e soprattutto STREET 4 completo. Questa tabella SOSTITUISCE le creativita' e le offerte piu' sotto.
+| # | Reel (montato senza musica da caricare) | Parola | Regalo in DM (cartella "Protocolli MF") | Campagna |
+|---|---|---|---|---|
+| 1 | Tira giu' la sbarra (27/11) | TRAZIONI | Protocollo TRAZIONI 12 settimane | FREDDO |
+| 2 | Panca "Il bilanciere non scende dritto" (02/12) | PANCA | Programma Panca accumulo 8 settimane | FREDDO |
+| 3 | Squat 230 "Michael Jackson" (18/12) | SQUAT | Programma Squat 8 settimane | FREDDO |
+| 4 | Gara Nico/Elia "A questo servono le gare" (17/12) | STREET | Street 4 (8 settimane, muscle up/trazioni/dip/squat) | FREDDO |
+| 5 | Massimale squat "Scrivimelo in DM" (PRONTO, `out/ads/massimale_squat_dm/`) | il suo numero | domanda personale, poi Street 4 o Squat | FREDDO |
+| 6 | Inizia qui (10/12) | ANALISI | analisi del video -> coaching | CALDO |
+| 7 | Immagine ANALISI (PRONTA, `out/ads/immagini/`) | ANALISI | analisi del video | CALDO |
+Da caricare: 5 montati (1, 2, 3, 4, 6) cosi' come sono, senza musica. Taglio finale (via domanda/loop) e scheda li
+faccio io. Escono: Elia stacco, infortunio, aria in pancia, carosello risultati (si fa dopo, se serve).
+Budget e date invariati (~287 EUR, 7/1-3/2). Street 4 e' in vendita sul sito: regalarlo nelle ads e' una scelta di
+Manuel; in DM si manda il link del singolo PDF, MAI quello della cartella (dentro ci sono anche Street 3 e l'addome
+completo a pagamento).
+Testi nuovi: PANCA "...Scrivimi PANCA e ti mando gratis il mio programma panca di 8 settimane." / SQUAT "230 kg di
+squat e non parto mai dritto come un palo. Scrivimi SQUAT e ti mando gratis il mio programma squat di 8 settimane." /
+STREET "Muscle up, trazioni, dip e squat: il programma che uso con i miei atleti in gara. Scrivimi STREET e ti mando
+Street 4, 8 settimane, gratis." / Titoli: "Programma panca gratis", "Programma squat gratis", "Street 4 gratis".
+
 Sostituisce le proposte del 18/12 (in fondo, come storico). Le ads si AGGIUNGONO all'organico (priorita' 18/12).
 
 ## In breve
