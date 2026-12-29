@@ -224,3 +224,5 @@ reel") e' troppo lungo e rimanda a un altro video: solo se l'organico va molto m
 Punto 0 (accesso ai messaggi IG + account collegato) fatto da Manuel il 29/12.
 
 Immagini CALDO scelte da Manuel 29/12: A (correzione video al portatile), D (squat con i punti dell'analisi), E (stesso stile sulle trazioni, IMG_9853 a 0,93 s). `projects/ads_immagini_proposte.py <fotogrammi> A D E`. FREDDO: 6 video (aggiunto muscle up nico_err). Partenza programmata 7/1.
+Colori squat (Manuel 29/12: "non mi piacciono, era HDR"): fotogramma IMG_6947 a 28,2 s rifatto con tonemap hable npl=100
++ colorbalance verso il verde/meno rosso + saturazione 0,72 (versione 4 del confronto `out/ads/immagini/squat_colori_confronto.jpg`).
