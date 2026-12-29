@@ -217,3 +217,8 @@ Nel CALDO: 2 video (Inizia qui, Elia) + queste 3 immagini; Meta sposta il budget
 Drive "Ads Gennaio" (1cudDoaYNsHc1xcW5M79IQIi7N6J5cYQi): le 9 creativita' finali (dimensioni verificate uguali ai file
 di `out/ads/finali/`) + nico_mu / nico_err (muscle up, da adattare il 14/1 in base all'organico). Manuel crea le campagne
 a mano il 30/12 con partenza programmata: FREDDO 7/1, CALDO 14/1.
+Muscle up (visti 29/12): nico_err (16 s, "Guarda la tirata", errore tecnico + 2 esercizi) e' il candidato migliore per le
+ads: tecnico, apre sull'alzata con NULLO, ha gia' la CTA "Commenta MUSCLE UP" da coprire con "SCRIVIMI MUSCLE UP" +
+programma muscle up; taglio prima di "Commenta" (~12,7 s ASR). nico_mu (23 s, racconto della gara con "nel prossimo
+reel") e' troppo lungo e rimanda a un altro video: solo se l'organico va molto meglio.
+Punto 0 (accesso ai messaggi IG + account collegato) fatto da Manuel il 29/12.
