@@ -786,6 +786,15 @@ la guida base. Controlli programmati: 24/12 18:30, 20:30, 23:00; 25/12 11:00, 13
 deve rispondere dall'app a quei commenti (una sola risposta privata per commento). Recap insight la sera del 25/12.
 Trial: si lasciano nei trial (archiviare non evita il conflitto "contenuto simile").
 
+## Insight 29/12: Dip Nico V2 (rimontato, trial 28/12 ore 18, ~25 s) - dopo ~18 ore
+1.270 views, 1.119 persone, media 8 s, al netto di Manuel 12 like, 0 commenti DIP, 0 repost, 1 salvataggio, 4 visite,
+0 follow; 99,8% non follower; 25-34 48,7%, 18-24 32,8%, 35-44 11,8%; uomini 98,8%. Curva: meta' persi entro ~3 s.
+Stesso tetto della V1 (1.295 views, 0 commenti): il rimontaggio non ha cambiato niente perche' resta lungo (~25 s) e
+la CTA "Commenta DIP" arriva quando guarda pochissimo. Tema Nico dip chiuso come trial. Nella stessa settimana il trial
+"Dimmi il tuo massimale" (7 s, la domanda E' il reel) ha fatto 8.500 views e ~85 commenti: per i commenti la domanda
+deve stare a schermo dal primo secondo, non in fondo a un racconto.
+Reel trial "massimale di trazioni" (26/12): messo nel FEED e fissato in alto da Manuel (28/12).
+
 ## Ads gennaio 2027 (chat ads, 29/12) - piano definitivo in `projects/piano_ads_gennaio.md`
 FREDDO 7/1-3/2 8 EUR/giorno (5 reel tecnici adattati + "Dimmi il tuo massimale di squat... Scrivimelo in DM") + CALDO
 14/1-3/2 3 EUR/giorno (gara, Inizia qui, Elia, immagine ANALISI, carosello risultati): ~287 EUR, obiettivo Messaggi.
