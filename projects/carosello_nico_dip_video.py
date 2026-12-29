@@ -382,7 +382,7 @@ def s6():
 
     def draw(im, d, t, k):
         im.paste(vid("gara_cta", bw, bh, k), (bx, by))
-        segnalibro(d, 900, 268, 1.0 if (t % 1.6) < 0.8 else 0.0)   # si riempie di botto e si svuota
+        segnalibro(d, 900, 268, 1.0 if t >= 2.0 else 0.0)   # vuoto, dopo 2 s pieno di botto fino alla fine
         s = 1 + 0.03 * math.sin(t * 2 * math.pi / 1.2)
         bw2, bh2 = 760 * s, 110 * s
         cx, cy = W / 2, 1090
