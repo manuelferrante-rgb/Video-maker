@@ -174,6 +174,8 @@ def s1():
 
     def draw(im, d, t, k):
         im.paste(vid("gara", bw, bh, k), (bx, by))
+        if k == 0:
+            t = 3.0      # primo fotogramma = tutto scritto: e' quello che Instagram usa come anteprima nel feed
         g = 0.5 + 0.5 * math.sin(t * 2 * math.pi / 1.6)
         im.paste(Image.new("RGB", (W, 260), (255, 170, 110)), (0, 160), glow.point(lambda v: int(v * 0.85 * g)))
         d.text((60, 260), "97,5 KG", font=F(ANTON, 150), fill=tuple(int(c + (255 - c) * 0.18 * g) for c in ARANCIO), anchor="ls")
