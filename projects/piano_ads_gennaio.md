@@ -239,3 +239,6 @@ Colori squat (Manuel 29/12: "non mi piacciono, era HDR"): fotogramma IMG_6947 a 
  9. zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:param=0.3:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,colorbalance=rm=-0.04:gm=0.04:bm=-0.02:rh=-0.02:gh=0.01,eq=saturation=0.72:contrast=1.08:gamma=0.97
 10. zscale=t=linear:npl=150,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,colorbalance=rs=-0.02:rm=-0.03:gm=0.02:bh=0.02,eq=saturation=0.9:contrast=1.1:gamma=0.95
 Scelta di Manuel: colore 5.
+Check finale Drive 29/12 sera: 7 video + TESTI.md identici ai file finali; immagini rinominate dal telefono:
+IMG_0277/0278 = correzione video feed/storie, IMG_0280/0281 = trazioni feed/storie, IMG_0282/0284 = squat feed/storie
+(colore 5). Tutto pronto per Meta: FREDDO dal 7/1, CALDO dal 14/1.
