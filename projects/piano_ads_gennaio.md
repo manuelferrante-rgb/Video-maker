@@ -1,4 +1,122 @@
-# Piano ads gennaio 2027 (analisi del 18/12/2026)
+# Piano ads gennaio 2027 - VERSIONE DEFINITIVA (29/12/2026, chat ads)
+Sostituisce le proposte del 18/12 (in fondo, come storico). Le ads si AGGIUNGONO all'organico (priorita' 18/12).
+
+## In breve
+| | FREDDO (persone nuove) | CALDO (chi conosce gia' Manuel) |
+|---|---|---|
+| Date | gio 7/1 -> mer 3/2 (28 giorni) | gio 14/1 -> mer 3/2 (21 giorni) |
+| Budget | 8 EUR/giorno = ~224 EUR | 3 EUR/giorno = ~63 EUR |
+| Obiettivo Meta | Interazione -> Messaggi (Instagram Direct) | Interazione -> Messaggi (Instagram Direct) |
+| Creativita' | 6 video (5 reel adattati + massimale squat) | 3 video + 2 immagini |
+| TOTALE | | **~287 EUR in 4 settimane** |
+Partenza dopo l'Epifania (CPM bassi, "buoni propositi"). Si crea tutto in Gestione inserzioni, mai da "Metti in evidenza".
+
+## Scoperta importante (29/12): i reel migliori vanno RIESPORTATI senza musica
+L'API di Instagram non da' il video dei reel con musica della libreria (o lo da' senza audio: niente voce). Tutti i
+reel migliori hanno la musica di IG. Quindi le creativita' si fanno dai montati dell'editor (che escono SENZA musica,
+la musica la mette Manuel su IG): Manuel li carica nella cartella Drive "montati" (1CQ_3Nnt_mpPjLTmcc--1Dagis5yhmkOC).
+Nessuna musica con copyright nelle ads; i video restano con la sola voce (Meta in Gestione inserzioni permette di
+aggiungere un brano della sua libreria commerciale: facoltativo, volume basso).
+
+## Come si adatta un reel per le ads (uguale per tutti)
+1. Si tiene il reel fino alla fine del concetto chiave (dove la media visione organica e' 8-10 s), max ~11 s.
+2. Si TAGLIANO: domanda finale organica ("Tu come le fai?", "Tu lo sapevi?"), CTA vecchie, frase-ponte del loop.
+3. In coda 2,5 s di SCHEDA OFFERTA: "SCRIVIMI <PAROLA>" + offerta in una riga + "IN DM" + @_manuelferrante
+   (`projects/ads_scheda_finale.py <montato> <PAROLA> <uscita>`; schede gia' pronte in `out/ads/schede/`).
+4. Loudness -14 LUFS, contact sheet, controllo completo prima dell'invio.
+
+## Offerte e parole chiave (solo regali che esistono davvero)
+| Parola | Regalo subito in DM | Poi |
+|---|---|---|
+| TRAZIONI | Protocollo 70 kg trazione zavorrata (PDF, gia' in "Protocolli MF") | "Quante trazioni fai adesso?" -> video -> analisi |
+| STACCO | Le 2 varianti di Elia (testo in `protocolli.md`, NUMERI DA CONFERMARE da Manuel) | "Dove ti si pianta?" -> video |
+| PANCA / SQUAT | Analisi: "mandami un video di lato, ti dico cosa cambierei" (non c'e' un PDF: niente regali inventati) | risposta personale -> coaching |
+| RINFORZO | Guida RINFORZO dopo l'infortunio (PDF gia' pronto) | "Come ti alleni adesso?" |
+| ANALISI | Analisi del video (CALDO) | -> modulo coaching |
+| (massimale) | Chi scrive i suoi kg riceve una domanda personale (peso, da quanto si allena, obiettivo) | -> parola chiave / analisi |
+Posti limitati SOLO se veri: "a gennaio guardo N alzate" (N lo decide Manuel; proposta 30).
+
+## FREDDO: 6 creativita' (stesso gruppo di inserzioni, Meta sposta il budget sulle migliori)
+| # | Creativita' | Taglio | Scheda | Stato |
+|---|---|---|---|---|
+| F1 | Panca leve "Il bilanciere non scende dritto" (02/12, 10,7K, media 10,3 s) | fino a fine spiegazione delle leve (~10 s) | PANCA | serve il montato |
+| F2 | Tira giu' la sbarra (27/11, 7,1K, salti 30,5%) | fino a "e il dorsale lavora" (~8 s), via "Tu come le fai?" | TRAZIONI | serve il montato (anteprima muta pronta) |
+| F3 | Squat 230 "Michael Jackson" (18/12, 6,6K, 6 condivisioni) | fino alla sagoma + regola (~10 s) | SQUAT | serve il montato |
+| F4 | Elia 180 di stacco (17/12, 31,5% salti, 3 follow) | fino alla risposta con le linee (~11 s) | STACCO | serve il montato + ok numeri varianti |
+| F5 | Infortunio schiena (11/12, 34 salvataggi, 15 commenti) | prima regola + perche' (~10 s) | RINFORZO | serve il montato |
+| F6 | NUOVO "Dimmi il tuo massimale di squat. Sii onesto. Scrivimelo in DM" (squat 200, IMG_6947, 7,8 s) | intero | - (e' gia' la domanda) | PRONTO `out/ads/massimale_squat_dm/` |
+Perche' F6: il massimale trazioni (26/12) e' il record di conversazioni organiche (~85 persone nei commenti, +18
+follower in un giorno). Nelle ads l'obiettivo e' il DM, quindi la scritta chiede di scriverlo in DM (c'e' il bottone
+"Invia messaggio"). Versione "nei commenti" pronta come riserva (`out/ads/massimale_squat_commenti/`). Squat e non
+trazioni perche' il video trazioni (IMG_9853) era stato caricato in chat e qui non c'e'; e cosi' non si ripete il
+contenuto organico. Il dip (`out/massimale_dip/`, esce l'1/1) si aggiunge se l'organico va bene.
+Escono dal piano del 18/12: aria in pancia (doppione dello squat, F3 e' piu' forte), test dei due ganci della panca
+(sostituito dal confronto F1-F5 contro F6: tecnico vs domanda).
+
+Pubblico FREDDO: Italia, 20-45 anni, uomini e donne, Advantage+ pubblico con suggerimenti (powerlifting, calisthenics,
+streetlifting, sollevamento pesi, palestra, bodybuilding). Escludi: follower attuali (pubblico personalizzato
+"follower IG", se disponibile) e clienti. Posizionamenti: solo Instagram (Reels, Storie, Feed, Esplora).
+
+## CALDO: retargeting (dal 14/1)
+Pubblico: chi ha interagito con il profilo IG negli ultimi 60 giorni + chi ha visto almeno il 50% di un video delle
+ads FREDDO; escludi i clienti. Creativita':
+| # | Creativita' | Stato |
+|---|---|---|
+| C1 | Gara Nico/Elia "A questo servono le gare" (17/12, 5K) + scheda ANALISI | serve il montato |
+| C2 | Inizia qui (10/12): chi sono, come lavoro, "Scrivimi ANALISI" | serve il montato senza musica |
+| C3 | Elia 180 versione intera (caso studio) + scheda ANALISI | serve il montato |
+| C4 | Immagine "Ti guardo l'alzata e ti dico cosa cambiare / Scrivimi ANALISI in DM" | PRONTA `out/ads/immagini/` (4:5 e 9:16) |
+| C5 | Carosello "Risultati dei miei atleti" (Jasmin squat 200 col tacco, Nicolo' muscle up +30, Vincenzo stacco 160 a 57 kg, Lorenzo record italiano muscle up, Elia) | da fare: servono 1 foto/video per atleta |
+
+## Testi delle inserzioni (testo principale / titolo)
+- F1 PANCA: "Il bilanciere in panca non scende dritto, e non deve. Ti spiego perche' in 10 secondi. Vuoi sapere come
+  dovrebbe scendere il TUO? Scrivimi PANCA e mandami un video di lato: te lo guardo io." / Titolo: "Scrivimi PANCA"
+- F2 TRAZIONI: "75 kg di zavorra alle trazioni. Non tiro me verso la sbarra: tiro giu' la sbarra. Scrivimi
+  TRAZIONI e ti mando gratis il mio protocollo da 12 settimane." / "Protocollo trazioni gratis"
+- F3 SQUAT: "230 kg di squat e non parto mai dritto come un palo. Scrivimi SQUAT e mandami un video di lato del tuo:
+  ti dico cosa cambierei." / "Scrivimi SQUAT"
+- F4 STACCO: "Elia era fermo a 180 kg di stacco. Il problema non era la forza. Scrivimi STACCO e ti mando le 2 varianti
+  che usiamo per sbloccarlo." / "Scrivimi STACCO"
+- F5 RINFORZO: "Quando la schiena si blocca, fermarsi del tutto e' l'errore piu' comune. Scrivimi RINFORZO e ti mando
+  la guida con gli esercizi che ho usato io. Sempre con l'ok del tuo fisioterapista." / "Guida RINFORZO gratis"
+- F6 MASSIMALE: "Dimmi il tuo massimale di squat. Sii onesto. Scrivimelo in DM: ti rispondo io e ti dico da dove
+  partirei per alzarlo." / "Quanto fai di squat?"
+- CALDO (tutti): "Alleno 100+ atleti, da intermedi ad avanzati, fino alla gara. Mandami un video della tua alzata: ti
+  dico cosa cambierei. Scrivimi ANALISI." / "Scrivimi ANALISI"
+Niente "link in bio", niente toni da venditore, numeri solo quelli veri (CLAUDE.md, atleti fatti fissi).
+
+## Messaggio automatico (modello di messaggio in Gestione inserzioni, uno per inserzione)
+Saluto: "Ciao! Sono Manuel 💪 Scrivimi la parola del video e ti rispondo io, di solito entro qualche ora."
+Domanda rapida = la parola del video (TRAZIONI / PANCA / SQUAT / STACCO / RINFORZO / ANALISI); per F6 "Il mio
+massimale e'...". Le risposte le manda Manuel (testi pronti in `projects/protocolli.md`).
+
+## Come si giudica (controlli mer 14/1 e mer 21/1, poi fine 3/2)
+- Costo per conversazione: buono < 2 EUR, accettabile < 3 EUR. Hook rate (views 3 s / impression) > 30%.
+- Dopo ~10 EUR spesi, una creativita' con costo per conversazione > 2x la media si spegne.
+- Il 21/1: se il costo per conversazione e' < 2 EUR -> +50% sul FREDDO (con l'ok di Manuel).
+- Si segnano: conversazioni, conversazioni in target (intermedi/avanzati con un obiettivo in kg), video ricevuti per
+  l'analisi, candidature al modulo, clienti. Obiettivo realistico: 80-120 conversazioni, 1-3 clienti. Pareggio = 1 cliente.
+
+## Creazione delle campagne
+- Con il token utente di sistema (ads_read + ads_management, passi in `automazione_instagram.md`): le creo io via API,
+  SEMPRE in PAUSA; Manuel controlla in Gestione inserzioni e attiva.
+- Senza token: Manuel le crea a mano. Passi (FREDDO; CALDO uguale con pubblico e date suoi):
+  1. Gestione inserzioni -> Crea -> Interazione -> nome "FREDDO gennaio". Budget della campagna Advantage OFF (budget
+     nel gruppo di inserzioni).
+  2. Gruppo di inserzioni: luogo della conversione "App di messaggistica" -> solo Instagram. Budget giornaliero 8 EUR,
+     inizio 7/1 ore 00:00, fine 3/2. Pubblico come sopra. Posizionamenti manuali: solo Instagram.
+  3. Inserzione: account Instagram @_manuelferrante, "Configurazione manuale", carica il video (F1...F6), testo e
+     titolo dalla tabella, modello di messaggio con saluto e domanda rapida. Ripeti per ogni creativita'.
+  4. Pubblica e controlla che risulti "In revisione"; se si vuole partire il 7/1 basta la data di inizio.
+
+## File
+- `projects/ads_scheda_finale.py` (scheda offerta + aggancio al reel), `projects/ads_immagine_analisi.py` (immagine C4),
+  `projects/massimale_trazioni.py` (F6: `STROKE=3 OUT=out/ads/massimale_squat_dm CTA="Scrivimelo in DM 👇"
+  python3 projects/massimale_trazioni.py src_ads/squat200_cut.mp4 0 7.8 1.2 squat`; il taglio squat200_cut = IMG_6947
+  26,8-30,6 + 32,6-36,6 s, HLG letto come SDR).
+
+---
+# STORICO: piano del 18/12/2026
 
 Richiesta di Manuel: un'ads "fatta bene" a gennaio con i migliori reel organici + un video "come questo" (riferimento:
 video di lucian.stanut del 17/09, alzata pesante da atleta, 546 like) + "Inizia qui". Domanda: budget e durata.

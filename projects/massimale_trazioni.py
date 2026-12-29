@@ -18,11 +18,13 @@ SS = sys.argv[2] if len(sys.argv) > 2 else "0"
 DUR = sys.argv[3] if len(sys.argv) > 3 else "8"
 COVER_T = sys.argv[4] if len(sys.argv) > 4 else "1.0"  # mento sopra la sbarra
 ES = sys.argv[5] if len(sys.argv) > 5 else "trazioni"  # 28/12: stesso formato anche per dip, squat...
-OUT = f"{ROOT}/out/massimale_trazioni" if ES == "trazioni" else f"{ROOT}/out/massimale_{ES}"
+OUT = os.environ.get("OUT") or (f"{ROOT}/out/massimale_trazioni" if ES == "trazioni" else f"{ROOT}/out/massimale_{ES}")
 os.makedirs(OUT, exist_ok=True)
 W, H = 1080, 1920
-TESTO = ["Dimmi il tuo massimale", f"di {ES}. Sii onesto.", "", "Scrivi i kg nei commenti 👇"]  # CTA chiara (Manuel 25/12)
-Y0 = int(os.environ.get("Y0", 1150))  # nel feed 4:5 si vede y ~285-1635; sotto 1500 ci sono caption e nome
+CTA = os.environ.get("CTA", "Scrivi i kg nei commenti 👇")  # ads 29/12: "Scrivimelo in DM 👇" per l'obiettivo Messaggi
+TESTO = ["Dimmi il tuo massimale", f"di {ES}. Sii onesto.", "", CTA]  # CTA chiara (Manuel 25/12)
+Y0 = int(os.environ.get("Y0", 1150))
+STROKE = int(os.environ.get("STROKE", 0))  # ads 29/12: bordo sottile su fondi chiari  # nel feed 4:5 si vede y ~285-1635; sotto 1500 ci sono caption e nome
 
 f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 68)
 txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -35,7 +37,7 @@ for riga in TESTO:
         t = riga[:-1].rstrip() if emoji else riga
         ew = 74 if emoji else 0
         x = W / 2 - ew / 2 - (8 if emoji else 0)
-        dt.text((x, y), t, font=f, fill="white", anchor="ma")
+        dt.text((x, y), t, font=f, fill="white", anchor="ma", stroke_width=STROKE, stroke_fill=(0, 0, 0, 255))
         ds.text((x + 2, y + 3), t, font=f, fill=(0, 0, 0, 230), anchor="ma")
         if emoji:  # Noto Color Emoji esiste solo a 109 px: lo disegno a parte e lo rimpicciolisco
             e = Image.new("RGBA", (136, 128), (0, 0, 0, 0))

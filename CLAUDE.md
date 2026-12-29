@@ -785,3 +785,11 @@ ads di gennaio, sito + GoodLift (anche campagna sponsorizzata per GoodLift), ema
 la guida base. Controlli programmati: 24/12 18:30, 20:30, 23:00; 25/12 11:00, 13:00, 17:00 (+ riepilogo). Manuel NON
 deve rispondere dall'app a quei commenti (una sola risposta privata per commento). Recap insight la sera del 25/12.
 Trial: si lasciano nei trial (archiviare non evita il conflitto "contenuto simile").
+
+## Ads gennaio 2027 (chat ads, 29/12) - piano definitivo in `projects/piano_ads_gennaio.md`
+FREDDO 7/1-3/2 8 EUR/giorno (5 reel tecnici adattati + "Dimmi il tuo massimale di squat... Scrivimelo in DM") + CALDO
+14/1-3/2 3 EUR/giorno (gara, Inizia qui, Elia, immagine ANALISI, carosello risultati): ~287 EUR, obiettivo Messaggi.
+I reel con musica della libreria IG NON si scaricano dall'API con la voce: le creativita' si fanno dai montati senza
+musica (Manuel li carica in Drive "montati"). Adattamento: reel fino al concetto chiave (~8-11 s), via domanda finale e
+loop, + scheda "SCRIVIMI <PAROLA>" (`projects/ads_scheda_finale.py`). Offerte solo con regali veri (TRAZIONI protocollo,
+STACCO varianti, RINFORZO guida; PANCA/SQUAT/ANALISI = analisi del video). Output in `out/ads/`.
