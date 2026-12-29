@@ -51,3 +51,13 @@ CLAUDE.md (tutto, soprattutto le regole del reel, i sottotitoli, le copertine, g
 Funzioni, obiettivo (farla usare: giudizio prima, poi RPE, replay, traiettoria), cosa NON si spinge (coaching,
 programmi, WhatsApp: nessuna ads), link (prova ora, dominio prima delle ads) e piano contenuti/girato:
 `projects/goodlift_piano_lancio.md`. Le frasi su gratis e privacy vanno tenute come le ha scritte Manuel.
+
+## Aggiornamento 29/12 (nuovo brief di Manuel)
+- Dominio ATTIVO: https://manuelferrante.it/goodlift (usare solo questo link).
+- Ordine di cosa mostrare: 1) validita' della rep, 2) biomeccanica (linee, angoli, punto chiave tipo "femore 3° sotto
+  il parallelo", replay con cursore), 3) traiettoria, 4) velocita' e RPE. (Prima RPE era al secondo posto: ora quarto.)
+- Funziona bene: telefono fermo, di lato, corpo intero, un po' di video prima e dopo. Male: da lontano, atleta coperto
+  da giudici/spotter, telefono mosso, video tagliato prima della chiusura. Dal browser di Instagram la fotocamera puo'
+  non partire: dire "apri in Safari o Chrome".
+- Calendario: subito tutorial Telegram 15-20 s (`projects/goodlift_tutorial_telegram.md`); campagna organica Instagram
+  dal 7-10 gennaio; piu' avanti qualche piccola sponsorizzata (non la campagna da 105 EUR proposta il 22/12).

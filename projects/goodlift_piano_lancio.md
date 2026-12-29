@@ -40,7 +40,7 @@ Adesso quello di prova (github.io). Prima delle ads forti si passa a manuelferra
 5. Storie: sondaggio "VALIDA o NO REP?" su un fermo immagine -> il giorno dopo il verdetto + sticker link
    "PROVA GOODLIFT". Sfida settimanale: "mandami il tuo video giudicato da GoodLift", le migliori ricondivise.
 
-## Ads GoodLift (dopo il passaggio al dominio)
+## Ads GoodLift (piu' avanti, piccole: brief 29/12)
 - Campagna separata da quella coaching di gennaio (`piano_ads_gennaio.md`), obiettivo Traffico -> visualizzazioni
   della pagina di destinazione, link diretto all'app.
 - 4 creativita', stesso corpo, cambia il gancio: giudizio ("Valida o no rep?"), RPE ("Quanto ne avevi ancora?"),
