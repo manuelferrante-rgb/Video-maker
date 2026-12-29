@@ -12,7 +12,7 @@ AGGIORNAMENTO 29/12 (nuova chat): carosello collab Nico dip PUBBLICATO da Manuel
   Registrazioni: proposta in chat basata sui top (massimale trazioni 10,9k/228 commenti, squat "palo" 6,6k,
   gare 5k, schiena bloccata 4,8k con 34 salvataggi).
   DECISO da Manuel (29/12): NIENTE dead hang (mai, ne' reel ne' feed). Nuovo format "PERCENTUALE DELLA POPOLAZIONE":
-  Manuel fa ripetizioni (trazioni) e a ogni rep un'animazione basic mostra la % di persone che ci arriva, sempre piu'
+  Manuel fa TRAZIONI A CORPO LIBERO (confermato) e a ogni rep un'animazione basic mostra la % di persone che ci arriva, sempre piu'
   bassa; CTA "A che percentuale appartieni? Scrivilo nei commenti". Percentuali da stime con fonte, non inventate.
   "Come lo faccio io" SI', ma su squat/trazioni/dip/muscle up + panca. STACCO = alzata marginale, mai al centro del
   profilo (anche se il reel stacco e' andato bene). Script da preparare: percentuale, come lo faccio io, sei storto
