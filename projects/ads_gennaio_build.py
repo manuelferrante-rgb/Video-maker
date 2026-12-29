@@ -21,6 +21,8 @@ ADS = {
     "2_dip_100": ("dip_100.mp4", 8.58, "DIP", (160, 300, 920, 500), 6.3, "ti mando il protocollo gratis"),
     "3_panca_traiettoria": ("panca.mp4", 12.26, "PANCA", (150, 258, 960, 342), 7.0, None),
     "4_street_squat_jackson": ("squat_jackson.mp4", 15.21, "STREET", (80, 290, 1000, 480), 12.6, "ti mando Street 4 gratis"),
+    "6_muscleup_nico_err": ("nico_err.mp4", 12.72, "MUSCLE UP", (100, 1340, 980, 1495), 9.55,
+                            "ti mando il programma gratis"),  # 29/12: Manuel ok, il muscle up e' "l'errore"
     "7_caldo_inizia_qui": ("inizia_qui.mp4", 19.03, "ANALISI", None, 0, None),
 }
 

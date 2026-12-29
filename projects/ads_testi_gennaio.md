@@ -8,7 +8,17 @@ File in `out/ads/finali/` (consegnati in chat il 29/12). Tutti senza musica, voc
 | 3_panca_traiettoria.mp4 (14,8 s) | FREDDO | Il bilanciere in panca non scende dritto, e non deve. Scrivimi PANCA e ti mando gratis il mio programma panca di 8 settimane. | Programma panca gratis | PANCA |
 | 4_street_squat_jackson.mp4 (17,7 s) | FREDDO | 230 kg di squat e non parto mai dritto come un palo. Muscle up, trazioni, dip e squat: scrivimi STREET e ti mando Street 4, il programma di 8 settimane che uso con i miei atleti. | Street 4 gratis | STREET |
 | 5_massimale_trazioni_dm.mp4 (7,8 s, muto) | FREDDO | Dimmi il tuo massimale di trazioni. Sii onesto. Scrivimelo in DM: ti rispondo io e ti dico da dove partirei. | Quanto fai di trazioni? | Il mio massimale è... |
+| 6_muscleup_nico_err.mp4 (15,6 s) | FREDDO | Nico aveva gia' fatto 28 kg di muscle up in gara. Questa volta e' nullo: guarda la tirata. Scrivimi MUSCLE UP e ti mando gratis il mio programma muscle up. | Programma muscle up gratis | MUSCLE UP |
 | 7_caldo_inizia_qui.mp4 (21,6 s) | CALDO | Alleno 100+ atleti, da intermedi ad avanzati, fino alla gara. Mandami un video della tua alzata: ti dico cosa cambierei. Scrivimi ANALISI. | Scrivimi ANALISI | ANALISI |
 | 8_caldo_analisi_feed.jpg / _storie.jpg | CALDO | stesso testo di Inizia qui | Ti guardo l'alzata | ANALISI |
 Saluto del modello di messaggio (uguale per tutte): "Ciao! Sono Manuel 💪 Scrivimi la parola del video e ti rispondo io, di solito entro qualche ora."
-Bottone: "Invia messaggio". Muscle up (nico_mu / nico_err, gia' su Drive): si aggiunge dal 14/1 quello che va meglio nell'organico.
+Bottone: "Invia messaggio". 
+## Risposte in DM (link del SINGOLO PDF, mai della cartella)
+- TRAZIONI: "Ecco il protocollo 💪 https://drive.google.com/file/d/1dijLTL5Hy1MTB5VE4AyMvzpt4tCfS-uz/view Quante trazioni fai adesso? Cosi' ti dico da quale carico partirei."
+- DIP: "Ecco il protocollo dip 💪 https://drive.google.com/file/d/1xT5e6sRkuoWpzqClQcPRO2r-ak_EOifK/view Quanto fai adesso di dip zavorrati?"
+- PANCA: "Ecco il programma panca 💪 https://drive.google.com/file/d/1scLE055omapRPlrwV0bFmCMIRER_wUkF/view Quanto spingi adesso di panca?"
+- STREET: "Ecco Street 4 💪 https://drive.google.com/file/d/1HIP6ZM7G5OUMMa6vIeyHAVTa16MM69tw/view Qual e' l'alzata dove sei piu' indietro?"
+- MUSCLE UP: "Ecco il programma muscle up 💪 https://drive.google.com/file/d/1GCrbjvdQut7XwMK6f-sGNSVBVm0gXX-e/view Quanto fai adesso di muscle up?"
+- Massimale: "Bel numero 💪 Quanto pesi e da quanto ti alleni? Ti dico da dove partirei per alzarlo." -> poi TRAZIONI o STREET.
+- ANALISI: "Mandami un video di lato della tua alzata (anche una serie di allenamento): te lo guardo e ti dico cosa cambierei."
+Dopo il PDF, appena rispondono: "Se vuoi mandami un video di lato, ti dico cosa cambierei." -> analisi -> coaching.
