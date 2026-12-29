@@ -212,3 +212,8 @@ Da preparare (Claude, stile copertine/storie, logo sempre):
 2. Immagine offerta: Manuel che guarda/corregge un'alzata + "Ti guardo l'alzata gratis. Scrivimi ANALISI".
 3. Testimonianza: frase vera di un cliente (screenshot o citazione con il permesso), con il risultato in kg.
 Nel CALDO: 2 video (Inizia qui, Elia) + queste 3 immagini; Meta sposta il budget sulle migliori. Budget invariato.
+
+## Stato 29/12 sera
+Drive "Ads Gennaio" (1cudDoaYNsHc1xcW5M79IQIi7N6J5cYQi): le 9 creativita' finali (dimensioni verificate uguali ai file
+di `out/ads/finali/`) + nico_mu / nico_err (muscle up, da adattare il 14/1 in base all'organico). Manuel crea le campagne
+a mano il 30/12 con partenza programmata: FREDDO 7/1, CALDO 14/1.
