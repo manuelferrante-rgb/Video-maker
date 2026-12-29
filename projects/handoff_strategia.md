@@ -5,7 +5,12 @@
 AGGIORNAMENTO 29/12 (nuova chat): carosello collab Nico dip PUBBLICATO da Manuel. Muscle up "la scelta" uscito
   oggi come TRIAL. Domani 30/12 trial muscle up "l'errore" (caption + commento fissato dati in chat, CTA MUSCLE UP ->
   prima domanda, poi link protocollo Muscle Up di `projects/protocolli.md`). Trial massimale dip scaricato, esce 1/1.
-  ADDOME: Manuel registra i 6 video e li manda. Ricordati a Manuel i passi del token utente di sistema.
+  ADDOME: Manuel registra i 6 video e li manda. Ordine di uscita: muscle up errore 30/12 -> massimale dip 1/1.
+  TOKEN (verificato 29/12): quello attuale e' il token della PAGINA (scadenza Mai) e funziona per insight, competitor,
+  DM e commenti. Mancano SOLO instagram_content_publish (errore #10) e ads_read + ads_management (gli account
+  pubblicitari non si leggono). Si fa domani con Manuel (utente di sistema, oppure stessi passi aggiungendo i permessi).
+  Registrazioni: proposta in chat basata sui top (massimale trazioni 10,9k/228 commenti, squat "palo" 6,6k,
+  gare 5k, schiena bloccata 4,8k con 34 salvataggi).
 PUBBLICATO / DA PUBBLICARE
 - Trial "Dimmi il tuo massimale di trazioni" (26/12, 7 s, `projects/massimale_trazioni.py`, video Manuel IMG_9853):
   8.498 views in 1 giorno, ~85 persone nei commenti (record), +18 follower; ora nel FEED e FISSATO. Commenti gestiti da
