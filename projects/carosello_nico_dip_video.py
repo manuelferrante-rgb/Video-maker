@@ -375,6 +375,7 @@ def s6():
     base = carta(); d = ImageDraw.Draw(base)
     testata(d, 6, "IN GARA")
     titolo(d, (60, 120), [("IN GARA.", NAVY)], 110)
+    d.text((60 + d.textlength("IN GARA. ", font=F(ANTON, 110)), 120), "97,5 KG", font=F(ANTON, 110), fill=ARANCIO)
     nota(d, (64, 262), "Salvalo e usalo per la tua\nprogrammazione.", 46, ARANCIO)
     bx, by, bw, bh = 300, 400, 480, 560
     cornice(base, bx, by, bw, bh)
