@@ -18,7 +18,7 @@ ARANCIO, NERO = (232, 102, 44, 255), (12, 12, 12, 255)
 # nome: (file, fine, parola, riquadro (x0,y0,x1,y1) o None, inizio riquadro, riga sotto)
 ADS = {
     "1_trazioni_tira_giu": ("tira_giu.mp4", 11.21, "TRAZIONI", (130, 250, 950, 430), 7.0, "ti mando il protocollo gratis"),
-    "2_dip_100": ("dip_100.mp4", 8.55, "DIP", (160, 300, 920, 500), 6.3, "ti mando il protocollo gratis"),
+    "2_dip_100": ("dip_100.mp4", 8.58, "DIP", (160, 300, 920, 500), 6.3, "ti mando il protocollo gratis"),
     "3_panca_traiettoria": ("panca.mp4", 12.26, "PANCA", (150, 258, 960, 342), 7.0, None),
     "4_street_squat_jackson": ("squat_jackson.mp4", 15.21, "STREET", (80, 290, 1000, 480), 12.6, "ti mando Street 4 gratis"),
     "7_caldo_inizia_qui": ("inizia_qui.mp4", 19.03, "ANALISI", None, 0, None),
@@ -59,16 +59,17 @@ def build(nome, cfg):
     src, fine, parola, box, t0, riga = cfg
     tmp = tempfile.mkdtemp()
     cut = f"{tmp}/cut.mp4"
-    if box:
-        png = f"{tmp}/box.png"
-        riquadro(box, parola, riga).save(png)
-        fc = f"[0:v][1:v]overlay=0:0:enable='gte(t,{t0})',format=yuv420p[v]"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{SRC}/{src}", "-loop", "1", "-i", png, "-filter_complex", fc,
-                        "-map", "[v]", "-map", "0:a", "-t", str(fine), "-c:v", "libx264", "-crf", "16", "-c:a", "aac",
-                        "-b:a", "192k", "-shortest", cut], check=True)
-    else:
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{SRC}/{src}", "-t", str(fine), "-c:v", "libx264", "-crf",
-                        "16", "-c:a", "aac", "-b:a", "192k", cut], check=True)
+    # 29/12 (Manuel: il dip si tagliava prima della scheda): ultima parola con dissolvenza audio di 60 ms e
+    # fermo immagine di HOLD s in silenzio prima della scheda, cosi' lo stacco non e' brusco.
+    HOLD = 0.35
+    png = f"{tmp}/box.png"
+    (riquadro(box, parola, riga) if box else Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))).save(png)
+    fc = (f"[0:v]trim=0:{fine},setpts=PTS-STARTPTS[s];[s][1:v]overlay=0:0:enable='gte(t,{t0 if box else 0})',"
+          f"tpad=stop_mode=clone:stop_duration={HOLD},format=yuv420p[v];"
+          f"[0:a]atrim=0:{fine},asetpts=PTS-STARTPTS,afade=t=out:st={fine - 0.06}:d=0.06,apad=pad_dur={HOLD}[a]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{SRC}/{src}", "-loop", "1", "-t", str(fine + HOLD), "-i", png,
+                    "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", str(fine + HOLD), "-c:v", "libx264",
+                    "-crf", "16", "-c:a", "aac", "-b:a", "192k", cut], check=True)
     full = f"{tmp}/full.mp4"
     subprocess.run([sys.executable, f"{ROOT}/projects/ads_scheda_finale.py", cut, parola, full], check=True,
                    capture_output=True)
