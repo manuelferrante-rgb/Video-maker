@@ -817,4 +817,5 @@ Esplora, 10% feed; 18-24 37%, 25-34 45,4%, 35-44 11%; uomini 96,1%, Italia 96,7%
 lenta, crollo sulla fine.
 Lettura: il gancio regge (errore in gara + numero = curiosita', come Elia stacco 31,5%), ma 23 s e la domanda "spinto
 tutto o scelto?" in fondo = 0 commenti, 0 salvataggi. Terza conferma dopo i due dip di Nico: oltre 17 s e CTA in coda
-non portano interazioni. Decisione proposta: resta trial; nel feed va solo il migliore tra "la scelta" e "l'errore".
+non portano interazioni. Decisione di Manuel (30/12): "la scelta" va nel FEED (anche "l'errore" ci andra'), cosi'
+i follower vedono tutte e due le parti; piu' avanti si lascia nel feed solo il migliore dei due.
