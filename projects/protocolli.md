@@ -76,3 +76,13 @@ PDF gratis in "Protocolli MF": https://drive.google.com/file/d/1ZfLa8yeP7AFVhKe8
 Risposta a chi commenta SPALLA: pubblica "Controlla i direct, ti ho mandato la routine 💪"; privata: "Ecco la mia
 routine per l'estensione della spalla 💪 <link>. Tu adesso nel dip arrivi con la spalla sotto il gomito o ti fermi
 prima?" (poi, se risponde: "Mandami un video di lato e ti dico da dove partirei").
+
+## SQUAT ELIA (31/12): i passaggi (reel "145 kg di squat per Elia", CTA SQUAT). Contenuto dettato da Manuel il 30/12
+Da confermare da Manuel il testo. Pubblica: "Controlla i direct, ti ho mandato i passaggi 💪". Privata:
+Ecco i passaggi che abbiamo usato con Elia 💪
+1. Unrack e walkout solidi: esci dal rack senza fretta e sistemati con pochi passi.
+2. Core compatto prima di partire: prendi aria e chiudi l'addome, poi scendi.
+3. Peso scaricato bene a terra: senti tutto il piede prima di muoverti.
+Poi la cosa che li tiene insieme: ripetili uguali a ogni ripetizione, anche con il bilanciere leggero. Così si costruisce un'alzata solida.
+Tu in quale dei tre perdi di più?
+(poi, se risponde: "Mandami un video di lato e ti dico da dove partirei")
