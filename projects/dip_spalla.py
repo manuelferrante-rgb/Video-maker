@@ -368,7 +368,7 @@ def build():
     L = [allarme(), hook, linea(), dannoso, stimoli(), estensione(), salvalo(),
          cta_layer(cta_img(), T_CTA, TOTAL, y=1412, pulse=T_SPALLA),
          vo.kara_layer(pages(), y=1270, size=78, end=T_END, maxw=960, first_from=0.0)]
-    sfx = [(0.0, "allarme", 0.15), (T_END - 0.6, "allarme", 0.12), (9.45 - HOOK_SS, "pop", 0.12), (T3, "whoosh", 0.06), (T_FERMO, "disegno", 0.13), (T4, "whoosh", 0.06),
+    sfx = [(0.0, "allarme", 0.095), (T_END - 0.6, "allarme", 0.08), (9.45 - HOOK_SS, "pop", 0.12), (T3, "whoosh", 0.06), (T_FERMO, "disegno", 0.13), (T4, "whoosh", 0.06),
            (T4 + 0.42, "pop", 0.12), (T_SAVE + 0.45, "pop", 0.15), (T5, "swoosh", 0.06), (T_CTA, "comparsa", 0.10),
            (T5b, "whoosh", 0.06), (T_PROG + 0.1, "disegno", 0.12), (T_STIM, "punto_2", 0.12), (T6, "swoosh", 0.06), (T6, "punto_1", 0.10),
            (T_R2, "punto_2", 0.12), (T_R3, "punto_3", 0.12),
