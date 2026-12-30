@@ -831,3 +831,23 @@ i follower vedono tutte e due le parti; piu' avanti si lascia nel feed solo il m
   da solo, non sostituisce il coaching.
 - Link tracciati: bio ?utm_source=instagram&utm_medium=bio, storie ?utm_source=instagram&utm_medium=storie, Telegram
   ?utm_source=telegram&utm_medium=gruppo. Dominio manuelferrante.it/goodlift attivo. Mai "Safari/Chrome" nei testi.
+
+## Archivio contenuti (30/12/2026) - AGGIORNAMENTO MENSILE
+Tutti i reel, caroselli e set di storie in `projects/archivio/` (API + script delle storie del repo), con esito, come
+riusarli e la spunta "Nell'album" (Manuel li raccoglie in un album della galleria: i reel andati male si ripubblicano
+nelle storie). File su Drive: "Archivio contenuti @_manuelferrante.xlsx" (id 1TLI8HYYondkyDnyrA9n4OB1jgNGWU-Hi) nella
+cartella "Archivio contenuti Instagram" (id 1B8szNi_7-ztxpopMJz5SsujLAQdGF-Ey); copia come Sheet:
+https://claude.ai/artifact/UQDWSdoPfN7nYYn3km83U4.
+COMPITO DEL REPORT DEL LUNEDI': il PRIMO lunedi' di ogni mese (giorno 1-7), dopo il report, esegui
+`python3 projects/archivio/fetch_media.py && python3 projects/archivio/build_rows.py && python3 projects/archivio/make_xlsx.py`,
+poi con il connettore Google Drive sostituisci il contenuto del file sopra (update_file, base64Content come riferimento
+sha256:<hash>:<percorso assoluto>; se rifiuta, nuovo file nella stessa cartella con la data nel nome), committa
+projects/archivio/ e nel riassunto metti: contenuti nuovi del mese, 3 migliori, 3 peggiori, quali ripubblicare in storia.
+Si aggiorna anche quando Manuel scrive "aggiorna archivio".
+
+## YouTube (30/12/2026, Manuel apre il canale a breve)
+Primo video lungo: "I 3 pilastri della programmazione" (diviso in 3 parti: 1) partire dalla data di gara/test e
+costruire volume, intensita', picco e scarico; 2) ogni alzata ha il suo scarico: squat e trazioni un po' prima, dip
+piu' vicino alla gara; 3) le leve (frequenza, intensita', volume, densita', recuperi, tecniche di intensita') +
+"logica e creativita'", comunicazione con l'atleta). Dal lungo si tagliano gli Shorts/reel che rimandano al canale.
+Il reel "ogni alzata ha il suo scarico" su Nico resta valido per Instagram. Numeri veri di Nico da chiedere.

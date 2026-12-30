@@ -2,6 +2,11 @@
 
 
 ## Stato al 29/12/2026 (fine chat precedente)
+ARCHIVIO (30/12): tutti i contenuti in `projects/archivio/` + Drive "Archivio contenuti Instagram" (aggiornamento il
+  primo lunedi' del mese, istruzioni in CLAUDE.md sez. "Archivio contenuti"). Non e' stato possibile programmare un task
+  da questa chat (limite sessioni): lo fa il report del lunedi' leggendo CLAUDE.md, o Manuel con "aggiorna archivio".
+YOUTUBE (30/12): primo lungo "I 3 pilastri della programmazione" + Shorts (CLAUDE.md sez. YouTube). Storie muscle up
+  Nico pronte (`projects/stories_nico_mu.py`), da pubblicare quando "l'errore" e' nel feed.
 GOODLIFT (30/12, dalla chat GoodLift): trial "VALIDA O NO REP?" pubblicato il 30/12 (CTA GOODLIFT). Chiedere i salti il
   31/12. Strategia completa in CLAUDE.md (sez. GoodLift 30/12) e `projects/handoff_goodlift.md`.
 AGGIORNAMENTO 29/12 (nuova chat): carosello collab Nico dip PUBBLICATO da Manuel. Muscle up "la scelta" uscito
