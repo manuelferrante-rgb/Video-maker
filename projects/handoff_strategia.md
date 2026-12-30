@@ -4,7 +4,9 @@
 ## Attivita' mensile dell'archivio: CREATA il 30/12
 "Archivio contenuti Instagram (mensile)", il 1° alle 10:47 (trig_01RcALzhkPb2tynv6v3erzBf). Riparte DENTRO la chat strategia
 (session_01Htfbh1aawT8XhUxgh1xdq6), che ha gia' Drive, repo e Instagram: Manuel non deve collegare niente. Quando si passa a
-una chat nuova: ricrearla legata alla nuova chat e cancellare la vecchia. Il report del lunedi' non fa piu' l'archivio.
+una chat nuova: ricrearla legata alla nuova chat e cancellare la vecchia (regola in CLAUDE.md, "Archivio contenuti").
+Aggiorna il Google Sheet 1fWK1REo1shMwiH-eXhlL8EBA0Qh6m8gTkzJIRLiIPVo. Il calendario qui sotto e' superato: vale
+`projects/in_lavorazione.md`, niente date fisse, max 1 contenuto al giorno. Il report del lunedi' non fa piu' l'archivio.
 La chat strategia continua a salvare su `claude/festive-darwin-qzi04p` (ok di Manuel 30/12).
 
 ## Stato al 30/12/2026 sera

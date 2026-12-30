@@ -838,13 +838,22 @@ Tutti i reel, caroselli e set di storie in `projects/archivio/` (API + script de
 riusarli e la spunta "Nell'album" (Manuel li raccoglie in un album della galleria: i reel andati male si ripubblicano
 nelle storie). File su Drive: "Archivio contenuti @_manuelferrante.xlsx" (id 1TLI8HYYondkyDnyrA9n4OB1jgNGWU-Hi) nella
 cartella "Archivio contenuti Instagram" (id 1B8szNi_7-ztxpopMJz5SsujLAQdGF-Ey); copia come Sheet:
-https://claude.ai/artifact/UQDWSdoPfN7nYYn3km83U4.
-AGGIORNAMENTO: lo fa l'attivita' programmata "Archivio contenuti Instagram (mensile)" (trig_01RcALzhkPb2tynv6v3erzBf, il 1° di
-ogni mese alle 10:47, mese precedente), NON piu' il report del lunedi'. Si fa anche quando Manuel scrive "aggiorna archivio". Passi:
-`python3 projects/archivio/fetch_media.py && python3 projects/archivio/build_rows.py && python3 projects/archivio/make_xlsx.py`,
-poi con il connettore Google Drive sostituisci il contenuto del file sopra (update_file, base64Content come riferimento
-sha256:<hash>:<percorso assoluto>; se rifiuta, nuovo file nella stessa cartella con la data nel nome), committa
-projects/archivio/ e nel riassunto metti: contenuti nuovi del mese, 3 migliori, 3 peggiori, quali ripubblicare in storia.
+https://claude.ai/artifact/UQDWSdoPfN7nYYn3km83U4 (tutti e due fermi al 30/12).
+FOGLIO VIVO (dal 30/12): Google Sheet "Archivio contenuti @_manuelferrante (aggiornato)", stessa cartella, id
+1fWK1REo1shMwiH-eXhlL8EBA0Qh6m8gTkzJIRLiIPVo. Il connettore Drive NON puo' sostituire il contenuto di un xlsx: si lavora qui
+con il connettore Google Sheets. Prima scheda "In lavorazione" (pronto / da montare / da registrare / pubblicato).
+AGGIORNAMENTO: attivita' programmata "Archivio contenuti Instagram (mensile)" (trig_01RcALzhkPb2tynv6v3erzBf, il 1° alle 10:47)
+oppure quando Manuel scrive "aggiorna archivio". fetch_media.py + build_rows.py, colonna O (Codice) dei 3 fogli in un json,
+`python3 projects/archivio/sync_sheet.py <json>`: riscrivere D2:J ("numeri"), accodare "nuove", ordinare per data. Mai scrivere
+in M (Nell'album) e N (Note): sono di Manuel. Riassunto: contenuti nuovi, 3 migliori, 3 peggiori, quali ripubblicare in storia.
+L'attivita' vive DENTRO una chat (le chat nuove create da un'attivita' non hanno Drive) e si ferma se quella chat viene
+archiviata. OGNI NUOVA CHAT STRATEGIA, alla prima risposta: list_triggers; se l'attivita' e' legata a un'altra sessione o
+manca, ricrearla uguale legata alla propria, poi cancellare la vecchia.
+
+## Organizzazione contenuti (Manuel 30/12)
+Niente calendario troppo schedulato e massimo UN contenuto al giorno. Tre gruppi: pronti, registrati da montare, da
+registrare, in ordine di priorita' secondo i dati (foglio archivio + report). Fonte: scheda "In lavorazione"; copia in
+`projects/in_lavorazione.md` (tenerla allineata, la legge il report del lunedi').
 
 ## YouTube (30/12/2026, Manuel apre il canale a breve)
 Primo video lungo: "I 3 pilastri della programmazione" (diviso in 3 parti: 1) partire dalla data di gara/test e

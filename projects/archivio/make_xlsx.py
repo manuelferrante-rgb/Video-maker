@@ -8,7 +8,7 @@ rows = json.load(open(f"{D}/rows.json"))
 COLS = [("Data", "data", 11), ("Tema", "tema", 15), ("Titolo / primo testo", "titolo", 60), ("Esito", "esito", 11),
         ("Views", "views", 9), ("Media visione (s)", "media_s", 10), ("Like", "like", 7), ("Commenti", "commenti", 9),
         ("Salvataggi", "salvataggi", 10), ("Condivisioni", "condivisioni", 11), ("Come riusarlo", "riuso", 30),
-        ("Link", "link", 14), ("Nell'album", None, 10), ("Note", None, 30)]
+        ("Link", "link", 14), ("Nell'album", None, 10), ("Note", None, 30), ("Codice", "link", 14)]
 FILL = {"Molto bene": "C6EFCE", "Bene": "E2F0D9", "Medio": "FFF2CC", "Male": "F8CBAD"}
 wb = Workbook(); first = True
 for nome, tipo in [("Reel", "Reel"), ("Caroselli", "Carosello"), ("Storie", "Storie (set)")]:

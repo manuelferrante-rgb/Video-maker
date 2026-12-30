@@ -41,6 +41,11 @@ Non fare nulla finche' Manuel non scrive: rispondi solo "Pronto, ho letto tutto.
 di 2-4 righe dei punti aperti.
 ```
 
+## 3b. Sposta l'attivita' mensile dell'archivio
+Con `list_triggers` trova "Archivio contenuti Instagram (mensile)". Ricreala uguale (stesso orario e stesso testo) con
+`create_trigger` e `persistent_session_id` = id della nuova sessione; solo se riesce, cancella la vecchia con
+`delete_trigger` e aggiorna l'id in CLAUDE.md (commit e push). Senza questo passo l'archivio smette di aggiornarsi.
+
 ## 4. Avvisa Manuel e archivia
 Scrivi a Manuel in una riga che la nuova chat e' pronta (titolo) e che questa viene archiviata. Poi trova l'id di
 questa sessione con `mcp__claude-code-remote__get_session` (senza `session_id`) e chiamala con
