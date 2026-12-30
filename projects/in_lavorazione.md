@@ -4,10 +4,11 @@ gruppo 1 in base ai dati, massimo un contenuto al giorno (Manuel 30/12).
 ## 1. Pronti (in ordine di uscita; Manuel 30/12: alternare atleti e lui)
 1. Muscle up di Nico "l'errore": da trial a feed (manca la % di salti) + 4 storie di Nico
 2. Dip, la spalla (trial, CTA SPALLA)
-3. Elia squat 145 (trial, CTA SQUAT, messaggio in `protocolli.md`, testo da confermare)
-4. Dimmi il tuo massimale di dip (trial): non attaccato a "la spalla", usano lo stesso video
-5. Nico Road to 200 (feed, collab)
-6. Addome, 6 esercizi (carosello feed)
+3. Dimmi il tuo massimale di dip (trial): subito dopo "la spalla" (Manuel: chi arriva sul profilo vede quello piu' tecnico).
+   Stesso video sorgente: controllare che la spalla apra su un'altra ripetizione
+4. Elia squat 145 (trial, CTA SQUAT, messaggio in `protocolli.md`, testo da confermare)
+5. Addome, 6 esercizi (carosello feed)
+6. Nico Road to 200 (feed, collab)
 7. GoodLift "valida o no rep?" (trial)
 ## 2. Registrati, da montare
 - Dimmi il tuo massimale di squat / panca (video gia' girati)
