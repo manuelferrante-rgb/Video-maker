@@ -75,9 +75,12 @@ programmi, WhatsApp: nessuna ads), link (prova ora, dominio prima delle ads) e p
 ## Stato 30/12 sera (chat GoodLift)
 - Fatti: tutorial/presentazione Telegram V3 (`goodlift_promo.py`, voce di Manuel, musica originale bassa) + testo
   Telegram approvato (GoodLift = aiuto quando ti alleni da solo, non sostituisce il coaching). Reel Instagram
-  "VALIDA O NO REP?" 12 s (`goodlift_reel_valida.py`, copertina, caption, commento fissato): Manuel lo pubblica ORA
-  come trial standard, senza storie, per vedere come va (salti dopo ~24 ore).
+  "VALIDA O NO REP?" 12 s (`goodlift_reel_valida.py`, copertina, caption, commento fissato): Manuel NON l'ha ancora
+  pubblicato (30/12: lo tiene pronto, forse il 31/12 o a gennaio), come trial standard senza storie.
 - Dopo il test: piu' reel PARLATI su GoodLift, storie per il feed, poi la sponsorizzata GoodLift (piccola, dopo i
   primi dati organici; campagna separata da quella coaching di gennaio, obiettivo traffico all'app con link
   ?utm_source=instagram&utm_medium=ads, 4 ganci: validita', traiettoria, RPE, gratis/senza app).
 - Tecnica: catture dell'app fotogramma per fotogramma con `goodlift_capture.js` (fotogrammi in src_goodlift/cap).
+- Link per canale (confermato 30/12): bio ?utm_source=instagram&utm_medium=bio, storie ...&utm_medium=storie,
+  risposte ai commenti GOODLIFT / DM ...&utm_medium=dm, sponsorizzata ...&utm_medium=ads, Telegram
+  ?utm_source=telegram&utm_medium=gruppo. Nel reel non c'e' un link cliccabile: arriva da bio o DM.
