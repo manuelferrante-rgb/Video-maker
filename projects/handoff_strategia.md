@@ -21,6 +21,8 @@ AGGIORNAMENTO 29/12 (nuova chat): carosello collab Nico dip PUBBLICATO da Manuel
   Manuel: Elia squat in gara (145, confermare kg) + squat vecchio di Elia; Nico squat a 130 (inizio) + good morning +
   box squat + squat recente (rack/aria). Gia' in Drive: Nico squat 180 in gara (10YIe0Mr9VCPG6e1bqyK2WEOs_YC-BstS).
   Quando arrivano: messaggio alla chat editor (brief `projects/brief_editor_gara_nico_elia.md` sez. 4 e 5).
+  30/12: B-roll arrivati e analizzati -> brief corto `projects/brief_editor_elia_road200.md` (16 s, CTA a schermo dal
+  5 s). Elia 145 = registrazione schermo 1oSG72 (2 rossi + 1 verde); IMG_6517 = 125. Messaggio per l'editor dato in chat.
 PUBBLICATO / DA PUBBLICARE
 - Trial "Dimmi il tuo massimale di trazioni" (26/12, 7 s, `projects/massimale_trazioni.py`, video Manuel IMG_9853):
   8.498 views in 1 giorno, ~85 persone nei commenti (record), +18 follower; ora nel FEED e FISSATO. Commenti gestiti da
