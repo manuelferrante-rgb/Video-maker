@@ -23,6 +23,10 @@ AGGIORNAMENTO 29/12 (nuova chat): carosello collab Nico dip PUBBLICATO da Manuel
   Quando arrivano: messaggio alla chat editor (brief `projects/brief_editor_gara_nico_elia.md` sez. 4 e 5).
   30/12: B-roll arrivati e analizzati -> brief corto `projects/brief_editor_elia_road200.md` (16 s, CTA a schermo dal
   5 s). Elia 145 = registrazione schermo 1oSG72 (2 rossi + 1 verde); IMG_6517 = 125. Messaggio per l'editor dato in chat.
+  30/12 pomeriggio: Manuel registra un reel su di lui sul DIP (intermezzo tra Elia e Road to 200): script
+  `projects/script_dip_profondita.md`. Muscle up "la scelta" nel FEED (decisione Manuel). Calendario proposto:
+  1/1 massimale dip, 2/1 carosello addome, 3/1 Elia, 4/1 dip profondita', 5/1 Road to 200 (feed collab), 6/1 reel addome.
+  ADDOME: Manuel registra anche i 6 video "sbagliati" (lista in `projects/addome_questo_non_e.md`).
 PUBBLICATO / DA PUBBLICARE
 - Trial "Dimmi il tuo massimale di trazioni" (26/12, 7 s, `projects/massimale_trazioni.py`, video Manuel IMG_9853):
   8.498 views in 1 giorno, ~85 persone nei commenti (record), +18 follower; ora nel FEED e FISSATO. Commenti gestiti da
