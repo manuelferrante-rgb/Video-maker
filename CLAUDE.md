@@ -1003,3 +1003,7 @@ destra l'elenco di quello che dice: PROGRESSIONI con barre che salgono, STIMOLI 
 "ci arrivi senza farti male" (3,9 s, al posto della ripetizione con la spunta): 1 elastico dall'alto, 2 dip con piedi a terra (37 s), 3
 allungamento a terra (41,6 s, gia' senza scritte). Scritte bruciate sul dip tolte con `projects/pulisci_routine.py` (sfondo pulito dagli
 altri momenti + busto dal fotogramma senza scritte): valido solo fino a 37,8 s, dopo coprono il viso.
+V3 (30/12, Manuel): allarme sul gancio (`allarme()`): lampeggiante rosso in alto a sinistra con luce che gira, bordi rossi che pulsano ogni
+0,6 s, spalla che si accende, "FASTIDIO / ALLA SPALLA", sirena leggera a due toni (`sfx/allarme.wav`, vol 0,07). Loop parlato: Manuel aveva
+registrato "E se..." a 79,65-80,22 -> ultima frase "commenta SPALLA. E se..." che il gancio completa; l'allarme rientra su "E se".
+Cercare sempre nel parlato, dopo la CTA, la frase-ponte per il loop.

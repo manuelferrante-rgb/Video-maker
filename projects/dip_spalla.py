@@ -31,11 +31,12 @@ PIECES = [
     (P, 58.45, 60.70, "Io ho lavorato tanto | sull'estensione | della spalla."),
     (P, 65.80, 67.05, "Se vuoi la mia routine,"),
     (P, 70.36, 71.50, "commenta SPALLA.", "fix_a", "nosplit"),
+    (P, 79.65, 80.22, "E se…", "fix_a", "fix_b", "nosplit"),        # ponte: "E se... | hai fastidio alla spalla nel dip"
 ]
 VOICE, TOTAL = vo.layout(PIECES, min_gap=0.12, sp=SPEED)
 TOTAL = math.ceil(TOTAL * 30) / 30
 T = [round(g[0] * 30) / 30 for g in vo.groups(VOICE)] + [TOTAL]
-T1, T2, T3, T3b, T4, T5, T5b, T6, T7, T8, T8b, T_END = T
+T1, T2, T3, T3b, T4, T5, T5b, T6, T7, T8, T8b, T9, T_END = T
 T_CTA = 8.0
 T_PROG, T_STIM = T5b + 0.12, vo.src_to_reel(VOICE, P, 49.35, SPEED)
 T_R2, T_R3 = T6 + 1.2, T6 + 2.5        # mobilita': elastico dall'alto | dip piedi a terra | allungamento a terra
@@ -118,10 +119,80 @@ def ring(im, c, t, t0, t1, r=95):
         im.alpha_composite(lay)
 
 
-SH2 = [(9.2, (425, 885)), (9.4, (440, 930)), (9.6, (442, 958)), (9.8, (442, 965)), (10.2, (440, 960)), (10.4, (430, 930)),
+SH2 = [(8.5, (308, 713)), (8.93, (352, 785)), (9.2, (425, 885)), (9.4, (440, 930)), (9.6, (442, 958)), (9.8, (442, 965)), (10.2, (440, 960)), (10.4, (430, 930)),
        (10.6, (410, 870))]
 SHV = [(11.6, (600, 620)), (11.8, (587, 680)), (12.0, (573, 733)), (12.2, (560, 780)), (12.4, (547, 785)),
        (12.6, (567, 739)), (12.8, (587, 693)), (13.0, (580, 627))]
+
+
+RED = (255, 38, 28)
+PER = 0.60                             # un lampo ogni 0,6 s (come la sirena)
+T_AL = 2.10                            # l'allarme si spegne prima che Manuel torni su
+SIR = (172, 372)                       # lampeggiante, in alto a sinistra
+
+
+def allarme():
+    """Allarme sul gancio: lampeggiante con la luce che gira, bagliore rosso ai bordi, spalla che si accende,
+    FASTIDIO / ALLA SPALLA. Rientra negli ultimi fotogrammi per il loop."""
+    import numpy as np
+    l1, l2 = chip("FASTIDIO", k.BLACK, 72), chip("ALLA SPALLA", (214, 24, 20), 72)
+    yy, xx = np.mgrid[0:k.H, 0:k.W].astype(np.float32)
+    e = np.minimum(np.minimum(xx, k.W - xx) / 330, np.minimum(yy, k.H - yy) / 520)
+    vig = (np.clip(1 - e, 0, 1) ** 1.7 * 0.80 + 0.10)
+    g = np.mgrid[-230:230, -230:230].astype(np.float32)
+    glow = np.clip(1 - np.hypot(g[0], g[1]) / 230, 0, 1) ** 1.3
+
+    fall = np.clip(1 - np.abs(np.arange(660, dtype=np.float32) - SIR[0]) / 400, 0, 1)[None, :]   # il fascio sfuma
+
+    def solid(m):
+        im = Image.new("RGBA", (m.shape[1], m.shape[0]), RED + (0,))
+        im.putalpha(Image.fromarray(np.clip(m * 255, 0, 255).astype(np.uint8)))
+        return im
+
+    def fn(im, t):
+        if t < T_AL:
+            u, a = t, min(1, (T_AL - t) / 0.25)
+        elif t >= T9:                               # ponte verso il primo fotogramma
+            u, a = t - T_END, min(1, (t - T9) / 0.15)
+        else:
+            return
+        ph = 2 * math.pi * u / PER
+        L_ = 0.5 + 0.5 * math.cos(ph)                        # 1 = lampo pieno (anche al primo fotogramma)
+        im.alpha_composite(solid(vig * (0.15 + 0.60 * L_) * a))
+        c = k.map_pt(track(SH2, HOOK_SS + max(u, 0)), ZH, CH)
+        im.alpha_composite(solid(glow * (0.30 + 0.55 * L_) * a), (int(c[0] - 230), int(c[1] - 230)))
+        x, y = SIR
+        # fasci che girano
+        lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        w = math.cos(ph / 2)
+        for sg in (1, -1):
+            r, h = 420 * w * sg, 40 + 95 * abs(w)
+            k.aa(lay, (0, y - 160, 640, y + 160), lambda d, Q, ss: d.polygon(
+                [Q(x, y - 18), Q(x + r, y - h), Q(x + r, y + h), Q(x, y + 18)], fill=(255, 70, 50, int(105 * a))), ss=2)
+        lay = lay.crop((0, 150, 660, 600)).filter(ImageFilter.GaussianBlur(12))
+        lay.putalpha(Image.fromarray((np.asarray(lay.getchannel("A")) * fall).astype(np.uint8)))
+        im.alpha_composite(lay, (0, 150))
+        # lampeggiante
+        lam = Image.new("RGBA", im.size, (0, 0, 0, 0))
+
+        def beacon(d, Q, ss):
+            br = tuple(int(v0 + (v1 - v0) * L_) for v0, v1 in zip((190, 18, 16), (255, 62, 44)))
+            d.rounded_rectangle([Q(x - 62, y - 82), Q(x + 62, y + 90)], radius=60 * ss, fill=br + (255,),
+                                outline=WH + (255,), width=6 * ss)
+            hx = x + 34 * math.sin(ph / 2)                   # la lampada dentro che gira
+            d.ellipse([Q(hx - 24, y - 34), Q(hx + 24, y + 26)], fill=(255, int(120 + 110 * L_), int(95 + 100 * L_), 255))
+            d.rounded_rectangle([Q(x - 84, y + 44), Q(x + 84, y + 92)], radius=12 * ss, fill=(22, 22, 24, 255),
+                                outline=WH + (255,), width=6 * ss)
+        k.aa(lam, (x - 95, y - 95, x + 95, y + 105), beacon)
+        if a < 1:
+            lam.putalpha(lam.getchannel("A").point(lambda v: int(v * a)))
+        im.alpha_composite(lam)
+        if 0.36 <= u:
+            for l, yy_, d0 in ((l1, 330, 0.36), (l2, 428, 0.62)):
+                p = k.pop((u - d0) / 0.25)
+                if p > 0:
+                    k.put(im, l, 292 + l.width / 2, yy_, p, a)
+    return fn
 
 
 def hook(im, t):
@@ -288,15 +359,16 @@ def pages():
         for g0 in T[:-1]:
             if -0.05 <= p[i0][1] - g0 <= 0.4:
                 p[i0] = (p[i0][0], g0)
+    pg[-1][-1] = (pg[-1][-1][0], T9 + 0.13)                  # "se" (tempo misurato sull'energia)
     return pg
 
 
 def build():
     print([round(x, 2) for x in T], "salvalo", round(T_SAVE, 2), "spalla", round(T_SPALLA, 2))
-    L = [hook, linea(), dannoso, stimoli(), estensione(), salvalo(),
+    L = [allarme(), hook, linea(), dannoso, stimoli(), estensione(), salvalo(),
          cta_layer(cta_img(), T_CTA, TOTAL, y=1412, pulse=T_SPALLA),
          vo.kara_layer(pages(), y=1270, size=78, end=T_END, maxw=960, first_from=0.0)]
-    sfx = [(9.45 - HOOK_SS, "pop", 0.12), (T3, "whoosh", 0.06), (T_FERMO, "disegno", 0.13), (T4, "whoosh", 0.06),
+    sfx = [(0.0, "allarme", 0.07), (T_END - 0.6, "allarme", 0.05), (9.45 - HOOK_SS, "pop", 0.12), (T3, "whoosh", 0.06), (T_FERMO, "disegno", 0.13), (T4, "whoosh", 0.06),
            (T4 + 0.42, "pop", 0.12), (T_SAVE + 0.45, "pop", 0.15), (T5, "swoosh", 0.06), (T_CTA, "comparsa", 0.10),
            (T5b, "whoosh", 0.06), (T_PROG + 0.1, "disegno", 0.12), (T_STIM, "punto_2", 0.12), (T6, "swoosh", 0.06), (T6, "punto_1", 0.10),
            (T_R2, "punto_2", 0.12), (T_R3, "punto_3", 0.12),
