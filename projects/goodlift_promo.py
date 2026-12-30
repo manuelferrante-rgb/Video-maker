@@ -25,7 +25,7 @@ from make_goodlift_music import make as make_music  # noqa: E402
 
 R = "/home/user/video-maker"
 S = f"{R}/src_goodlift"
-CAP = "/tmp/claude-0/s/184215576642/scratchpad/cap"
+CAP = f"{S}/cap"   # copia delle catture (src_goodlift/cap)
 OUT = f"{R}/out/goodlift_promo"
 os.makedirs(f"{OUT}/intro", exist_ok=True)
 VOICE = f"{S}/up/voce.m4a"
