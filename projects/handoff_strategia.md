@@ -1,12 +1,11 @@
 # Passaggio di consegne: chat "strategia e copy" (aggiornato 05/12/2026)
 
 
-## PRIMA COSA DA FARE (nuova chat strategia, chiesto da Manuel 30/12)
-Crea un'attivita' programmata il 1° di ogni mese alle 10:47 (CRON_TZ=Europe/Rome 47 10 1 * *), sessione nuova a ogni
-avvio, notifica push, connettore Google Drive: aggiorna l'archivio contenuti del mese precedente come in CLAUDE.md
-sez. "Archivio contenuti" (3 script di projects/archivio/, sostituisce su Drive il file id
-1TLI8HYYondkyDnyrA9n4OB1jgNGWU-Hi, commit e push, riepilogo: contenuti nuovi, 3 migliori, 3 peggiori, quali in storia).
-La chat del 30/12 non poteva (limite sessioni). La chat YouTube NON deve farlo.
+## Attivita' mensile dell'archivio: CREATA il 30/12
+"Archivio contenuti Instagram (mensile)", il 1° alle 10:47 (trig_01F3ipdJzpziwW9PDST1CquU). Il report del lunedi' non fa piu'
+l'archivio. DA VERIFICARE: Manuel deve aggiungere all'attivita' il connettore Google Drive e il repo Video-maker (dalla
+sessione non si puo'); dopo il primo avvio (1/1) controllare Drive e il push.
+La chat strategia continua a salvare su `claude/festive-darwin-qzi04p` (ok di Manuel 30/12).
 
 ## Stato al 30/12/2026 sera
 - Muscle up "l'errore" con riquadro 28,75 KG (`projects/nico_err_2875.py`), caption e commento dati; "la scelta" nel feed.
@@ -22,9 +21,8 @@ La chat del 30/12 non poteva (limite sessioni). La chat YouTube NON deve farlo.
 - Format percentuale (trazioni a corpo libero): fonti delle percentuali da cercare prima di registrare.
 
 ## Stato al 29/12/2026 (fine chat precedente)
-ARCHIVIO (30/12): tutti i contenuti in `projects/archivio/` + Drive "Archivio contenuti Instagram" (aggiornamento il
-  primo lunedi' del mese, istruzioni in CLAUDE.md sez. "Archivio contenuti"). Non e' stato possibile programmare un task
-  da questa chat (limite sessioni): lo fa il report del lunedi' leggendo CLAUDE.md, o Manuel con "aggiorna archivio".
+ARCHIVIO (30/12): tutti i contenuti in `projects/archivio/` + Drive "Archivio contenuti Instagram"; lo aggiorna
+  l'attivita' mensile (vedi sopra) o Manuel con "aggiorna archivio".
 YOUTUBE (30/12): primo lungo "I 3 pilastri della programmazione" + Shorts (CLAUDE.md sez. YouTube). Storie muscle up
   Nico pronte (`projects/stories_nico_mu.py`), da pubblicare quando "l'errore" e' nel feed.
 GOODLIFT (30/12, dalla chat GoodLift): trial "VALIDA O NO REP?" pubblicato il 30/12 (CTA GOODLIFT). Chiedere i salti il
