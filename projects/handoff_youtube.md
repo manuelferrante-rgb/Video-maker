@@ -34,3 +34,8 @@ Regole: autenticita' (solo quello che Manuel fa davvero, numeri suoi), niente "3
 ## Primo passo della chat
 Struttura del video 1 (capitoli, minuti, cosa dire in parole di Manuel, B-roll per ogni capitolo, 3-4 Shorts da
 tagliare), lista di cosa registrare e cosa serve dagli atleti; proporre titolo e miniatura (3 opzioni).
+
+## Stato 30/12 (chat YouTube)
+- Video 1: struttura in `projects/youtube_01_3_pilastri.md`; la versione completa con i numeri e' in chat a Manuel. In
+  attesa delle sue risposte, poi parlato definitivo.
+- I dati delle schede degli atleti NON si committano nel repo: si leggono da Drive quando servono (la scheda di Nico c'e').
