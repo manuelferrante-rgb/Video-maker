@@ -982,3 +982,8 @@ buca alla risalita (v3 13,4-15,7, misurata fotogramma per fotogramma con cv2), m
 V3 Road (30/12; Elia V2 approvato): NIENTE avanti e indietro tra i due squat vecchi. Split = solo v4 (da dietro), riquadro della spiegazione =
 solo v5 (di lato), una ripetizione intera con la buca su "verticale" e la risalita su "pochissimo grindabile". Il margine deve capirsi:
 "130 KG" | "180 KG" grandi nello split, numeri grandi e "+50 KG" sulla barra.
+V4 Road (30/12): riquadro v5 = SOLO risalite (2a e 3a ripetizione, 25,42 e 33,48; nello split v4 = discesa), good morning = solo concentrica
+(v1 15,05), box squat intero (`BOX_CUTS`: scende, tocca, va indietro, spinge fino a gambe tese; ~1,2x, 1,7x da seduto) che copre anche
+"e tanto lavoro", landmine twist = una ripetizione su "sul core. Secondo te", gara da "ci arriva". Etichette allineate a destra (non
+coprono il bilanciere); inquadratura del box alzata di 180 px con pavimento allungato (`box_pre`). Numeri 130/180 a 98 (118 era troppo).
+Regola: un esercizio va fatto vedere nella fase che conta e fino in fondo, mai tagliato a meta'.

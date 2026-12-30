@@ -8,6 +8,7 @@ import os, subprocess, sys
 sys.path.insert(0, "/home/user/Video-maker/projects")
 import tl_kit as k
 import vo
+import numpy as np
 from elia_squat import S, WH, OR, SPEED, track, big_number, number, cta_layer
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
 
@@ -42,11 +43,15 @@ T = [g[0] for g in vo.groups(VOICE)] + [TOTAL]
 T1, T2, T3, T4, T4b, T5, T5b, T6, T_END = T
 rt = lambda s: vo.src_to_reel(VOICE, P, s + 0.25, SPEED)
 T_200, T_VERT, T_GRIND, T_BOX, T_SI = rt(26.55), rt(32.6), rt(43.54), rt(68.80), rt(95.77)
-T_CORE = rt(73.18)
+T_CORE = rt(73.18) + 0.1
 BUCA = 4.9
-INI_SS = 30.35                          # discesa, buca su "verticale", risalita lenta su "pochissimo grindabile"
+INI_SS = 33.48                          # risalita dalla buca, intera, su "estremamente verticale e pochissimo grindabile"
 T_ESTR = 6.98
-BOX_SS, TW_SS = 12.1, 1.75
+TW_SS = 1.72
+T_TW, T_GARA = 12.47, 13.50              # "sul core" | "ci arriva ai 200?"
+T_BOX -= 0.1
+# box squat intero (da, a, velocita'): scende | seduto, va indietro | spinge fino a gambe tese
+BOX_CUTS = [(12.35, 13.40, 1.2), (13.40, 14.20, 1.72), (14.20, 15.45, 1.2)]
 BX = (60, 300, 550, 1171)               # riquadro di Nico all'inizio
 KB = (BX[2] - BX[0]) / 1080
 
@@ -93,6 +98,27 @@ def solo_pre(fr, t):
     return boxed(fr, ImageEnhance.Brightness(bg).enhance(0.38), box_dx(t))
 
 
+def box_pre(fr, t):
+    """Alzato di 180 px (si vede la seduta sul box sopra i sottotitoli); sotto y 1400 il pavimento si allunga
+    gradualmente fino al bordo: niente fascia vuota ne' specchiata."""
+    y = np.arange(k.H, dtype=np.float32)
+    u = np.maximum(y - 1400, 0)
+    ys = np.minimum(y + 180 - 180 * (u / 520) ** 2, k.H - 1)
+    a = np.asarray(fr, np.float32)
+    i = np.minimum(ys.astype(int), k.H - 2)
+    f = (ys - i)[:, None, None]
+    return Image.fromarray((a[i] * (1 - f) + a[i + 1] * f).astype(np.uint8))
+
+
+def box_shots():
+    out, t = [], T_BOX
+    for i, (a, b, sp) in enumerate(BOX_CUTS):
+        t1 = T_TW if i == 2 else round((t + (b - a) / sp) * 30) / 30
+        out.append(dict(t0=t, t1=t1, src=BOX, ss=a, sp=sp, pre=box_pre, nosw=i > 0))
+        t = t1
+    return out
+
+
 def twist_pre(fr, t):
     """Nico e' a sinistra e piccolo: inquadratura un po' piu' stretta su di lui."""
     return fr.crop((0, 330, 864, 1866)).resize((k.W, k.H), Image.LANCZOS)
@@ -102,27 +128,28 @@ def shots():
     return [dict(t0=0, t1=T2, src=N180, ss=BUCA),
             dict(t0=T2, t1=T3, src=N180B, ss=3.35, pre=split_pre()),
             dict(t0=T3, t1=T4, src=N180, ss=5.0),
-            dict(t0=T4, t1=T5, src=INI2, ss=INI_SS, pre=solo_pre),      # una ripetizione intera, senza stacchi
-            dict(t0=T5, t1=T_BOX, src=GM, ss=12.3),
-            dict(t0=T_BOX, t1=T5b, src=BOX, ss=BOX_SS),
-            dict(t0=T5b, t1=T6, src=TWIST, ss=TW_SS, pre=twist_pre),
-            dict(t0=T6, t1=T_END, src=N180, ss=BUCA - (T_END - T6))]
+            dict(t0=T4, t1=T_ESTR, src=INI2, ss=25.42, pre=solo_pre),   # solo risalite (Manuel): 2a e 3a ripetizione
+            dict(t0=T_ESTR, t1=T5, src=INI2, ss=INI_SS, pre=solo_pre, nosw=True),
+            dict(t0=T5, t1=T_BOX, src=GM, ss=15.05),
+            *box_shots(),
+            dict(t0=T_TW, t1=T_GARA, src=TWIST, ss=TW_SS, sp=1.3, pre=twist_pre),
+            dict(t0=T_GARA, t1=T_END, src=N180, ss=BUCA - (T_END - T_GARA))]
 
 
 chip = lambda s, bg=k.BLACK, size=54: k.label_img(s, bg, size=size, padx=24)
 
 
 def inizio():
-    a, b = chip("INIZIO", OR, 56), big_number("130 KG", 118)
-    o, c = chip("OGGI", OR, 56), big_number("180 KG", 118)      # 130 contro 180: il margine si deve capire
+    a, b = chip("INIZIO", OR, 56), big_number("130 KG", 98)
+    o, c = chip("OGGI", OR, 56), big_number("180 KG", 98)      # 130 contro 180: il margine si deve capire
 
     def fn(im, t):
         if T2 <= t < T3:
             p = k.pop((t - T2) / 0.25)
             k.put(im, a, 305, 355, p)
-            k.put(im, b, 305, 468, p)
+            k.put(im, b, 305, 458, p)
             k.put(im, o, 795, 355, k.pop((t - T2 - 0.12) / 0.25))
-            k.put(im, c, 795, 468, k.pop((t - T2 - 0.45) / 0.25))
+            k.put(im, c, 795, 458, k.pop((t - T2 - 0.45) / 0.25))
         elif T4 <= t < T5:
             k.put(im, a, 305 + box_dx(t), 355, 1)
     return fn
@@ -131,8 +158,8 @@ def inizio():
 def road():
     """Barra a linee ROAD TO 200: 130 -> 180 pieni, 200 tratteggiato."""
     title = chip("ROAD TO 200", OR, 66)
-    f, y = k.font(k.F_BI, 92), 560
-    plus = k.text_img("+50 KG", size=92, fpath=k.F_BI, color=OR, stroke=8)
+    f, y = k.font(k.F_BI, 80), 560
+    plus = k.text_img("+50 KG", size=80, fpath=k.F_BI, color=OR, stroke=8)
     xs = (140, 675, 900)                 # scala vera: 130, 180, 200
 
     def fn(im, t):
@@ -165,15 +192,15 @@ def road():
         d = ImageDraw.Draw(im)
         for i, (x, n) in enumerate(zip(xs, ("130", "180", "200"))):
             if (True, e >= 0.97, on200)[i]:
-                d.text((x + (15, 0, 10)[i], 655), n, font=f, fill=(OR if i == 2 else WH) + (255,), anchor="mm")
+                d.text((x + (15, 0, 10)[i], 650), n, font=f, fill=(OR if i == 2 else WH) + (255,), anchor="mm")
     return fn
 
 
 # petto e vita di Nico (squat di lato), misurati su un ritaglio ingrandito e riportati a 1080x1920
-_T = [(32.13, 285, 275, 235, 385), (32.36, 285, 292, 238, 400), (32.63, 288, 312, 240, 415), (32.86, 288, 325, 240, 425),
-      (33.13, 285, 335, 240, 438), (33.36, 283, 340, 242, 440)]
-SHO = [(s, (a * 1.793, b * 1.793 + 580)) for s, a, b, _, _ in _T]
-HIP = [(s, (c * 1.793, d * 1.793 + 580)) for s, _, _, c, d in _T]
+_T = [(33.50, 280, 445, 245, 545), (33.86, 282, 420, 243, 520), (34.23, 280, 392, 235, 490), (34.63, 278, 362, 228, 465),
+      (35.00, 280, 347, 225, 450), (35.36, 280, 310, 225, 425), (35.73, 275, 285, 220, 410), (36.0, 272, 268, 215, 398)]
+SHO = [(s, (a * 1.793, b * 1.793 + 411.6)) for s, a, b, _, _ in _T]
+HIP = [(s, (c * 1.793, d * 1.793 + 411.6)) for s, _, _, c, d in _T]
 
 
 def grezzo():
@@ -184,14 +211,14 @@ def grezzo():
     def fn(im, t):
         if not (T4 <= t < T5):
             return
-        s = INI_SS + t - T4
+        s = INI_SS + t - T_ESTR
         dx = box_dx(t)
         m = lambda p: (BX[0] + dx + p[0] * KB, BX[1] + p[1] * KB)
         if t >= T_VERT:
             p = k.pop((t - T_VERT) / 0.25)
             k.put(im, v1, cx, 480, p)
             k.put(im, v2, cx, 566, p)
-        if T_ESTR <= t < T4b:
+        if t >= T_ESTR:
             u = k.ease_out((t - T_ESTR) / 0.35)
             h, sh = m(track(HIP, s)), m(track(SHO, s))
             e = (h[0] + (sh[0] - h[0]) * u, h[1] + (sh[1] - h[1]) * u)
@@ -222,17 +249,17 @@ def grezzo():
 
 
 def lavori():
-    names = [("GOOD MORNING", T5), ("BOX SQUAT", T_BOX), ("LANDMINE TWIST", T5b)]
+    names = [("GOOD MORNING", T5), ("BOX SQUAT", T_BOX), ("LANDMINE TWIST", T_TW)]
     ims = [(chip(n, OR), chip(n, k.BLACK)) for n, _ in names]
 
     def fn(im, t):
-        if not (T5 <= t < T6):
+        if not (T5 <= t < T_GARA):
             return
         for i, ((n, t0), (on, off)) in enumerate(zip(names, ims)):
             if t >= t0:
                 act = i == 2 or t < names[i + 1][1]
                 lab = on if act else off
-                k.put(im, lab, 540, 345 + 88 * i, k.pop((t - t0) / 0.25))
+                k.put(im, lab, 1000 - lab.width / 2, 345 + 88 * i, k.pop((t - t0) / 0.25))
         if t >= T_CORE:
             c = (220, 875)                   # addome
             r = 125 * k.pop((t - T_CORE) / 0.3)
@@ -271,7 +298,7 @@ def build():
          vo.kara_layer(pages(), y=1265, size=74, end=T_END, maxw=940, first_from=0.0)]
     sfx = [(T2, "whoosh", 0.07), (T3, "whoosh", 0.07), (T3 + 0.1, "disegno", 0.12), (T_200, "pop", 0.16),
            (T4, "swoosh", 0.07), (T_VERT, "punto_1", 0.12), (T_GRIND, "punto_2", 0.12), (T5, "whoosh", 0.07),
-           (T_BOX, "swoosh", 0.08), (T5b, "swoosh", 0.08), (T_CORE, "pop", 0.14), (T6, "whoosh", 0.07), (T_SI, "pop", 0.12)]
+           (T_BOX, "swoosh", 0.08), (T_TW, "swoosh", 0.08), (T_GARA, "whoosh", 0.07), (T_SI, "pop", 0.12)]
     print("core", round(T_CORE, 2), [round(x, 2) for x in T], "vert", round(T_VERT, 2), "grind", round(T_GRIND, 2), "box", round(T_BOX, 2))
     out = f"{OUT}/road_to_200.mp4"
     k.build(out, round(TOTAL * 30) / 30, shots(), L, sfx, [x[:4] + (vo.spd(x[1], x[2], SPEED),) for x in VOICE],
