@@ -809,3 +809,12 @@ STACCO varianti, RINFORZO guida; PANCA/SQUAT/ANALISI = analisi del video). Outpu
 - Dead hang: MAI (ne' reel ne' feed).
 - Format nuovo "percentuale della popolazione": ripetizioni di Manuel + animazione basic con la % che scende a ogni
   rep, CTA "A che percentuale appartieni?" nei commenti. Le percentuali sono stime con una fonte, mai inventate.
+
+## Insight 30/12: Nico muscle up "la scelta" ("HA FATTO 28 KG E NE SBAGLIA 25", 23 s, trial 29/12) - dopo ~20 ore
+1.724 views, 1.501 persone, salti 31,6% (lower), media 10 s su 23, al netto di Manuel 11 like (like rate 0,8%),
+0 commenti, 0 repost, 0 salvataggi, 0 condivisioni, 7 visite, 0 follow; 99,8% non follower; 78,3% tab Reels, 11,7%
+Esplora, 10% feed; 18-24 37%, 25-34 45,4%, 35-44 11%; uomini 96,1%, Italia 96,7%. Curva: ~50% a ~5 s, poi discesa
+lenta, crollo sulla fine.
+Lettura: il gancio regge (errore in gara + numero = curiosita', come Elia stacco 31,5%), ma 23 s e la domanda "spinto
+tutto o scelto?" in fondo = 0 commenti, 0 salvataggi. Terza conferma dopo i due dip di Nico: oltre 17 s e CTA in coda
+non portano interazioni. Decisione proposta: resta trial; nel feed va solo il migliore tra "la scelta" e "l'errore".
