@@ -843,7 +843,8 @@ COMPITO DEL REPORT DEL LUNEDI': il PRIMO lunedi' di ogni mese (giorno 1-7), dopo
 poi con il connettore Google Drive sostituisci il contenuto del file sopra (update_file, base64Content come riferimento
 sha256:<hash>:<percorso assoluto>; se rifiuta, nuovo file nella stessa cartella con la data nel nome), committa
 projects/archivio/ e nel riassunto metti: contenuti nuovi del mese, 3 migliori, 3 peggiori, quali ripubblicare in storia.
-Si aggiorna anche quando Manuel scrive "aggiorna archivio".
+Si aggiorna anche quando Manuel scrive "aggiorna archivio". Manuel vuole un PROMEMORIA/attivita' il 1° di ogni mese
+(per il mese precedente): la chat strategia del 30/12 non poteva crearlo (limite sessioni); lo crea la prima chat che puo'.
 
 ## YouTube (30/12/2026, Manuel apre il canale a breve)
 Primo video lungo: "I 3 pilastri della programmazione" (diviso in 3 parti: 1) partire dalla data di gara/test e
@@ -851,3 +852,4 @@ costruire volume, intensita', picco e scarico; 2) ogni alzata ha il suo scarico:
 piu' vicino alla gara; 3) le leve (frequenza, intensita', volume, densita', recuperi, tecniche di intensita') +
 "logica e creativita'", comunicazione con l'atleta). Dal lungo si tagliano gli Shorts/reel che rimandano al canale.
 Il reel "ogni alzata ha il suo scarico" su Nico resta valido per Instagram. Numeri veri di Nico da chiedere.
+YouTube = SOLO temi approfonditi (Manuel). Passaggio di consegne: `projects/handoff_youtube.md`.

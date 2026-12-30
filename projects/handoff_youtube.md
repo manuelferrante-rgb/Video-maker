@@ -12,30 +12,24 @@ tempo, barre carico), per tenere alta l'attenzione. Brand: navy #14304F, arancio
 Pubblico: atleta intermedio che vuole diventare avanzato e si allena da solo + persona media italiana da portare nel
 mondo della forza (CLAUDE.md "espandere la nicchia" e "persona media").
 
-## Idee date da Manuel
-1. "I 3 pilastri della programmazione" (PRIMO VIDEO, diviso in 3 capitoli): 1) partire dalla data di gara o test e
-   costruire volume, intensita', picco e scarico; 2) ogni alzata ha il suo scarico: squat e trazioni un po' prima, dip
-   piu' vicino alla gara; 3) le leve (frequenza, intensita', volume, densita', tempi di recupero, tecniche di intensita'),
-   comunicare con l'atleta, tutto e' soggettivo: "logica ma anche creativita'", divertirsi a programmare. Caso: Nico
-   (record sul totale: squat 180, dip 97,5, muscle up). DA CHIEDERE: settimane/giorni di scarico per alzata, durata del
-   blocco, scheda di Nico.
-2. Dip e spalla: nuovo regolamento (spalla sotto il gomito), rischio articolare, progressioni e stimoli diversi (fermo in
-   buca, elastico), mobilita' in estensione (routine: https://youtube.com/shorts/c1MCHXCPl-o, PDF in Protocolli MF).
-3. Infortuni: "3 regole d'oro dopo un infortunio", "quando la schiena si blocca" (34 salvataggi, record IG).
-4. Casi dei suoi atleti: Nico (dip 87->97,5, muscle up la scelta/l'errore, Road to 200 squat), Elia (squat 145, stacco
-   180 nullo), Vincenzo (stacco 160 a 57 kg), Jasmin (squat 200 col tacco), Lorenzo (record italiano muscle up).
-5. GoodLift (app gratuita che giudica le alzate, manuelferrante.it/goodlift): video su validita' e traiettoria.
-6. Format "percentuale della popolazione" sulle trazioni a corpo libero (stime con fonte).
-7. Tecnica di Manuel: squat 230/240 "Michael Jackson", trazioni "tira giu' la sbarra" (+75), panca leve/traiettoria
-   (150), aria in pancia (200), dip +100.
-
-## Idee proposte (da validare con Manuel)
-- "Programmo un atleta dal vivo": schermo + scheda vera, dalla data di gara alla settimana tipo (con un atleta vero).
-- "Analizzo le vostre alzate": serie con i video mandati dai follower (lega la CTA ANALISI di IG al canale).
-- "Road to gara" di Manuel: la sua preparazione con i numeri veri, come prova del metodo (atleta + coach).
-- "Lo streetlifting spiegato": le 4 alzate, regole, punteggio, come iniziare (evergreen, cercato su YouTube).
-- "Dalla palestra alla forza": per chi fa palestra/altri sport, cosa cambia allenarsi per un numero.
-Evitare: "3 errori che fai", "ti svelo il segreto", "devi assolutamente" (CLAUDE.md).
+## Temi (Manuel 30/12: solo temi APPROFONDITI, niente temi da reel corto)
+1. "I 3 pilastri della programmazione" (PRIMO VIDEO, 3 capitoli): 1) partire dalla data di gara o test e costruire
+   volume, intensita', picco e scarico; 2) ogni alzata ha il suo scarico: squat e trazioni un po' prima, dip piu' vicino
+   alla gara; 3) le leve (frequenza, intensita', volume, densita', tempi di recupero, tecniche di intensita'), comunicare
+   con l'atleta, tutto e' soggettivo: "logica ma anche creativita'". Caso: Nico (record sul totale). DA CHIEDERE:
+   settimane/giorni di scarico per alzata, durata del blocco, scheda di Nico.
+Altri temi approfonditi da proporre (Manuel sceglie):
+2. Programmare 4 alzate insieme: priorita', interferenza, da dove arrivano i chili sul totale (la scelta di Nico).
+3. Gestire la fatica: RPE/RIR, quando spingere e quando scaricare, i segnali dell'atleta, autoregolazione.
+4. Il picco e la gara: scelta dei tentativi (apertura, seconda, terza), strategia del totale, la settimana prima.
+5. Spalla e dip: estensione, nuovo regolamento (spalla sotto il gomito), progressione della profondita', prevenzione
+   (routine: https://youtube.com/shorts/c1MCHXCPl-o, PDF in Protocolli MF).
+6. Riprogrammare dopo un infortunio: come si riparte, carichi, tempi, cosa cambia nella scheda.
+7. Biomeccanica delle alzate: leve e traiettoria nella panca, sbilanciamento nello squat, tirata nelle trazioni e nel
+   muscle up (con linee sui video veri).
+8. Un anno di programmazione di un atleta: caso completo con le schede vere (es. Nico dip 87 -> 97,5).
+9. Progredire con la zavorra in trazioni e dip: dal corpo libero ai carichi da gara.
+Regole: autenticita' (solo quello che Manuel fa davvero, numeri suoi), niente "3 errori che fai"/"ti svelo il segreto".
 
 ## Primo passo della chat
 Struttura del video 1 (capitoli, minuti, cosa dire in parole di Manuel, B-roll per ogni capitolo, 3-4 Shorts da
