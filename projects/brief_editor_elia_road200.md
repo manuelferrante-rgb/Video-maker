@@ -16,6 +16,10 @@ B-roll nuovi (cartella "Broll IG Nico Elia" `1M5E0mgmseqMFb0vyoBRDRMCW-nDGFA9l`,
 | `1Wux7Qm5NieUASun-PDrovcHF3XT3o9UP` (256x480, SGRANATO) | NICO ALL'INIZIO (130), magro e acerbo, pantaloncini verdi | rep 1 ~9-17, rep 2 ~19-31 (buca ~22,7) |
 | `1_RGSvJBYkDQClYTNyl5j7GInoDeeHooU` (1072x1920) | NICO GOOD MORNING | ripetizioni ~6-14 e ~29-37 |
 | `1m7F-ynRzvMazmn19Ci6eC2CN7UzcHCIx` (1072x1920) | NICO BOX SQUAT | discesa sul box ~10-17, risalita ~30-35 |
+Aggiunti 30/12 ~12:10 (stessa cartella):
+| `1O0bwMG3ZDloNP5pXbT-vaCM8zGhCzwHL` IMG_2953 (1072x1920) | NICO CORE: rotazioni al landmine | ripetizioni continue 0-30 (rotazione piena ~3-6, ~20-24) -> etichetta CORE nel punto 5 di Road to 200 |
+| `1YyoC7yqrAIr5KetE5_eBmAHYPTNlaX0A` (464x848) | ELIA squat RECENTE pesante (dischi rossi da 25, camera bassa) | squat ~20-30 (buca ~25); i primi 4 s e gli ultimi 6 s sono la mano/le gambe: non usarli |
+Elia recente: puo' sostituire/affiancare 1Gaps nel punto 4 di Elia ("un passaggio alla volta").
 Gara:
 - NICO 180 in gara: "Gara street Nicolo'" `10YIe0Mr9VCPG6e1bqyK2WEOs_YC-BstS` (registrazione della diretta, banner punteggi
   in basso da tagliare, ritaglio verticale stretto su Nico): discesa ~1,5-5, risalita ~5-8.
