@@ -1,10 +1,14 @@
-# Script "Quanto scendo nel dip a +100" (chat strategia 30/12) - intermezzo tra Elia squat e Road to 200
-Format tecnico (numero tuo nel primo fotogramma + regola con un segno da ricordare + domanda SI'/NO a schermo dal 4 s).
-~13-15 s a 1,1x. [tra parentesi] = video.
-1. "Con 100 kg addosso, nel dip scendo fin qui." [dip +100 in gara, fermo immagine in buca, "+100 KG"]
-2. "La spalla passa sotto il gomito." [linea arancio spalla-gomito sul fermo immagine]
-3. "Se ti fermi prima, in gara e' nullo. E in palestra stai allenando mezzo dip." [rep a meta' con X rossa / NO REP]
-4. "Vale uguale a corpo libero: meglio poche ripetizioni fino in fondo che tante a meta'." [dip a corpo libero profondo]
-5. "Tu arrivi sotto il gomito? Scrivimi SI' o NO." [scritta fissa dal 4 s: "ARRIVI SOTTO IL GOMITO? SI' o NO"; loop sul +100]
-Da registrare: frasi in camera (1 take pulita per frase), dip di lato o di tre quarti (pesante e a corpo libero),
-una ripetizione volutamente a meta'. Frase 4 da confermare da Manuel (e' il suo pensiero?).
+# Script "Dip profondo e spalla sana" (chat strategia 30/12, versione provocatoria di Manuel) - intermezzo tra Elia e Road to 200
+Idea di Manuel: il nuovo regolamento fa scendere di piu' (spalla sotto il gomito; prima contava la testa dell'omero);
+all'inizio trauma per tutti e piu' rischio per la cuffia dei rotatori, ma allenato con criterio (carico gestito,
+progressioni mirate) da' solo benefici: dip valido + spalla piu' sana. Chiusura: come l'ha fatto lui + routine di
+estensione della spalla in regalo. ~15 s a 1,1x, CTA a schermo dal ~5 s, "SALVALO".
+1. "Con 100 kg nel dip scendo cosi'. E la mia spalla sta meglio di prima." [dip +100, fermo in buca, "+100 KG"]
+2. "Con il nuovo regolamento si scende di piu': la spalla sotto il gomito." [linea arancio spalla-gomito]
+3. "All'inizio e' stato un trauma per tutti: piu' scendi, piu' la cuffia dei rotatori e' a rischio." [rep profonda, cerchio sulla spalla]
+4. "Ma se lo alleni con criterio, con il carico gestito e progressioni mirate, la spalla diventa piu' forte e piu' sana." [dip leggero profondo -> carico che sale]
+5. "Cosi' il dip e' valido e gli infortuni restano lontani." [+100 valido, spunta]
+6. "Commenta SPALLA e ti mando la mia routine per l'estensione della spalla. Salvalo." [scritta fissa dal ~5 s: "COMMENTA SPALLA: TI MANDO LA MIA ROUTINE"; loop sul +100]
+Parola chiave: SPALLA (non ROUTINE, che si confonde con la routine ADDOME). Serve la routine estensione spalla di
+Manuel (PDF o video) da mandare a chi commenta. Nome della federazione: lo dice Manuel se vuole, in caption.
+Video: dip +100 in gara; dip di lato/tre quarti profondo; dip leggero profondo; 1-2 esercizi della routine spalla.
