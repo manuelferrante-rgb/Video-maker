@@ -44,8 +44,8 @@ rt = lambda s: vo.src_to_reel(VOICE, P, s + 0.25, SPEED)
 T_200, T_VERT, T_GRIND, T_BOX, T_SI = rt(26.55), rt(32.6), rt(43.54), rt(68.80), rt(95.77)
 T_CORE = rt(73.18)
 BUCA = 4.9
-INI_SS = 21.2                           # tratto con la linea del busto
-T_NICO, T_FORTE, T_ESTR = 2.70, 6.05, 6.98       # stacchi tra i due squat dell'inizio, sulle frasi
+INI_SS = 30.35                          # discesa, buca su "verticale", risalita lenta su "pochissimo grindabile"
+T_ESTR = 6.98
 BOX_SS, TW_SS = 12.1, 1.75
 BX = (60, 300, 550, 1171)               # riquadro di Nico all'inizio
 KB = (BX[2] - BX[0]) / 1080
@@ -81,17 +81,14 @@ def split_pre():
     st = {}
 
     def pre(fr, t):
-        key = "b" if t >= T_NICO - 0.01 else "a"
-        if key not in st:
-            st[key] = k.Clip(*((INI, 14.3) if key == "b" else (INI2, 10.4)), round((T3 - T2) * 30) + 4)
-        b = st[key].read()
-        return boxed(b if key == "b" else lift(b), fr.copy())
+        if "c" not in st:
+            st["c"] = k.Clip(INI, 14.0, round((T3 - T2) * 30) + 4)
+        return boxed(st["c"].read(), fr.copy())
     return pre
 
 
 def solo_pre(fr, t):
-    if T_FORTE <= t + 0.01 < T_ESTR or t + 0.01 >= T4b:
-        fr = lift(fr)
+    fr = lift(fr)
     bg = fr.resize((270, 480)).filter(ImageFilter.GaussianBlur(9)).resize((k.W, k.H), Image.BICUBIC)
     return boxed(fr, ImageEnhance.Brightness(bg).enhance(0.38), box_dx(t))
 
@@ -105,10 +102,7 @@ def shots():
     return [dict(t0=0, t1=T2, src=N180, ss=BUCA),
             dict(t0=T2, t1=T3, src=N180B, ss=3.35, pre=split_pre()),
             dict(t0=T3, t1=T4, src=N180, ss=5.0),
-            dict(t0=T4, t1=T_FORTE, src=INI, ss=16.3, pre=solo_pre),
-            dict(t0=T_FORTE, t1=T_ESTR, src=INI2, ss=30.7, pre=solo_pre, nosw=True),
-            dict(t0=T_ESTR, t1=T4b, src=INI, ss=INI_SS, pre=solo_pre, nosw=True),
-            dict(t0=T4b, t1=T5, src=INI2, ss=33.4, pre=solo_pre, nosw=True),
+            dict(t0=T4, t1=T5, src=INI2, ss=INI_SS, pre=solo_pre),      # una ripetizione intera, senza stacchi
             dict(t0=T5, t1=T_BOX, src=GM, ss=12.3),
             dict(t0=T_BOX, t1=T5b, src=BOX, ss=BOX_SS),
             dict(t0=T5b, t1=T6, src=TWIST, ss=TW_SS, pre=twist_pre),
@@ -119,15 +113,16 @@ chip = lambda s, bg=k.BLACK, size=54: k.label_img(s, bg, size=size, padx=24)
 
 
 def inizio():
-    a, b = chip("INIZIO", OR, 56), chip("130 KG", k.BLACK, 56)
-    o = chip("OGGI", OR, 56)
+    a, b = chip("INIZIO", OR, 56), big_number("130 KG", 118)
+    o, c = chip("OGGI", OR, 56), big_number("180 KG", 118)      # 130 contro 180: il margine si deve capire
 
     def fn(im, t):
         if T2 <= t < T3:
             p = k.pop((t - T2) / 0.25)
             k.put(im, a, 305, 355, p)
-            k.put(im, b, 305, 437, k.pop((t - T_NICO) / 0.25) if t >= T_NICO else 0)
-            k.put(im, o, 800, 355, k.pop((t - T2 - 0.12) / 0.25))
+            k.put(im, b, 305, 468, p)
+            k.put(im, o, 795, 355, k.pop((t - T2 - 0.12) / 0.25))
+            k.put(im, c, 795, 468, k.pop((t - T2 - 0.45) / 0.25))
         elif T4 <= t < T5:
             k.put(im, a, 305 + box_dx(t), 355, 1)
     return fn
@@ -136,7 +131,8 @@ def inizio():
 def road():
     """Barra a linee ROAD TO 200: 130 -> 180 pieni, 200 tratteggiato."""
     title = chip("ROAD TO 200", OR, 66)
-    f, y = k.font(k.F_BI, 58), 480
+    f, y = k.font(k.F_BI, 92), 560
+    plus = k.text_img("+50 KG", size=92, fpath=k.F_BI, color=OR, stroke=8)
     xs = (140, 675, 900)                 # scala vera: 130, 180, 200
 
     def fn(im, t):
@@ -144,7 +140,7 @@ def road():
             return
         u = t - T3
         pan = Image.new("RGBA", im.size, (0, 0, 0, 0))
-        ImageDraw.Draw(pan).rectangle([60, 300, 1020, 615], fill=(12, 12, 12, 205))
+        ImageDraw.Draw(pan).rectangle([60, 300, 1020, 715], fill=(12, 12, 12, 215))
         im.alpha_composite(pan)
         k.put(im, title, 540, 362, k.pop(u / 0.25))
         e = k.ease(u / 0.55)
@@ -164,20 +160,20 @@ def road():
                 for q in range(10):
                     d.arc([Q(xs[2] - 27, y - 27), Q(xs[2] + 27, y + 27)], q * 36, q * 36 + 22, fill=OR + (255,),
                           width=8 * ss)
-        k.aa(im, (100, 430, 960, 520), draw)
+        k.aa(im, (100, 510, 960, 610), draw)
+        k.put(im, plus, (xs[0] + xs[1]) / 2, 480, k.pop((u - 0.45) / 0.25))
         d = ImageDraw.Draw(im)
         for i, (x, n) in enumerate(zip(xs, ("130", "180", "200"))):
             if (True, e >= 0.97, on200)[i]:
-                d.text((x, 560), n, font=f, fill=(OR if i == 2 else WH) + (255,), anchor="mm")
+                d.text((x + (15, 0, 10)[i], 655), n, font=f, fill=(OR if i == 2 else WH) + (255,), anchor="mm")
     return fn
 
 
-# spalla e anca di Nico nel video dell'inizio (tile da 400 px di larghezza)
-_T = [(19.4, 115, 305, 95, 445), (19.85, 115, 312, 90, 455), (20.31, 115, 315, 90, 455), (20.76, 110, 335, 70, 478),
-      (21.22, 110, 360, 55, 500), (21.67, 110, 388, 50, 523), (22.13, 110, 408, 45, 553), (22.58, 110, 418, 45, 573),
-      (23.04, 110, 438, 45, 598), (23.49, 105, 463, 42, 618), (23.86, 110, 440, 42, 598), (24.43, 113, 393, 44, 533)]
-SHO = [(s, (a * 2.7, b * 2.7)) for s, a, b, _, _ in _T]
-HIP = [(s, (c * 2.7, d * 2.7)) for s, _, _, c, d in _T]
+# petto e vita di Nico (squat di lato), misurati su un ritaglio ingrandito e riportati a 1080x1920
+_T = [(32.13, 285, 275, 235, 385), (32.36, 285, 292, 238, 400), (32.63, 288, 312, 240, 415), (32.86, 288, 325, 240, 425),
+      (33.13, 285, 335, 240, 438), (33.36, 283, 340, 242, 440)]
+SHO = [(s, (a * 1.793, b * 1.793 + 580)) for s, a, b, _, _ in _T]
+HIP = [(s, (c * 1.793, d * 1.793 + 580)) for s, _, _, c, d in _T]
 
 
 def grezzo():
@@ -188,7 +184,7 @@ def grezzo():
     def fn(im, t):
         if not (T4 <= t < T5):
             return
-        s = INI_SS + t - T_ESTR - 0.22
+        s = INI_SS + t - T4
         dx = box_dx(t)
         m = lambda p: (BX[0] + dx + p[0] * KB, BX[1] + p[1] * KB)
         if t >= T_VERT:

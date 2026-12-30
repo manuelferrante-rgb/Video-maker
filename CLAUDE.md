@@ -979,3 +979,6 @@ V2 (30/12, Manuel; "mi piace molto come l'hai editato quello di Nico"): stacchi 
 v5 di Nico, sempre in riquadro, v5 schiarito gamma 1,35), core = landmine twist (`new_a.mov`, IMG_2953) con LANDMINE TWIST; Elia: squat
 completo `new_b.mp4` (stacco frettoloso 23,1-24,5 su RACK, discesa 32,0 su ARIA) alternato a v6 (PIEDI A TERRA); traiettoria SOLO dalla
 buca alla risalita (v3 13,4-15,7, misurata fotogramma per fotogramma con cv2), mai anche in discesa: scendendo non e' dritta.
+V3 Road (30/12; Elia V2 approvato): NIENTE avanti e indietro tra i due squat vecchi. Split = solo v4 (da dietro), riquadro della spiegazione =
+solo v5 (di lato), una ripetizione intera con la buca su "verticale" e la risalita su "pochissimo grindabile". Il margine deve capirsi:
+"130 KG" | "180 KG" grandi nello split, numeri grandi e "+50 KG" sulla barra.
