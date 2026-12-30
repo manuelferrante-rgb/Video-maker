@@ -1,14 +1,12 @@
-# Script "Dip profondo e spalla sana" (chat strategia 30/12, versione provocatoria di Manuel) - intermezzo tra Elia e Road to 200
-Idea di Manuel: il nuovo regolamento fa scendere di piu' (spalla sotto il gomito; prima contava la testa dell'omero);
-all'inizio trauma per tutti e piu' rischio per la cuffia dei rotatori, ma allenato con criterio (carico gestito,
-progressioni mirate) da' solo benefici: dip valido + spalla piu' sana. Chiusura: come l'ha fatto lui + routine di
-estensione della spalla in regalo. ~15 s a 1,1x, CTA a schermo dal ~5 s, "SALVALO".
-1. "Con 100 kg nel dip scendo cosi'. E la mia spalla sta meglio di prima." [dip +100, fermo in buca, "+100 KG"]
-2. "Con il nuovo regolamento si scende di piu': la spalla sotto il gomito." [linea arancio spalla-gomito]
-3. "All'inizio e' stato un trauma per tutti: piu' scendi, piu' la cuffia dei rotatori e' a rischio." [rep profonda, cerchio sulla spalla]
-4. "Ma se lo alleni con criterio, con il carico gestito e progressioni mirate, la spalla diventa piu' forte e piu' sana." [dip leggero profondo -> carico che sale]
-5. "Cosi' il dip e' valido e gli infortuni restano lontani." [+100 valido, spunta]
-6. "Commenta SPALLA e ti mando la mia routine per l'estensione della spalla. Salvalo." [scritta fissa dal ~5 s: "COMMENTA SPALLA: TI MANDO LA MIA ROUTINE"; loop sul +100]
-Parola chiave: SPALLA (non ROUTINE, che si confonde con la routine ADDOME). Serve la routine estensione spalla di
-Manuel (PDF o video) da mandare a chi commenta. Nome della federazione: lo dice Manuel se vuole, in caption.
-Video: dip +100 in gara; dip di lato/tre quarti profondo; dip leggero profondo; 1-2 esercizi della routine spalla.
+# Script "Fastidio alla spalla nel dip" (chat strategia 30/12, versione finale di Manuel) - intermezzo tra Elia e Road to 200
+Scelta di Manuel: NON apre con i 100 kg; gancio sul fastidio + "guarda fino alla fine". Primo fotogramma comunque in
+movimento: un suo dip profondo (non Manuel fermo). Niente numero grande. "SALVALO" solo scritto in alto verso 7-8 s
+(non detto). Parola chiave ROUTINE (commenti: risposte automatiche con auto_parola_chiave.py). ~15 s a 1,1x.
+1. "Hai fastidio alla spalla nel dip quando scendi? Guarda questo video fino alla fine." [dip profondo di Manuel, sottotitoli dal primo secondo]
+2. "Le regole sono cambiate: adesso nel dip si scende di piu', la spalla sotto il gomito." [linea arancio spalla-gomito]
+3. "A livello articolare scendere cosi' puo' essere dannoso per la spalla." [cerchio sulla spalla in buca]
+4. "Ma se ci lavori con criterio, gestendo le progressioni e variando gli stimoli, ci arrivi senza farti male." [varianti/carichi diversi; "SALVALO" in alto a ~7-8 s]
+5. "Io ho lavorato tanto sull'estensione della spalla." [esercizi della routine estensione spalla]
+6. "Se vuoi la mia routine e tutto il lavoro che ho fatto, commenta ROUTINE." [scritta fissa "COMMENTA ROUTINE"; chiude sul dip profondo dell'inizio]
+Serve da Manuel: la routine estensione spalla da mandare (PDF/video/elenco dettato).
+Video: dip profondo di lato/tre quarti (apertura), dip in buca per la linea, varianti/carichi diversi, 1-2 esercizi della routine.
