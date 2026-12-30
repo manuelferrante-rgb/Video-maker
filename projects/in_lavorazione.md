@@ -1,6 +1,9 @@
 # Contenuti in lavorazione (30/12/2026)
 Copia della scheda "In lavorazione" del Google Sheet dell'archivio (fa fede il foglio). Niente calendario fisso: si sceglie dal
 gruppo 1 in base ai dati, massimo un contenuto al giorno (Manuel 30/12).
+## Ritmo (Manuel 30/12)
+Feste: si rallenta, niente obbligo quotidiano. Verso il 7 gennaio partono insieme le ads di gennaio (`piano_ads_gennaio.md`) e
+la spinta su GoodLift con altri contenuti (`handoff_goodlift.md`). L'organico continua in parallelo come ora.
 ## 1. Pronti (in ordine di uscita; Manuel 30/12: alternare atleti e lui)
 1. Muscle up di Nico "l'errore": da trial a feed (manca la % di salti) + 4 storie di Nico
 2. Dip, la spalla (trial, CTA SPALLA)
