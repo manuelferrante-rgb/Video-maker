@@ -7,9 +7,9 @@ gruppo 1 in base ai dati, massimo un contenuto al giorno (Manuel 30/12).
 - Addome, 6 esercizi (carosello feed)
 - Muscle up di Nico "l'errore": da trial a feed (manca la % di salti)
 - Storie muscle up di Nico (4): quando "l'errore" e' nel feed
+- Elia squat 145 (trial, CTA SQUAT), Dip la spalla (trial, CTA SPALLA; non attaccato al massimale di dip: usano lo stesso video),
+  Nico Road to 200 (feed, collab): montati, confermato da Manuel il 30/12
 ## 2. Registrati, da montare
-- Elia squat 145 e Nico Road to 200 (`brief_editor_elia_road200.md`)
-- Dip, la spalla (`brief_editor_dip_spalla.md`)
 - Dimmi il tuo massimale di squat / panca (video gia' girati)
 ## 3. Da registrare
 - Questo NON e' allenare l'addome (6 video sbagliati, `addome_questo_non_e.md`)
