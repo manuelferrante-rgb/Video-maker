@@ -71,3 +71,13 @@ programmi, WhatsApp: nessuna ads), link (prova ora, dominio prima delle ads) e p
 - 30/12 (Manuel): tolto da goodlift/app.js l'avviso fisso "Sei nel browser di Instagram..." (commit efc03e2 su main del
   repo Manuel-Ferrante-Coaching). NON rimetterlo: resta solo il messaggio che compare quando fotocamera o video non
   partono davvero. Questo repo (video-maker) non ha un branch main: l'app si tocca solo nel suo repo.
+
+## Stato 30/12 sera (chat GoodLift)
+- Fatti: tutorial/presentazione Telegram V3 (`goodlift_promo.py`, voce di Manuel, musica originale bassa) + testo
+  Telegram approvato (GoodLift = aiuto quando ti alleni da solo, non sostituisce il coaching). Reel Instagram
+  "VALIDA O NO REP?" 12 s (`goodlift_reel_valida.py`, copertina, caption, commento fissato): Manuel lo pubblica ORA
+  come trial standard, senza storie, per vedere come va (salti dopo ~24 ore).
+- Dopo il test: piu' reel PARLATI su GoodLift, storie per il feed, poi la sponsorizzata GoodLift (piccola, dopo i
+  primi dati organici; campagna separata da quella coaching di gennaio, obiettivo traffico all'app con link
+  ?utm_source=instagram&utm_medium=ads, 4 ganci: validita', traiettoria, RPE, gratis/senza app).
+- Tecnica: catture dell'app fotogramma per fotogramma con `goodlift_capture.js` (fotogrammi in src_goodlift/cap).
