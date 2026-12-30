@@ -69,3 +69,10 @@ Numeri (serie, %, settimane) PROPOSTI, da confermare da Manuel prima del primo i
   1xT5e6sRkuoWpzqClQcPRO2r-ak_EOifK, Muscle Up 1GCrbjvdQut7XwMK6f-sGNSVBVm0gXX-e.
 Messaggio tipo: "Ecco il programma che ti avevo promesso 💪 <link>. Quanto fai adesso di <alzata>? Cosi' ti dico da
 quale carico partirei."
+
+## SPALLA (30/12): Routine estensione spalla (reel dip "Hai fastidio alla spalla?", esce 4/1)
+PDF gratis in "Protocolli MF": https://drive.google.com/file/d/1ZfLa8yeP7AFVhKe81Bz-uff6xjDEqGtt/view (script
+`projects/routine_spalla/make_pdf.py`; esercizi presi solo dal video di Manuel https://youtube.com/shorts/c1MCHXCPl-o).
+Risposta a chi commenta SPALLA: pubblica "Controlla i direct, ti ho mandato la routine 💪"; privata: "Ecco la mia
+routine per l'estensione della spalla 💪 <link>. Tu adesso nel dip arrivi con la spalla sotto il gomito o ti fermi
+prima?" (poi, se risponde: "Mandami un video di lato e ti dico da dove partirei").
