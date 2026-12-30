@@ -1007,3 +1007,4 @@ V3 (30/12, Manuel): allarme sul gancio (`allarme()`): lampeggiante rosso in alto
 0,6 s, spalla che si accende, "FASTIDIO / ALLA SPALLA", sirena leggera a due toni (`sfx/allarme.wav`, vol 0,095: a 0,15 copriva un po' la voce, a 0,07 era poca; il rosso intorno gli piace). Loop parlato: Manuel aveva
 registrato "E se..." a 79,65-80,22 -> ultima frase "commenta SPALLA. E se..." che il gancio completa; l'allarme rientra su "E se".
 Cercare sempre nel parlato, dopo la CTA, la frase-ponte per il loop.
+Copertina V2 (30/12): stessa scena con lampeggiante al centro sopra la spalla e rosso ai bordi, piu' leggero che nel video (richiesta di Manuel).
