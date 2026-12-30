@@ -989,3 +989,5 @@ coprono il bilanciere); inquadratura del box alzata di 180 px con pavimento allu
 Regola: un esercizio va fatto vedere nella fase che conta e fino in fondo, mai tagliato a meta'.
 V5 Road (30/12): nel riquadro v5 UNA sola ripetizione (31,5-36,65 a 1,2x): scende sulla prima frase, buca a ~6,8 s, risale su "estremamente
 verticale e pochissimo grindabile" e finisce a gambe tese sullo stacco. Mai due risalite di fila dello stesso esercizio.
+V6 Road (30/12): box squat 0,5 s in meno, parte gia' seduto indietro (v2 13,60-15,45, tempo reale: torna avanti e spinge); il tempo va al
+landmine twist, da "lavoro sul core" a "Secondo te" (1,5 s a 1,12x, una ripetizione da un lato all'altro).

@@ -49,10 +49,10 @@ INI_SP = 1.2                            # una ripetizione: scende, buca ~6,8 s, 
 INI_SS = 36.65 - (T5 - T4) * INI_SP
 T_ESTR = 6.98
 TW_SS = 1.72
-T_TW, T_GARA = 12.47, 13.50              # "sul core" | "ci arriva ai 200?"
+T_TW, T_GARA = 11.97, 13.50              # "lavoro sul core" | "ci arriva ai 200?"
 T_BOX -= 0.1
-# box squat intero (da, a, velocita'): scende | seduto, va indietro | spinge fino a gambe tese
-BOX_CUTS = [(12.35, 13.40, 1.2), (13.40, 14.20, 1.72), (14.20, 15.45, 1.2)]
+# box squat (da, a, velocita'): gia' seduto indietro, torna in avanti e spinge fino a gambe tese, tempo reale
+BOX_CUTS = [(13.60, 15.45, 1.0)]
 BX = (60, 300, 550, 1171)               # riquadro di Nico all'inizio
 KB = (BX[2] - BX[0]) / 1080
 
@@ -114,7 +114,7 @@ def box_pre(fr, t):
 def box_shots():
     out, t = [], T_BOX
     for i, (a, b, sp) in enumerate(BOX_CUTS):
-        t1 = T_TW if i == 2 else round((t + (b - a) / sp) * 30) / 30
+        t1 = T_TW if i == len(BOX_CUTS) - 1 else round((t + (b - a) / sp) * 30) / 30
         out.append(dict(t0=t, t1=t1, src=BOX, ss=a, sp=sp, pre=box_pre, nosw=i > 0))
         t = t1
     return out
@@ -132,7 +132,7 @@ def shots():
             dict(t0=T4, t1=T5, src=INI2, ss=INI_SS, sp=INI_SP, pre=solo_pre),   # una ripetizione sola
             dict(t0=T5, t1=T_BOX, src=GM, ss=15.05),
             *box_shots(),
-            dict(t0=T_TW, t1=T_GARA, src=TWIST, ss=TW_SS, sp=1.3, pre=twist_pre),
+            dict(t0=T_TW, t1=T_GARA, src=TWIST, ss=TW_SS, sp=1.12, pre=twist_pre),
             dict(t0=T_GARA, t1=T_END, src=N180, ss=BUCA - (T_END - T_GARA))]
 
 
