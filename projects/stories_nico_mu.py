@@ -101,14 +101,13 @@ S.save(bg, "storia3_quiz")
 # ---------- STORIA 4: CTA ----------
 f4 = frame("mu_traz.mp4", 5.6, f"{OUT}/_f4.png")        # trazioni modalita' muscle up con l'elastico
 bg = S.background(f4, crop_y=0.3, dark=0.62, blur=4)
-y = S.label(bg, "VUOI I 2 ESERCIZI", 380, 78)
-y = S.label(bg, "CHE ABBIAMO USATO?", y + 6, 78, box=S.ORANGE)
-y = S.text_block(bg, ["Trazioni in modalità muscle up", "e loop in overloading:",
-                      "per imparare a tirare al momento giusto."], y + 40, 46, font=S.FX, color=S.IVORY,
-                 hl={"MOMENTO", "GIUSTO."})
+y = S.label(bg, "GLI ESERCIZI LI HAI VISTI", 380, 70)
+y = S.label(bg, "MA AL TUO LIVELLO?", y + 6, 70, box=S.ORANGE)
+y = S.text_block(bg, ["Come usarli dipende da dove", "si pianta il TUO muscle up."], y + 40, 48, font=S.FX,
+                 color=S.IVORY, hl={"TUO"})
 y = S.text_block(bg, ["Rispondi a questa storia con"], y + 60, 50, font=S.FX, color=S.IVORY)
 y = S.label(bg, "MUSCLE UP", y + 6, 92, box=S.ORANGE)
-S.text_block(bg, ["e te li mando in direct."], y + 22, 50, font=S.FX, color=S.IVORY)
+S.text_block(bg, ["e ti spiego come usarli", "in base al tuo muscle up."], y + 22, 50, font=S.FX, color=S.IVORY)
 S.chevrons_down(bg, W / 2, 1440, n=3, size=40)
 S.save(bg, "storia4_cta_muscle_up")
 print("ok", OUT)
