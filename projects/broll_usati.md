@@ -197,3 +197,4 @@ contrasto); IMG_5235_1Z4F 3,7-4,4; IMG_6930 4,7-7,2; IMG_5654 3,5-4,9; parlato I
 - mu_old28 (gara vecchia): 33,0-34,8; 32,0-34,05 rallentato 0,65x (split)
 - elastico (1MbCbqY1OBxW2XC5k7HYplSl1Uvf0BOOd): 15,4-17,9
 - mu_all2: 1,6-3,0 (trazione modalita MU); mu_nullo_a finale ora 1,88-2,6 rallentato
+- Dip "fastidio alla spalla" (4/1): IMG_0218 7,6-11,5 / 14,3-15,8 / 4,15-5,35; IMG_0292 11,5-13,4; IMG_0030 10,15-11,4; IMG_8485 5,25-7,4; routine_estensione_spalla 59,85-61,65 / 19,45-20,35.

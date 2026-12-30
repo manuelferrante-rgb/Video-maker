@@ -991,3 +991,10 @@ V5 Road (30/12): nel riquadro v5 UNA sola ripetizione (31,5-36,65 a 1,2x): scend
 verticale e pochissimo grindabile" e finisce a gambe tese sullo stacco. Mai due risalite di fila dello stesso esercizio.
 V6 Road (30/12): box squat 0,5 s in meno, parte gia' seduto indietro (v2 13,60-15,45, tempo reale: torna avanti e spinge); il tempo va al
 landmine twist, da "lavoro sul core" a "Secondo te" (1,5 s a 1,12x, una ripetizione da un lato all'altro).
+
+## Reel dip "Hai fastidio alla spalla?" (30/12/2026, esce il 4/1, `projects/dip_spalla.py`, copertina `projects/cover_dip_spalla.py`)
+Brief `projects/brief_editor_dip_spalla.md`. 15,9 s a 1,15x (il brief stimava 19-20: tolte le pause resta questo). Sorgenti in
+`src_dipspalla/` (id nel brief). Gancio IMG_0218 2a ripetizione, inquadratura 1,7x sul tricipite, cerchio sulla spalla in buca; fermo
+~1 s in buca con tratteggio all'altezza del gomito + linea gomito-spalla + freccia; SALVALO in alto 7,1-8,9 s; CTA fissa da 8 s. La
+routine ha le scritte bruciate a y ~585 (su 960): riquadro quadrato ritagliato sopra; il dip coi piedi in assistenza NON si puo' usare
+(scritte sul corpo). Loop: chiude sull'inizio della stessa discesa del gancio.
