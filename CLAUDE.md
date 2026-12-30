@@ -1004,6 +1004,6 @@ destra l'elenco di quello che dice: PROGRESSIONI con barre che salgono, STIMOLI 
 allungamento a terra (41,6 s, gia' senza scritte). Scritte bruciate sul dip tolte con `projects/pulisci_routine.py` (sfondo pulito dagli
 altri momenti + busto dal fotogramma senza scritte): valido solo fino a 37,8 s, dopo coprono il viso.
 V3 (30/12, Manuel): allarme sul gancio (`allarme()`): lampeggiante rosso in alto a sinistra con luce che gira, bordi rossi che pulsano ogni
-0,6 s, spalla che si accende, "FASTIDIO / ALLA SPALLA", sirena leggera a due toni (`sfx/allarme.wav`, vol 0,07). Loop parlato: Manuel aveva
+0,6 s, spalla che si accende, "FASTIDIO / ALLA SPALLA", sirena leggera a due toni (`sfx/allarme.wav`, vol 0,15: Manuel vuole che si senta, leggera; il rosso intorno gli piace). Loop parlato: Manuel aveva
 registrato "E se..." a 79,65-80,22 -> ultima frase "commenta SPALLA. E se..." che il gancio completa; l'allarme rientra su "E se".
 Cercare sempre nel parlato, dopo la CTA, la frase-ponte per il loop.

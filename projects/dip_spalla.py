@@ -158,7 +158,7 @@ def allarme():
             return
         ph = 2 * math.pi * u / PER
         L_ = 0.5 + 0.5 * math.cos(ph)                        # 1 = lampo pieno (anche al primo fotogramma)
-        im.alpha_composite(solid(vig * (0.15 + 0.60 * L_) * a))
+        im.alpha_composite(solid(vig * (0.16 + 0.70 * L_) * a))
         c = k.map_pt(track(SH2, HOOK_SS + max(u, 0)), ZH, CH)
         im.alpha_composite(solid(glow * (0.30 + 0.55 * L_) * a), (int(c[0] - 230), int(c[1] - 230)))
         x, y = SIR
@@ -176,11 +176,11 @@ def allarme():
         lam = Image.new("RGBA", im.size, (0, 0, 0, 0))
 
         def beacon(d, Q, ss):
-            br = tuple(int(v0 + (v1 - v0) * L_) for v0, v1 in zip((190, 18, 16), (255, 62, 44)))
+            br = tuple(int(v0 + (v1 - v0) * L_) for v0, v1 in zip((105, 10, 10), (255, 62, 44)))
             d.rounded_rectangle([Q(x - 62, y - 82), Q(x + 62, y + 90)], radius=60 * ss, fill=br + (255,),
                                 outline=WH + (255,), width=6 * ss)
             hx = x + 34 * math.sin(ph / 2)                   # la lampada dentro che gira
-            d.ellipse([Q(hx - 24, y - 34), Q(hx + 24, y + 26)], fill=(255, int(120 + 110 * L_), int(95 + 100 * L_), 255))
+            d.ellipse([Q(hx - 24, y - 34), Q(hx + 24, y + 26)], fill=(255, int(70 + 175 * L_), int(55 + 165 * L_), 255))
             d.rounded_rectangle([Q(x - 84, y + 44), Q(x + 84, y + 92)], radius=12 * ss, fill=(22, 22, 24, 255),
                                 outline=WH + (255,), width=6 * ss)
         k.aa(lam, (x - 95, y - 95, x + 95, y + 105), beacon)
@@ -368,7 +368,7 @@ def build():
     L = [allarme(), hook, linea(), dannoso, stimoli(), estensione(), salvalo(),
          cta_layer(cta_img(), T_CTA, TOTAL, y=1412, pulse=T_SPALLA),
          vo.kara_layer(pages(), y=1270, size=78, end=T_END, maxw=960, first_from=0.0)]
-    sfx = [(0.0, "allarme", 0.07), (T_END - 0.6, "allarme", 0.05), (9.45 - HOOK_SS, "pop", 0.12), (T3, "whoosh", 0.06), (T_FERMO, "disegno", 0.13), (T4, "whoosh", 0.06),
+    sfx = [(0.0, "allarme", 0.15), (T_END - 0.6, "allarme", 0.12), (9.45 - HOOK_SS, "pop", 0.12), (T3, "whoosh", 0.06), (T_FERMO, "disegno", 0.13), (T4, "whoosh", 0.06),
            (T4 + 0.42, "pop", 0.12), (T_SAVE + 0.45, "pop", 0.15), (T5, "swoosh", 0.06), (T_CTA, "comparsa", 0.10),
            (T5b, "whoosh", 0.06), (T_PROG + 0.1, "disegno", 0.12), (T_STIM, "punto_2", 0.12), (T6, "swoosh", 0.06), (T6, "punto_1", 0.10),
            (T_R2, "punto_2", 0.12), (T_R3, "punto_3", 0.12),
