@@ -58,7 +58,7 @@ programmi, WhatsApp: nessuna ads), link (prova ora, dominio prima delle ads) e p
   il parallelo", replay con cursore), 3) traiettoria, 4) velocita' e RPE. (Prima RPE era al secondo posto: ora quarto.)
 - Funziona bene: telefono fermo, di lato, corpo intero, un po' di video prima e dopo. Male: da lontano, atleta coperto
   da giudici/spotter, telefono mosso, video tagliato prima della chiusura. Dal browser di Instagram la fotocamera puo'
-  non partire: dire "apri in Safari o Chrome".
+  non partire. AGGIORNAMENTO 30/12 (Manuel): da Instagram funziona, quindi MAI scrivere Safari/Chrome o "apri nel browser" in video, storie e testi.
 - Calendario: subito tutorial Telegram 15-20 s (`projects/goodlift_tutorial_telegram.md`); campagna organica Instagram
   dal 7-10 gennaio; piu' avanti qualche piccola sponsorizzata (non la campagna da 105 EUR proposta il 22/12).
 - Link con tracciamento (Manuel 29/12, nell'archivio di GoodLift si vede la provenienza): usare SEMPRE quello del canale.

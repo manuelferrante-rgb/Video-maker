@@ -143,9 +143,8 @@ for k, (a, b) in enumerate([(T[4], T[5]), (T[5], T[7]), (T[7], T[8]), (T[8], T[9
 c1 = box("PROVALA GRATIS", ORANGE, 92, h=140)
 c2 = box("LINK NEL GRUPPO", BLACK, 64, h=100)
 c3 = box("manuelferrante.it/goodlift", (12, 12, 12), 46, h=78, fg=(232, 102, 44))
-c4 = box("Aprila da Safari o Chrome", (12, 12, 12), 34, h=60, fg=(220, 220, 220))
 EL += [(c1, cx(c1), 900, T[9] + 0.1, TOTAL + 1), (c2, cx(c2), 1050, T[9] + 0.3, TOTAL + 1),
-       (c3, cx(c3), 1200, T[9] + 0.5, TOTAL + 1), (c4, cx(c4), 1320, T[9] + 0.7, TOTAL + 1)]
+       (c3, cx(c3), 1200, T[9] + 0.5, TOTAL + 1)]
 
 
 def build_gfx():

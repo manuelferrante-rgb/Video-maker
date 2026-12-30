@@ -14,8 +14,7 @@ Pubblico: i suoi atleti (ti conoscono: niente presentazioni). Telegram resta sol
 | 16-18 s | link in sovrimpressione | "Provala gratis: link nel gruppo." |
 
 Regole: verdetti, gradi, RPE = quelli che l'app da' davvero sul video usato. Niente "giudice ufficiale", niente
-"precisione al 100%". Consiglio pratico a schermo per 1 s: "Apri in Safari o Chrome" (dal browser di Instagram la
-fotocamera puo' non partire).
+"precisione al 100%". Niente Safari/Chrome a schermo ne' nei testi: Manuel 30/12, da Instagram funziona.
 
 ## Girato
 Registrazioni dello schermo dell'app su un video vero (telefono fermo, di lato, corpo intero, un po' prima e dopo
@@ -25,7 +24,7 @@ telefono (una sola registrazione continua, 40-60 s, poi taglio io).
 
 ## Messaggio Telegram (da incollare con il video)
 Ragazzi, da oggi potete giudicare le vostre alzate con GoodLift: video di lato, tutto il corpo, e vi dice se e'
-valida e perche', con traiettoria e RPE. Apritela da Safari o Chrome. Mandatemi i risultati! 💪
+valida e perche', con traiettoria e RPE. Mandatemi i risultati! 💪
 👉 https://manuelferrante.it/goodlift/?utm_source=telegram&utm_medium=gruppo
 
 ## Fatto (29/12): `projects/goodlift_tutorial.py` -> out/goodlift_tutorial/goodlift_tutorial.mp4 (19,6 s, muto + sfx)
