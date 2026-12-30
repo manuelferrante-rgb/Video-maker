@@ -998,3 +998,8 @@ Brief `projects/brief_editor_dip_spalla.md`. 15,9 s a 1,15x (il brief stimava 19
 ~1 s in buca con tratteggio all'altezza del gomito + linea gomito-spalla + freccia; SALVALO in alto 7,1-8,9 s; CTA fissa da 8 s. La
 routine ha le scritte bruciate a y ~585 (su 960): riquadro quadrato ritagliato sopra; il dip coi piedi in assistenza NON si puo' usare
 (scritte sul corpo). Loop: chiude sull'inizio della stessa discesa del gancio.
+V2 (30/12, Manuel): su "gestendo le progressioni e variando gli stimoli" dip con elastico in riquadro a sinistra (come lo squat di Nico) e a
+destra l'elenco di quello che dice: PROGRESSIONI con barre che salgono, STIMOLI con onda + FERMO IN BUCA / ELASTICO. Mobilita' anticipata a
+"ci arrivi senza farti male" (3,9 s, al posto della ripetizione con la spunta): 1 elastico dall'alto, 2 dip con piedi a terra (37 s), 3
+allungamento a terra (41,6 s, gia' senza scritte). Scritte bruciate sul dip tolte con `projects/pulisci_routine.py` (sfondo pulito dagli
+altri momenti + busto dal fotogramma senza scritte): valido solo fino a 37,8 s, dopo coprono il viso.

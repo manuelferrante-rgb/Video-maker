@@ -14,8 +14,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
 S = "/home/user/Video-maker/src_dipspalla"
 OUT = "/home/user/Video-maker/out/dip_spalla"
 P = f"{S}/p.mov"
-ROSA, BIANCA, VERDE, ELA, ROU = (f"{S}/{n}" for n in
-                                 ("rosa.mov", "bianca.mov", "verde.mov", "elastico.mov", "routine.mp4"))
+ROSA, BIANCA, VERDE, ELA, ROU, ROUD = (f"{S}/{n}" for n in
+                                 ("rosa.mov", "bianca.mov", "verde.mov", "elastico.mov", "routine.mp4", "routine_dip.mp4"))
 WH, OR = k.WHITE, k.ORANGE
 SPEED = 1.15
 
@@ -37,13 +37,16 @@ TOTAL = math.ceil(TOTAL * 30) / 30
 T = [round(g[0] * 30) / 30 for g in vo.groups(VOICE)] + [TOTAL]
 T1, T2, T3, T3b, T4, T5, T5b, T6, T7, T8, T8b, T_END = T
 T_CTA = 8.0
+T_PROG, T_STIM = T5b + 0.12, vo.src_to_reel(VOICE, P, 49.35, SPEED)
+T_R2, T_R3 = T6 + 1.2, T6 + 2.5        # mobilita': elastico dall'alto | dip piedi a terra | allungamento a terra
+BX = (50, 300, 560, 1207)              # riquadro del dip con elastico (come lo squat di Nico in road_200)
 T_SAVE = T5 - 0.55                     # ~7 s
 T_SPALLA = vo.src_to_reel(VOICE, P, 71.2, SPEED)
 
 HOOK_SS = 8.50                         # discesa della 2a ripetizione
 BUCA3 = 15.80                          # buca della 3a ripetizione
 T_FERMO = T3b + 0.30                   # fermo immagine in buca
-VE_SS, EL_SS, R1_SS = 11.50, 5.25, 4.15
+VE_SS, EL_SS = 11.50, 5.25
 ZH, CH = 1.7, (367, 950)               # stretto su tricipite e spalla
 Z3, C3 = 1.45, (420, 1000)
 
@@ -68,15 +71,30 @@ def boxed(crop, y0=295):
     return pre
 
 
+def solo_pre(fr, t):
+    """Dip con elastico in riquadro a sinistra, sfondo scuro: a destra l'elenco."""
+    bg = fr.resize((108, 192)).filter(ImageFilter.GaussianBlur(7)).resize((k.W, k.H), Image.BICUBIC)
+    bg = ImageEnhance.Brightness(bg).enhance(0.35)
+    w, h = BX[2] - BX[0], BX[3] - BX[1]
+    m = Image.new("L", (w * 2, h * 2), 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, 2 * w - 1, 2 * h - 1], radius=56, fill=255)
+    bg.paste(fr.resize((w, h), Image.LANCZOS), BX[:2], m.resize((w, h), Image.LANCZOS))
+    im = bg.convert("RGBA")
+    k.aa(im, (BX[0] - 10, BX[1] - 10, BX[2] + 10, BX[3] + 10),
+         lambda d, Q, ss: d.rounded_rectangle([Q(*BX[:2]), Q(*BX[2:])], radius=28 * ss, outline=OR + (255,),
+                                              width=7 * ss), ss=2)
+    return im.convert("RGB")
+
+
 def shots():
     return [dict(t0=0, t1=T3, src=ROSA, ss=HOOK_SS, z0=ZH, z1=ZH, c=CH),
             dict(t0=T3, t1=T4, src=ROSA, ss=BUCA3 - (T_FERMO - T3), z0=Z3, z1=Z3, c=C3, live=T_FERMO - T3),
             dict(t0=T4, t1=T5, src=VERDE, ss=VE_SS),
             dict(t0=T5, t1=T5b, src=BIANCA, ss=10.15, z0=1.25, z1=1.25, c=(430, 1000)),
-            dict(t0=T5b, t1=T6, src=ELA, ss=EL_SS),
-            dict(t0=T6, t1=T7, src=ROSA, ss=R1_SS, z0=1.2, z1=1.2, c=(450, 960)),
-            dict(t0=T7, t1=T8, src=ROU, ss=59.85, pre=boxed((60, 95, 540, 575))),
-            dict(t0=T8, t1=T8b, src=ROU, ss=19.45, pre=boxed((0, 215, 360, 575)), nosw=True),
+            dict(t0=T5b, t1=T6, src=ELA, ss=EL_SS, pre=solo_pre),
+            dict(t0=T6, t1=T_R2, src=ROU, ss=59.95, pre=boxed((60, 95, 540, 575))),
+            dict(t0=T_R2, t1=T_R3, src=ROUD, ss=37.78 - 36.3 - (T_R3 - T_R2), pre=boxed((0, 330, 480, 810)), nosw=True),
+            dict(t0=T_R3, t1=T8b, src=ROU, ss=41.62, pre=boxed((0, 330, 480, 810)), nosw=True),
             dict(t0=T8b, t1=T_END, src=ROSA, ss=HOOK_SS - (T_END - T8b), z0=ZH, z1=ZH, c=CH)]
 
 
@@ -150,52 +168,56 @@ def linea():
     return fn
 
 
-BAND = [(5.2, (155, 140)), (5.4, (156, 139)), (5.6, (158, 135)), (5.8, (164, 137)), (6.0, (160, 149)), (6.2, (162, 152)),
-        (6.4, (148, 152)), (6.6, (149, 149)), (6.8, (160, 149)), (7.0, (167, 142)), (7.2, (163, 137))]
-
-
 def stimoli():
-    f, e1, e2 = chip("FERMO IN BUCA", OR), chip("ELASTICO:", k.BLACK), chip("SCARICO", OR)
+    """Fermo in buca; poi elenco a destra del riquadro: PROGRESSIONI (barre che salgono con freccia) e STIMOLI
+    (onda che cambia + le due varianti)."""
+    f = chip("FERMO IN BUCA", OR)
+    tag = k.label_img("ELASTICO", OR, size=52, padx=24)
+    c1, c2 = (k.label_img(x, k.BLACK, size=50, padx=22) for x in ("PROGRESSIONI", "STIMOLI"))
+    v1, v2 = (k.label_img(x, OR, size=44, padx=18) for x in ("FERMO IN BUCA", "ELASTICO"))
+    CX, X0 = 800, 620
+    kg = k.text_img("+ KG", size=44, fpath=k.F_BI, stroke=5)
 
     def fn(im, t):
         if T5 <= t < T5b:
             k.put(im, f, 540, 480, k.pop((t - T5) / 0.25))
-        elif T5b <= t < T6:
-            u = t - T5b
-            p = track(BAND, EL_SS + u)
-            p = (p[0] * 5.174, p[1] * 5.174)
-            e = k.ease_out((u - 0.1) / 0.3)
-            y0 = 505
-            q = (820 + (p[0] - 820) * e, y0 + (p[1] - y0) * e)
+        if not (T5b <= t < T6):
+            return
+        k.put(im, tag, (BX[0] + BX[2]) / 2, 352, k.pop((t - T5b) / 0.25))
+        u = t - T_PROG
+        k.put(im, c1, CX, 352, k.pop(u / 0.25))
 
-            def ln(d, Q, ss):
-                d.line([Q(820, y0), Q(*q)], fill=WH + (255,), width=6 * ss)
-                d.ellipse([Q(q[0] - 16, q[1] - 16), Q(q[0] + 16, q[1] + 16)], fill=OR + (255,), outline=WH + (255,),
-                          width=4 * ss)
-            k.aa(im, (700, y0, 960, 860), ln)
-            k.put(im, e1, 820, 375, k.pop(u / 0.25))
-            k.put(im, e2, 820, 463, k.pop((u - 0.08) / 0.25))
+        def bars(d, Q, ss):                                  # progressione: ogni blocco un po' piu' alto
+            y1 = 690
+            d.line([Q(X0 - 10, y1), Q(X0 + 370, y1)], fill=WH + (255,), width=6 * ss)
+            for i, h in enumerate((70, 115, 165, 220)):
+                e = k.ease_out((u - 0.12 - 0.17 * i) / 0.3)
+                if e > 0:
+                    x = X0 + 8 + 88 * i
+                    d.rounded_rectangle([Q(x, y1 - 4 - h * e), Q(x + 66, y1 - 4)], radius=8 * ss,
+                                        fill=(OR if i == 3 else WH) + (255,))
+        if u > 0.1:
+            k.aa(im, (X0 - 20, 440, X0 + 390, 700), bars)
+            k.put(im, kg, X0 + 90, 480, k.pop((u - 0.7) / 0.25))
+        w = t - T_STIM
+        if w < 0:
+            return
+        k.put(im, c2, CX, 790, k.pop(w / 0.25))
+        e = k.ease_out((w - 0.08) / 0.55)
+
+        def wave(d, Q, ss):                                  # stimoli: intensita' che varia
+            y0, n = 910, max(int(90 * e), 2)
+            q = [(X0 + 8 + 350 * i / 90, y0 - 42 * math.sin(i / 90 * 5 * math.pi)) for i in range(n)]
+            d.line([Q(*p) for p in q], fill=WH + (255,), width=9 * ss, joint="curve")
+            for i in range(5):
+                j = 9 + 18 * i
+                if j < n:
+                    x, y = X0 + 8 + 350 * j / 90, y0 - 42 * math.sin(j / 90 * 5 * math.pi)
+                    d.ellipse([Q(x - 15, y - 15), Q(x + 15, y + 15)], fill=OR + (255,), outline=WH + (255,), width=4 * ss)
+        k.aa(im, (X0 - 20, 840, X0 + 390, 980), wave)
+        k.put(im, v1, CX, 1035, k.pop((w - 0.3) / 0.25))
+        k.put(im, v2, CX, 1113, k.pop((w - 0.5) / 0.25))
     return fn
-
-
-def spunta(im, t):
-    u = t - (T6 + 0.35)
-    if not (0 <= u and t < T7):
-        return
-    p, e = k.pop(u / 0.28), k.ease_out((u - 0.12) / 0.3)
-    c, r = (865, 440), 92 * p
-    pts = [(c[0] - 42, c[1] + 4), (c[0] - 12, c[1] + 36), (c[0] + 46, c[1] - 34)]
-
-    def draw(d, Q, ss):
-        d.ellipse([Q(c[0] - r, c[1] - r), Q(c[0] + r, c[1] + r)], fill=OR + (255,), outline=WH + (255,), width=7 * ss)
-        a, b = min(e / 0.4, 1), max((e - 0.4) / 0.6, 0)
-        q = [pts[0], tuple(m + (n - m) * a for m, n in zip(pts[0], pts[1]))]
-        if b > 0:
-            q.append(tuple(m + (n - m) * b for m, n in zip(pts[1], pts[2])))
-        if e > 0:
-            d.line([Q(*x) for x in q], fill=WH + (255,), width=17 * ss, joint="curve")
-    if r > 4:
-        k.aa(im, (c[0] - 110, c[1] - 110, c[0] + 110, c[1] + 110), draw)
 
 
 def salvalo():
@@ -231,14 +253,18 @@ def salvalo():
 
 
 def estensione():
+    """Etichetta fissa ESTENSIONE SPALLA + nome dell'esercizio in fondo al riquadro."""
     a, b = chip("ESTENSIONE", OR, 64), chip("SPALLA", k.BLACK, 64)
-    w = a.width + b.width
-    lab = Image.new("RGBA", (w, a.height), (0, 0, 0, 0))
+    lab = Image.new("RGBA", (a.width + b.width, a.height), (0, 0, 0, 0))
     lab.paste(a, (0, 0)); lab.paste(b, (a.width, 0))
+    names = [(k.label_img(f"{i + 1}. {n}", k.BLACK, size=48, padx=24), t0) for i, (n, t0) in
+             enumerate((("ELASTICO DALL'ALTO", T6), ("DIP CON PIEDI A TERRA", T_R2), ("ALLUNGAMENTO A TERRA", T_R3)))]
 
     def fn(im, t):
-        if T7 <= t < T8b:
-            k.put(im, lab, 540, 348, k.pop((t - T7) / 0.25))
+        if T6 <= t < T8b:
+            k.put(im, lab, 540, 348, k.pop((t - T6) / 0.25))
+            n, t0 = [x for x in names if t >= x[1] - 1e-6][-1]
+            k.put(im, n, 540, 1140, k.pop((t - t0) / 0.22 + 0.15))
     return fn
 
 
@@ -267,12 +293,13 @@ def pages():
 
 def build():
     print([round(x, 2) for x in T], "salvalo", round(T_SAVE, 2), "spalla", round(T_SPALLA, 2))
-    L = [hook, linea(), dannoso, stimoli(), spunta, estensione(), salvalo(),
+    L = [hook, linea(), dannoso, stimoli(), estensione(), salvalo(),
          cta_layer(cta_img(), T_CTA, TOTAL, y=1412, pulse=T_SPALLA),
          vo.kara_layer(pages(), y=1270, size=78, end=T_END, maxw=960, first_from=0.0)]
     sfx = [(9.45 - HOOK_SS, "pop", 0.12), (T3, "whoosh", 0.06), (T_FERMO, "disegno", 0.13), (T4, "whoosh", 0.06),
            (T4 + 0.42, "pop", 0.12), (T_SAVE + 0.45, "pop", 0.15), (T5, "swoosh", 0.06), (T_CTA, "comparsa", 0.10),
-           (T5b, "whoosh", 0.06), (T6, "swoosh", 0.06), (T6 + 0.4, "punto_3", 0.13), (T7, "whoosh", 0.06),
+           (T5b, "whoosh", 0.06), (T_PROG + 0.1, "disegno", 0.12), (T_STIM, "punto_2", 0.12), (T6, "swoosh", 0.06), (T6, "punto_1", 0.10),
+           (T_R2, "punto_2", 0.12), (T_R3, "punto_3", 0.12),
            (T8b, "swoosh", 0.06), (T_SPALLA, "pop", 0.12)]
     out = f"{OUT}/dip_spalla.mp4"
     k.build(out, TOTAL, shots(), L, sfx, [x[:4] + (SPEED,) for x in VOICE], cut_swoosh=0)
