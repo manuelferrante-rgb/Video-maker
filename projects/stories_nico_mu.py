@@ -18,6 +18,7 @@ S = types.ModuleType("S")
 exec(compile(_tree, "stories_set2", "exec"), S.__dict__)
 
 SRC = "/home/user/video-maker/src_nicomu"   # nullo1.mov (diretta gara 23,75 nullo), old2875.mp4, mu_traz.mp4
+# Drive: nullo1 = 1kB7g6GeQmCp0EovG-81GYu9XFz0GcT73, old2875 = 1v0xht3oVwL0M3WA8Iq5KpNKq3TNgJm8e, mu_traz = 1MbCbqY1OBxW2XC5k7HYplSl1Uvf0BOOd
 OUT = "/home/user/video-maker/out/stories_nico_mu"
 os.makedirs(OUT, exist_ok=True)
 S.D = OUT
