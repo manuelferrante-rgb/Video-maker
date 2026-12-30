@@ -17,6 +17,10 @@ AGGIORNAMENTO 29/12 (nuova chat): carosello collab Nico dip PUBBLICATO da Manuel
   "Come lo faccio io" SI', ma su squat/trazioni/dip/muscle up + panca. STACCO = alzata marginale, mai al centro del
   profilo (anche se il reel stacco e' andato bene). Script da preparare: percentuale, come lo faccio io, sei storto
   nelle trazioni, dolore (spalla/gomito).
+  30/12: parlati gia' registrati e non montati = Elia squat (IMG_0143) e Road to 200 (IMG_0144). B-roll chiesti a
+  Manuel: Elia squat in gara (145, confermare kg) + squat vecchio di Elia; Nico squat a 130 (inizio) + good morning +
+  box squat + squat recente (rack/aria). Gia' in Drive: Nico squat 180 in gara (10YIe0Mr9VCPG6e1bqyK2WEOs_YC-BstS).
+  Quando arrivano: messaggio alla chat editor (brief `projects/brief_editor_gara_nico_elia.md` sez. 4 e 5).
 PUBBLICATO / DA PUBBLICARE
 - Trial "Dimmi il tuo massimale di trazioni" (26/12, 7 s, `projects/massimale_trazioni.py`, video Manuel IMG_9853):
   8.498 views in 1 giorno, ~85 persone nei commenti (record), +18 follower; ora nel FEED e FISSATO. Commenti gestiti da
