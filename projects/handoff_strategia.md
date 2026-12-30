@@ -2,9 +2,9 @@
 
 
 ## Attivita' mensile dell'archivio: CREATA il 30/12
-"Archivio contenuti Instagram (mensile)", il 1° alle 10:47 (trig_01F3ipdJzpziwW9PDST1CquU). Il report del lunedi' non fa piu'
-l'archivio. DA VERIFICARE: Manuel deve aggiungere all'attivita' il connettore Google Drive e il repo Video-maker (dalla
-sessione non si puo'); dopo il primo avvio (1/1) controllare Drive e il push.
+"Archivio contenuti Instagram (mensile)", il 1° alle 10:47 (trig_01RcALzhkPb2tynv6v3erzBf). Riparte DENTRO la chat strategia
+(session_01Htfbh1aawT8XhUxgh1xdq6), che ha gia' Drive, repo e Instagram: Manuel non deve collegare niente. Quando si passa a
+una chat nuova: ricrearla legata alla nuova chat e cancellare la vecchia. Il report del lunedi' non fa piu' l'archivio.
 La chat strategia continua a salvare su `claude/festive-darwin-qzi04p` (ok di Manuel 30/12).
 
 ## Stato al 30/12/2026 sera

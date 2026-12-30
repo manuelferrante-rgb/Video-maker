@@ -838,7 +838,7 @@ riusarli e la spunta "Nell'album" (Manuel li raccoglie in un album della galleri
 nelle storie). File su Drive: "Archivio contenuti @_manuelferrante.xlsx" (id 1TLI8HYYondkyDnyrA9n4OB1jgNGWU-Hi) nella
 cartella "Archivio contenuti Instagram" (id 1B8szNi_7-ztxpopMJz5SsujLAQdGF-Ey); copia come Sheet:
 https://claude.ai/artifact/UQDWSdoPfN7nYYn3km83U4.
-AGGIORNAMENTO: lo fa l'attivita' programmata "Archivio contenuti Instagram (mensile)" (trig_01F3ipdJzpziwW9PDST1CquU, il 1° di
+AGGIORNAMENTO: lo fa l'attivita' programmata "Archivio contenuti Instagram (mensile)" (trig_01RcALzhkPb2tynv6v3erzBf, il 1° di
 ogni mese alle 10:47, mese precedente), NON piu' il report del lunedi'. Si fa anche quando Manuel scrive "aggiorna archivio". Passi:
 `python3 projects/archivio/fetch_media.py && python3 projects/archivio/build_rows.py && python3 projects/archivio/make_xlsx.py`,
 poi con il connettore Google Drive sostituisci il contenuto del file sopra (update_file, base64Content come riferimento
