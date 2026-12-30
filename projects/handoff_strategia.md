@@ -1,6 +1,26 @@
 # Passaggio di consegne: chat "strategia e copy" (aggiornato 05/12/2026)
 
 
+## PRIMA COSA DA FARE (nuova chat strategia, chiesto da Manuel 30/12)
+Crea un'attivita' programmata il 1° di ogni mese alle 10:47 (CRON_TZ=Europe/Rome 47 10 1 * *), sessione nuova a ogni
+avvio, notifica push, connettore Google Drive: aggiorna l'archivio contenuti del mese precedente come in CLAUDE.md
+sez. "Archivio contenuti" (3 script di projects/archivio/, sostituisce su Drive il file id
+1TLI8HYYondkyDnyrA9n4OB1jgNGWU-Hi, commit e push, riepilogo: contenuti nuovi, 3 migliori, 3 peggiori, quali in storia).
+La chat del 30/12 non poteva (limite sessioni). La chat YouTube NON deve farlo.
+
+## Stato al 30/12/2026 sera
+- Muscle up "l'errore" con riquadro 28,75 KG (`projects/nico_err_2875.py`), caption e commento dati; "la scelta" nel feed.
+- Storie muscle up Nico pronte (`projects/stories_nico_mu.py`, out/stories_nico_mu/): da pubblicare quando "l'errore"
+  e' nel feed. CTA finale: rispondi MUSCLE UP -> ti spiego come usare gli esercizi al tuo livello.
+- Chat editor: brief Elia 145 + Road to 200 (`brief_editor_elia_road200.md`) e dip spalla (`brief_editor_dip_spalla.md`),
+  messaggi dati in chat. PDF "Routine estensione spalla" in Protocolli MF (parola chiave SPALLA, `protocolli.md`).
+- Calendario: 1/1 massimale dip, 2/1 carosello addome, 3/1 Elia, 4/1 dip spalla, 5/1 Road to 200 (feed collab Nico),
+  6/1 reel addome (mancano i 6 video "sbagliati" da Manuel).
+- Da chiedere il 31/12: salti di "l'errore" e del trial GoodLift "VALIDA O NO REP?".
+- Archivio contenuti su Drive + Sheet (CLAUDE.md). YouTube: chat separata aperta da Manuel (`handoff_youtube.md`).
+- Idee IG in attesa dei numeri di Nico: reel "ogni alzata ha il suo scarico" + carosello "come programmo per la gara".
+- Format percentuale (trazioni a corpo libero): fonti delle percentuali da cercare prima di registrare.
+
 ## Stato al 29/12/2026 (fine chat precedente)
 ARCHIVIO (30/12): tutti i contenuti in `projects/archivio/` + Drive "Archivio contenuti Instagram" (aggiornamento il
   primo lunedi' del mese, istruzioni in CLAUDE.md sez. "Archivio contenuti"). Non e' stato possibile programmare un task

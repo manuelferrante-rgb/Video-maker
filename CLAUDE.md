@@ -844,7 +844,7 @@ poi con il connettore Google Drive sostituisci il contenuto del file sopra (upda
 sha256:<hash>:<percorso assoluto>; se rifiuta, nuovo file nella stessa cartella con la data nel nome), committa
 projects/archivio/ e nel riassunto metti: contenuti nuovi del mese, 3 migliori, 3 peggiori, quali ripubblicare in storia.
 Si aggiorna anche quando Manuel scrive "aggiorna archivio". Manuel vuole un PROMEMORIA/attivita' il 1° di ogni mese
-(per il mese precedente): la chat strategia del 30/12 non poteva crearlo (limite sessioni); lo crea la prima chat che puo'.
+(per il mese precedente): lo crea la prossima chat STRATEGIA (non la chat YouTube), vedi handoff_strategia.md.
 
 ## YouTube (30/12/2026, Manuel apre il canale a breve)
 Primo video lungo: "I 3 pilastri della programmazione" (diviso in 3 parti: 1) partire dalla data di gara/test e
