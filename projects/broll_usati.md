@@ -35,3 +35,6 @@ Cartella Drive parlati `1QHzJwYsUyXiTqqHcIZhj9Rsb44N-_rtc`, scaricati in `src_gi
   10-12.96; 7171 1.95-3.8; 7163 3.6-5.45. (V1 usava anche:) 7178 8-8.7, 6-6.9, 24.6-28.3, 30.85-31.3;
   7167 3-3.7, 5.35-9.05, 7.45-7.9, 10-12.96; 7171 1.95-3.8, 6.1-6.56; 7163 0.6-1.3, 4-5.85, 7.6-8.06.
 | IMG_6947.MOV (squat 200, cartella addome) | 19,0-21,2 (3a rep) | ADDOME V3 corta e lunga |
+| IMG_9853.mp4 (trazioni, chat 30/12) | 4,9-5,45 (mento alla sbarra) + analisi GoodLift su 3,5-14 | GoodLift promo |
+| IMG_0288.mp4 (panca maglia verde, chat 30/12) | 2,95-3,5 (bilanciere al petto) + analisi GoodLift intero | GoodLift promo |
+| IMG_7646.MOV (squat di lato) | 6,15-6,7 (in buca) + analisi GoodLift | GoodLift promo (e tutorial 29/12) |

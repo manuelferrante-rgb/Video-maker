@@ -35,3 +35,14 @@ IMG_7178 (squat nel rack) -> "Non riesco a giudicare": il montante copre anca e 
 reel: scegliere riprese dove il rack non copre l'anca nel punto piu' basso.
 Il sito chiama un archivio su script.google.com (non consentito in questa sessione): i test di Claude non finiscono
 nell'archivio di Manuel.
+
+## V2 (30/12, idea di Manuel): `projects/goodlift_promo.py` -> out/goodlift_promo/goodlift_promo.mp4 (20,4 s)
+Voce di Manuel (voce.m4a, pause tagliate, 1,1x) + musica originale `sfx/make_goodlift_music.py` (suspense -> impatto
+sul logo -> ostinato -> impatto sulla chiusura), sfx leggeri, -14 LUFS. Gancio: trazione al mento, panca al petto, squat
+in buca fermati + "DUBBI SULLA TUA ALZATA?" -> "CI PENSA GOODLIFT" -> scelta e caricamento veloci -> 3 verdetti veri
+-> cursore / traiettoria / RPE su tutte e tre -> "PROVALA" + link + dito in giu'. Niente "gratis", niente "link nel
+gruppo", niente Safari/Chrome (Manuel). Trazioni analizzate sul taglio 3,5-14 s: sul video intero l'app contava 8
+ripetizioni (contava anche le fasi appeso).
+Script letto: "Hai dubbi sulla tua alzata? Ci pensa GoodLift. / Scegli l'alzata e carica il video. / Ti dice se e'
+valida, ripetizione per ripetizione, e perche'. / Vai avanti e indietro, vedi la traiettoria del bilanciere e l'RPE
+stimato. / Provala, il link e' qui sotto."
