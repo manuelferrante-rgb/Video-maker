@@ -1,7 +1,7 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 const out = '/tmp/claude-0/s/184215576642/scratchpad/rec';
-const VIDEO = process.argv[2];
+const VIDEO = process.argv[2]; const LIFT = process.argv[3] || "Squat"; const TAG = process.argv[4] || "run";
 (async () => {
   const b = await chromium.launch({ args: ['--use-gl=swiftshader','--enable-unsafe-swiftshader'] });
   const ctx = await b.newContext({ viewport: { width: 405, height: 720 }, deviceScaleFactor: 2.6667, isMobile: true, hasTouch: true });
@@ -16,7 +16,7 @@ const VIDEO = process.argv[2];
   const cdp = await ctx.newCDPSession(p);
   const log = []; let n = 0;
   cdp.on('Page.screencastFrame', async f => {
-    const name = `frames/f${String(n++).padStart(6,'0')}.jpg`;
+    const name = `frames_${TAG}/f${String(n++).padStart(6,'0')}.jpg`;
     fs.writeFileSync(`${out}/${name}`, Buffer.from(f.data, 'base64'));
     log.push([name, f.metadata.timestamp]);
     try { await cdp.send('Page.screencastFrameAck', { sessionId: f.sessionId }); } catch (e) {}
@@ -28,7 +28,7 @@ const VIDEO = process.argv[2];
   mark('home'); await p.waitForTimeout(2500);
   const tapEl = async sel => { const bb = await p.locator(sel).first().boundingBox(); const x = bb.x + bb.width/2, y = bb.y + bb.height/2;
     await p.evaluate(([x, y]) => window.__tap(x, y), [x, y]); await p.waitForTimeout(150); await p.touchscreen.tap(x, y); };
-  await tapEl('#lift-grid button:has-text("Squat")'); mark('tap_squat'); await p.waitForTimeout(1600);
+  await tapEl(`#lift-grid button:has-text("${LIFT}")`); mark('tap_squat'); await p.waitForTimeout(1600);
   const [fc] = await Promise.all([p.waitForEvent('filechooser'), tapEl('#btn-upload')]);
   mark('tap_upload'); await fc.setFiles(VIDEO); mark('scan_start');
   for (let i = 0; i < 400; i++) { await p.waitForTimeout(500);
@@ -50,7 +50,7 @@ const VIDEO = process.argv[2];
   mark('scroll'); for (let k = 0; k < 40; k++) { await p.evaluate(() => scrollBy(0, 12)); await p.waitForTimeout(25); }
   await p.waitForTimeout(3500); mark('end');
   await cdp.send('Page.stopScreencast');
-  fs.writeFileSync(`${out}/frames.json`, JSON.stringify({ log, marks }));
+  fs.writeFileSync(`${out}/frames_${TAG}.json`, JSON.stringify({ log, marks }));
   console.log(await p.evaluate(() => document.querySelector('#result').innerText.replace(/\n\s*\n/g,'\n').slice(0, 900)));
   await b.close();
 })();
