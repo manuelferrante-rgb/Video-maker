@@ -9,7 +9,7 @@ la spinta su GoodLift con altri contenuti (`handoff_goodlift.md`). L'organico co
 2. Dip, la spalla (trial, CTA SPALLA)
 3. Dimmi il tuo massimale di dip (trial): subito dopo "la spalla" (Manuel: chi arriva sul profilo vede quello piu' tecnico).
    Stesso video sorgente: controllare che la spalla apra su un'altra ripetizione
-4. Elia squat 145 (trial, CTA SQUAT, messaggio in `protocolli.md`, testo da confermare)
+4. Elia squat 145 (trial, CTA SQUAT, messaggio, caption e commento approvati in `protocolli.md`)
 5. Addome, 6 esercizi (carosello feed)
 6. Nico Road to 200 (feed, collab)
 7. GoodLift "valida o no rep?" (trial)

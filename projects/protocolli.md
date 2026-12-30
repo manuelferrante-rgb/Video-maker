@@ -78,7 +78,7 @@ routine per l'estensione della spalla 💪 <link>. Tu adesso nel dip arrivi con 
 prima?" (poi, se risponde: "Mandami un video di lato e ti dico da dove partirei").
 
 ## SQUAT ELIA (31/12): i passaggi (reel "145 kg di squat per Elia", CTA SQUAT). Contenuto dettato da Manuel il 30/12
-Da confermare da Manuel il testo. Pubblica: "Controlla i direct, ti ho mandato i passaggi 💪". Privata:
+Testo e caption APPROVATI da Manuel il 30/12. Pubblica: "Controlla i direct, ti ho mandato i passaggi 💪". Privata:
 Ecco i passaggi che abbiamo usato con Elia 💪
 1. Unrack e walkout solidi: esci dal rack senza fretta e sistemati con pochi passi.
 2. Core compatto prima di partire: prendi aria e chiudi l'addome, poi scendi.
@@ -86,3 +86,14 @@ Ecco i passaggi che abbiamo usato con Elia 💪
 Poi la cosa che li tiene insieme: ripetili uguali a ogni ripetizione, anche con il bilanciere leggero. Così si costruisce un'alzata solida.
 Tu in quale dei tre perdi di più?
 (poi, se risponde: "Mandami un video di lato e ti dico da dove partirei")
+Caption approvata:
+Lo squat si decide prima di scendere.
+
+Aggiungi chili ma ogni ripetizione ti viene diversa dall'altra??
+
+Con Elia siamo partiti da qui: unrack e walkout solidi, core compatto prima di partire, peso scaricato bene a terra. E poi ripetere tutto uguale, ogni volta.
+
+Quando il gesto è sempre lo stesso, i chili hanno una base su cui salire 💪 Vale con 145 kg come con 60.
+
+Commenta SQUAT e ti mando i passaggi👇
+Commento fissato: Dove perdi di più nello squat: uscita dal rack, core o appoggio a terra? Scrivi SQUAT e ti mando i passaggi 👇
