@@ -2,6 +2,8 @@
 
 
 ## Stato al 29/12/2026 (fine chat precedente)
+GOODLIFT (30/12, dalla chat GoodLift): trial "VALIDA O NO REP?" pubblicato il 30/12 (CTA GOODLIFT). Chiedere i salti il
+  31/12. Strategia completa in CLAUDE.md (sez. GoodLift 30/12) e `projects/handoff_goodlift.md`.
 AGGIORNAMENTO 29/12 (nuova chat): carosello collab Nico dip PUBBLICATO da Manuel. Muscle up "la scelta" uscito
   oggi come TRIAL. Domani 30/12 trial muscle up "l'errore" (caption + commento fissato dati in chat, CTA MUSCLE UP ->
   prima domanda, poi link protocollo Muscle Up di `projects/protocolli.md`). Trial massimale dip scaricato, esce 1/1.

@@ -819,3 +819,15 @@ Lettura: il gancio regge (errore in gara + numero = curiosita', come Elia stacco
 tutto o scelto?" in fondo = 0 commenti, 0 salvataggi. Terza conferma dopo i due dip di Nico: oltre 17 s e CTA in coda
 non portano interazioni. Decisione di Manuel (30/12): "la scelta" va nel FEED (anche "l'errore" ci andra'), cosi'
 i follower vedono tutte e due le parti; piu' avanti si lascia nel feed solo il migliore dei due.
+
+## GoodLift: aggiornamento dalla chat GOODLIFT (30/12) - dettagli in `projects/handoff_goodlift.md`
+- Trial 30/12 "VALIDA O NO REP?" (12 s, solo testo + effetti, squat di Manuel di lato col verdetto vero dell'app:
+  GOOD LIFT 98, femore 10° sotto; entro l'8° s "Commenta GOODLIFT e ti mando l'app"), `projects/goodlift_reel_valida.py`.
+  Senza storie. Salti da chiedere dopo ~24 ore (31/12). Esce lo stesso giorno del muscle up "l'errore".
+- Dopo il test: piu' reel PARLATI su GoodLift + storie per il feed, poi la spinta. Sponsorizzata GoodLift piccola e
+  SEPARATA dalle ads coaching di gennaio, obiettivo traffico all'app (?utm_source=instagram&utm_medium=ads), 3-4 ganci
+  (validita', traiettoria, RPE, gratis e senza app). Coaching, programmi e WhatsApp NON si sponsorizzano (sono gia' nell'app).
+- Telegram atleti: video con la voce di Manuel (`projects/goodlift_promo.py`) + testo: GoodLift aiuta quando ti alleni
+  da solo, non sostituisce il coaching.
+- Link tracciati: bio ?utm_source=instagram&utm_medium=bio, storie ?utm_source=instagram&utm_medium=storie, Telegram
+  ?utm_source=telegram&utm_medium=gruppo. Dominio manuelferrante.it/goodlift attivo. Mai "Safari/Chrome" nei testi.
