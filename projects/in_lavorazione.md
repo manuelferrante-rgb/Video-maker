@@ -1,14 +1,14 @@
 # Contenuti in lavorazione (30/12/2026)
 Copia della scheda "In lavorazione" del Google Sheet dell'archivio (fa fede il foglio). Niente calendario fisso: si sceglie dal
 gruppo 1 in base ai dati, massimo un contenuto al giorno (Manuel 30/12).
-## 1. Pronti
-- Dimmi il tuo massimale di dip (trial): stessa formula delle trazioni, ~85 persone nei commenti
-- GoodLift "valida o no rep?" (trial)
-- Addome, 6 esercizi (carosello feed)
-- Muscle up di Nico "l'errore": da trial a feed (manca la % di salti)
-- Storie muscle up di Nico (4): quando "l'errore" e' nel feed
-- Elia squat 145 (trial, CTA SQUAT), Dip la spalla (trial, CTA SPALLA; non attaccato al massimale di dip: usano lo stesso video),
-  Nico Road to 200 (feed, collab): montati, confermato da Manuel il 30/12
+## 1. Pronti (in ordine di uscita; Manuel 30/12: alternare atleti e lui)
+1. Muscle up di Nico "l'errore": da trial a feed (manca la % di salti) + 4 storie di Nico
+2. Dip, la spalla (trial, CTA SPALLA)
+3. Elia squat 145 (trial, CTA SQUAT: MANCA il messaggio coi 3 passaggi, rack / aria / piedi a terra, chiesto a Manuel)
+4. Dimmi il tuo massimale di dip (trial): non attaccato a "la spalla", usano lo stesso video
+5. Nico Road to 200 (feed, collab)
+6. Addome, 6 esercizi (carosello feed)
+7. GoodLift "valida o no rep?" (trial)
 ## 2. Registrati, da montare
 - Dimmi il tuo massimale di squat / panca (video gia' girati)
 ## 3. Da registrare
