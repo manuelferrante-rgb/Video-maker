@@ -45,7 +45,8 @@ rt = lambda s: vo.src_to_reel(VOICE, P, s + 0.25, SPEED)
 T_200, T_VERT, T_GRIND, T_BOX, T_SI = rt(26.55), rt(32.6), rt(43.54), rt(68.80), rt(95.77)
 T_CORE = rt(73.18) + 0.1
 BUCA = 4.9
-INI_SS = 33.48                          # risalita dalla buca, intera, su "estremamente verticale e pochissimo grindabile"
+INI_SP = 1.2                            # una ripetizione: scende, buca ~6,8 s, risale e finisce a gambe tese (36,65)
+INI_SS = 36.65 - (T5 - T4) * INI_SP
 T_ESTR = 6.98
 TW_SS = 1.72
 T_TW, T_GARA = 12.47, 13.50              # "sul core" | "ci arriva ai 200?"
@@ -128,8 +129,7 @@ def shots():
     return [dict(t0=0, t1=T2, src=N180, ss=BUCA),
             dict(t0=T2, t1=T3, src=N180B, ss=3.35, pre=split_pre()),
             dict(t0=T3, t1=T4, src=N180, ss=5.0),
-            dict(t0=T4, t1=T_ESTR, src=INI2, ss=25.42, pre=solo_pre),   # solo risalite (Manuel): 2a e 3a ripetizione
-            dict(t0=T_ESTR, t1=T5, src=INI2, ss=INI_SS, pre=solo_pre, nosw=True),
+            dict(t0=T4, t1=T5, src=INI2, ss=INI_SS, sp=INI_SP, pre=solo_pre),   # una ripetizione sola
             dict(t0=T5, t1=T_BOX, src=GM, ss=15.05),
             *box_shots(),
             dict(t0=T_TW, t1=T_GARA, src=TWIST, ss=TW_SS, sp=1.3, pre=twist_pre),
@@ -198,7 +198,8 @@ def road():
 
 # petto e vita di Nico (squat di lato), misurati su un ritaglio ingrandito e riportati a 1080x1920
 _T = [(33.50, 280, 445, 245, 545), (33.86, 282, 420, 243, 520), (34.23, 280, 392, 235, 490), (34.63, 278, 362, 228, 465),
-      (35.00, 280, 347, 225, 450), (35.36, 280, 310, 225, 425), (35.73, 275, 285, 220, 410), (36.0, 272, 268, 215, 398)]
+      (35.00, 280, 347, 225, 450), (35.36, 280, 310, 225, 425), (35.73, 275, 285, 220, 410), (36.0, 272, 268, 215, 398),
+      (36.3, 275, 255, 224, 396), (36.65, 274, 247, 238, 398)]
 SHO = [(s, (a * 1.793, b * 1.793 + 411.6)) for s, a, b, _, _ in _T]
 HIP = [(s, (c * 1.793, d * 1.793 + 411.6)) for s, _, _, c, d in _T]
 
@@ -211,7 +212,7 @@ def grezzo():
     def fn(im, t):
         if not (T4 <= t < T5):
             return
-        s = INI_SS + t - T_ESTR
+        s = INI_SS + (t - T4) * INI_SP
         dx = box_dx(t)
         m = lambda p: (BX[0] + dx + p[0] * KB, BX[1] + p[1] * KB)
         if t >= T_VERT:

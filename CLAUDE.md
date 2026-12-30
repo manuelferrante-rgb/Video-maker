@@ -987,3 +987,5 @@ V4 Road (30/12): riquadro v5 = SOLO risalite (2a e 3a ripetizione, 25,42 e 33,48
 "e tanto lavoro", landmine twist = una ripetizione su "sul core. Secondo te", gara da "ci arriva". Etichette allineate a destra (non
 coprono il bilanciere); inquadratura del box alzata di 180 px con pavimento allungato (`box_pre`). Numeri 130/180 a 98 (118 era troppo).
 Regola: un esercizio va fatto vedere nella fase che conta e fino in fondo, mai tagliato a meta'.
+V5 Road (30/12): nel riquadro v5 UNA sola ripetizione (31,5-36,65 a 1,2x): scende sulla prima frase, buca a ~6,8 s, risale su "estremamente
+verticale e pochissimo grindabile" e finisce a gambe tese sullo stacco. Mai due risalite di fila dello stesso esercizio.
