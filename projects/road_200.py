@@ -1,0 +1,268 @@
+#!/usr/bin/env python3
+"""Reel "Road to 200" (Nico, 30/12/2026). Brief: projects/brief_editor_elia_road200.md, sez. 5. Parlato IMG_0144
+(`src_30dic/p_road.mov`). nico180 = gara 180 (diretta ritagliata senza banner: discesa 3,3-4,6, risalita 4,9-6,9);
+nico180b = stessa alzata con Nico a destra (sfondo dello split); v4 = Nico all'inizio (256x480: SOLO in riquadro);
+v1 = good morning; v2 = box squat. Apre sulla risalita (4,9) e chiude sulla discesa fino a 4,9: loop continuo."""
+import os, subprocess, sys
+sys.path.insert(0, "/home/user/Video-maker/projects")
+import tl_kit as k
+import vo
+from elia_squat import S, WH, OR, SPEED, track, big_number, number, cta_layer
+from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
+
+P = f"{S}/p_road.mov"
+OUT = "/home/user/Video-maker/out/road_200"
+TRJ = {P: f"{OUT}/tr.json"}
+N180, N180B = f"{S}/nico180.mp4", f"{S}/nico180b.mp4"
+INI, GM, BOX = f"{S}/v4.mp4", f"{S}/v1.mp4", f"{S}/v2.mp4"
+
+
+def prepare():
+    for x, out in ((1005, N180), (880, N180B)):
+        if not os.path.exists(out):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-t", "10", "-i", f"{S}/sq180.mp4", "-vf",
+                            f"mpdecimate,fps=30,crop=450:800:{x}:215,scale=1080:1920:flags=lanczos,unsharp=5:5:0.6,"
+                            "setsar=1", "-c:v", "libx264", "-crf", "15", "-an", out], check=True)
+
+
+PIECES = [
+    (P, 19.40, 21.43, "Oggi 180 kg | confermati in gara."),
+    (P, 16.04, 17.98, "Se penso da dove | siamo partiti con Nico..."),
+    (P, 25.64, 27.40, "Ora l'obiettivo | è 200 kg."),
+    (P, 30.73, 34.08, "Lo squat non era | il suo punto forte: | estremamente verticale"),
+    (P, 43.35, 44.82, "e pochissimo grindabile."),
+    (P, 68.20, 70.51, "Good morning, | box squat Westside"),
+    (P, 72.35, 73.82, "e tanto lavoro | sul core."),
+    (P, 93.57, 96.51, "Secondo te | ci arriva ai 200? | Commenta con | sì o no."),
+]
+VOICE, TOTAL = vo.layout(PIECES, min_gap=0.12)
+T = [g[0] for g in vo.groups(VOICE)] + [TOTAL]
+T1, T2, T3, T4, T4b, T5, T5b, T6, T_END = T
+rt = lambda s: vo.src_to_reel(VOICE, P, s + 0.25, SPEED)
+T_200, T_VERT, T_GRIND, T_BOX, T_SI = rt(26.55), rt(32.6), rt(43.54), rt(68.80), rt(95.77)
+T_CORE = rt(73.18)
+BUCA = 4.9
+INI_SS = 19.9
+BOX_SS, CORE_SS = 12.1, 14.3             # discesa sul box | risalita (cintura ben visibile)
+BX = (60, 300, 550, 1171)               # riquadro di Nico all'inizio
+KB = (BX[2] - BX[0]) / 1080
+
+
+def box_dx(t):
+    """Nel punto 4 il riquadro parte al centro e scivola a sinistra quando entrano le etichette."""
+    return round(235 * (1 - k.ease((t - T_VERT + 0.45) / 0.4))) if t >= T4 else 0
+
+
+def boxed(fr_box, bg, dx=0):
+    """Video dell'inizio in riquadro arrotondato con bordo arancio, sopra lo sfondo."""
+    w, h = BX[2] - BX[0], BX[3] - BX[1]
+    x0, y0, x1, y1 = BX[0] + dx, BX[1], BX[2] + dx, BX[3]
+    sm = fr_box.resize((w, h), Image.LANCZOS)
+    mask = Image.new("L", (w * 2, h * 2), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, 2 * w - 1, 2 * h - 1], radius=56, fill=255)
+    bg.paste(sm, (x0, y0), mask.resize((w, h), Image.LANCZOS))
+    im = bg.convert("RGBA")
+
+    def border(d, Q, ss):
+        d.rounded_rectangle([Q(x0, y0), Q(x1, y1)], radius=28 * ss, outline=OR + (255,), width=7 * ss)
+    k.aa(im, (x0 - 10, y0 - 10, x1 + 10, y1 + 10), border)
+    return im.convert("RGB")
+
+
+def split_pre():
+    st = {}
+
+    def pre(fr, t):
+        if "c" not in st:
+            st["c"] = k.Clip(INI, 13.3, round((T3 - T2) * 30) + 4)
+        return boxed(st["c"].read(), fr.copy())
+    return pre
+
+
+def solo_pre(fr, t):
+    bg = fr.resize((270, 480)).filter(ImageFilter.GaussianBlur(9)).resize((k.W, k.H), Image.BICUBIC)
+    return boxed(fr, ImageEnhance.Brightness(bg).enhance(0.38), box_dx(t))
+
+
+def shots():
+    return [dict(t0=0, t1=T2, src=N180, ss=BUCA),
+            dict(t0=T2, t1=T3, src=N180B, ss=3.35, pre=split_pre()),
+            dict(t0=T3, t1=T4, src=N180, ss=5.0),
+            dict(t0=T4, t1=T5, src=INI, ss=INI_SS, pre=solo_pre),
+            dict(t0=T5, t1=T_BOX, src=GM, ss=12.3),
+            dict(t0=T_BOX, t1=T5b, src=BOX, ss=BOX_SS),
+            dict(t0=T5b, t1=T6, src=BOX, ss=CORE_SS, nosw=True),
+            dict(t0=T6, t1=T_END, src=N180, ss=BUCA - (T_END - T6))]
+
+
+chip = lambda s, bg=k.BLACK, size=54: k.label_img(s, bg, size=size, padx=24)
+
+
+def inizio():
+    a, b = chip("INIZIO", OR, 56), chip("130 KG", k.BLACK, 56)
+    o = chip("OGGI", OR, 56)
+
+    def fn(im, t):
+        if T2 <= t < T3:
+            p = k.pop((t - T2) / 0.25)
+            k.put(im, a, 305, 355, p)
+            k.put(im, b, 305, 437, p)
+            k.put(im, o, 800, 355, k.pop((t - T2 - 0.12) / 0.25))
+        elif T4 <= t < T5:
+            k.put(im, a, 305 + box_dx(t), 355, 1)
+    return fn
+
+
+def road():
+    """Barra a linee ROAD TO 200: 130 -> 180 pieni, 200 tratteggiato."""
+    title = chip("ROAD TO 200", OR, 66)
+    f, y = k.font(k.F_BI, 58), 480
+    xs = (140, 675, 900)                 # scala vera: 130, 180, 200
+
+    def fn(im, t):
+        if not (T3 <= t < T4):
+            return
+        u = t - T3
+        pan = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(pan).rectangle([60, 300, 1020, 615], fill=(12, 12, 12, 205))
+        im.alpha_composite(pan)
+        k.put(im, title, 540, 362, k.pop(u / 0.25))
+        e = k.ease(u / 0.55)
+        e2 = k.ease((t - T_200 + 0.15) / 0.4)
+        on200 = t >= T_200
+
+        def draw(d, Q, ss):
+            d.line([Q(xs[0], y), Q(xs[0] + (xs[1] - xs[0]) * e, y)], fill=WH + (255,), width=10 * ss)
+            x = xs[1] + 26
+            while x < xs[1] + (xs[2] - 30 - xs[1]) * e2:
+                d.line([Q(x, y), Q(min(x + 20, xs[2] - 26), y)], fill=OR + (255,), width=10 * ss)
+                x += 36
+            for i, x in enumerate(xs[:2]):
+                if e >= (0, 0.97)[i]:
+                    d.ellipse([Q(x - 20, y - 20), Q(x + 20, y + 20)], fill=WH + (255,))
+            if on200:
+                for q in range(10):
+                    d.arc([Q(xs[2] - 27, y - 27), Q(xs[2] + 27, y + 27)], q * 36, q * 36 + 22, fill=OR + (255,),
+                          width=8 * ss)
+        k.aa(im, (100, 430, 960, 520), draw)
+        d = ImageDraw.Draw(im)
+        for i, (x, n) in enumerate(zip(xs, ("130", "180", "200"))):
+            if (True, e >= 0.97, on200)[i]:
+                d.text((x, 560), n, font=f, fill=(OR if i == 2 else WH) + (255,), anchor="mm")
+    return fn
+
+
+# spalla e anca di Nico nel video dell'inizio (tile da 400 px di larghezza)
+_T = [(19.4, 115, 305, 95, 445), (19.85, 115, 312, 90, 455), (20.31, 115, 315, 90, 455), (20.76, 110, 335, 70, 478),
+      (21.22, 110, 360, 55, 500), (21.67, 110, 388, 50, 523), (22.13, 110, 408, 45, 553), (22.58, 110, 418, 45, 573),
+      (23.04, 110, 438, 45, 598), (23.49, 105, 463, 42, 618), (23.86, 110, 440, 42, 598), (24.43, 113, 393, 44, 533)]
+SHO = [(s, (a * 2.7, b * 2.7)) for s, a, b, _, _ in _T]
+HIP = [(s, (c * 2.7, d * 2.7)) for s, _, _, c, d in _T]
+
+
+def grezzo():
+    v1, v2 = chip("BUSTO", k.BLACK, 58), chip("VERTICALE", OR, 58)
+    g1, g2 = chip("GRIND", k.BLACK, 58), chip("QUASI ZERO", OR, 54)
+    cx = 790
+
+    def fn(im, t):
+        if not (T4 <= t < T5):
+            return
+        s = INI_SS + t - T4 - 0.22
+        dx = box_dx(t)
+        m = lambda p: (BX[0] + dx + p[0] * KB, BX[1] + p[1] * KB)
+        if t >= T_VERT - 0.3:
+            u = k.ease_out((t - T_VERT + 0.3) / 0.35)
+            h, sh = m(track(HIP, s)), m(track(SHO, s))
+            e = (h[0] + (sh[0] - h[0]) * u, h[1] + (sh[1] - h[1]) * u)
+
+            def ln(d, Q, ss):
+                d.line([Q(*h), Q(*e)], fill=OR + (255,), width=10 * ss)
+                for x, yy in (h, e):
+                    d.ellipse([Q(x - 11, yy - 11), Q(x + 11, yy + 11)], fill=OR + (255,), outline=WH + (255,),
+                              width=3 * ss)
+            k.aa(im, (BX[0], BX[1], BX[2] + dx, BX[3]), ln)
+            p = k.pop((t - T_VERT) / 0.25)
+            k.put(im, v1, cx, 480, p)
+            k.put(im, v2, cx, 566, p)
+        if t >= T_GRIND:
+            u = (t - T_GRIND)
+            k.put(im, g1, cx, 760, k.pop(u / 0.25))
+
+            def bars(d, Q, ss):
+                for i in range(6):
+                    x0 = 620 + i * 58
+                    q = [Q(x0, 830), Q(x0 + 46, 900)]
+                    if i == 0:
+                        d.rounded_rectangle(q, radius=8 * ss, fill=OR + (255,))
+                    else:
+                        d.rounded_rectangle(q, radius=8 * ss, outline=WH + (220,), width=5 * ss)
+            if u > 0.1:
+                k.aa(im, (600, 810, 980, 920), bars)
+            k.put(im, g2, cx, 970, k.pop((u - 0.2) / 0.25))
+    return fn
+
+
+BELT = [(13.72, (745, 1255)), (14.07, (745, 1225)), (14.41, (755, 1205)), (14.76, (700, 1150)), (15.1, (650, 1030))]
+
+
+def lavori():
+    names = [("GOOD MORNING", T5), ("BOX SQUAT", T_BOX), ("CORE", T5b + 0.35)]
+    ims = [(chip(n, OR), chip(n, k.BLACK)) for n, _ in names]
+
+    def fn(im, t):
+        if not (T5 <= t < T6):
+            return
+        for i, ((n, t0), (on, off)) in enumerate(zip(names, ims)):
+            if t >= t0:
+                act = i == 2 or t < names[i + 1][1]
+                lab = on if act else off
+                k.put(im, lab, 540, 345 + 88 * i, k.pop((t - t0) / 0.25))
+        if t >= names[2][1]:
+            c = track(BELT, CORE_SS + t - T5b - 0.17)
+            r = 105 * k.pop((t - names[2][1]) / 0.3)
+
+            def ring(d, Q, ss):
+                d.ellipse([Q(c[0] - r, c[1] - r * .62), Q(c[0] + r, c[1] + r * .62)], outline=OR + (255,), width=9 * ss)
+            if r > 5:
+                k.aa(im, (c[0] - 130, c[1] - 90, c[0] + 130, c[1] + 90), ring)
+    return fn
+
+
+def cta_img():
+    f1, f2 = k.font(k.F_BI, 58), k.font(k.F_BI, 60)
+    w = int(f1.getlength("CI ARRIVA A 200?") + 80)
+    im = Image.new("RGBA", (w, 146), k.BLACK + (255,))
+    d = ImageDraw.Draw(im)
+    d.text((w / 2, 41), "CI ARRIVA A 200?", font=f1, fill=WH + (255,), anchor="mm")
+    d.text((w / 2, 107), "SÌ o NO", font=f2, fill=OR + (255,), anchor="mm")
+    return im
+
+
+def pages():
+    pg = vo.kara_pages(VOICE, TRJ, SPEED)
+    for p in pg:
+        i0 = next(i for i, (w, tt) in enumerate(p) if tt is not None)
+        for g0 in T[:-1]:
+            if -0.05 <= p[i0][1] - g0 <= 0.4:
+                p[i0] = (p[i0][0], g0)
+    return pg
+
+
+def build():
+    prepare()
+    L = [inizio(), road(), grezzo(), lavori(), number(big_number("180 KG"), T2, TOTAL),
+         cta_layer(cta_img(), T3 + 0.1, TOTAL, pulse=T_SI),
+         vo.kara_layer(pages(), y=1265, size=74, end=T_END, maxw=940, first_from=0.0)]
+    sfx = [(T2, "whoosh", 0.07), (T3, "whoosh", 0.07), (T3 + 0.1, "disegno", 0.12), (T_200, "pop", 0.16),
+           (T4, "swoosh", 0.07), (T_VERT, "punto_1", 0.12), (T_GRIND, "punto_2", 0.12), (T5, "whoosh", 0.07),
+           (T_BOX, "swoosh", 0.08), (T5b + 0.35, "pop", 0.14), (T6, "whoosh", 0.07), (T_SI, "pop", 0.12)]
+    print([round(x, 2) for x in T], "vert", round(T_VERT, 2), "grind", round(T_GRIND, 2), "box", round(T_BOX, 2))
+    out = f"{OUT}/road_to_200.mp4"
+    k.build(out, round(TOTAL * 30) / 30, shots(), L, sfx, [x[:4] + (vo.spd(x[1], x[2], SPEED),) for x in VOICE],
+            cut_swoosh=0)
+    k.sheet(out, f"{OUT}/sheet.jpg", n=40, cols=10)
+
+
+if __name__ == "__main__":
+    build()

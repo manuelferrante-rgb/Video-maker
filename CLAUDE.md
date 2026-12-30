@@ -967,3 +967,11 @@ AL MOMENTO GIUSTO continua fino alla prova nulla finale e Manuel e' nel riquadro
 finale invertito: domanda sopra lo squat 180 con TOTALE 360 RECORD (spostato a destra) e Manuel nel riquadro in alto a
 sinistra, poi "Nel prossimo reel..." sulla prova nulla con cerchio + NULLO / PERCHE'?, ultimi 0,45 s sulla gara vecchia
 che arriva al primo fotogramma (28 KG): loop.
+
+## Reel "Elia 145 kg" e "Road to 200" (30/12/2026, `projects/elia_squat.py`, `projects/road_200.py`, copertine `projects/cover_elia_road.py`)
+Brief `projects/brief_editor_elia_road200.md`. Sorgenti in `src_30dic/` (id nel brief: v1 good morning, v2 box squat, v3 Elia nuovo,
+v4 Nico inizio, v6 Elia vecchio, elia145, sq180, p_elia, p_road). Elia 14,6 s, Road 15,5 s, 1,1x, sottotitoli su UNA riga a y 1265 sopra la
+CTA fissa (y 1400, da 5,0 s Elia / 3,7 s Road). Loop: si apre sulla risalita dalla buca e si chiude sulla discesa che ci arriva; il numero
+rientra negli ultimi 0,2 s. Elia: X rosse RACK / ARIA / PIEDI A TERRA con linea bianca al punto del corpo -> spunte arancio + traiettoria
+del bilanciere. Road: Nico all'inizio (256x480) solo in riquadro 490 px, barra 130-180-200, BUSTO VERTICALE, GRIND QUASI ZERO.
+Nota tecnica: nei contact sheet con `fps=N` basso i fotogrammi sono ~mezzo intervallo piu' avanti del tempo scritto: tenerne conto nelle tracce.
