@@ -15,7 +15,8 @@ La chat strategia continua a salvare su `claude/festive-darwin-qzi04p` (ok di Ma
   messaggi dati in chat. PDF "Routine estensione spalla" in Protocolli MF (parola chiave SPALLA, `protocolli.md`).
 - Calendario: 1/1 massimale dip, 2/1 carosello addome, 3/1 Elia, 4/1 dip spalla, 5/1 Road to 200 (feed collab Nico),
   6/1 reel addome (mancano i 6 video "sbagliati" da Manuel).
-- Da chiedere il 31/12: salti di "l'errore" e del trial GoodLift "VALIDA O NO REP?".
+- Da chiedere il 31/12: salti di "l'errore". GoodLift "VALIDA O NO REP?" NON e' ancora uscito: Manuel lo pubblica in questi
+  giorni (proposta: trial 2/1 alle 18, stesso giorno del carosello addome); salti da chiedere ~24 ore dopo l'uscita.
 - Archivio contenuti su Drive + Sheet (CLAUDE.md). YouTube: chat separata aperta da Manuel (`handoff_youtube.md`).
 - Idee IG in attesa dei numeri di Nico: reel "ogni alzata ha il suo scarico" + carosello "come programmo per la gara".
 - Format percentuale (trazioni a corpo libero): fonti delle percentuali da cercare prima di registrare.
@@ -25,8 +26,7 @@ ARCHIVIO (30/12): tutti i contenuti in `projects/archivio/` + Drive "Archivio co
   l'attivita' mensile (vedi sopra) o Manuel con "aggiorna archivio".
 YOUTUBE (30/12): primo lungo "I 3 pilastri della programmazione" + Shorts (CLAUDE.md sez. YouTube). Storie muscle up
   Nico pronte (`projects/stories_nico_mu.py`), da pubblicare quando "l'errore" e' nel feed.
-GOODLIFT (30/12, dalla chat GoodLift): trial "VALIDA O NO REP?" pubblicato il 30/12 (CTA GOODLIFT). Chiedere i salti il
-  31/12. Strategia completa in CLAUDE.md (sez. GoodLift 30/12) e `projects/handoff_goodlift.md`.
+GOODLIFT (30/12, dalla chat GoodLift): trial "VALIDA O NO REP?" pronto, NON ancora pubblicato (CTA GOODLIFT). Strategia completa in CLAUDE.md (sez. GoodLift 30/12) e `projects/handoff_goodlift.md`.
 AGGIORNAMENTO 29/12 (nuova chat): carosello collab Nico dip PUBBLICATO da Manuel. Muscle up "la scelta" uscito
   oggi come TRIAL. Domani 30/12 trial muscle up "l'errore" (caption + commento fissato dati in chat, CTA MUSCLE UP ->
   prima domanda, poi link protocollo Muscle Up di `projects/protocolli.md`). Trial massimale dip scaricato, esce 1/1.
