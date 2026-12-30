@@ -20,3 +20,6 @@ la spinta su GoodLift con altri contenuti (`handoff_goodlift.md`). L'organico co
 - Percentuale della popolazione, trazioni a corpo libero (prima le fonti)
 - Sei storto nelle trazioni? / Elastico con +75 / Tier list trazioni (`piano_24dic.md`)
 - Skill e zavorre, Giacomo (servono i dati) / Ogni alzata ha il suo scarico, Nico (servono i numeri)
+
+## Per il report del lunedi'
+Aggiungere la sezione "Dal tuo documento" seguendo `projects/doc_strategia.md` (richiesta di Manuel 30/12).

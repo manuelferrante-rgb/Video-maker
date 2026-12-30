@@ -254,7 +254,8 @@ in bio. Clienti coaching: arrivano dal MODULO sul sito (~1 al mese), non dai DM;
 (con le sponsorizzate). Link in bio: 1) sito (coaching e programmi), 2) WhatsApp precompilato per il programma gratis.
 
 ## Documento idee e strategia (Google Doc `1GdYfZRjIfezq_w6JzbGntxbta1NikE8CYbRuJm1LEk0`)
-Idee da fare / fatte (barrate), analisi di uno stratega, protocolli. Da tenere sempre presenti:
+Idee da fare / fatte (barrate), analisi di uno stratega, protocolli. Riassunto operativo e idee per priorita' in
+`projects/doc_strategia.md` (30/12): nel report del lunedi' va sempre la sezione "Dal tuo documento". Da tenere sempre presenti:
 - Struttura: PROBLEMA SPECIFICO -> conseguenza -> ragionamento/soluzione di Manuel; 1 reel = 1 concetto; reel a cerchio
   (il finale riprende l'hook); "questo reel potrebbe pubblicarlo identico un altro coach?" Se si', manca Manuel.
 - Linguaggio da evitare: "ti svelo il segreto", "3 errori che stai facendo", "devi assolutamente", "se vuoi migliorare".
