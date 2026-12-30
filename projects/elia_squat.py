@@ -14,6 +14,7 @@ P = f"{S}/p_elia.mov"
 OUT = "/home/user/Video-maker/out/elia_squat"
 TRJ = {P: f"{OUT}/tr.json"}
 GARA, OLD, NEW = f"{S}/e145.mp4", f"{S}/v6.mp4", f"{S}/v3.mp4"
+OLD2 = f"{S}/new_b.mp4"               # Elia vecchio, squat completo (stacco dal rack 23,1-24,8; discesa 32-35)
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 WH, OR, RED = k.WHITE, k.ORANGE, (225, 35, 35)
 SPEED = 1.1
@@ -41,10 +42,12 @@ VOICE, TOTAL = vo.layout(PIECES, min_gap=0.12)
 T = [g[0] for g in vo.groups(VOICE)] + [TOTAL]
 T1, T2, T3, T4, T5, T6, T6b, T7, T_END = T
 rt = lambda s: vo.src_to_reel(VOICE, P, s + 0.25, SPEED)     # tempi parola di parakeet in anticipo
-T_RACK, T_ARIA, T_PIEDI = rt(26.61), rt(28.13), rt(31.38)
+T_RACK, T_ARIA, T_PIEDI = T[2] + 0.25, rt(28.13), rt(31.38)
 T_CTA = 5.0
 BUCA = 21.7
-OLD_SS, NEW_SS = 3.0, 11.9
+T_AR0 = 4.44                         # "non prendeva l'aria giusta"
+OLD_A, RACK_SS, ARIA_SS, OLD_B, NEW_SS = 4.2, 23.1, 32.0, 5.6, 13.4   # NEW: solo dalla buca alla risalita
+UP2 = 70
 UP = 230                             # v6 e v3 alzati (pavimento specchiato sotto): piedi sopra la CTA
 
 
@@ -55,9 +58,16 @@ def shift_up(fr, t=None, d=UP):
     return im
 
 
+def shift_up2(fr, t=None):
+    return shift_up(fr, t, UP2)
+
+
 def shots():
     return [dict(t0=0, t1=T2, src=GARA, ss=BUCA),
-            dict(t0=T2, t1=T5, src=OLD, ss=OLD_SS, pre=shift_up),
+            dict(t0=T2, t1=T3, src=OLD, ss=OLD_A, pre=shift_up),
+            dict(t0=T3, t1=T_AR0, src=OLD2, ss=RACK_SS, pre=shift_up2),
+            dict(t0=T_AR0, t1=T4, src=OLD2, ss=ARIA_SS, pre=shift_up2, nosw=True),
+            dict(t0=T4, t1=T5, src=OLD, ss=OLD_B, pre=shift_up),
             dict(t0=T5, t1=T6, src=NEW, ss=NEW_SS, pre=shift_up),
             dict(t0=T6, t1=T7, src=GARA, ss=14.2),
             dict(t0=T7, t1=T_END, src=GARA, ss=BUCA - (T_END - T7), nosw=True)]
@@ -73,14 +83,15 @@ def track(tab, s):
     return tab[-1][1]
 
 
-# punti misurati (coordinate 1080x1920 del video, prima dell'alzata UP)
-HUB = [(3.4, (918, 427)), (3.9, (918, 502)), (4.4, (932, 583)), (4.9, (945, 680)), (5.4, (950, 748)),
-       (5.9, (945, 700)), (6.4, (932, 612)), (6.9, (926, 535)), (7.4, (932, 440))]
-BELLY = [(5.4, (640, 1050)), (5.9, (640, 1065)), (6.4, (655, 1000)), (6.9, (670, 1000)), (7.4, (640, 970))]
+# punti misurati fotogramma per fotogramma (coordinate 1080x1920 del video, prima dell'alzata)
+HUB = [(22.8, (702, 325)), (23.13, (702, 321)), (23.3, (702, 287)), (23.47, (698, 251)), (23.8, (680, 261)),
+       (23.97, (668, 255)), (24.13, (653, 238)), (24.3, (627, 236)), (24.47, (589, 258)), (24.63, (545, 278))]
+BELLY = [(32.0, (545, 750)), (32.5, (510, 785)), (33.1, (485, 865))]
 FEET = (650, 1525)
-TD = 0.17                            # i fotogrammi misurati (filtro fps) sono ~0,17-0,25 s piu' avanti dell'etichetta
-BAR = [(11.9, (967, 427)), (12.27, (940, 600)), (12.64, (913, 783)), (13.01, (891, 958)), (13.38, (875, 1012)),
-       (13.75, (864, 886)), (14.12, (864, 824)), (14.49, (869, 759)), (14.86, (864, 648)), (15.23, (872, 508))]
+BAR = [(13.4, (884, 1063)), (13.53, (876, 1044)), (13.67, (869, 998)), (13.8, (864, 952)), (13.93, (862, 917)),
+       (14.07, (862, 891)), (14.2, (864, 867)), (14.33, (865, 846)), (14.47, (865, 825)), (14.6, (865, 802)),
+       (14.73, (865, 772)), (14.87, (865, 735)), (15.0, (864, 691)), (15.13, (864, 640)), (15.27, (866, 588)),
+       (15.4, (870, 533)), (15.53, (878, 471)), (15.67, (888, 401))]     # la linea si ferma quando e' in piedi
 
 
 # ------------------------------------------------------------------ grafiche
@@ -166,16 +177,15 @@ def prima():
     def fn(im, t):
         if not (T2 <= t < T5):
             return
-        s = OLD_SS + t - T2
         k.put(im, tag, X0 + tag.width / 2, 355, k.pop((t - T2) / 0.25))
         for i, ((n, t0, y), lab) in enumerate(zip(STEPS, im_x)):
             if t < t0:
                 continue
-            t1 = STEPS[i + 1][1] if i < 2 else T5
+            t1 = (T_AR0, T4, T5)[i]
             a = (X0 + lab.width - 4, y)
             if t < t1:
-                p = [track(HUB, s - 0.25), track(BELLY, s - 0.25), FEET][i]
-                p = (p[0], p[1] - UP)
+                p = [track(HUB, RACK_SS + t - T3), track(BELLY, ARIA_SS + t - T_AR0), FEET][i]
+                p = (p[0], p[1] - (UP if i == 2 else UP2))
                 if i == 2:       # appoggio: linea a terra sotto i piedi
                     u = k.ease_out((t - t0) / 0.35)
 
@@ -198,13 +208,14 @@ def sistemato():
         if not (T5 <= t < T6):
             return
         s = NEW_SS + t - T5
-        pts = [track(BAR, NEW_SS + (s - NEW_SS) * i / 40 - TD) for i in range(41)]
+        pts = [track(BAR, NEW_SS + (s - NEW_SS) * i / 40 - 0.02) for i in range(41)]
 
         def path(d, Q, ss):
             q = [Q(x, y - UP) for x, y in pts]
             d.line(q, fill=OR + (255,), width=10 * ss, joint="curve")
             x, y = q[-1]
-            d.ellipse([x - 16 * ss, y - 16 * ss, x + 16 * ss, y + 16 * ss], fill=OR + (255,), outline=WH + (255,),
+            if s < BAR[-1][0] + 0.05:        # in piedi resta solo la linea
+              d.ellipse([x - 16 * ss, y - 16 * ss, x + 16 * ss, y + 16 * ss], fill=OR + (255,), outline=WH + (255,),
                       width=4 * ss)
         if s > NEW_SS + 0.05:
             k.aa(im, (800, 150, 1040, 860), path)
@@ -214,6 +225,10 @@ def sistemato():
             v = (t - t0) / 0.3
             k.put(im, lab, X0 + lab.width / 2, y, 1 + 0.1 * math.sin(math.pi * v) if 0 <= v < 1 else 1)
     return fn, ts
+
+
+def sub_y(t):
+    return 1285 if T3 <= t < T4 else 1150 if T2 <= t < T5 else 1265
 
 
 def pages():
@@ -230,7 +245,7 @@ def build():
     prepare()
     ok, ts = sistemato()
     L = [prima(), ok, number(big_number("145 KG"), T2, TOTAL), cta_layer(cta_img(), T_CTA, TOTAL, pulse=T6 + 0.35),
-         vo.kara_layer(pages(), y=lambda t: 1150 if T2 <= t < T5 else 1265, size=74, end=T_END, maxw=940,
+         vo.kara_layer(pages(), y=sub_y, size=74, end=T_END, maxw=940,
                        first_from=0.0)]
     sfx = [(T2, "whoosh", 0.07), (T_RACK, "punto_1", 0.12), (T_ARIA, "punto_2", 0.12), (T_PIEDI, "punto_3", 0.12),
            (T_CTA, "pop", 0.14), (T5, "whoosh", 0.07), (T6, "swoosh", 0.07)] + [(x, "pop", 0.14) for x in ts]

@@ -975,3 +975,7 @@ CTA fissa (y 1400, da 5,0 s Elia / 3,7 s Road). Loop: si apre sulla risalita dal
 rientra negli ultimi 0,2 s. Elia: X rosse RACK / ARIA / PIEDI A TERRA con linea bianca al punto del corpo -> spunte arancio + traiettoria
 del bilanciere. Road: Nico all'inizio (256x480) solo in riquadro 490 px, barra 130-180-200, BUSTO VERTICALE, GRIND QUASI ZERO.
 Nota tecnica: nei contact sheet con `fps=N` basso i fotogrammi sono ~mezzo intervallo piu' avanti del tempo scritto: tenerne conto nelle tracce.
+V2 (30/12, Manuel; "mi piace molto come l'hai editato quello di Nico"): stacchi tra piu' squat diversi quando si parla del passato (v4 |
+v5 di Nico, sempre in riquadro, v5 schiarito gamma 1,35), core = landmine twist (`new_a.mov`, IMG_2953) con LANDMINE TWIST; Elia: squat
+completo `new_b.mp4` (stacco frettoloso 23,1-24,5 su RACK, discesa 32,0 su ARIA) alternato a v6 (PIEDI A TERRA); traiettoria SOLO dalla
+buca alla risalita (v3 13,4-15,7, misurata fotogramma per fotogramma con cv2), mai anche in discesa: scendendo non e' dritta.
