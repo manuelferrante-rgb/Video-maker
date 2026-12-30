@@ -46,3 +46,14 @@ ripetizioni (contava anche le fasi appeso).
 Script letto: "Hai dubbi sulla tua alzata? Ci pensa GoodLift. / Scegli l'alzata e carica il video. / Ti dice se e'
 valida, ripetizione per ripetizione, e perche'. / Vai avanti e indietro, vedi la traiettoria del bilanciere e l'RPE
 stimato. / Provala, il link e' qui sotto."
+
+## V3 (30/12, feedback di Manuel sulla V2): stesso file `projects/goodlift_promo.py` (V2 = goodlift_promo_v1.py)
+Problemi V2: musica alta e meccanica; app scattosa e sgranata (il Chromium in cloud non riproduce il replay in tempo
+reale: persona ferma, linee che sparivano); scritte in basso sopra i contenuti; scritte non sincronizzate con la voce.
+Soluzioni: `projects/goodlift_capture.js` cattura il replay fotogramma per fotogramma (seek a passi di 1/30 s,
+screenshot 1620x2880, poi ritagli fino a 1,5x senza perdere qualita'); immagini guidate dalla voce; una scritta alla
+volta in riquadro morbido sotto il contenuto (y ~1660), su due righe se lunga; intro con cerchio sul punto chiave e
+VALIDA?/NO REP? che si alternano; dito che trascina il cursore avanti e indietro; traiettoria mostrata sullo squat
+(sulla panca l'app disegna solo pochi punti sul disco); musica v2 senza batteria (pad + piano + riverbero) a ~-28 dB,
+14 dB sotto la voce, ferma su "Provala". Squat a 1080p: GOOD LIFT 98, femore 10 sotto, 0,45 m/s RPE 7,5.
+Trazioni (2a rip.): 0,61 m/s RPE 5; panca (2a rip.): fermo 0,2 s, 0,33 m/s RPE 7, occhio ai comandi.

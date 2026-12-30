@@ -1,90 +1,109 @@
 #!/usr/bin/env python3
-"""Musica cinematografica originale per il tutorial/promo GoodLift (sintesi numpy, nessuna licenza).
-Struttura: suspense (drone scuro + battito + tic-tac + riser) fino a `hit`, poi impatto e ostinato che cresce
-(pluck in Re minore a crome, kick morbido, archi) fino a `end_hit`, chiusura con impatto e coda.
-Uso: python3 sfx/make_goodlift_music.py out.wav DURATA HIT END_HIT [BPM]"""
+"""Musica di sottofondo originale per GoodLift (sintesi numpy, nessuna licenza), v2 (30/12, feedback di Manuel:
+"troppo meccanica e alta"): niente batteria. Pad caldi con riverbero, pianoforte ovattato lento (arpeggio legato),
+basso morbido che respira, un solo riser leggero e un impatto profondo e filtrato su `hit`, sfumatura che si
+chiude su `stop` (la musica si ferma li', resta solo la coda del riverbero).
+Uso: python3 sfx/make_goodlift_music.py out.wav DURATA HIT STOP"""
 import sys, wave
 import numpy as np
-sys.path.insert(0, __file__.rsplit("/", 1)[0])
-from make_music import SR, note, env, lp_fast, hp_fast, saw, kick, boom, pluck, add, rng  # noqa: E402
 
-CH = [[50, 53, 57], [46, 50, 53], [53, 57, 60], [48, 52, 55]]   # Dm  Bb  F  C
-BASS = [26, 22, 29, 24]
-ARP = [[62, 65, 69, 65, 62, 65, 69, 72], [58, 62, 65, 62, 58, 62, 65, 70],
-       [60, 65, 69, 65, 60, 65, 69, 72], [60, 64, 67, 64, 60, 64, 67, 72]]
+SR = 48000
+rng = np.random.default_rng(11)
+note = lambda m: 440.0 * 2 ** ((m - 69) / 12)
+# Dm9 - Bbmaj7 - F/A - Cadd9 (scuro ma con apertura)
+CH = [[50, 57, 60, 64, 65], [46, 53, 57, 60, 62], [45, 53, 57, 60, 65], [48, 55, 60, 62, 64]]
+BASS = [38, 34, 33, 36]
+ARP = [[62, 65, 69, 72, 69, 65], [58, 62, 65, 69, 65, 62], [57, 60, 65, 69, 65, 60], [60, 64, 67, 72, 67, 64]]
 
 
-def strings(notes, dur, bright=900):
-    n = int(dur * SR); t = np.arange(n) / SR
-    out = np.zeros((n, 2))
+def fft_filter(x, lo=None, hi=None):
+    X = np.fft.rfft(x, axis=0); f = np.fft.rfftfreq(len(x), 1 / SR); h = np.ones_like(f)
+    if hi: h *= 1 / np.sqrt(1 + (f / hi) ** 4)
+    if lo: h *= 1 / np.sqrt(1 + (lo / np.maximum(f, 1e-3)) ** 4)
+    return np.fft.irfft(X * (h[:, None] if x.ndim == 2 else h), n=len(x), axis=0)
+
+
+def reverb(x, secs=2.6, wet=0.35):
+    n = int(secs * SR); t = np.arange(n) / SR
+    ir = rng.standard_normal((n, 2)) * np.exp(-t * 3.2 / secs * 2.3)[:, None]
+    ir = fft_filter(ir, lo=180, hi=6000); ir /= np.sqrt((ir ** 2).sum(0))
+    L = len(x) + n; N = 1 << (L - 1).bit_length()
+    X = np.fft.rfft(x, N, axis=0); I = np.fft.rfft(ir, N, axis=0)
+    y = np.fft.irfft(X * I, N, axis=0)[:L]
+    out = np.zeros((L, 2)); out[:len(x)] = x * (1 - wet); out += y * wet * 3.0
+    return out
+
+
+def pad(notes, dur, bright):
+    n = int(dur * SR); t = np.arange(n) / SR; out = np.zeros((n, 2))
     for m in notes:
-        for det, pan in ((-0.08, 0.15), (0.0, 0.5), (0.09, 0.85)):
-            f = note(m + det) * (1 + 0.002 * np.sin(2 * np.pi * 5 * t))
-            v = saw(f, t + rng.random())
+        for det, pan in ((-0.07, 0.2), (0.07, 0.8)):
+            f = note(m + det)
+            ph = rng.random()
+            v = (np.sin(2 * np.pi * f * t + ph) + 0.35 * np.sin(4 * np.pi * f * t + ph) + 0.12 * np.sin(6 * np.pi * f * t))
+            v *= 1 + 0.15 * np.sin(2 * np.pi * (0.2 + 0.1 * rng.random()) * t)
             out[:, 0] += v * (1 - pan); out[:, 1] += v * pan
-    return lp_fast(out, bright) * env(n, 0.35, 0.5)[:, None] / (len(notes) * 3)
+    a, r = min(1.2, dur / 3), min(1.5, dur / 2.5)
+    e = np.ones(n); e[:int(a * SR)] = np.linspace(0, 1, int(a * SR)) ** 2; e[-int(r * SR):] *= np.linspace(1, 0, int(r * SR)) ** 1.5
+    return fft_filter(out * e[:, None], hi=bright) / (len(notes) * 2.5)
 
 
-def riser(dur):
+def piano(m, dur=2.2):
+    n = int(dur * SR); t = np.arange(n) / SR; f = note(m)
+    x = sum(a * np.sin(2 * np.pi * f * k * t) * np.exp(-t * (1.6 + 2.2 * k)) for k, a in ((1, 1), (2, 0.45), (3, 0.18), (4, 0.08)))
+    x *= np.minimum(1, t / 0.006)
+    return fft_filter(x, hi=2400)
+
+
+def bass(m, dur):
     n = int(dur * SR); t = np.arange(n) / SR
-    x = hp_fast(rng.standard_normal(n), 1500) * (t / dur) ** 2.2
-    tone = np.sin(2 * np.pi * np.cumsum(200 + 900 * (t / dur) ** 2) / SR) * (t / dur) ** 3 * 0.25
-    return (x * 0.35 + tone) * env(n, 0.01, 0.02)
+    v = np.sin(2 * np.pi * note(m) * t) + 0.2 * np.sin(4 * np.pi * note(m) * t)
+    e = np.minimum(1, t / 0.4) * np.minimum(1, (dur - t) / 0.6)
+    return v * np.clip(e, 0, 1)
 
 
-def tick():
-    t = np.arange(int(0.05 * SR)) / SR
-    return hp_fast(rng.standard_normal(len(t)), 3500) * np.exp(-t * 120) + np.sin(2 * np.pi * 2400 * t) * np.exp(-t * 90) * 0.3
+def add(buf, x, t0, g=1.0, pan=0.5):
+    i = int(t0 * SR)
+    if i >= len(buf): return
+    x = x[:len(buf) - i]
+    if x.ndim == 1: buf[i:i + len(x), 0] += x * g * (1 - pan) * 1.4; buf[i:i + len(x), 1] += x * g * pan * 1.4
+    else: buf[i:i + len(x)] += x * g
 
 
-def heartbeat():
-    t = np.arange(int(0.35 * SR)) / SR
-    return np.sin(2 * np.pi * np.cumsum(55 + 40 * np.exp(-t * 30)) / SR) * np.exp(-t * 12)
-
-
-def make(dur, hit, end_hit, bpm=100, out=None):
+def make(dur, hit, stop, out=None, bpm=84):
     b = 60 / bpm
-    buf = np.zeros((int((dur + 2) * SR), 2))
-    # --- suspense
-    drone = strings([38, 45, 50], hit + 0.4, 500)
-    add(buf, drone, 0, 0.9)
-    k = 0.0
-    while k < hit - 0.05:
-        add(buf, heartbeat(), k, 0.55); add(buf, heartbeat(), k + 0.22, 0.35)
-        k += 2 * b
-    k = 0.0
-    while k < hit - 0.05:
-        add(buf, tick(), k, 0.12, 0.65 if int(k / b) % 2 else 0.35)
-        k += b
-    add(buf, riser(min(hit, 2.2)), hit - min(hit, 2.2), 0.55)
-    # --- impatto + ostinato
-    add(buf, boom(3.0), hit, 1.0)
-    t, bar = hit, 0
-    while t < end_hit - 0.01:
-        ci = bar % 4
-        seg = min(4 * b, end_hit - t)
-        grow = min(1.0, 0.45 + 0.55 * (t - hit) / max(end_hit - hit, 0.1))
-        add(buf, strings(CH[ci], seg + 0.4, 700 + 1400 * grow), t, 0.75)
-        add(buf, strings([BASS[ci], BASS[ci] + 12], seg + 0.2, 220), t, 0.9)
-        for j in range(8):
-            tt = t + j * b / 2
-            if tt < end_hit - 0.02:
-                add(buf, pluck(ARP[ci][j], 0.35), tt, 0.22 * grow, 0.3 + 0.4 * (j % 2))
-        for j in range(4):
-            tt = t + j * b
-            if tt < end_hit - 0.02:
-                add(buf, kick(0.45), tt, 0.5 * grow)
-                if j % 2:
-                    add(buf, tick(), tt, 0.10 * grow, 0.5)
-        t += 4 * b; bar += 1
-    add(buf, riser(1.2), end_hit - 1.2, 0.35)
-    # --- chiusura
-    add(buf, boom(3.0), end_hit, 1.0)
-    add(buf, strings([50, 57, 62, 65], dur - end_hit + 1.0, 1200), end_hit, 0.8)
+    buf = np.zeros((int((dur + 3) * SR), 2))
+    # intro: pad scuro che sale + riser d'aria verso hit
+    add(buf, pad([38, 45, 50, 57], hit + 0.8, 700), 0, 0.9)
+    n = int(hit * SR); t = np.arange(n) / SR
+    air = fft_filter(rng.standard_normal((n, 2)), lo=600, hi=5000) * ((t / hit) ** 2.5)[:, None] * 0.05
+    add(buf, air, 0)
+    # impatto profondo e morbido
+    ti = np.arange(int(2.5 * SR)) / SR
+    imp = np.sin(2 * np.pi * np.cumsum(32 + 40 * np.exp(-ti * 5)) / SR) * np.exp(-ti * 1.8)
+    add(buf, imp, hit, 0.55)
+    # corpo: accordi ogni 2 battute, piano arpeggiato a semiminime, basso che respira
+    tt, i = hit, 0
+    while tt < stop - 0.05:
+        ci = i % 4; L = min(8 * b, stop - tt)
+        add(buf, pad(CH[ci], L + 1.2, 1500), tt, 0.85)
+        add(buf, bass(BASS[ci], L + 0.3), tt, 0.35)
+        for j in range(int(L / b) + 1):
+            tj = tt + j * b
+            if tj < stop - 0.1:
+                add(buf, piano(ARP[ci][j % 6] + (12 if (i % 2 and j % 3 == 2) else 0)), tj, 0.16, 0.35 + 0.3 * (j % 2))
+        tt += 8 * b; i += 1
+    # chiusura: un accordo di piano lungo su stop, poi solo coda
+    for m in (50, 57, 62, 65, 69):
+        add(buf, piano(m, 3.0), stop, 0.10)
+    buf = reverb(buf[:int((dur + 2.5) * SR)])
     buf = buf[:int(dur * SR)]
-    fade = int(0.8 * SR); buf[-fade:] *= np.linspace(1, 0, fade)[:, None]
-    buf = hp_fast(buf, 28)
-    buf /= np.abs(buf).max() / 0.85
+    # sfumatura: tutto si abbassa da stop-0.2 a stop+0.6, resta la coda
+    tt = np.arange(len(buf)) / SR
+    g = np.clip(1 - (tt - (stop - 0.2)) / 0.8, 0.25, 1); g[tt > stop + 0.6] = 0.25 * np.clip(1 - (tt[tt > stop + 0.6] - stop - 0.6) / 1.2, 0, 1)
+    buf *= g[:, None]
+    buf = fft_filter(buf, lo=35)
+    buf /= np.abs(buf).max() / 0.8
     if out:
         with wave.open(out, "wb") as w:
             w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
@@ -94,4 +113,4 @@ def make(dur, hit, end_hit, bpm=100, out=None):
 
 if __name__ == "__main__":
     a = sys.argv
-    make(float(a[2]), float(a[3]), float(a[4]), float(a[5]) if len(a) > 5 else 100, a[1])
+    make(float(a[2]), float(a[3]), float(a[4]), a[1])
