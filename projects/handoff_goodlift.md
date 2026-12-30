@@ -68,3 +68,6 @@ programmi, WhatsApp: nessuna ads), link (prova ora, dominio prima delle ads) e p
   (La regola "niente UTM" del 29/11 vale per il sito del coaching, non per GoodLift.)
 - Idee di lancio confermate: "Valida o no?" (storie con sondaggio, poi verdetto), "Il giudice in tasca" (10 s),
   "Quanto ne avevi ancora?" (RPE che sale rep dopo rep).
+- 30/12 (Manuel): tolto da goodlift/app.js l'avviso fisso "Sei nel browser di Instagram..." (commit efc03e2 su main del
+  repo Manuel-Ferrante-Coaching). NON rimetterlo: resta solo il messaggio che compare quando fotocamera o video non
+  partono davvero. Questo repo (video-maker) non ha un branch main: l'app si tocca solo nel suo repo.
