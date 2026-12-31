@@ -39,3 +39,8 @@ tagliare), lista di cosa registrare e cosa serve dagli atleti; proporre titolo e
 - Video 1: struttura in `projects/youtube_01_3_pilastri.md`; la versione completa con i numeri e' in chat a Manuel. In
   attesa delle sue risposte, poi parlato definitivo.
 - I dati delle schede degli atleti NON si committano nel repo: si leggono da Drive quando servono (la scheda di Nico c'e').
+
+## Filone 2: allenamenti grezzi (31/12, richiesta di Manuel)
+Oltre agli approfondimenti il canale ha gli allenamenti grezzi di Manuel, serie numerata per fase del blocco:
+`projects/youtube_allenamenti_grezzi.md`. In attesa: fase attuale, obiettivo, seduta della puntata 1.
+Attenzione: su Drive "Manuel Scheda" è la scheda di un cliente omonimo, NON quella di Manuel Ferrante.
