@@ -17,7 +17,7 @@ La chat strategia continua a salvare su `claude/festive-darwin-qzi04p` (ok di Ma
   messaggi dati in chat. PDF "Routine estensione spalla" in Protocolli MF (parola chiave SPALLA, `protocolli.md`).
 - Calendario: 1/1 massimale dip, 2/1 carosello addome, 3/1 Elia, 4/1 dip spalla, 5/1 Road to 200 (feed collab Nico),
   6/1 reel addome (mancano i 6 video "sbagliati" da Manuel).
-- Da chiedere il 31/12: salti di "l'errore". GoodLift "VALIDA O NO REP?" NON e' ancora uscito: Manuel lo pubblica in questi
+- Salti di "l'errore": 24,7% (record), va nel feed il 31/12. GoodLift "VALIDA O NO REP?" NON e' ancora uscito: Manuel lo pubblica in questi
   giorni (proposta: trial 2/1 alle 18, stesso giorno del carosello addome); salti da chiedere ~24 ore dopo l'uscita.
 - Archivio contenuti su Drive + Sheet (CLAUDE.md). YouTube: chat separata aperta da Manuel (`handoff_youtube.md`).
 - Idee IG in attesa dei numeri di Nico: reel "ogni alzata ha il suo scarico" + carosello "come programmo per la gara".
@@ -72,7 +72,7 @@ PUBBLICATO / DA PUBBLICARE
 - Carosello ADDOME (6 esercizi, `projects/carosello_addome.py`) pronto per il 2/1; reel ADDOME "Questo NON e' allenare
   l'addome" A/B (`projects/addome_questo_non_e.md`): MANCANO i 6 video ❌ da Manuel. Ricerca: `projects/ricerca_addome_25dic.md`.
 ADS DI GENNAIO: chat separata "Ads gennaio 2027" (session_01HtfbgyKvLKdnnFKqSNd9iL), brief `projects/brief_ads_gennaio.md`,
-  piano `projects/piano_ads_gennaio.md`. Serve da Manuel: montati senza musica in Drive "montati".
+  piano `projects/piano_ads_gennaio.md`. Creativita' PRONTE in Drive "Ads Gennaio" (31/12).
 API: token da rifare come UTENTE DI SISTEMA con instagram_content_publish + ads_read + ads_management (passi in
   `projects/automazione_instagram.md`); quando Manuel scrive "token pronto" -> request_credential per graph.facebook.com.
   Note: voci dei DM via API = "non supportate" (serve lo screen); DM inviabili entro 24 h.

@@ -863,3 +863,15 @@ piu' vicino alla gara; 3) le leve (frequenza, intensita', volume, densita', recu
 "logica e creativita'", comunicazione con l'atleta). Dal lungo si tagliano gli Shorts/reel che rimandano al canale.
 Il reel "ogni alzata ha il suo scarico" su Nico resta valido per Instagram. Numeri veri di Nico da chiedere.
 YouTube = SOLO temi approfonditi (Manuel). Passaggio di consegne: `projects/handoff_youtube.md`.
+
+## Insight 31/12: Nico muscle up "l'errore" ("PERCHE' HA SBAGLIATO QUESTO MUSCLE UP", 16 s, trial 30/12) - RECORD SALTI
+Meno di un giorno dopo: 2.393 views, 1.937 persone, salti 24,7% (il piu' basso di sempre), media 10 s su 16, 2 follow, 5 visite;
+al netto di Manuel 11 like, 0 commenti, 0 repost, 1 salvataggio. 99,6% non follower; tab Reels 63,1%, FEED 26,2% (di solito 6-10%),
+Esplora 10,3%; 25-34 45,4%, 18-24 29%, 35-44 15,6%, 13-17 0,9%; uomini 97,6%. Curva regolare: ~50% a ~8 s, ~15% alla fine.
+Lettura: alzata FALLITA + "NULLO" + domanda precisa a cui il video risponde con linee sul video vero = format che trattiene di piu'
+(come Elia 31,5% e "la scelta" 31,6%, ma piu' corto e tecnico). Resta il limite: 0 commenti MUSCLE UP e salvataggi bassi, la
+CTA e i 2 esercizi arrivano quando guardano in pochi. Prossimo della serie: stesso schema, correzione e parola chiave a schermo
+entro l'8° s. Decisione: FEED il 31/12 con le storie. E' la versione da usare nelle ads FREDDO (gia' scelta, confermata dai dati).
+
+## Ads gennaio: PRONTE (Manuel 31/12)
+Creativita' tutte nella cartella Drive "Ads Gennaio". Non chiedere piu' i montati senza musica.

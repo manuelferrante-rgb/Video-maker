@@ -5,7 +5,7 @@ gruppo 1 in base ai dati, massimo un contenuto al giorno (Manuel 30/12).
 Feste: si rallenta, niente obbligo quotidiano. Verso il 7 gennaio partono insieme le ads di gennaio (`piano_ads_gennaio.md`) e
 la spinta su GoodLift con altri contenuti (`handoff_goodlift.md`). L'organico continua in parallelo come ora.
 ## 1. Pronti (in ordine di uscita; Manuel 30/12: alternare atleti e lui)
-1. Muscle up di Nico "l'errore": da trial a feed (manca la % di salti) + 4 storie di Nico
+1. Muscle up di Nico "l'errore": trial riuscito, salti 24,7% (record). Il 31/12 va nel feed + 4 storie di Nico
 2. Dip, la spalla (trial, CTA SPALLA)
 3. Dimmi il tuo massimale di dip (trial): subito dopo "la spalla" (Manuel: chi arriva sul profilo vede quello piu' tecnico).
    Stesso video sorgente: controllare che la spalla apra su un'altra ripetizione
