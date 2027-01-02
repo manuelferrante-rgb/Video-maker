@@ -23,3 +23,10 @@ la spinta su GoodLift con altri contenuti (`handoff_goodlift.md`). L'organico co
 
 ## Per il report del lunedi'
 Aggiungere la sezione "Dal tuo documento" seguendo `projects/doc_strategia.md` (richiesta di Manuel 30/12).
+
+## Aggiunto il 2/1/2027 (da registrare)
+- Anche forti: 4 esercizi con l'elastico, con il nome di ogni esercizio a schermo. Riferimento mandato da Manuel: @zwactive
+  reel DhsPi9Pv8p3 (108.776 views e 3.560 like il primo giorno, 82,5K follower; visti solo copertina e numeri, il video no: l'API non lo da').
+  Sulle anche i suoi reel a SFIDA vanno molto meglio: "Who's up for the challenge" 836.797 views, "How's your hip mobility?"
+  780.086, contro 2-15K dei suoi reel normali. Era gia' nel documento di Manuel (mobilita' anche, 4 esercizi, 8 s, scritte).
+  Servono i 4 esercizi che Manuel fa DAVVERO (non inventarli).
